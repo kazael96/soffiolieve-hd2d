@@ -53,6 +53,13 @@
   // The original control envelopes and stereo trajectories are already baked
   // into these finite native clips. Changed scripts/banks require a new review.
   const contracts={
+   1:{frames:72,anchor:24,events:[
+    {kind:'sfx',id:1420,channel:1,target:16,start:24,raw:[1420,1,16,0,0,115,0,0,0]},
+    {kind:'sfx',id:1420,channel:2,target:16,start:32,raw:[1420,2,16,8,300,100,0,0,0]}
+   ],voices:[
+    [0,1420,1,16,24,72,true,'084781c021645683e712','084781c021645683e712','084781c021645683e712','084781c021645683e712'],
+    [1,1420,2,16,32,72,true,'fea616c3af77df5bf84a','fea616c3af77df5bf84a','fea616c3af77df5bf84a','fea616c3af77df5bf84a']
+   ]},
    541:{frames:39,anchor:0,events:[
     {kind:'sfx',id:1651,channel:1,target:16,start:0,raw:[1651,1,16,0,0,127,0,0,0]},
     {kind:'sfx',id:1427,channel:2,target:16,start:0,raw:[1427,2,16,0,0,50,0,0,0]}
@@ -174,7 +181,8 @@
   };
   function validate(events,options){
    const species=options.cryIds?.[options.side],definition=contracts[options.moveId];
-   const openingStatus=(species===495&&options.moveId===43&&options.profileSpecies===495&&options.profileKey==='snivy-43')||(species===498&&options.moveId===39&&options.profileSpecies===498&&options.profileKey==='tepig-39'),duration=openingStatus?(species===495?100:108):126,impact=openingStatus?(species===495?46:51):60;
+   const openingStatus=(species===495&&options.moveId===43&&options.profileSpecies===495&&options.profileKey==='snivy-43')||(species===498&&options.moveId===39&&options.profileSpecies===498&&options.profileKey==='tepig-39'),botta1=species===572&&options.moveId===1&&options.profileSpecies===572&&options.profileKey==='minccino-1'&&options.profileKind==='tailPound'&&options.profileMarker==='native572-1-local-column/v1',duration=botta1?108:openingStatus?(species===495?100:108):126,impact=botta1?53:openingStatus?(species===495?46:51):60;
+   if(botta1&&((options.variant??0)!==0||options.nativeWaitGroups!==false||window.NATIVE_AUDIO_BANK?.moves[1]?.length!==1||!window.NATIVE_AUDIO_BANK.moves[1][0].p2))throw Error('Invalid private Botta1 audio variant/bank');
    const q=options.nativeSlapContext064,slap=species===572&&options.moveId===3&&options.profileSpecies===572&&options.profileKey==='training-572-3'&&options.profileKind==='palmFlurry'&&options.profileMarker==='private-native-tail-SPA163/v1';
    if(slap&&(!q||Object.keys(q).sort().join(',')!=='hitCount,hitIndex'||!Number.isInteger(q.hitCount)||q.hitCount<0||q.hitCount>5||!Number.isInteger(q.hitIndex)||q.hitIndex<0||(q.hitCount===0?q.hitIndex!==0:q.hitIndex>=q.hitCount)||q.hitCount===0&&options.miss!==true||(options.variant??0)!==0||options.nativeWaitGroups!==false))throw Error('Invalid private native slap audio context');
    if(slap&&(window.NATIVE_AUDIO_BANK?.moves[3]?.length!==1||!window.NATIVE_AUDIO_BANK.moves[3][0].p2))throw Error('Changed private native slap variant bank');
@@ -183,7 +191,7 @@
    const claw=species===510&&options.moveId===10&&options.profileSpecies===510&&options.profileKey==='training-510-10';
    const tail=options.moveId===39&&[500,503].includes(species)&&options.profileKind==='nativeTailWhipStatus064'&&options.profileMarker==='native500503TailWhip064';
    const tynamo=species===602&&options.profileSpecies===602&&options.profileKind===({33:'bodyRam',86:'electricWave',209:'flameRush',451:'electricWave'}[options.moveId])&&[33,86,209,451].includes(options.moveId);
-   if(!definition||!([205,360].includes(options.moveId)&&species===500||options.moveId===16&&species===521||tail||tynamo||openingStatus||claw||slap||native541)||options.frames!==duration)throw Error('Unsupported native battle presentation audio');
+   if(!definition||!([205,360].includes(options.moveId)&&species===500||options.moveId===16&&species===521||tail||tynamo||openingStatus||claw||slap||native541||botta1)||options.frames!==duration)throw Error('Unsupported native battle presentation audio');
    if(![.5,1].includes(options.playbackSpeed)||![1,2,4].includes(options.speed/options.playbackSpeed)||![.5,1,2,4].includes(options.speed))throw Error('Unsupported native battle presentation speed');
    if(!['p1','p2'].includes(options.side)||!['p1','p2'].includes(options.targetSide)||options.targetSide===options.side||!Array.isArray(options.requiredKeys)||options.requiredKeys.length>256||!Number.isInteger(options.variant??0)||(options.variant??0)<0)throw Error('Invalid native battle action contract');
    const keys=Object.freeze([...new Set([0,...options.requiredKeys,duration])].sort((a,b)=>a-b));if(keys.some(k=>!Number.isFinite(k)||k<0||k>duration))throw Error('Invalid native battle audio key');

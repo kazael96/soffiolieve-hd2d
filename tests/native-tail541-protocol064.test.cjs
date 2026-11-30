@@ -89,3 +89,8 @@ test('direct real nativeTail541.prepare checks its OWN awaited R.prepare without
   gate.resolve();await drain();assert((await settled).error,'The own preparation adopted a replacement native owner');assert.equal(M.active,null);assert.equal(M.generation,generation,'No cancellation is needed to detect this race');
  }catch(error){primary=error;throw error;}finally{await closeHost(h,primary);}})();}
 });
+
+// Real source/R6 material default and explicit-disabled legacy coverage; original callbacks above remain RAW intact.
+require('./helpers/native572-local064/tail541.cases.cjs');
+require('./helpers/native572-local064/botta1.cases.cjs');
+require('./helpers/native572-local064/botta-audio.cases.cjs');

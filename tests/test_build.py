@@ -197,3 +197,46 @@ class BuildTests(unittest.TestCase):
                     builder.build(archive,folder/'site',native572_tail_partition=True)
                 self.assertFalse((folder/'escape').exists())
             finally:builder.ARCHIVE_SHA256=original
+
+
+    def test_shipped_local572_material_is_exact_and_rejects_missing_corrupt_or_swapped_assets(self):
+        # Source-only asset qualification. No full build, Canvas or renderer.
+        source = Path(__file__).resolve().parents[1] / 'src'
+        with tempfile.TemporaryDirectory() as folder:
+            selected = Path(folder) / 'src'
+            originals = {}
+            for relative in builder.NATIVE572_LOCAL_MATERIAL:
+                target = selected / relative
+                target.parent.mkdir(parents=True, exist_ok=True)
+                originals[relative] = (source / relative).read_bytes()
+                target.write_bytes(originals[relative])
+            self.assertEqual(set(builder.validate_native572_local_material(selected)), set(originals))
+            for relative, raw in originals.items():
+                with self.subTest(asset=relative, fault='missing'):
+                    target = selected / relative
+                    target.unlink()
+                    with self.assertRaisesRegex(ValueError, 'Native572 local material missing'):
+                        builder.validate_native572_local_material(selected)
+                    target.write_bytes(raw)
+                with self.subTest(asset=relative, fault='corrupt'):
+                    target.write_bytes(raw[:-1] + bytes([raw[-1] ^ 1]))
+                    with self.assertRaisesRegex(ValueError, 'Native572 local material RAW differs'):
+                        builder.validate_native572_local_material(selected)
+                    target.write_bytes(raw)
+            front = 'assets/native572-botta1-local/front-atlas.png'
+            back = 'assets/native572-botta1-local/back-atlas.png'
+            (selected / front).write_bytes(originals[back])
+            (selected / back).write_bytes(originals[front])
+            with self.assertRaisesRegex(ValueError, 'Native572 local material RAW differs'):
+                builder.validate_native572_local_material(selected)
+            # Exercise the actual build entry: no archive read or published output
+            # is allowed when the shipped runtime lacks one required material.
+            for relative, raw in originals.items():
+                (selected / relative).write_bytes(raw)
+            (selected / 'minccino-moves.js').write_bytes((source / 'minccino-moves.js').read_bytes())
+            (selected / 'assets/native541-local-p1/manifest.json').unlink()
+            target = Path(folder) / 'not-published'
+            with mock.patch.object(builder, 'ROOT', selected.parent):
+                with self.assertRaisesRegex(ValueError, 'Native572 local material missing'):
+                    builder.build(Path(folder) / 'archive-must-not-be-read.zip', target, native572_tail_partition=True)
+            self.assertFalse(target.exists())

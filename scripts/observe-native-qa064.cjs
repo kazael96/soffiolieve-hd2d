@@ -4,6 +4,7 @@ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypt
 const prefix='/* Generated classic-script transport; source files remain available. */\nfor(const [file,source] of ';
 const suffix='){const tag=document.createElement("script");tag.textContent=source+"\\n//# sourceURL="+new URL(file,location.href).href;document.body.append(tag);tag.remove();}\n';
 const sha=value=>crypto.createHash('sha256').update(value).digest('hex');
+function describe(v){try{return typeof v?.stack==='string'?v.stack:String(v);}catch{return '<unprintable thrown value>';}}
 function inventory(text){
  if(!text.startsWith(prefix)||!text.endsWith(suffix))throw Error('Unknown classic source transport');
  const rows=JSON.parse(text.slice(prefix.length,-suffix.length)),seen=new Set();
@@ -60,11 +61,11 @@ async function instrument(browser,o){
      const result=await goto(url,...args);row.actualURL=page.url();await page.waitForFunction(n=>window.__QASource064?.rows.length===n,expected.length,{timeout:45000});
      await verifyDocuments();
      row.initial=await page.evaluate(liveIdentity);checkIdentity(row.initial);row.result='PASS';save();return result;
-    }catch(error){row.result='FAIL';row.error=String(error.stack||error);save();throw error;}
+    }catch(error){row.result='FAIL';row.error=describe(error);save();throw error;}
    };
    return page;
   };
-  const close=context.close.bind(context);context.close=async function(...args){try{for(const {page,row}of checks){try{if(page.isClosed())throw Error('Page closed before final source ownership check');await row.verifyDocuments();row.final=await page.evaluate(liveIdentity);checkIdentity(row.final);save();}catch(error){row.result='FAIL';row.finalError=String(error.stack||error);save();throw error;}}}finally{await close(...args);}};
+  const close=context.close.bind(context);context.close=async function(...args){let primary=null,result;try{for(const {page,row}of checks){try{if(page.isClosed())throw Error('Page closed before final source ownership check');await row.verifyDocuments();row.final=await page.evaluate(liveIdentity);checkIdentity(row.final);save();}catch(error){row.result='FAIL';row.finalError=describe(error);save();throw error;}}}catch(value){primary={value};}try{result=await close(...args);}catch(value){if(primary){report.secondaryCleanup??=[];report.secondaryCleanup.push(describe(value));save();}else primary={value};}if(primary)throw primary.value;return result;};
   return context;
  };
  return report;

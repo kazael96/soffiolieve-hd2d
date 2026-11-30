@@ -99,8 +99,131 @@ module.exports={TAG,IMPACT,END,V,I,mul,around,point,context,sample,part};
  }
  // CLOSED541 begin: native singles acquisition and source-only articulation.
  const nativeTail541=(function(){
-  const marker='native572-tail541-oam-partition/v1',leases=new WeakMap(),samples=new WeakMap();
-  function profile(p){return p?.species===572&&p.id===541&&p.nativeTail541064===marker;}
+  const marker='native572-tail541-oam-partition/v1',bottaMarker='native572-1-local-column/v1',leases=new WeakMap(),samples=new WeakMap();
+  // Shipped source material uses fixed identities; explicit private overrides remain separately gated.
+  const local=(function(){
+   // Internal shipped bindings: ordinary builds need no QA global or approval flags.
+   function frozenMaterial(value){for(const view of ['front','back'])Object.freeze(value.assets[view]);Object.freeze(value.assets);return Object.freeze(value);}
+   const shipped541=frozenMaterial({"enabled":true,"assets":{"front":{"manifestURL":"assets/native541-local-p1/manifest.json","manifestSHA256":"31079da632076090bc2461c8e2126eaba0c61979be7e82eebf901d061ec06bf4","manifestBytes":55310,"pngURL":"assets/native541-local-p1/front-atlas.png","pngSHA256":"1411c147bac8c804f3b54075e5274f3f64abe83b89a1cc6ee118cfb6d2b2911d","pngBytes":50142,"packagingProofSHA256":"d819bfe2a6eaa6c40eda7bb16f4f7b102fcaa43fb0de3c442e93c493149622ae"},"back":{"manifestURL":"assets/native541-local-p1/manifest.json","manifestSHA256":"31079da632076090bc2461c8e2126eaba0c61979be7e82eebf901d061ec06bf4","manifestBytes":55310,"pngURL":"assets/native541-local-p1/back-atlas.png","pngSHA256":"96bb6f8d9efb0f83f6aee549320274a67e281bd6d8cd9d5dd17518451e9fec71","pngBytes":43585,"packagingProofSHA256":"d819bfe2a6eaa6c40eda7bb16f4f7b102fcaa43fb0de3c442e93c493149622ae"}}}),shippedBotta1=frozenMaterial({"enabled":true,"assets":{"front":{"manifestURL":"assets/native572-botta1-local/manifest.json","pngURL":"assets/native572-botta1-local/front-atlas.png","manifestSHA256":"de1cbeb2168e390e231575450426b1029e0ef735066244f1a84c3ba263774834","manifestBytes":47940,"pngSHA256":"bb1e3fd6a924205e95c1b60c23b4cacea68b018d7432bc0645960a159e6628f3","pngBytes":45155,"packagingProofSHA256":"781df0053ac8d639495f49ae5cec48dba5a90055c21cb7bf41a0213b607371a8"},"back":{"manifestURL":"assets/native572-botta1-local/manifest.json","pngURL":"assets/native572-botta1-local/back-atlas.png","manifestSHA256":"de1cbeb2168e390e231575450426b1029e0ef735066244f1a84c3ba263774834","manifestBytes":47940,"pngSHA256":"489112cd8c9143f70217550184c93322901ad80c90717e2568f2ef5af989be31","pngBytes":37631,"packagingProofSHA256":"781df0053ac8d639495f49ae5cec48dba5a90055c21cb7bf41a0213b607371a8"}}});
+   const tag='native572-541-local-p1/v1',bottaTag='native572-1-local-column/v1',cfg=root.NATIVE541_LOCAL_FEATHER064===undefined?shipped541:root.NATIVE541_LOCAL_FEATHER064,bottaCfg=root.NATIVE_BOTTA1_LOCAL064===undefined?shippedBotta1:root.NATIVE_BOTTA1_LOCAL064,records=new WeakMap(),tokens=new WeakMap(),jobs=new Set(),entries=new Map();
+   const atlasBytes=1024*2048*4,limitBytes=16*1024*1024,hex=s=>typeof s==='string'&&/^[a-f0-9]{64}$/.test(s),need=(ok,message)=>{if(!ok)throw Error('Local541 '+message);};
+   let loader=null,disposed=false,used=0,charged=0;const cleanupErrors=[];
+   class TransportFailure{constructor(value){this.value=value;}}
+   async function transport(task){try{return await task;}catch(value){throw new TransportFailure(value);}}
+   const enabled=(family='541')=>(family==='botta1'?bottaCfg:cfg)?.enabled===true;
+   const height=lease=>lease.family==='botta1'?1792:2048;
+   function settings(view,family='541'){
+    const config=family==='botta1'?bottaCfg:cfg,a=config?.assets?.[view];need(!disposed&&(config===shipped541||config===shippedBotta1||config?.rootReadApproved===true&&config?.allowPrivatePilot===true),'material binding unavailable');
+    need(a&&hex(a.manifestSHA256)&&hex(a.pngSHA256)&&hex(a.packagingProofSHA256)&&Number.isSafeInteger(a.manifestBytes)&&a.manifestBytes>0&&a.manifestBytes<=131072&&Number.isSafeInteger(a.pngBytes)&&a.pngBytes>0&&a.pngBytes<=atlasBytes,'asset binding TBD or invalid');
+    for(const [url,file] of [[a.manifestURL,'manifest.json'],[a.pngURL,view+'-atlas.png']]){need(typeof url==='string','asset URL TBD');const u=new root.URL(url,root.location.href),base=new root.URL(root.location.href);need(u.origin===base.origin&&u.pathname===new root.URL((family==='botta1'?'assets/native572-botta1-local/':'assets/native541-local-p1/')+file,root.location.href).pathname&&!u.hash,'foreign asset URL');}
+    return Object.freeze({family,manifestURL:a.manifestURL,pngURL:a.pngURL,manifestSHA256:a.manifestSHA256,pngSHA256:a.pngSHA256,packagingProofSHA256:a.packagingProofSHA256,manifestBytes:a.manifestBytes,pngBytes:a.pngBytes});
+   }
+   function sameSettings(a,b){return Object.keys(a).every(k=>a[k]===b[k]);}
+   function current(r,ready=false){
+    need(r&&!r.closed&&records.get(r.profile)===r&&leases.get(r.profile)===r.lease,'stale owner');
+    need(sameSettings(r.settings,settings(r.lease.view,r.lease.family)),'asset binding changed');
+    if(ready)need(r.entry?.ready&&r.entry.image&&r.entry.image.closed!==true&&r.entry.image.complete!==false&&(r.entry.image.naturalWidth||r.entry.image.width)===1024&&(r.entry.image.naturalHeight||r.entry.image.height)===height(r.lease)&&entries.get(r.lease.view)===r.entry,'prepared surface lost');
+    return r;
+   }
+   function drop(e){if(e.users.size||e.pending)return false;if(entries.get(e.view)===e)entries.delete(e.view);charged-=atlasBytes;e.image=null;e.frames=null;return true;}
+   function releaseRecord(r,reason,failure){if(!r||r.closed)return false;r.closed=true;r.reason=reason;jobs.delete(r);const release=r.bankRelease;r.bankRelease=null;try{release?.();}catch(error){if(cleanupErrors.length<8)cleanupErrors.push(String(error).slice(0,256));}if(r.entry){const e=r.entry;e.users.delete(r);e.used=++used;if(!e.users.size)e.cancelWaiting?.();if(!e.ready||disposed)drop(e);}r.rejectCancel(failure?failure.value:Error('Local541 preparation closed: '+reason));r.entry=null;return true;}
+   function acquire(p,lease){
+    if(!enabled(lease.family))return;const r={profile:p,lease,settings:settings(lease.view,lease.family),entry:null,closed:false,reason:null};
+    need(typeof lease.R.pin==='function','native bank pin unavailable');r.bankRelease=lease.R.pin(['572-'+lease.view]);
+    r.cancelPromise=new Promise((resolve,reject)=>r.rejectCancel=reject);r.cancelPromise.catch(()=>{});records.set(p,r);jobs.add(r);
+   }
+   async function hash(raw){need(root.crypto?.subtle,'SHA256 provider unavailable');const bytes=new Uint8Array(await root.crypto.subtle.digest('SHA-256',raw));return Array.from(bytes,v=>v.toString(16).padStart(2,'0')).join('');}
+   function manifest(raw,r){
+    const whole=JSON.parse(new root.TextDecoder().decode(raw));
+    if(r.lease.family==='botta1'){
+     need(whole.schema===1&&whole.scope==='LOSSLESS_PACKAGING_EXISTING_BOTTA1_ARTIST_SOURCE_NOT_NEW_ART_OR_GAME'&&whole.sourceFrameCountPerView===109&&whole.parentCompletions?.front?.sha256==='b6da24d18e75749c0e80c8e70a3e3fa46e41af10bd2e88228e0d2f6593c2d6b8'&&whole.parentCompletions.front.bytes===1955&&whole.parentCompletions?.back?.sha256==='bfedaf695be9df017414fd7c503f129ea143d95e00dfe36c19e2f84659cf45ce'&&whole.parentCompletions.back.bytes===1936&&Array.isArray(whole.views)&&whole.views.length===2&&whole.views.map(v=>v.view).sort().join(',')==='back,front','Botta manifest/source lineage');
+     const m=whole.views.find(v=>v.view===r.lease.view);
+     need(m.file===r.lease.view+'-atlas.png'&&m.width===1024&&m.height===1792&&m.tileSize===128&&m.columns===8&&m.rows===14&&m.frameCount===109&&m.anchor?.x===64&&m.anchor?.y===100,'Botta manifest shape');
+     need(m.PNG?.file===m.file&&m.PNG?.sha256===r.settings.pngSHA256&&m.PNG?.bytes===r.settings.pngBytes&&m.PNG?.width===1024&&m.PNG?.height===1792&&m.PNG?.logicalRGBABytes===1024*1792*4,'Botta atlas tuple');
+     need(Array.isArray(m.frames)&&m.frames.length===109,'Botta frame table');
+     const frames=m.frames.map((f,i)=>{const q=f.rect;need(f.id===String(i)&&hex(f.RGBA_SHA256)&&q&&q.x===(i%8)*128&&q.y===Math.floor(i/8)*128&&q.w===128&&q.h===128&&f.durationMs===1000/60,'Botta frame rect/hash');return Object.freeze({rect:Object.freeze([q.x,q.y,q.w,q.h]),rgbaSHA256:f.RGBA_SHA256});});
+     need(frames[0].rgbaSHA256===frames[96].rgbaSHA256&&frames[0].rgbaSHA256===frames[108].rgbaSHA256,'Botta neutral boundary hashes');return Object.freeze(frames);
+    }
+    need(whole.schema===1&&whole.scope==='LOSSLESS_PACKAGING_EXISTING_P1_ARTIST_SOURCE_NOT_NEW_ART_OR_GAME'&&whole.sourceFrameCountPerView===127&&whole.parentCompletion?.sha256==='97ed4ca9e9bb572655628af30d350f119f0ae74397f0d7c8f35ed39d9d0bd4f6'&&whole.parentCompletion.bytes===4414&&Array.isArray(whole.views)&&whole.views.length===2&&whole.views.map(v=>v.view).sort().join(',')==='back,front','manifest/source lineage');
+    const m=whole.views.find(v=>v.view===r.lease.view);
+    need(m.file===r.lease.view+'-atlas.png'&&m.width===1024&&m.height===2048&&m.tileSize===128&&m.columns===8&&m.rows===16&&m.frameCount===127&&m.anchor?.x===64&&m.anchor?.y===100,'manifest shape');
+    need(m.PNG?.file===m.file&&m.PNG?.sha256===r.settings.pngSHA256&&m.PNG?.bytes===r.settings.pngBytes&&m.PNG?.width===1024&&m.PNG?.height===2048&&m.PNG?.logicalRGBABytes===atlasBytes,'atlas tuple');
+    need(Array.isArray(m.frames)&&m.frames.length===127,'frame table');
+    const frames=m.frames.map((f,i)=>{const q=f.rect;need(f.id===String(i)&&hex(f.RGBA_SHA256)&&q&&q.x===(i%8)*128&&q.y===Math.floor(i/8)*128&&q.w===128&&q.h===128&&f.durationMs===1000/60,'frame rect/hash');return Object.freeze({rect:Object.freeze([q.x,q.y,q.w,q.h]),rgbaSHA256:f.RGBA_SHA256});});
+    need(frames[0].rgbaSHA256===frames[118].rgbaSHA256&&frames[0].rgbaSHA256===frames[126].rgbaSHA256,'neutral boundary hashes');return Object.freeze(frames);
+   }
+   function demand(e){need(entries.get(e.view)===e&&e.users.size>0&&!disposed,'abandoned transport');for(const r of e.users){current(r);assert(r.profile,{ready:false});}}
+   async function load(e,r){
+    let objectURL=null;try{
+     if(!loader){need(typeof root.RuntimeAssets?.create==='function','scoped loader unavailable');loader=root.RuntimeAssets.create({limit:2,cacheEntries:0,attempts:1});}
+     const raw=await transport(loader.bytes(r.settings.manifestURL));demand(e);need(raw.byteLength===r.settings.manifestBytes&&await hash(raw)===r.settings.manifestSHA256,'manifest bytes/hash');demand(e);const frames=manifest(raw,r);
+     const png=await transport(loader.bytes(r.settings.pngURL));demand(e);need(png.byteLength===r.settings.pngBytes&&await hash(png)===r.settings.pngSHA256,'PNG bytes/hash');demand(e);
+     // Decode exactly the hashed bytes; no separately fetched image response can race it.
+     objectURL=root.URL.createObjectURL(new root.Blob([png],{type:'image/png'}));const image=await transport(loader.image(objectURL));demand(e);
+     need(image.complete!==false&&(image.naturalWidth||image.width)===1024&&(image.naturalHeight||image.height)===height(r.lease),'atlas dimensions');e.image=image;e.frames=frames;e.ready=true;return e;
+    }finally{if(objectURL!==null)root.URL.revokeObjectURL(objectURL);}
+   }
+   function recoveredLoad(e,r){return new Promise((resolve,reject)=>{
+    need(typeof root.RuntimeAssets?.Recovery==='function','recovery service unavailable');const service=new root.RuntimeAssets.Recovery(),key='native572-local-'+e.settings.family+'-'+e.view;let settled=false;
+    const available=()=>root.navigator?.onLine!==false&&!root.document?.hidden;
+    const retry=()=>{if(!valid())return;if(!available()){service.refresh();return;}void service.run(key,true).catch(error=>finish({value:error}));};
+    const keyInput=event=>{if(!e.panel||settled||event.ctrlKey||event.metaKey||event.altKey)return;event.stopImmediatePropagation();if(!valid())return;if(event.key==='Tab')return;event.preventDefault();if(event.type==='keyup'||event.repeat)return;const pressed=String(event.key).toLowerCase();if(['enter',' ','z','e','a'].includes(pressed)&&e.phase==='manual')retry();else if(['escape','x','backspace','b'].includes(pressed))for(const owner of [...e.users])releaseRecord(owner,'USER_CANCELLED');};
+    const hide=()=>{root.removeEventListener?.('keydown',keyInput,true);root.removeEventListener?.('keyup',keyInput,true);e.panel?.remove();e.panel=e.text=e.button=e.cancelButton=null;};
+    const finish=(failure,value)=>{if(settled)return;settled=true;service.dispose();e.cancelWaiting=null;e.phase=null;hide();failure?reject(failure.value):resolve(value);};
+    e.cancelWaiting=()=>{hide();if(disposed)service.dispose();if(!e.inFlight)finish(e.primaryFailure||{value:Error('Local541 abandoned recovery')});};
+    const notice=phase=>{try{e.phase=phase;if(!e.lastTransportError&&!['offline','hidden'].includes(phase))return;if(!e.panel){const d=root.document;need(d?.body&&typeof d.createElement==='function','recovery notice unavailable');e.panel=d.createElement('div');e.panel.className='resource-status';e.text=d.createElement('p');e.button=d.createElement('button');e.cancelButton=d.createElement('button');e.cancelButton.textContent='Annulla';e.cancelButton.onclick=event=>{event?.preventDefault();event?.stopPropagation();if(valid())for(const owner of [...e.users])releaseRecord(owner,'USER_CANCELLED');};e.panel.append(e.text,e.button,e.cancelButton);for(const type of ['pointerdown','pointerup','touchstart','touchend'])e.panel.addEventListener?.(type,event=>event.stopPropagation());root.addEventListener?.('keydown',keyInput,true);root.addEventListener?.('keyup',keyInput,true);d.body.append(e.panel);}e.text.textContent=phase==='offline'?'Connessione assente. Il caricamento riprenderà automaticamente al ritorno della rete.':phase==='hidden'?'Il caricamento riprenderà automaticamente tornando al gioco.':phase==='manual'?'Risorse non disponibili. Controlla la connessione e riprova.':'Caricamento della lotta…';e.button.textContent=phase==='manual'?'Riprova caricamento':'Riprova ora';e.button.hidden=phase!=='manual';e.button.disabled=phase==='retrying';e.button.onclick=event=>{event?.preventDefault();event?.stopPropagation();retry();};if(phase==='manual')e.button.focus?.({preventScroll:true});}catch(error){Promise.resolve().then(()=>finish({value:error}));}};
+    const valid=()=>{try{demand(e);return true;}catch(error){e.primaryFailure={value:error};for(const owner of [...e.users])releaseRecord(owner,'RECOVERY_OWNER_LOST',e.primaryFailure);e.cancelWaiting?.();return false;}};
+    const attempt=async()=>{if(settled)return true;e.inFlight=true;try{demand(e);if(!available())return false;const value=await load(e,r);finish(null,value);return true;}catch(error){
+     if(!(error instanceof TransportFailure)||!e.users.size||disposed){finish({value:error instanceof TransportFailure?error.value:error});return true;}
+     e.lastTransportError=String(error.value?.message??error.value).slice(0,256);
+     return false;
+    }finally{e.inFlight=false;}};
+    try{service.register(key,attempt,{valid,report:notice});if(available())retry();}catch(error){finish({value:error});}
+   });}
+   function prepare(p){const r=records.get(p);if(!r)return;current(r);if(!r.task)r.task=prepareRecord(r);return r.task;}
+   async function prepareRecord(r){const p=r.profile;
+    let e=entries.get(r.lease.view);
+    if(e&&!sameSettings(e.settings,r.settings)){
+     // One common two-view pool: a family replacement never allocates a third atlas.
+     need(!e.users.size,'conflicting held view binding');
+     if(e.pending){await Promise.race([e.promise.catch(()=>{}),r.cancelPromise]);current(r);}
+     if(entries.get(e.view)===e)need(drop(e),'conflicting pending view binding');e=null;
+    }
+    if(!e){for(const old of [...entries.values()].sort((a,b)=>a.used-b.used))if(charged+atlasBytes>limitBytes||entries.size>=2)drop(old);need(charged+atlasBytes<=limitBytes&&entries.size<2,'atlas cache budget');e={view:r.lease.view,settings:r.settings,users:new Set(),used:++used,pending:true,ready:false,image:null,frames:null};entries.set(e.view,e);charged+=atlasBytes;}
+    r.entry=e;e.users.add(r);e.used=++used;
+    if(!e.promise)e.promise=recoveredLoad(e,r).finally(()=>{e.pending=false;if(!e.ready||!e.users.size&&disposed)drop(e);});
+    return Promise.race([e.promise,r.cancelPromise]).then(()=>{assert(p,{cold:true});current(r,true);return true;}).catch(error=>{releaseRecord(r,'PREPARE_FAILED');throw error;});
+   }
+   function check(p,lease,ready){
+    const r=records.get(p);if(!r)return;
+    if(r.closed){need(r.reason==='COMPLETE'&&(lease.family==='botta1'?lease.action===lease.M.active&&lease.action?.preview===true&&lease.action.previewFrame===108&&lease.action.nativeBottaCompletedHold064===true:retained(lease,lease.M.active)||lease.action===lease.M.active&&lease.action?.preview===true&&lease.action.previewFrame===126&&lease.action.nativeTailCompletedHold541===true),'released sample');return;}
+    current(r,ready);
+   }
+   function sample(p,lease,a,f){
+    const r=records.get(p);if(!r)return;if(lease.family==='botta1'){if(f===0||f===108)return;need(Number.isFinite(f)&&f>=0&&f<=108,'Botta frame range');current(r,true);Object.defineProperty(a,'nativeLocalBotta1064',{value:bottaTag,enumerable:true,writable:false,configurable:false});tokens.set(a,{r,lease,frame:Math.floor(f)});return;}if(f===0||f===118||f===126)return;
+    need(Number.isFinite(f)&&f>=0&&f<=126,'frame range');current(r,true);Object.defineProperty(a,'nativeLocal541064',{value:tag,enumerable:true,writable:false,configurable:false});tokens.set(a,{r,lease,frame:Math.floor(f)});
+   }
+   function draw(c,id,back,a){
+    if(a?.nativeLocal541064===undefined&&a?.nativeLocalBotta1064===undefined)return false;
+    const token=tokens.get(a);let lease=token?.lease;
+    try{need(token&&(token.lease.family==='botta1'?a.nativeLocalBotta1064===bottaTag&&a.nativeLocal541064===undefined:a.nativeLocal541064===tag&&a.nativeLocalBotta1064===undefined)&&id===572&&back===(lease.view==='back'),'forged/view surface');assert(token.r.profile);current(token.r,true);need(lease.action===root.MoveFX.active,'unbound surface');const f=token.r.entry.frames[token.frame],q=f.rect;c.drawImage(token.r.entry.image,...q,-64,-100,128,128);token.r.entry.used=++used;return true;}
+    catch(error){if(lease?.action)(lease.family==='botta1'?root.MoveFX?.failNativeBotta1064:root.MoveFX?.failNativeTail541064)?.(lease.action,error);throw error;}
+   }
+   function release(p,reason){return releaseRecord(records.get(p),reason);}
+   function wait(p,task){const r=records.get(p);return r?Promise.race([task,r.cancelPromise]):task;}
+   function releaseGeneration(generation,reason,unbound=false){for(const r of [...jobs])if(r.lease.generation===generation&&(!unbound||!r.lease.action))releaseRecord(r,reason);}
+   function dispose(){disposed=true;for(const r of [...jobs])releaseRecord(r,'DISPOSED');for(const e of [...entries.values()])drop(e);loader=null;}
+   return Object.freeze({enabled,acquire,prepare,check,sample,draw,release,wait,releaseGeneration,dispose,owns:p=>records.has(p),read(){return{enabled:enabled()||enabled('botta1'),disposed,jobs:jobs.size,entries:entries.size,pending:[...entries.values()].filter(e=>e.pending).length,recovery:[...entries.values()].filter(e=>e.phase).map(e=>({view:e.view,phase:e.phase,lastError:e.lastTransportError})),pins:[...entries.values()].reduce((n,e)=>n+e.users.size,0),nativeBankPins:[...jobs].filter(r=>r.bankRelease).length,chargedBytes:charged,limitBytes,cleanupErrors:cleanupErrors.slice(),scope:'SHARED_TWO_ATLAS_DEFAULT_BODY0_LOCAL_ACCENTS_NOT_PHYSICAL_CONTACT'};}});
+  })();
+  function bottaProfile(p){return p?.species===572&&p.id===1&&p.nativeBotta1064===bottaMarker;}
+  function profile(p){return p?.species===572&&p.id===541&&p.nativeTail541064===marker||bottaProfile(p);}
+  function bottaBase(p){return p?.species===572&&p.id===1&&p.key==='minccino-1'&&p.kind==='tailPound'&&p.frames===108&&p.impact===53&&p.nativeEffects===true&&p.attachment==='leaf'&&p.target==='foe'&&p.damage===true&&p.chapter===undefined&&p.training===undefined&&(p.graphic===undefined||p.graphic===572);}
+  function acquireBotta(p,options){
+   if(!bottaBase(p)||!local.enabled('botta1')||options.effect||(options.variant??0)!==0||options.context?.nativeWaitGroups===true)return p;
+   const lease=initial(options);if(!lease)return p;
+   if(lease.initialBanks[lease.side]&&verifyNativeBank064(lease.initialBanks[lease.side].bank,lease.view).kind==='native572-'+lease.view+'-original/v1')return p;
+   const result={...p};Object.defineProperty(result,'nativeBotta1064',{value:bottaMarker,enumerable:true,writable:false,configurable:false});lease.family='botta1';lease.context=null;lease.miss=!!options.miss;leases.set(result,lease);local.acquire(result,lease);return result;
+  }
   function base(p){return p?.species===572&&p.id===541&&p.key==='training-572-541'&&p.kind==='tailSlam'&&p.frames===126&&p.impact===60&&p.chapter===true&&p.training===true&&p.nativeEffects===true&&p.attachment==='mouth'&&p.target==='foe'&&p.damage===true&&(p.graphic===undefined||p.graphic===572);}
   function hitContext(q,miss){return !!q&&Number.isInteger(q.hitCount)&&q.hitCount>=0&&q.hitCount<=5&&Number.isInteger(q.hitIndex)&&q.hitIndex>=0&&(q.hitCount===0?q.hitIndex===0&&miss===true:q.hitIndex<q.hitCount&&miss!==true);}
   function bodyAvailable(state){const now=root.GameSpeed?.now?.()??performance.now();return !!state&&!(state.enter&&now-state.enter<300)&&!(state.hit&&now-state.hit<240);}
@@ -125,16 +248,16 @@ module.exports={TAG,IMPACT,END,V,I,mul,around,point,context,sample,part};
    const lease=initial(options);if(!lease)return p;
    if(lease.initialBanks[lease.side]){const proof=verifyNativeBank064(lease.initialBanks[lease.side].bank,lease.view);if(proof.kind==='native572-'+lease.view+'-original/v1')return p;}
    const q=Object.freeze({hitIndex:options.context.hitIndex,hitCount:options.context.hitCount});
-   const result={...p,nativeTail541064:marker,nativeTailContext541:q};lease.context=q;lease.miss=!!options.miss;leases.set(result,lease);return result;
+   const result={...p,nativeTail541064:marker,nativeTailContext541:q};lease.context=q;lease.miss=!!options.miss;leases.set(result,lease);local.acquire(result,lease);return result;
   }
   function fail(){throw Error('Native541 acquired owner/source changed');}
   function retained(lease,current){return !!current&&current.nativeTailRetainedFrom541===lease.action&&current.preparationHold541===lease.M.generation&&lease.generation+1===lease.M.generation&&current.profile===lease.action?.profile&&current.preview===true&&current.previewFrame===126;}
-  function assert(p,{ready=true,cold=false}={}){
-   const lease=leases.get(p);if(!profile(p)||!base(p)||!lease||p.nativeTailContext541!==lease.context)return fail();
+  function assert(p,{ready=true,cold=false,localReady=true}={}){
+   const lease=leases.get(p);if(!profile(p)||!lease||(lease.family==='botta1'?!bottaBase(p)||!bottaProfile(p):!base(p)||p.nativeTailContext541!==lease.context))return fail();
    const owner=typeof session==='undefined'?null:session,M=root.MoveFX,R=root.ROM_SPRITE_ANIM,S=root.SpeciesMoves;
    const states=typeof visualState==='undefined'?null:visualState;
    if(owner!==lease.owner||owner?.battle!==lease.battle||owner.active!==lease.activeReader||owner.double||owner.multi||owner.battle.gameType!=='singles'||root.BattlePresentationOwners?.read!==lease.reader||M!==lease.M||R!==lease.R||S!==lease.S||root.ChapterMoves!==lease.C||root.DemoMoves!==lease.D||states!==lease.states||lease.functions.some(([object,key,value])=>object[key]!==value))return fail();
-   const current=M.active,holding=retained(lease,current);if(M.generation!==lease.generation&&!holding||lease.action&&current!==lease.action&&!holding)return fail();
+   const current=M.active,holding=lease.family!=='botta1'&&retained(lease,current);if(M.generation!==lease.generation&&!holding||lease.action&&current!==lease.action&&!holding)return fail();
    if(lease.action&&(current?.profile!==p||current.side!==lease.side||current.targetSide!==lease.targetSide||current.miss!==lease.miss||['p1','p2'].some(role=>String(current.cryIds?.[role])!==String(lease.cryIds[role]))))return fail();
    const visual=lease.reader();if(!visual?.layoutSupported||!visual.available)return fail();
    for(const role of ['p1','p2']){
@@ -148,24 +271,31 @@ module.exports={TAG,IMPACT,END,V,I,mul,around,point,context,sample,part};
     for(let i=0;i<lease.witness.length;i+=3)if(lease.witness[i][lease.witness[i+1]]!==lease.witness[i+2])return fail();
     if(cold){const q=verifyNativeBank064(lease.banks[lease.side].bank,lease.view);if(q.kind!==lease.proof.kind||q.data!==lease.proof.data||q.image!==lease.proof.image)return fail();}
    }
-   return lease;
+   local.check(p,lease,ready&&localReady);return lease;
   }
   function witness(data,ground){const out=[];function visit(object){if(Array.isArray(object))out.push(object,'length',object.length);for(const key of Object.keys(object)){const value=object[key];out.push(object,key,value);if(value&&typeof value==='object')visit(value);}}visit(data);visit(ground);return out;}
   async function prepare(p){
-   if(!profile(p))return;const lease=assert(p,{ready:false});
-   await lease.R.prepare(['p1','p2'].map(role=>lease.graphics[role]+'-'+(role==='p1'?'back':'front')));
+   if(!profile(p))return;try{const lease=assert(p,{ready:false});
+   await local.wait(p,lease.R.prepare(['p1','p2'].map(role=>lease.graphics[role]+'-'+(role==='p1'?'back':'front'))));
    assert(p,{ready:false});const banks={};for(const role of ['p1','p2']){const bank=lease.R.cache[lease.graphics[role]+'-'+(role==='p1'?'back':'front')];if(!bank?.ready||bank.pending||bank.error||!bank.data||!bank.image)return fail();banks[role]={bank,data:bank.data,image:bank.image,grounds:bank.groundBounds};}
    const proof=verifyNativeBank064(banks[lease.side].bank,lease.view),kind=lease.view==='back'?'native572-back-cell7-oam-partition/v1':'native572-front-cell12-oam-partition/v1';
-   if(proof.kind!==kind)return fail();lease.banks=banks;lease.proof=proof;lease.witness=witness(proof.data,banks[lease.side].grounds);assert(p,{cold:true});
+   if(proof.kind!==kind)return fail();lease.banks=banks;lease.proof=proof;lease.witness=witness(proof.data,banks[lease.side].grounds);assert(p,{cold:true,localReady:false});if(local.owns(p))await local.prepare(p);
+   }catch(error){local.release(p,'PREPARE_FAILED');throw error;}
   }
   function bind(p,action){const lease=assert(p,{cold:true});if(lease.action&&lease.action!==action||action.profile!==p||action.side!==lease.side||action.targetSide!==lease.targetSide||action.miss!==lease.miss||['p1','p2'].some(role=>String(action.cryIds?.[role])!==String(lease.cryIds[role])) )return fail();lease.action=action;return action;}
   function sample(a,p,f,side,miss){
    if(!profile(p))return a;const lease=assert(p);if(side!==lease.side||!!miss!==lease.miss)return fail();
+   if(lease.family==='botta1'){
+    if(!Number.isFinite(f)||f<0||f>108)return fail();const out={...a};
+    for(const key of ['head','tail','arms','feet','ears','breath','cheeks','hip','jaw','sniff','glare','coil','lean','crouch','reach','lift'])out[key]=0;
+    delete out.roll;delete out.nativeCells;delete out.tailRig541Source064;out.nativeTick=0;out.nativeParentMap=0;
+    Object.defineProperty(out,'nativeBottaSource1064',{value:bottaMarker,enumerable:true,writable:false,configurable:false});samples.set(out,{profile:p,lease,score:null});local.sample(p,lease,out,f);return out;
+   }
    const score=tailRig541.sampleFromProof(f,lease.proof,{...lease.context,miss:lease.miss}),out={...a};
    for(const key of ['head','tail','arms','feet','ears','breath','cheeks','hip','jaw','sniff','glare','coil','lean','crouch','reach','lift'])out[key]=0;
-   delete out.roll;delete out.nativeCells;out.nativeTick=0;out.nativeParentMap=2;out.tailRig541Source064=score;samples.set(out,{profile:p,lease,score});return out;
+   delete out.roll;delete out.nativeCells;out.nativeTick=0;out.nativeParentMap=2;out.tailRig541Source064=score;samples.set(out,{profile:p,lease,score});local.sample(p,lease,out,f);return out;
   }
-  function part(track,back,a){const own=samples.get(a);if(!own)return fail();const lease=assert(own.profile);if(own.lease!==lease||back!==(lease.view==='back')||a.tailRig541Source064!==own.score)return fail();return tailRig541.part(track,back,own.score);}
+  function part(track,back,a){const own=samples.get(a);if(!own)return fail();const lease=assert(own.profile);if(own.lease!==lease||back!==(lease.view==='back'))return fail();if(lease.family==='botta1'){if(a.nativeBottaSource1064!==bottaMarker||own.score!==null)return fail();return null;}if(a.tailRig541Source064!==own.score)return fail();return tailRig541.part(track,back,own.score);}
   function ownsSample(a){return samples.has(a);}
   function attachment(p,a,from,body,side){
    const lease=assert(p),own=samples.get(a);if(side!==lease.side||own?.profile!==p||own.lease!==lease||own.score!==a.tailRig541Source064)return fail();
@@ -178,7 +308,7 @@ module.exports={TAG,IMPACT,END,V,I,mul,around,point,context,sample,part};
    const lease=assert(action.profile),q=options.context,old=lease.context;if(!hitContext(q,false)||q.hitCount!==old.hitCount||q.hitIndex!==old.hitIndex+1||q.hitIndex>=q.hitCount)return false;
    return ['p1','p2'].every(role=>String(options.cryIds?.[role])===String(lease.cryIds[role]));
   }
-  return Object.freeze({profile,acquire,assert,prepare,bind,sample,part,ownsSample,attachment,canRetain});
+  return Object.freeze({profile:p=>profile(p)&&!bottaProfile(p),acquire,acquireBotta,bottaProfile,assert,prepare,bind,sample,part,ownsSample,attachment,canRetain,local:Object.freeze({draw:local.draw,release:local.release,releaseGeneration:local.releaseGeneration,dispose:local.dispose,owns:local.owns,read:local.read})});
  })();
  // CLOSED541 end.
 
@@ -216,7 +346,7 @@ module.exports={TAG,IMPACT,END,V,I,mul,around,point,context,sample,part};
    return copy;
   }
   function author(a,p,f,side='p1',miss=false){
-   if(p?.nativeTail541064!==undefined)return nativeTail541.sample(a,p,f,side,miss);
+   if(p?.nativeBotta1064!==undefined||p?.nativeTail541064!==undefined)return nativeTail541.sample(a,p,f,side,miss);
    if(p.species===572&&p.id===3)return nativeSlap(a,p,f,side,miss);
    if(p.species!==572||p.id!==47)return a;
    const i=p.impact,end=p.frames,k=points=>curve(f,points),q={head:0,armA:0,armB:0,tail:0,foot:0};
@@ -238,11 +368,13 @@ module.exports={TAG,IMPACT,END,V,I,mul,around,point,context,sample,part};
   // SPA163 is the contact mark. Generic damage rays otherwise appear
   // aroundframe44, before native contact60, and mask its original symbol.
   D.draw=function(c,W,H,x,f,layer){
+   if(nativeTail541.bottaProfile(x?.profile)){nativeTail541.assert(x.profile);return;}
    if((x?.nativeSlapController064===true||x?.preview&&x.nativeSlapController064==='reference-preview')&&x?.profile?.species===572&&x.profile.id===3&&x.profile.minccinoNativeSlap064==='private-native-tail-SPA163/v1'&&x.profile.kind==='palmFlurry'&&x.profile.frames===126&&x.profile.nativeEffects===true&&x.profile.damage===true&&x.profile.key==='training-572-3'&&x.profile.chapter===true&&x.profile.training===true&&x.profile.impact===60&&x.profile.target==='foe'&&x.profile.attachment==='hand'&&x.profile.nativeSlapContext064&&Object.keys(x.profile.nativeSlapContext064).sort().join(',')==='hitCount,hitIndex'&&Number.isInteger(x.profile.nativeSlapContext064.hitCount)&&x.profile.nativeSlapContext064.hitCount>=0&&x.profile.nativeSlapContext064.hitCount<=5&&Number.isInteger(x.profile.nativeSlapContext064.hitIndex)&&x.profile.nativeSlapContext064.hitIndex>=0&&(x.profile.nativeSlapContext064.hitCount===0?x.profile.nativeSlapContext064.hitIndex===0&&x.miss===true:x.profile.nativeSlapContext064.hitIndex<x.profile.nativeSlapContext064.hitCount))return;
    return previousDemoDraw.call(this,c,W,H,x,f,layer);
   };
   D.attachment=function(p,a,from,body,side){if(p?.nativeTail541064!==undefined)return nativeTail541.attachment(p,a,from,body,side);return p?.species===572&&p.id===47?mouthOrigin(a,from,body,side):previousAttachment(p,a,from,body,side);};
   S.part=function(track,back,a){
+   if(a?.nativeBottaSource1064!==undefined)return nativeTail541.part(track,back,a);
    if(a?.tailRig541Source064)return nativeTail541.part(track,back,a);
    if(a?.species===572&&a.minccinoSlap064?.anatomy==='tail')return slapRig.part(track,back,a.minccinoSlap064.score);
    if(a?.species!==572||!a.minccinoPose)return previousPart(track,back,a);
@@ -297,7 +429,7 @@ function part(track,back,a){if(!a||a.nativeTail541!==TAG||a.view!==(back?'back':
 module.exports={sampleSource,sampleFromProof,part,context};
  return module.exports;
  })({exports:{}});
-root.MinccinoMoves={install,verifyNativeBank064,prepareSlapSource064,tailRig541,nativeTail541,mouthReferences,mouthCells,scope:'PRIVATE: unchanged572/47 plus bounded native572/3TAIL OAM articulation with actual hit context; SPA163/mechanics/audio/timeline unchanged; not visually approved or installed'};
+root.MinccinoMoves={install,verifyNativeBank064,prepareSlapSource064,tailRig541,nativeTail541,nativeBotta1:Object.freeze({profile:nativeTail541.bottaProfile,acquire:nativeTail541.acquireBotta,assert:nativeTail541.assert,prepare:nativeTail541.prepare,bind:nativeTail541.bind,local:nativeTail541.local}),mouthReferences,mouthCells,scope:'PRIVATE: unchanged572/47 plus bounded native572/3TAIL OAM articulation with actual hit context; SPA163/mechanics/audio/timeline unchanged; not visually approved or installed'};
  install();
  if(typeof module!=='undefined')module.exports=root.MinccinoMoves;
 })(typeof window!=='undefined'?window:globalThis);

@@ -2062,6 +2062,9 @@
  const tailActualUtilities064={check,ready,until,qa049AudioEnable,shot,pixels};
  case049('qaTail541ActualP1064','Minccino541 comando GEN5 p1 cold/warm','native541-actual-command-p1',()=>QATailActual064.nominal(tailActualUtilities064,'p1'));
  case049('qaTail541ActualP2064','Minccino541 comando GEN5 p2 cold/warm','native541-actual-command-p2',()=>QATailActual064.nominal(tailActualUtilities064,'p2'));
+ case049('qaBotta1ActualP1064','Minccino1 Botta comando GEN5 p1 cold/warm','native-botta1-actual-command-p1',()=>QATailActual064.bottaNominal(tailActualUtilities064,'p1'));
+ case049('qaBotta1ActualP2064','Minccino1 Botta comando GEN5 p2 cold/warm','native-botta1-actual-command-p2',()=>QATailActual064.bottaNominal(tailActualUtilities064,'p2'));
+ case049('qaBotta1MaterialManifestRecoveryP2064','Minccino1 recupero manifest503 offline/tastiera','native-botta1-material-manifest-recovery',()=>QATailActual064.bottaMaterialRecovery(tailActualUtilities064,'p2'));
  case049('qaTail541RecoverySwitchP1064','Minccino541 recovery UI switch2 con503 reale','native541-recovery-switch-p1',()=>QATailActual064.recovery(tailActualUtilities064));
  status.textContent='Pronto. Esegui prima i controlli, poi il ripristino GPU.';publish();
 })();

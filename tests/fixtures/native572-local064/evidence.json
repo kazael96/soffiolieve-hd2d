@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "scope": "PORTABLE_EXISTING_UNIT_EVIDENCE_NOT_NEW_CAPTURE_OR_GAME",
+  "assetBindings": {
+    "front": {
+      "manifestURL": "assets/native541-local-p1/manifest.json",
+      "manifestSHA256": "31079da632076090bc2461c8e2126eaba0c61979be7e82eebf901d061ec06bf4",
+      "manifestBytes": 55310,
+      "pngURL": "assets/native541-local-p1/front-atlas.png",
+      "pngSHA256": "1411c147bac8c804f3b54075e5274f3f64abe83b89a1cc6ee118cfb6d2b2911d",
+      "pngBytes": 50142,
+      "packagingProofSHA256": "d819bfe2a6eaa6c40eda7bb16f4f7b102fcaa43fb0de3c442e93c493149622ae"
+    },
+    "back": {
+      "manifestURL": "assets/native541-local-p1/manifest.json",
+      "manifestSHA256": "31079da632076090bc2461c8e2126eaba0c61979be7e82eebf901d061ec06bf4",
+      "manifestBytes": 55310,
+      "pngURL": "assets/native541-local-p1/back-atlas.png",
+      "pngSHA256": "96bb6f8d9efb0f83f6aee549320274a67e281bd6d8cd9d5dd17518451e9fec71",
+      "pngBytes": 43585,
+      "packagingProofSHA256": "d819bfe2a6eaa6c40eda7bb16f4f7b102fcaa43fb0de3c442e93c493149622ae"
+    }
+  },
+  "bottaAssetBindings": {
+    "front": {
+      "manifestURL": "assets/native572-botta1-local/manifest.json",
+      "pngURL": "assets/native572-botta1-local/front-atlas.png",
+      "manifestSHA256": "de1cbeb2168e390e231575450426b1029e0ef735066244f1a84c3ba263774834",
+      "manifestBytes": 47940,
+      "pngSHA256": "bb1e3fd6a924205e95c1b60c23b4cacea68b018d7432bc0645960a159e6628f3",
+      "pngBytes": 45155,
+      "packagingProofSHA256": "781df0053ac8d639495f49ae5cec48dba5a90055c21cb7bf41a0213b607371a8"
+    },
+    "back": {
+      "manifestURL": "assets/native572-botta1-local/manifest.json",
+      "pngURL": "assets/native572-botta1-local/back-atlas.png",
+      "manifestSHA256": "de1cbeb2168e390e231575450426b1029e0ef735066244f1a84c3ba263774834",
+      "manifestBytes": 47940,
+      "pngSHA256": "489112cd8c9143f70217550184c93322901ad80c90717e2568f2ef5af989be31",
+      "pngBytes": 37631,
+      "packagingProofSHA256": "781df0053ac8d639495f49ae5cec48dba5a90055c21cb7bf41a0213b607371a8"
+    }
+  },
+  "bottaPixelHashes": {
+    "front": {
+      "32": "257eb5171988e9c90d12817aa65a48d98277b38df68b37da4230c905410775ad",
+      "53": "68102631434e2d950185719fb88477b959aef53d6d8f242714c47a1460feeebb",
+      "60": "fc30a8de630013aeb47fd2b1c8871f6761c19654d33a155b423d41563549b319",
+      "61": "8f2657ac27433f790ed342c9bd1c0ee5be161d3f80fdf402fd911e9152502fb6",
+      "78": "cb47c4490974ead92bb97fd003774396c86101f07c2861f1a61461cf62504509"
+    },
+    "back": {
+      "32": "81d50e4e391a6bdf80bfc82d079f39f3a50df90146e9eb7b3f70f0951e9e5e37",
+      "53": "f3dad8e609489f94a5fddd5777f1b31bdd1e061e6fb31cd6b3ab6ab7689546f5",
+      "60": "82578db1d7ea63f32bde7f54f934e670e14b7b7b095308280d02a725fd0ee67f",
+      "61": "4e1a9c61a8105e4600909ace9cf779236bb91edc7e786c1814e0e70dfca68795",
+      "78": "82ca6f168a3dd70b0d17edc17d6cbe67cca513febad170e7b2c8f9d2021122ad"
+    }
+  },
+  "sourceRGBAAndClosedEndpoints": "Original127/109 packaging manifests and actual source-unit reference renders",
+  "originalR6": {
+    "sha256": "bde5a3f22260afc2002de9cdd4c82f32f4246dc80b3b3a528f1b062ed88df395",
+    "normalization": "Canonical LF of the complete original pre-local R6, no code changes",
+    "relative": "tests/fixtures/native572-local064/pokemon-anim-before-local.js",
+    "bytes": 12141
+  },
+  "evidence": {
+    "pack541": {
+      "sha256": "d819bfe2a6eaa6c40eda7bb16f4f7b102fcaa43fb0de3c442e93c493149622ae",
+      "relative": "tests/fixtures/native572-local064/541-packaging-report.json",
+      "bytes": 3295
+    },
+    "c15Actual": {
+      "sha256": "583c8d6db773c1b9437296893716090fadb2cf573a0d6b3e129fd201c9a700d0",
+      "relative": "tests/fixtures/native572-local064/c15-portrait-impact-window.json.gz",
+      "bytes": 271811
+    },
+    "actualC15SourceProvenance": {
+      "sha256": "0407a38d47697944ae21c46dc625325e1202742552e85512020147b9b6e7cf9a",
+      "relative": "tests/fixtures/native572-local064/c15-source-provenance.json",
+      "bytes": 364649
+    },
+    "packBotta": {
+      "sha256": "f546ef7600614a042e91b6f253d956d037fad326c16b7f04654d9c7d7de2d486",
+      "relative": "tests/fixtures/native572-local064/botta1-packaging-report.json",
+      "bytes": 3568
+    },
+    "archiveVerification": {
+      "sha256": "61e9d3ae42fe79069f2af8ff14385816b4613fd51b1482b6964a24a2bc5ece90",
+      "relative": "tests/fixtures/native572-local064/c15-archive-verification.json",
+      "bytes": 2519
+    }
+  },
+  "target510": {
+    "records": [
+      {
+        "bytes": 23227,
+        "path": "assets/animated/510-back.json",
+        "sha256": "7abcecc0188a6f88064835b5d1177d3524c5c690d155c2b4c1d2630e0f3e6ee1",
+        "source": "base"
+      },
+      {
+        "bytes": 4724,
+        "path": "assets/animated/510-back.png",
+        "sha256": "c355796c3e6a6ea6994eb0a506e8814359ce273dbab2f2be72236ec1092205bf",
+        "source": "base"
+      }
+    ],
+    "capturedIdentityOnly": {
+      "bank": 16,
+      "data": 17,
+      "image": 18
+    },
+    "sourceQualification": "These exact two records were independently qualified from the authenticated C15 H8 manifest; portable runtime revalidates the same native RAW through strict source pins, actual saved21 OAM/affines and actual source provenance. No9MiB archive fixture is executed or treated as a new build.",
+    "archiveManifest": {
+      "sha256": "7661be25311ef7946edd4dfaeef1f5c4378cfb5346faf625bce37a8c5be8e065",
+      "bytes": 9648417
+    },
+    "baseArchiveSHA256": "2451b9f6531a90bcec395037624de300fa16a2e49f88becbe2701969a77176d6"
+  },
+  "originalRawAudioPrograms": {
+    "assets/audio-catalog.js": {
+      "sha256": "4ebc7cc6c558bae23f8e50c71c56f08541446bd3901b4770671f8e84328afd2c",
+      "relative": "assets/audio-catalog.js",
+      "bytes": 552186
+    },
+    "assets/audio-data.js": {
+      "sha256": "187ca833d46e2260471ef24e5df29dbef4a6a6674d635c4768dbd694d253288c",
+      "relative": "assets/audio-data.js",
+      "bytes": 139760
+    }
+  }
+}
