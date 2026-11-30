@@ -6,9 +6,19 @@ function invertClosed541(assert,current){
  for(const op of recipe.operations.slice().reverse()){assert.equal(typeof op.before,'string');assert.equal(typeof op.after,'string');assert(op.before.length&&op.after.length);assert.equal(sha(op.before),op.beforeUTF8SHA256,'Closed541 original literal pin');assert.equal(sha(op.after),op.afterUTF8SHA256,'Closed541 new literal pin');if(op.insertedBlockUTF8SHA256){assert(op.after.endsWith(op.before));assert.equal(sha(op.after.slice(0,-op.before.length)),op.insertedBlockUTF8SHA256,'Closed541 new bridge block pin');}assert.equal(current.split(op.after).length-1,1,'Exactly one declared closed541 literal');current=current.replace(op.after,()=>op.before);}
  assert.equal(sha(current),recipe.beforeWholeCanonicalLFSHA256,'Closed541 inverse must return exact prior Minccino before legacy guards/API inverse');return current;
 }
+function invertLocalMaterial(assert,current){
+ const sha=text=>require('node:crypto').createHash('sha256').update(text).digest('hex'),raw=fs.readFileSync(fixturePath('local-material-minccino-operations.json')),text=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(raw);assert(Buffer.from(text,'utf8').equals(raw),'Local material operations strict UTF8 roundtrip');const canonical=text.replace(/^\uFEFF/,'').replace(/\r\n/g,'\n');assert.equal(sha(canonical),'9e25eb8d861e8f7a1c0bdccb03b54cae1b1017bf9e93d8a1219d4fdb9febc4b7','Only frozen reviewed local-material operations are accepted');const recipe=JSON.parse(canonical);
+ assert.equal(recipe.schema,1);assert.equal(recipe.revision,'local-material-minccino-production-seven-hunks-v1');assert.equal(recipe.file,'src/minccino-moves.js');assert.equal(recipe.operations.length,7);assert.equal(recipe.beforeWholeCanonicalLFSHA256,'176d399569133988304a3410dd271013285cfb07714d15b8c1abecdd7aa17dd2');assert.equal(recipe.afterWholeCanonicalLFSHA256,'9abb18705b169bcc8a44110cc08ed2c5e0d08a236b0b60d2a2e9e22e8d7f6ada');
+ // Exact historical input stays admissible; every other input must be the exact shipped source.
+ if(sha(current)===recipe.beforeWholeCanonicalLFSHA256)return current;
+ assert.equal(sha(current),recipe.afterWholeCanonicalLFSHA256,'Undeclared current local-material/body changes are not permitted');
+ for(const op of recipe.operations.slice().reverse()){assert.equal(typeof op.before,'string');assert.equal(typeof op.after,'string');assert(op.before.length&&op.after.length);assert.equal(op.count,1);assert.equal(sha(op.before),op.beforeUTF8SHA256,'Reviewed original literal');assert.equal(sha(op.after),op.afterUTF8SHA256,'Reviewed local-material literal');assert.equal(sha(current),op.outputWholeCanonicalLFSHA256,'Exact declared inverse input stage');assert.equal(current.split(op.after).length-1,1,'Unique reviewed local-material literal');current=current.replace(op.after,()=>op.before);assert.equal(sha(current),op.inputWholeCanonicalLFSHA256,'Exact declared inverse output stage');}
+ assert.equal(sha(current),recipe.beforeWholeCanonicalLFSHA256,'Local inverse returns exact historical M3 before original guards');return current;
+}
 function historicalM3Source(assert,current){
  const sha=text=>require('node:crypto').createHash('sha256').update(text).digest('hex');
  current=current.replace(/\r\n/g,'\n');
+ current=invertLocalMaterial(assert,current);
  const raw=readFixtureBytes('m3-tail-minccino-operations.json'),recipeText=new TextDecoder('utf-8',{fatal:true}).decode(raw);
  assert.equal(sha(recipeText),'2ac9ab3193f095de3ccdc3cee0730e4fd266e5a79a1dffe8d8baf693cf9c1682','Frozen Minccino-only M3 inverse metadata');const recipe=JSON.parse(recipeText);
  assert.equal(recipe.schema,1);assert.equal(recipe.revision,'m3-native-tail-whiff-v3-minccino-four-hunks');assert.equal(recipe.file,'src/minccino-moves.js');assert.equal(recipe.operations.length,4);

@@ -5,7 +5,7 @@
   "programs": {
     "renderer": {
       "file": "pokemon-anim.js",
-      "canonicalLFSHA256": "bde5a3f22260afc2002de9cdd4c82f32f4246dc80b3b3a528f1b062ed88df395"
+      "canonicalLFSHA256": "f8cb57c1a8d8eab2bb8fc7511270751772a7f6e39004dbae4a3d333540852f1b"
     },
     "species": {
       "file": "species-moves.js",
@@ -88,7 +88,7 @@
       "bytes": 685
     }
   ],
-  "scope": "Native504/506front only; same current original R6c renderer A/B. A frozen historical ROI56 canvas/helper/pose; B current FULL runtime e36 canvas/pose extracted at execution.32 CPU steps/2340 paired full RGBA+metrics/cold+warm/fallback/ownership; no performance, art, app or browser approval.",
+  "scope": "Native504/506front only; same current original R6c renderer A/B. A frozen historical ROI56 canvas/pose/formula with derived exact-current-R6 draw recognition; B current FULL runtime e36 canvas/pose extracted at execution.32 CPU steps/2340 paired full RGBA+metrics/cold+warm/fallback/ownership; no performance, art, app or browser approval.",
   "limits": {
     "stageMs": 180000,
     "heapMiB": 400,
@@ -136,5 +136,51 @@
       "species"
     ],
     "scope": "Pure library host without BattleGround retains the base Species API. FULL/ROI fragments, native inputs and32case budgets unchanged; no historical raster PASS transfer."
+  },
+  "localMaterialRendererMigration": {
+    "historicalContract": {
+      "file": "source-contract-full-before-local-material064.json",
+      "canonicalLFSHA256": "ce263b6e7cac2d0d7a132af12fda8b0d8e345c3d243dc466b45c06da01edcde3"
+    },
+    "changedPrograms": [
+      "renderer"
+    ],
+    "rendererBeforeCanonicalLFSHA256": "bde5a3f22260afc2002de9cdd4c82f32f4246dc80b3b3a528f1b062ed88df395",
+    "rendererAfterCanonicalLFSHA256": "f8cb57c1a8d8eab2bb8fc7511270751772a7f6e39004dbae4a3d333540852f1b",
+    "reviewedProductionPatch": {
+      "sealSHA256": "756bbc8e48fec99f59954f49154f100fa603526012e5d0e92ca24e91bc2263f7",
+      "rendererDiffCanonicalLFSHA256": "282ffe0c6ae4b9f1e77c3663f543ebd898bf16b75692ba5652ee5de67f3791c8"
+    },
+    "scope": "Current reviewed R6 executes in BOTH hosts. Only local-material dispatch and draw restore ownership changed; FULL/ROI fragments, native RAW inputs, namespace and32step budgets unchanged. No historical raster PASS transfer."
+  },
+  "referenceRecognizerMigration": {
+    "historicalContract": {
+      "file": "source-contract-full-before-derived-recognizer064.json",
+      "canonicalLFSHA256": "395410e413c92b96937cd7e5e5e9deb2048819b44706ae4dd241558e018be69a"
+    },
+    "historicalFormula": {
+      "file": "ambientHelper-roi064.js",
+      "canonicalLFSHA256": "fb9d8e842a5f391ded6d80cdb6b03a6739ec35883b9430dc06f14a0a862849b4",
+      "canonicalLFBytes": 4804,
+      "originProgramCanonicalLFSHA256": "56bccd637d8e48cbe409c832ac48ae5de379e58b178701261c8ea2c5efdbf0d7",
+      "originFragment": "ambientHelper"
+    },
+    "derivedHelper": {
+      "file": "ambientHelper-roi-current-r6-064.js",
+      "canonicalLFSHA256": "95788dedaa0829ae841d8c1f8dad2ed7d5dec2e63464b67470ae273054c3661a",
+      "canonicalLFBytes": 5751
+    },
+    "currentDraw": {
+      "rendererCanonicalLFSHA256": "f8cb57c1a8d8eab2bb8fc7511270751772a7f6e39004dbae4a3d333540852f1b",
+      "rendererRawSHA256": "90a46066f3b5beb5d67fcb9c219e1589287f28df0a2c4174bff3f3ad0c0018af",
+      "text": "function draw(c,id,back,x,y,size,tick,grounded=false,speciesPose){const key=id+'-'+(back?'back':'front');drawing.add(key);try{const s=load(key);if(!s.ready)return false;let b=grounded?s.groundBounds:s.bounds,scale=80*size/Math.max(1,b[3]-b[1]);c.save();try{c.imageSmoothingEnabled=false;c.translate(x,y);c.scale(scale,scale);c.translate(-(b[0]+b[2])/2,-b[3]);if(speciesPose?.nativeLocal541064!==undefined||speciesPose?.nativeLocalBotta1064!==undefined){const material=root.MinccinoMoves?.nativeTail541?.local;if(typeof material?.draw!=='function'||material.draw(c,id,back,speciesPose)!==true)throw Error('Acquired Local541 renderer unavailable');}else renderParts(c,s.data,s.image,speciesPose?(Number.isFinite(speciesPose.nativeTick)?speciesPose.nativeTick:0):tick,speciesPose,back);}finally{c.restore();}pruneLayers();return true;}finally{drawing.delete(key);}}",
+      "UTF8Bytes": 862,
+      "SHA256": "98600b5a3fe11391b0d279d0b9cd5c91517680241284978c8dbdb7a4e7020349"
+    },
+    "changes": [
+      "Add exact reviewed current R6 draw text literal",
+      "Admit only that additional exact text in the existing birth recognizer"
+    ],
+    "scope": "QA-only A reference adapter: historical ROI formula/guards/pointer ownership/clip poisoning exact; genuine current R6 remains unmodified in both hosts. Unknown draw source falls back FULL. B is current FULL runtime. Not production ROI optimization or Game/Chrome/performance approval."
   }
 }

@@ -180,6 +180,18 @@ class Native572DerivationTests(unittest.TestCase):
             runtime_minccino = (ROOT / 'src/minccino-moves.js').read_text(encoding='utf-8')
             self.assertIn('private-native-tail-SPA163/v1', runtime_minccino)
             (source / 'minccino-moves.js').write_text(runtime_minccino, encoding='utf-8', newline='\n')
+            # The selected real runtime requires both exact local material packages.
+            # Copy original bytes into this private source fixture; the real builder
+            # validator still checks every RAW tuple and manifest/PNG relationship.
+            local_material = {}
+            for package in ['native541-local-p1', 'native572-botta1-local']:
+                for name in ['manifest.json', 'front-atlas.png', 'back-atlas.png']:
+                    relative = 'assets/' + package + '/' + name
+                    raw = (ROOT / 'src' / relative).read_bytes()
+                    destination = source / relative
+                    destination.parent.mkdir(parents=True, exist_ok=True)
+                    destination.write_bytes(raw)
+                    local_material[relative] = raw
             with mock.patch.object(builder, 'ROOT', root), mock.patch.object(builder, 'ARCHIVE_SHA256', helper.sha(archive.read_bytes())):
                 with mock.patch.object(builder.hashlib, 'file_digest', wraps=builder.hashlib.file_digest) as archive_hash, mock.patch.object(builder, 'build_staging', wraps=builder.build_staging) as staging:
                     with self.assertRaisesRegex(ValueError, 'Native M3 tail requires --native572-tail-partition064'):
@@ -190,6 +202,12 @@ class Native572DerivationTests(unittest.TestCase):
                 builder.build(archive, root / 'tail-with-flag', native572_tail_partition=True)
             tail = json.loads((root / 'tail-with-flag/build.json').read_text(encoding='utf-8'))
             self.assertIn('native572TailPartition', tail)
+            self.assertEqual(len(local_material), 6)
+            for relative, raw in local_material.items():
+                self.assertEqual((root / 'tail-with-flag' / relative).read_bytes(), raw)
+                self.assertEqual(tail['assets'][relative], helper.sha(raw))
+                # files is intentionally ROOT-only JS/CSS/HTML; assets has RAW SHAs.
+                self.assertNotIn(relative, tail['files'])
             for view, (raw, png) in inputs.items():
                 self.assertEqual((root / ('tail-with-flag/assets/animated/572-' + view + '.json')).read_bytes(), helper.derive(view, raw, png)[0])
                 self.assertEqual((root / ('tail-with-flag/assets/animated/572-' + view + '.png')).read_bytes(), png)

@@ -15,9 +15,29 @@ const species=code(sourcePath('species-moves.js')),game=code(sourcePath('game.js
 const indexBytes=read(path.join(cfg.sidecars,'index.json')),index=JSON.parse(indexBytes);assert.equal(sha(indexBytes),cfg.indexSHA256);assert.equal(index.status,'PASS_ALPHA_CLASSIFICATION_ONLY');
 const fixtureBytes=read(path.join(__dirname,'fixtures/native-foe-contact064.json'));assert.equal(sha(fixtureBytes),'fdb36f12fc63bb8879d363925b900d04ffe38c048bc547d07c86e463441fafa7','IMMUTABLE_SCALAR_FIXTURE_RAW_CHANGED');
 const capture=JSON.parse(fixtureBytes),board=capture.board;
+// Read-only projection of ONLY the seventeen reviewed local-material source hunks.
+// The current const move remains the sole wholeMoveFlow VM program.
+const localInversePath=path.join(__dirname,'helpers/native-foe-local-material-inverse064.cjs');
+assert.equal(sha(Buffer.from(code(localInversePath),'utf8')),'3d9411be7a2a1c251838a18ae5059ad79b279440b312b02dfa985127858a8a2b','REVIEWED_LOCAL_MOVEFX_INVERSE_CODE_LF_CHANGED');
+const localInverse=require('./helpers/native-foe-local-material-inverse064.cjs');
 // Immutable LF source-boundary contract; provenance is data, never a private source dependency.
-function outsideMoveFXInvariant(){const current=Buffer.from(move,'utf8'),rule=capture.moveFXOutsideNativeFrame,begin=Buffer.from(rule.beginMarker),end=Buffer.from(rule.endMarker),a=current.indexOf(begin),b=current.indexOf(end,a);assert(a>=0&&b>a);assert.equal(current.indexOf(begin,a+1),-1);assert.equal(current.indexOf(end,b+1),-1);const prefix=current.subarray(0,a),suffix=current.subarray(b);assert.equal(prefix.length,rule.prefixBytes,'OUTSIDE_NATIVE_FRAME_PREFIX_LF_BYTES_CHANGED');assert.equal(sha(prefix),rule.prefixSHA256,'OUTSIDE_NATIVE_FRAME_PREFIX_LF_CHANGED');assert.equal(suffix.length,rule.suffixBytes,'OUTSIDE_NATIVE_FRAME_SUFFIX_LF_BYTES_CHANGED');assert.equal(sha(suffix),rule.suffixSHA256,'OUTSIDE_NATIVE_FRAME_SUFFIX_LF_CHANGED');return{status:'PASS_IMMUTABLE_LF_PREFIX_SUFFIX',prefixBytes:prefix.length,suffixBytes:suffix.length};}
+function outsideMoveFXInvariant(source=move){const boundary=capture.moveFXOutsideNativeFrame,raw=Buffer.from(source,'utf8'),first=Buffer.from(boundary.beginMarker),last=Buffer.from(boundary.endMarker),start=raw.indexOf(first),stop=raw.indexOf(last,start);assert(start>=0&&stop>start);assert.equal(raw.indexOf(first,start+1),-1);assert.equal(raw.indexOf(last,stop+1),-1);const current=Buffer.concat([raw.subarray(0,stop),Buffer.from(localInverse.projectForHistoricalGuard(raw.subarray(stop).toString('utf8')),'utf8')]),rule=capture.moveFXOutsideNativeFrame,begin=Buffer.from(rule.beginMarker),end=Buffer.from(rule.endMarker),a=current.indexOf(begin),b=current.indexOf(end,a);assert(a>=0&&b>a);assert.equal(current.indexOf(begin,a+1),-1);assert.equal(current.indexOf(end,b+1),-1);const prefix=current.subarray(0,a),suffix=current.subarray(b);assert.equal(prefix.length,rule.prefixBytes,'OUTSIDE_NATIVE_FRAME_PREFIX_LF_BYTES_CHANGED');assert.equal(sha(prefix),rule.prefixSHA256,'OUTSIDE_NATIVE_FRAME_PREFIX_LF_CHANGED');assert.equal(suffix.length,rule.suffixBytes,'OUTSIDE_NATIVE_FRAME_SUFFIX_LF_BYTES_CHANGED');assert.equal(sha(suffix),rule.suffixSHA256,'OUTSIDE_NATIVE_FRAME_SUFFIX_LF_CHANGED');return{status:'PASS_IMMUTABLE_LF_PREFIX_SUFFIX',prefixBytes:prefix.length,suffixBytes:suffix.length};}
 const outsideMoveFX=outsideMoveFXInvariant();
+// Guard-only string mutations: no changed program is ever evaluated.
+assert.throws(()=>outsideMoveFXInvariant('//UNREVIEWED_PREFIX\n'+move),/OUTSIDE_NATIVE_FRAME_PREFIX_LF_BYTES_CHANGED/);
+assert.throws(()=>outsideMoveFXInvariant(move+'\n//UNREVIEWED_SUFFIX'),/OUTSIDE_NATIVE_FRAME_SUFFIX_LF_BYTES_CHANGED/);
+const reviewedFirstHunk=localInverse.reviewedCurrentChunks[0];
+// The production insertion, excluding its immutable following context, cannot move.
+const insertionOnly=reviewedFirstHunk.slice(0,reviewedFirstHunk.indexOf(' function tailTicket541(){'));
+assert(insertionOnly.length>0);
+const relocatedReviewedHunk=move.replace(insertionOnly,'').replace(capture.moveFXOutsideNativeFrame.beginMarker,capture.moveFXOutsideNativeFrame.beginMarker+insertionOnly);
+assert.throws(()=>outsideMoveFXInvariant(relocatedReviewedHunk),/REVIEWED_LOCAL_MOVEFX_HUNK_CHANGED/);
+assert.throws(()=>outsideMoveFXInvariant(move.replace(insertionOnly,'')+insertionOnly),/REVIEWED_LOCAL_MOVEFX_HUNK_CHANGED/);
+assert.throws(()=>outsideMoveFXInvariant(move.replace(reviewedFirstHunk,reviewedFirstHunk+'//UNREVIEWED_AFTER_LOCAL_HUNK\n')),/OUTSIDE_NATIVE_FRAME_SUFFIX_LF_BYTES_CHANGED/);
+for(const chunk of localInverse.reviewedCurrentChunks){const changed=chunk.replace(/\S/,c=>c==='X'?'Y':'X');assert.throws(()=>outsideMoveFXInvariant(move.replace(chunk,changed)),/REVIEWED_LOCAL_MOVEFX_HUNK_CHANGED/);}
+assert.throws(()=>outsideMoveFXInvariant(move+reviewedFirstHunk),/REVIEWED_LOCAL_MOVEFX_HUNK_CHANGED/);
+// Preserve the original boundary's deliberately excluded native-frame body.
+outsideMoveFXInvariant(move.replace(capture.moveFXOutsideNativeFrame.beginMarker,capture.moveFXOutsideNativeFrame.beginMarker+'\n //UNIT_BODY_ONLY\n'));
 const result={schema:1,status:'RUNNING_SOURCE_UNIT_ONLY',scope:'Source UNIT only: original functions/future real RLE and dimensions-only images. Whole MoveFX uses declared UNIT program/plan/actor marks; not Game/GEN5/ACK evidence. Layout is original602 mirror input, not495 Game observation.',Game:false,nativeGEN5:false,raster:false,mirrorApproval:false,callbacks:[],preparations:[],outsideMoveFX};
 function jsonConstant(source,name){const marker='const '+name+'=',i=source.indexOf(marker);assert(i>=0);return JSON.parse(source.slice(i+marker.length,source.indexOf(';',i)));}
 const support=jsonConstant(code(sourcePath('battle-ground.js')),'native602CompanionSupport');
