@@ -1,0 +1,282 @@
+{
+  "schema": 1,
+  "status": "PROPOSED_UNARMED_CORE127_20_SOURCE95_ANTECEDENTS_RETAINED",
+  "budgets": {
+    "seconds": 180,
+    "RSSMiB": 400,
+    "CPU": 2,
+    "logMiB": 8,
+    "retry": 0
+  },
+  "expectedNodeMajor": 22,
+  "source8": {
+    "battle-presentation.js": {
+      "canonicalLFBytes": 770002,
+      "canonicalLFSHA256": "9909d7debcebba2f4b0c016f8815785eed6d25e26be40773915ff59a39e12dd3"
+    },
+    "double-battles.js": {
+      "canonicalLFBytes": 20902,
+      "canonicalLFSHA256": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9"
+    },
+    "double-rules.js": {
+      "canonicalLFBytes": 6659,
+      "canonicalLFSHA256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+    },
+    "game.js": {
+      "canonicalLFBytes": 27177,
+      "canonicalLFSHA256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+    },
+    "move-fx.js": {
+      "canonicalLFBytes": 150762,
+      "canonicalLFSHA256": "6b915a0402313abd675d237e0cf46fd4024ddb4d6db4e39d6ce0e9cee1bc4d9e"
+    },
+    "pokemon-anim.js": {
+      "canonicalLFBytes": 1103652,
+      "canonicalLFSHA256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+    },
+    "species-moves.js": {
+      "canonicalLFBytes": 656117,
+      "canonicalLFSHA256": "3811a186bd7bc9ccc1b893619ed06a07bfc107e891d0270f509b1c831f988e4c"
+    },
+    "battle-ui.js": {
+      "canonicalLFBytes": 46102,
+      "canonicalLFSHA256": "e0fcfddee053f9ac4fb9747c6ccc18ed616e50decc51c0474ef1f7b5a255a9b4"
+    }
+  },
+  "cases": [
+    {
+      "key": "550-164-p1-doll-json",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "doll-json",
+      "group": "red",
+      "driver": "scripts/test-substitute-resource-recovery064.cjs",
+      "index": 0,
+      "wrapper": "tests/substitute-resource064-01.test.cjs",
+      "owner": "unit-substitute-resource064-01"
+    },
+    {
+      "key": "550-164-p2-doll-json",
+      "caseId": "550-164",
+      "side": "p2",
+      "fault": "doll-json",
+      "group": "red",
+      "driver": "scripts/test-substitute-resource-recovery064.cjs",
+      "index": 1,
+      "wrapper": "tests/substitute-resource064-02.test.cjs",
+      "owner": "unit-substitute-resource064-02"
+    },
+    {
+      "key": "550-164-p1-doll-image",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "doll-image",
+      "group": "red",
+      "driver": "scripts/test-substitute-resource-recovery064.cjs",
+      "index": 2,
+      "wrapper": "tests/substitute-resource064-03.test.cjs",
+      "owner": "unit-substitute-resource064-03"
+    },
+    {
+      "key": "550-164-p2-doll-image",
+      "caseId": "550-164",
+      "side": "p2",
+      "fault": "doll-image",
+      "group": "red",
+      "driver": "scripts/test-substitute-resource-recovery064.cjs",
+      "index": 3,
+      "wrapper": "tests/substitute-resource064-04.test.cjs",
+      "owner": "unit-substitute-resource064-04"
+    },
+    {
+      "key": "550-164-p1-canvas-not-resource",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "canvas-not-resource",
+      "group": "red",
+      "driver": "scripts/test-substitute-resource-recovery064.cjs",
+      "index": 4,
+      "wrapper": "tests/substitute-resource064-05.test.cjs",
+      "owner": "unit-substitute-resource064-05"
+    },
+    {
+      "key": "550-164-p2-canvas-not-resource",
+      "caseId": "550-164",
+      "side": "p2",
+      "fault": "canvas-not-resource",
+      "group": "red",
+      "driver": "scripts/test-substitute-resource-recovery064.cjs",
+      "index": 5,
+      "wrapper": "tests/substitute-resource064-06.test.cjs",
+      "owner": "unit-substitute-resource064-06"
+    },
+    {
+      "key": "550-164-p1-cancel-no-ack-forged-lifecycle",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "cancel-no-ack-forged-lifecycle",
+      "group": "red",
+      "driver": "scripts/test-substitute-resource-recovery064.cjs",
+      "index": 6,
+      "wrapper": "tests/substitute-resource064-07.test.cjs",
+      "owner": "unit-substitute-resource064-07"
+    },
+    {
+      "key": "550-164-p2-cancel-no-ack-forged-lifecycle",
+      "caseId": "550-164",
+      "side": "p2",
+      "fault": "cancel-no-ack-forged-lifecycle",
+      "group": "red",
+      "driver": "scripts/test-substitute-resource-recovery064.cjs",
+      "index": 7,
+      "wrapper": "tests/substitute-resource064-08.test.cjs",
+      "owner": "unit-substitute-resource064-08"
+    },
+    {
+      "key": "550-164-p1-native-faint-with-reserve",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "native-faint-with-reserve",
+      "group": "special",
+      "driver": "scripts/test-substitute-faint-hail-recovery064.cjs",
+      "index": 8,
+      "wrapper": "tests/substitute-resource064-09.test.cjs",
+      "owner": "unit-substitute-resource064-09"
+    },
+    {
+      "key": "550-164-p1-native-hail-fallback",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "native-hail-fallback",
+      "group": "special",
+      "driver": "scripts/test-substitute-faint-hail-recovery064.cjs",
+      "index": 9,
+      "wrapper": "tests/substitute-resource064-10.test.cjs",
+      "owner": "unit-substitute-resource064-10"
+    },
+    {
+      "key": "699-164-p1-doll-json",
+      "caseId": "699-164",
+      "side": "p1",
+      "fault": "doll-json",
+      "group": "blue-cin",
+      "driver": "scripts/test-substitute-blue-cin-resource-recovery064.cjs",
+      "index": 10,
+      "wrapper": "tests/substitute-resource064-11.test.cjs",
+      "owner": "unit-substitute-resource064-11"
+    },
+    {
+      "key": "699-164-p2-doll-json",
+      "caseId": "699-164",
+      "side": "p2",
+      "fault": "doll-json",
+      "group": "blue-cin",
+      "driver": "scripts/test-substitute-blue-cin-resource-recovery064.cjs",
+      "index": 11,
+      "wrapper": "tests/substitute-resource064-12.test.cjs",
+      "owner": "unit-substitute-resource064-12"
+    },
+    {
+      "key": "573-164-p1-doll-json",
+      "caseId": "573-164",
+      "side": "p1",
+      "fault": "doll-json",
+      "group": "blue-cin",
+      "driver": "scripts/test-substitute-blue-cin-resource-recovery064.cjs",
+      "index": 12,
+      "wrapper": "tests/substitute-resource064-13.test.cjs",
+      "owner": "unit-substitute-resource064-13"
+    },
+    {
+      "key": "573-164-p2-doll-json",
+      "caseId": "573-164",
+      "side": "p2",
+      "fault": "doll-json",
+      "group": "blue-cin",
+      "driver": "scripts/test-substitute-blue-cin-resource-recovery064.cjs",
+      "index": 13,
+      "wrapper": "tests/substitute-resource064-14.test.cjs",
+      "owner": "unit-substitute-resource064-14"
+    },
+    {
+      "key": "699-164-p1-doll-image",
+      "caseId": "699-164",
+      "side": "p1",
+      "fault": "doll-image",
+      "group": "blue-cin",
+      "driver": "scripts/test-substitute-blue-cin-resource-recovery064.cjs",
+      "index": 14,
+      "wrapper": "tests/substitute-resource064-15.test.cjs",
+      "owner": "unit-substitute-resource064-15"
+    },
+    {
+      "key": "573-164-p2-doll-image",
+      "caseId": "573-164",
+      "side": "p2",
+      "fault": "doll-image",
+      "group": "blue-cin",
+      "driver": "scripts/test-substitute-blue-cin-resource-recovery064.cjs",
+      "index": 15,
+      "wrapper": "tests/substitute-resource064-16.test.cjs",
+      "owner": "unit-substitute-resource064-16"
+    },
+    {
+      "key": "550-164-p1-native-dig-fallback",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "native-dig-fallback",
+      "group": "dig",
+      "driver": "scripts/test-substitute-dig-fallback064.cjs",
+      "index": 16,
+      "wrapper": "tests/substitute-resource064-17.test.cjs",
+      "owner": "unit-substitute-resource064-17"
+    },
+    {
+      "key": "550-164-p2-native-dig-fallback",
+      "caseId": "550-164",
+      "side": "p2",
+      "fault": "native-dig-fallback",
+      "group": "dig",
+      "driver": "scripts/test-substitute-dig-fallback064.cjs",
+      "index": 17,
+      "wrapper": "tests/substitute-resource064-18.test.cjs",
+      "owner": "unit-substitute-resource064-18"
+    },
+    {
+      "key": "550-164-p1-cancel-before-bind",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "cancel-before-bind",
+      "group": "dig",
+      "driver": "scripts/test-substitute-dig-fallback064.cjs",
+      "index": 18,
+      "wrapper": "tests/substitute-resource064-19.test.cjs",
+      "owner": "unit-substitute-resource064-19"
+    },
+    {
+      "key": "550-164-p1-cancel-mid-fallback",
+      "caseId": "550-164",
+      "side": "p1",
+      "fault": "cancel-mid-fallback",
+      "group": "dig",
+      "driver": "scripts/test-substitute-dig-fallback064.cjs",
+      "index": 19,
+      "wrapper": "tests/substitute-resource064-20.test.cjs",
+      "owner": "unit-substitute-resource064-20"
+    }
+  ],
+  "counts": {
+    "previousFiles": 441,
+    "newFiles": 461,
+    "previousUnitOwners": 66,
+    "newUnitOwners": 86,
+    "previousCLI": 107,
+    "newCLI": 127,
+    "previousNodeCallbacks": 2576,
+    "newNodeCallbacks": 2597,
+    "Python": 96,
+    "addedBrowserCallbacks": 20,
+    "addedSchedulerCallback": 1
+  },
+  "hardResourceOwnerGate": "Existing deep stage runner does not enforce RSS400 or CPU2. Registration remains unarmed until existing bounded owner transport is ported/reused explicitly; no heap=RSS claim."
+}

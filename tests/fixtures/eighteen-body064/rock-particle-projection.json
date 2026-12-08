@@ -1,0 +1,870 @@
+{
+  "scope": "ACTUAL_C31_STANDARD_X1_LAYOUTS_BOTH_ROLES_THREE_FORMATS_CPU_PROJECTION_UNIT_ONLY_NOT_NATIVE_OUTCOME_OR_VISUAL_APPROVAL",
+  "revision": "bd3e4688b8ef0c5e",
+  "rows": [
+    {
+      "species": 524,
+      "move": 157,
+      "format": "portrait",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 105.83999999999999,
+      "nativeFrame": 183.35999999999996,
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 148.2,
+          "size": 1.8524999999999998,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 99.26033784600683,
+          "size": 1.2407542230750854,
+          "w": 390,
+          "h": 490
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-157-portrait-x1-r1\\browser\\report.json",
+        "bytes": 2280480,
+        "sha256": "9445b1c297d18385bf82e7d19cfd38edd97d4d342600cb7bcb88a4f560f76900"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 524,
+      "move": 157,
+      "format": "portrait",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": false,
+      "clockKey": 105.83999999999999,
+      "nativeFrame": 183.35999999999996,
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 148.2,
+          "size": 1.8524999999999998,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 99.26033784600683,
+          "size": 1.2407542230750854,
+          "w": 390,
+          "h": 490
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-157-portrait-x1-r1\\browser\\report.json",
+        "bytes": 2280480,
+        "sha256": "9445b1c297d18385bf82e7d19cfd38edd97d4d342600cb7bcb88a4f560f76900"
+      },
+      "ordinal": 3
+    },
+    {
+      "species": 524,
+      "move": 157,
+      "format": "desktop",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 105.83999999999999,
+      "nativeFrame": 183.35999999999996,
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-157-desktop-x1-r1\\browser\\report.json",
+        "bytes": 1976066,
+        "sha256": "985edc96fd5d1d4a8dd2e443d3f98073199e06c26bb98b5cd1b06f73919c5d72"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 524,
+      "move": 157,
+      "format": "desktop",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": false,
+      "clockKey": 105.83999999999999,
+      "nativeFrame": 183.35999999999996,
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-157-desktop-x1-r1\\browser\\report.json",
+        "bytes": 1976066,
+        "sha256": "985edc96fd5d1d4a8dd2e443d3f98073199e06c26bb98b5cd1b06f73919c5d72"
+      },
+      "ordinal": 3
+    },
+    {
+      "species": 524,
+      "move": 157,
+      "format": "landscape",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 105.83999999999999,
+      "nativeFrame": 183.35999999999996,
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-157-landscape-x1-r1\\browser\\report.json",
+        "bytes": 2464508,
+        "sha256": "a3e1e154c901e3aa38d8f5455f00104589b3ba3829143c331f3c15176016ae16"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 524,
+      "move": 157,
+      "format": "landscape",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": false,
+      "clockKey": 105.83999999999999,
+      "nativeFrame": 183.35999999999996,
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-157-landscape-x1-r1\\browser\\report.json",
+        "bytes": 2464508,
+        "sha256": "a3e1e154c901e3aa38d8f5455f00104589b3ba3829143c331f3c15176016ae16"
+      },
+      "ordinal": 3
+    },
+    {
+      "species": 524,
+      "move": 444,
+      "format": "portrait",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 80.64,
+      "nativeFrame": 58.71272727272727,
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 148.2,
+          "size": 1.8524999999999998,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 99.26033784600683,
+          "size": 1.2407542230750854,
+          "w": 390,
+          "h": 490
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-444-portrait-x1-r1\\browser\\report.json",
+        "bytes": 1604150,
+        "sha256": "e4037ae7f9b12530f362db0148812044aee4461b0a0d21917bcea902b9032165"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 524,
+      "move": 444,
+      "format": "portrait",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": true,
+      "clockKey": 80.64,
+      "nativeFrame": 58.71272727272727,
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 148.2,
+          "size": 1.8524999999999998,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 99.26033784600683,
+          "size": 1.2407542230750854,
+          "w": 390,
+          "h": 490
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-444-portrait-x1-r1\\browser\\report.json",
+        "bytes": 1604150,
+        "sha256": "e4037ae7f9b12530f362db0148812044aee4461b0a0d21917bcea902b9032165"
+      },
+      "ordinal": 2
+    },
+    {
+      "species": 524,
+      "move": 444,
+      "format": "desktop",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 80.64,
+      "nativeFrame": 58.71272727272727,
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-444-desktop-x1-r1\\browser\\report.json",
+        "bytes": 1343440,
+        "sha256": "a2d442305aa8e3a6280a6ba760281ecb01ee4be26515f19f8dde103bde4f9a87"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 524,
+      "move": 444,
+      "format": "desktop",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": true,
+      "clockKey": 80.64,
+      "nativeFrame": 58.71272727272727,
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-444-desktop-x1-r1\\browser\\report.json",
+        "bytes": 1343440,
+        "sha256": "a2d442305aa8e3a6280a6ba760281ecb01ee4be26515f19f8dde103bde4f9a87"
+      },
+      "ordinal": 2
+    },
+    {
+      "species": 524,
+      "move": 444,
+      "format": "landscape",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 80.64,
+      "nativeFrame": 58.71272727272727,
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-444-landscape-x1-r1\\browser\\report.json",
+        "bytes": 1690008,
+        "sha256": "c76baf93fa2e52dc78b5b9d75e337dfd0da71187a9a6ee92fee7129d6b2910ce"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 524,
+      "move": 444,
+      "format": "landscape",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": true,
+      "clockKey": 80.64,
+      "nativeFrame": 58.71272727272727,
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\524-444-landscape-x1-r1\\browser\\report.json",
+        "bytes": 1690008,
+        "sha256": "c76baf93fa2e52dc78b5b9d75e337dfd0da71187a9a6ee92fee7129d6b2910ce"
+      },
+      "ordinal": 2
+    },
+    {
+      "species": 532,
+      "move": 157,
+      "format": "portrait",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 100,
+      "nativeFrame": 160.0,
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 88.09522960355548,
+          "size": 1.1011903700444434,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 59.00379388036748,
+          "size": 0.7375474235045935,
+          "w": 390,
+          "h": 490
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-157-portrait-x1-r1\\browser\\report.json",
+        "bytes": 2777753,
+        "sha256": "6618aec6af405e228a9a3d37a88c45f24468cd544e46121c51bf2ecef11a0970"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 532,
+      "move": 157,
+      "format": "portrait",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": false,
+      "clockKey": 100,
+      "nativeFrame": 160.0,
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 88.09522960355548,
+          "size": 1.1011903700444434,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 59.00379388036748,
+          "size": 0.7375474235045935,
+          "w": 390,
+          "h": 490
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-157-portrait-x1-r1\\browser\\report.json",
+        "bytes": 2777753,
+        "sha256": "6618aec6af405e228a9a3d37a88c45f24468cd544e46121c51bf2ecef11a0970"
+      },
+      "ordinal": 3
+    },
+    {
+      "species": 532,
+      "move": 157,
+      "format": "desktop",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 100,
+      "nativeFrame": 160.0,
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-157-desktop-x1-r1\\browser\\report.json",
+        "bytes": 2439979,
+        "sha256": "e70492614ebbc63fa7e5c47cb0f038489d0100aba7068494f9f39b9ba2ab91bf"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 532,
+      "move": 157,
+      "format": "desktop",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": false,
+      "clockKey": 100,
+      "nativeFrame": 160.0,
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-157-desktop-x1-r1\\browser\\report.json",
+        "bytes": 2439979,
+        "sha256": "e70492614ebbc63fa7e5c47cb0f038489d0100aba7068494f9f39b9ba2ab91bf"
+      },
+      "ordinal": 3
+    },
+    {
+      "species": 532,
+      "move": 157,
+      "format": "landscape",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 100,
+      "nativeFrame": 160.0,
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-157-landscape-x1-r1\\browser\\report.json",
+        "bytes": 2880553,
+        "sha256": "a4e97c83da8887c5515c42e9b8a0af789d5b65eb63bb4320a34d94a58ccbd572"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 532,
+      "move": 157,
+      "format": "landscape",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": false,
+      "clockKey": 100,
+      "nativeFrame": 160.0,
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-157-landscape-x1-r1\\browser\\report.json",
+        "bytes": 2880553,
+        "sha256": "a4e97c83da8887c5515c42e9b8a0af789d5b65eb63bb4320a34d94a58ccbd572"
+      },
+      "ordinal": 3
+    },
+    {
+      "species": 532,
+      "move": 444,
+      "format": "portrait",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 74.33999999999999,
+      "nativeFrame": 48.117272727272706,
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 88.09522960355548,
+          "size": 1.1011903700444434,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 59.00379388036748,
+          "size": 0.7375474235045935,
+          "w": 390,
+          "h": 490
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-444-portrait-x1-r1\\browser\\report.json",
+        "bytes": 1582997,
+        "sha256": "94caa4fb5708edec57485aea5492afb94ee60d800acfb1e14e9bc39e67b5c94b"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 532,
+      "move": 444,
+      "format": "portrait",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": true,
+      "clockKey": 74.33999999999999,
+      "nativeFrame": 48.117272727272706,
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 88.09522960355548,
+          "size": 1.1011903700444434,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 59.00379388036748,
+          "size": 0.7375474235045935,
+          "w": 390,
+          "h": 490
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-444-portrait-x1-r1\\browser\\report.json",
+        "bytes": 1582997,
+        "sha256": "94caa4fb5708edec57485aea5492afb94ee60d800acfb1e14e9bc39e67b5c94b"
+      },
+      "ordinal": 2
+    },
+    {
+      "species": 532,
+      "move": 444,
+      "format": "desktop",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 74.33999999999999,
+      "nativeFrame": 48.117272727272706,
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-444-desktop-x1-r1\\browser\\report.json",
+        "bytes": 1302192,
+        "sha256": "7581f4650fde8f51c309d687ae77199f52577c1a969b0efc5ab92b0ea3440286"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 532,
+      "move": 444,
+      "format": "desktop",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": true,
+      "clockKey": 74.33999999999999,
+      "nativeFrame": 48.117272727272706,
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-444-desktop-x1-r1\\browser\\report.json",
+        "bytes": 1302192,
+        "sha256": "7581f4650fde8f51c309d687ae77199f52577c1a969b0efc5ab92b0ea3440286"
+      },
+      "ordinal": 2
+    },
+    {
+      "species": 532,
+      "move": 444,
+      "format": "landscape",
+      "side": "p2",
+      "targetSide": "p1",
+      "nativeMiss": false,
+      "clockKey": 74.33999999999999,
+      "nativeFrame": 48.117272727272706,
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-444-landscape-x1-r1\\browser\\report.json",
+        "bytes": 1632258,
+        "sha256": "857f3f416d002b6deca06463d8435f29b8eff357bdbe5384c5101824a554a5da"
+      },
+      "ordinal": 1
+    },
+    {
+      "species": 532,
+      "move": 444,
+      "format": "landscape",
+      "side": "p1",
+      "targetSide": "p2",
+      "nativeMiss": true,
+      "clockKey": 74.33999999999999,
+      "nativeFrame": 48.117272727272706,
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      },
+      "report": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\c31-late-effect-preparation-agent-v1\\generated\\532-444-landscape-x1-r1\\browser\\report.json",
+        "bytes": 1632258,
+        "sha256": "857f3f416d002b6deca06463d8435f29b8eff357bdbe5384c5101824a554a5da"
+      },
+      "ordinal": 2
+    }
+  ]
+}

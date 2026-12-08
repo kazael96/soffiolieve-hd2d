@@ -1,0 +1,424 @@
+{
+  "fixture": {
+    "root": "fixture",
+    "path": "geometry553.json",
+    "kind": "RAW_DATA_ASSET",
+    "bytes": 130444,
+    "sha256": "b25bde8918d2b3615b43010620957adb31ee9bf459db07f6f7317687406496d7"
+  },
+  "host": {
+    "root": "repo",
+    "path": "tests/helpers/finale-moves-host.cjs",
+    "kind": "PROGRAM_CANONICAL_LF",
+    "programKey": "repo:tests/helpers/finale-moves-host.cjs",
+    "canonicalLF": {
+      "bytes": 2409,
+      "sha256": "3554f50a460dcd93113b827b41459f70107987b1b2d3b647b5f9d2c336774377"
+    },
+    "rawProvenance": {
+      "bytes": 2409,
+      "sha256": "3554f50a460dcd93113b827b41459f70107987b1b2d3b647b5f9d2c336774377"
+    }
+  },
+  "R6": {
+    "root": "source",
+    "path": "pokemon-anim.js",
+    "kind": "PROGRAM_CANONICAL_LF",
+    "programKey": "source:pokemon-anim.js",
+    "canonicalLF": {
+      "bytes": 1103652,
+      "sha256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+    },
+    "rawProvenance": {
+      "bytes": 1103819,
+      "sha256": "168964ffed62573f19d33cd9fd39a09a890e8b61560b3b6dc4711202707d1c46"
+    }
+  },
+  "Game": {
+    "root": "source",
+    "path": "game.js",
+    "kind": "PROGRAM_CANONICAL_LF",
+    "programKey": "source:game.js",
+    "canonicalLF": {
+      "bytes": 27177,
+      "sha256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+    },
+    "rawProvenance": {
+      "bytes": 27177,
+      "sha256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+    }
+  },
+  "readMap": {
+    "root": "fixture",
+    "path": "geometry553-read-map.json",
+    "kind": "RAW_DATA_ASSET",
+    "bytes": 13002,
+    "sha256": "f3480686cf4ff42a33697025404dfbeb94f7e51243886e7282b505b3cfa5e156"
+  },
+  "executionProgramsLF": [
+    {
+      "root": "repo",
+      "path": "tests/helpers/finale-moves-host.cjs",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "repo:tests/helpers/finale-moves-host.cjs",
+      "canonicalLF": {
+        "bytes": 2409,
+        "sha256": "3554f50a460dcd93113b827b41459f70107987b1b2d3b647b5f9d2c336774377"
+      },
+      "rawProvenance": {
+        "bytes": 2409,
+        "sha256": "3554f50a460dcd93113b827b41459f70107987b1b2d3b647b5f9d2c336774377"
+      }
+    },
+    {
+      "root": "source",
+      "path": "pokemon-anim.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:pokemon-anim.js",
+      "canonicalLF": {
+        "bytes": 1103652,
+        "sha256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+      },
+      "rawProvenance": {
+        "bytes": 1103819,
+        "sha256": "168964ffed62573f19d33cd9fd39a09a890e8b61560b3b6dc4711202707d1c46"
+      }
+    },
+    {
+      "root": "source",
+      "path": "game.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:game.js",
+      "canonicalLF": {
+        "bytes": 27177,
+        "sha256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+      },
+      "rawProvenance": {
+        "bytes": 27177,
+        "sha256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+      }
+    },
+    {
+      "root": "site",
+      "path": "assets/battle-data.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "site:assets/battle-data.js",
+      "canonicalLF": {
+        "bytes": 536719,
+        "sha256": "917d9bc973f0d12bcb661a57c5ab919f00394508e406026792623b286bb226c7"
+      },
+      "rawProvenance": {
+        "bytes": 536719,
+        "sha256": "917d9bc973f0d12bcb661a57c5ab919f00394508e406026792623b286bb226c7"
+      }
+    },
+    {
+      "root": "site",
+      "path": "battle-sim.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "site:battle-sim.js",
+      "canonicalLF": {
+        "bytes": 6650777,
+        "sha256": "c7d74cd5ad50c62389db91176e74e095a71a0b75b5ac910c710ccd6ad697ebb9"
+      },
+      "rawProvenance": {
+        "bytes": 6650777,
+        "sha256": "c7d74cd5ad50c62389db91176e74e095a71a0b75b5ac910c710ccd6ad697ebb9"
+      }
+    },
+    {
+      "root": "source",
+      "path": "training-data.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:training-data.js",
+      "canonicalLF": {
+        "bytes": 42996,
+        "sha256": "8d20396f42cc664d5d404e317be97c672ccfcfad88290a36c0a17d73f40eed75"
+      },
+      "rawProvenance": {
+        "bytes": 42996,
+        "sha256": "8d20396f42cc664d5d404e317be97c672ccfcfad88290a36c0a17d73f40eed75"
+      }
+    },
+    {
+      "root": "source",
+      "path": "league-data.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:league-data.js",
+      "canonicalLF": {
+        "bytes": 853932,
+        "sha256": "b0511381dfb504da4175a6cd199fdcb94e543b4e8969300221e5ba2c66696458"
+      },
+      "rawProvenance": {
+        "bytes": 853932,
+        "sha256": "b0511381dfb504da4175a6cd199fdcb94e543b4e8969300221e5ba2c66696458"
+      }
+    },
+    {
+      "root": "source",
+      "path": "finale-data.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:finale-data.js",
+      "canonicalLF": {
+        "bytes": 855556,
+        "sha256": "9a9a66d24e46e059f42603e1fe727840105da03556524b2e434402451cff12dd"
+      },
+      "rawProvenance": {
+        "bytes": 855556,
+        "sha256": "9a9a66d24e46e059f42603e1fe727840105da03556524b2e434402451cff12dd"
+      }
+    },
+    {
+      "root": "source",
+      "path": "pokemon-visuals.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:pokemon-visuals.js",
+      "canonicalLF": {
+        "bytes": 3311,
+        "sha256": "2d9864b42b38c743d3907d30268bc75c6e7d52beebc7d37bed04d7061252d342"
+      },
+      "rawProvenance": {
+        "bytes": 3311,
+        "sha256": "2d9864b42b38c743d3907d30268bc75c6e7d52beebc7d37bed04d7061252d342"
+      }
+    },
+    {
+      "root": "source",
+      "path": "training.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:training.js",
+      "canonicalLF": {
+        "bytes": 2861,
+        "sha256": "04e152a193bb38cc2c8c46b0d31ce359fd718d4a665a76f5eac0f23e027d8eb7"
+      },
+      "rawProvenance": {
+        "bytes": 2861,
+        "sha256": "04e152a193bb38cc2c8c46b0d31ce359fd718d4a665a76f5eac0f23e027d8eb7"
+      }
+    },
+    {
+      "root": "source",
+      "path": "purrloin-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:purrloin-moves.js",
+      "canonicalLF": {
+        "bytes": 2231,
+        "sha256": "d71a7670ded4fd75ae3dfd4e9c5f9b893d92b714770bed8eccbaa54dbac1eb2c"
+      },
+      "rawProvenance": {
+        "bytes": 2231,
+        "sha256": "d71a7670ded4fd75ae3dfd4e9c5f9b893d92b714770bed8eccbaa54dbac1eb2c"
+      }
+    },
+    {
+      "root": "source",
+      "path": "demo-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:demo-moves.js",
+      "canonicalLF": {
+        "bytes": 14858,
+        "sha256": "ad481c28635e0844a883de044f0da5f85c3f2bf5f606851ab667ebab68ea16e3"
+      },
+      "rawProvenance": {
+        "bytes": 14858,
+        "sha256": "ad481c28635e0844a883de044f0da5f85c3f2bf5f606851ab667ebab68ea16e3"
+      }
+    },
+    {
+      "root": "source",
+      "path": "chapter-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:chapter-moves.js",
+      "canonicalLF": {
+        "bytes": 4972,
+        "sha256": "a138d50df7aec766843e64f8f3dfb58025d94cbedb921caaa767e93f92d1544a"
+      },
+      "rawProvenance": {
+        "bytes": 4972,
+        "sha256": "a138d50df7aec766843e64f8f3dfb58025d94cbedb921caaa767e93f92d1544a"
+      }
+    },
+    {
+      "root": "source",
+      "path": "route3-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:route3-moves.js",
+      "canonicalLF": {
+        "bytes": 6984,
+        "sha256": "89d9b01bfa5b18bb08ad9256374cdb79b4b60fa3eebdb65447eb09ff3f8d2111"
+      },
+      "rawProvenance": {
+        "bytes": 6984,
+        "sha256": "89d9b01bfa5b18bb08ad9256374cdb79b4b60fa3eebdb65447eb09ff3f8d2111"
+      }
+    },
+    {
+      "root": "source",
+      "path": "species-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:species-moves.js",
+      "canonicalLF": {
+        "bytes": 656707,
+        "sha256": "2e411d32fc885699392caf937952bc2d06e45d02c76545dfbc025b887b3691ca"
+      },
+      "rawProvenance": {
+        "bytes": 658306,
+        "sha256": "41fbef36600b947fdf0bd4b8cc78fbbbeade10751cddee2e8416a54f960328c2"
+      }
+    },
+    {
+      "root": "source",
+      "path": "tepig-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:tepig-moves.js",
+      "canonicalLF": {
+        "bytes": 8430,
+        "sha256": "c4256268124e8a5287e30b624a37217eae0161eef518bba05003bcc1e00edbc4"
+      },
+      "rawProvenance": {
+        "bytes": 8430,
+        "sha256": "c4256268124e8a5287e30b624a37217eae0161eef518bba05003bcc1e00edbc4"
+      }
+    },
+    {
+      "root": "source",
+      "path": "oshawott-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:oshawott-moves.js",
+      "canonicalLF": {
+        "bytes": 6567,
+        "sha256": "5ca68634c416af079328aecd1910bafa88d63269f17cfeb7b12bba593bbc8ad2"
+      },
+      "rawProvenance": {
+        "bytes": 6567,
+        "sha256": "5ca68634c416af079328aecd1910bafa88d63269f17cfeb7b12bba593bbc8ad2"
+      }
+    },
+    {
+      "root": "source",
+      "path": "patrat-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:patrat-moves.js",
+      "canonicalLF": {
+        "bytes": 9369,
+        "sha256": "6e3a77b8bb4156b89775e529f23dbbcfd25c9ec0d59e264b636730212450e4fe"
+      },
+      "rawProvenance": {
+        "bytes": 9369,
+        "sha256": "6e3a77b8bb4156b89775e529f23dbbcfd25c9ec0d59e264b636730212450e4fe"
+      }
+    },
+    {
+      "root": "source",
+      "path": "lillipup-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:lillipup-moves.js",
+      "canonicalLF": {
+        "bytes": 4296,
+        "sha256": "2ba479e28b00fa249f360938b5a2e1761dca157d3b01f3afda5942ff4ac6b418"
+      },
+      "rawProvenance": {
+        "bytes": 4296,
+        "sha256": "2ba479e28b00fa249f360938b5a2e1761dca157d3b01f3afda5942ff4ac6b418"
+      }
+    },
+    {
+      "root": "source",
+      "path": "opelucid-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:opelucid-moves.js",
+      "canonicalLF": {
+        "bytes": 7706,
+        "sha256": "cb3eeaeaf8b4a8e3b2b86b2399b27c6034b70d6ae79fd237e6bf78adc8fb9d51"
+      },
+      "rawProvenance": {
+        "bytes": 7706,
+        "sha256": "cb3eeaeaf8b4a8e3b2b86b2399b27c6034b70d6ae79fd237e6bf78adc8fb9d51"
+      }
+    },
+    {
+      "root": "source",
+      "path": "league-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:league-moves.js",
+      "canonicalLF": {
+        "bytes": 7596,
+        "sha256": "362eb7bcc7427dcd09ee9ecaf0c1ada58d574a3c6303a4d3c4d372a7daec16de"
+      },
+      "rawProvenance": {
+        "bytes": 7596,
+        "sha256": "362eb7bcc7427dcd09ee9ecaf0c1ada58d574a3c6303a4d3c4d372a7daec16de"
+      }
+    },
+    {
+      "root": "source",
+      "path": "finale-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:finale-moves.js",
+      "canonicalLF": {
+        "bytes": 7539,
+        "sha256": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa"
+      },
+      "rawProvenance": {
+        "bytes": 7539,
+        "sha256": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa"
+      }
+    },
+    {
+      "root": "source",
+      "path": "training-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:training-moves.js",
+      "canonicalLF": {
+        "bytes": 44845,
+        "sha256": "fb3fec22dd8a331fb194ba60f26ec68edee3c6235689e005416863df08e8f212"
+      },
+      "rawProvenance": {
+        "bytes": 44845,
+        "sha256": "fb3fec22dd8a331fb194ba60f26ec68edee3c6235689e005416863df08e8f212"
+      }
+    },
+    {
+      "root": "source",
+      "path": "liepard-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:liepard-moves.js",
+      "canonicalLF": {
+        "bytes": 588509,
+        "sha256": "07c57c2cb21eb740731ea37c88dcb63cff5bde34bcc2d2d70a911b917bebabfe"
+      },
+      "rawProvenance": {
+        "bytes": 588509,
+        "sha256": "07c57c2cb21eb740731ea37c88dcb63cff5bde34bcc2d2d70a911b917bebabfe"
+      }
+    },
+    {
+      "root": "source",
+      "path": "minccino-moves.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:minccino-moves.js",
+      "canonicalLF": {
+        "bytes": 77299,
+        "sha256": "9abb18705b169bcc8a44110cc08ed2c5e0d08a236b0b60d2a2e9e22e8d7f6ada"
+      },
+      "rawProvenance": {
+        "bytes": 77299,
+        "sha256": "9abb18705b169bcc8a44110cc08ed2c5e0d08a236b0b60d2a2e9e22e8d7f6ada"
+      }
+    },
+    {
+      "root": "source",
+      "path": "battle-reactions.js",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "source:battle-reactions.js",
+      "canonicalLF": {
+        "bytes": 4717,
+        "sha256": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba"
+      },
+      "rawProvenance": {
+        "bytes": 4720,
+        "sha256": "ff631b833dc0b679f89d0eb3c2f181746cdf6ec4047022e7dbd3ea7e7ac18f14"
+      }
+    }
+  ]
+}

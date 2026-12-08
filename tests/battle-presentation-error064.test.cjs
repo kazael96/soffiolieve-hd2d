@@ -5,10 +5,11 @@ function host(fail=true){
  const c=require('./helpers/finale-moves-host.cjs').setup(),calls={act:0,volatileSync:0,cancel:0,updates:[]},logs=[];
  c.session=new c.GEN5.Session([{name:'Snivy',level:10,moves:[33]}],[{name:'Lillipup',level:10,moves:[33]}],{seed:[1,2,3,4]});
  const act=c.session.act.bind(c.session);c.session.act=(...args)=>{calls.act++;return act(...args);};
- Object.assign(c,{busy:false,finished:false,storyBattle:'wild',trainer:false,labBattle:false,escapedBattle:false,visualState:{p1:{},p2:{}},window:c,
+ Object.assign(c,{busy:false,finished:false,storyBattle:'wild',trainer:false,labBattle:false,escapedBattle:false,visualBattleContext:{},visualState:{p1:{},p2:{}},window:c,
   Journey:{recordParticipant(){}},GameSpeed:{wait:async()=>{}},AudioEngine:{setScene(){}},NativeBattleText:{},captureVisualContext(){},log:text=>logs.push(text),
   playBattleEvents:async()=>{if(fail)throw Error('Injected audio resource failure after native turn');},showOpeningTrainerHint:async()=>{},
   MoveFX:{cancel(){calls.cancel++;}},$:()=>({hidden:false}),updateBattle(){calls.updates.push({busy:c.busy,partnerHP:c.partner.hp,enemyHP:c.enemy.hp});}});
+ require('./helpers/current-substitute-ui-dependencies064.cjs')(c,source);
  for(const name of['battleVisualMon','snapshotPartner','syncVisualVolatiles']){
   const line=source.split(/\r?\n/).find(s=>s.startsWith('function '+name+'('));assert(line);vm.runInContext(line,c,{filename:'battle-ui.js:'+name});
  }

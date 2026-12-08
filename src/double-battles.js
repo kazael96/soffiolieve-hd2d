@@ -2,6 +2,49 @@
 (()=>{
  const singleTurn=turn,singleSnapshot=snapshotPartner,baseLayout=BattleGround.layout,baseEffect=BattleGround.effect,baseCombatant=combatant,baseSpeciesPose=MoveFX.speciesPose,basePose=MoveFX.pose,baseIdleTick=MoveFX.idleTick;
  let views={},poses={},refs={p1:'p1a',p2:'p2a'},targets=[],override=null,extras=[],drawingRole=null,passive=false,automatic=false,stances={};
+ // PRIVATE: two successful, ally-targeted native548 support events only.
+ // Neither a public pose nor a caller-supplied slot/context can mint this record.
+ const supportEvents548=new WeakMap(),supportConsumed548=new WeakMap(),supportEventParser548=window.BATTLE_EVENTS?.events,supportSession548=window.GEN5?.Session,supportMethods548=['active','targetChoices','snapshot','act'].map(name=>[name,supportSession548?.prototype[name]]);
+ let support548=null,supportPaint548=null;
+ const supportState548=s=>!!s&&!s.hidden&&!s.faint&&!s.substitute&&!s.minimized;
+ function recordSupport548(events){
+  if(!enabled()||typeof supportSession548!=='function'||!(session instanceof supportSession548)||window.GEN5?.Session!==supportSession548||supportMethods548.some(([name,fn])=>typeof fn!=='function'||session[name]!==fn)||session.double!==true||session.multi!==false||session.battle.gameType!=='doubles'||session.battle.activePerHalf!==2||window.BATTLE_EVENTS?.events!==supportEventParser548)return;
+  const log=session.battle.log,cursor=Number.isInteger(session.cursor)?session.cursor:0;
+  for(const e of events){
+   if(e.kind!=='move')continue;const at=log.lastIndexOf(e.line);if(at<cursor)continue;
+   const native=supportEventParser548(log.slice(at)),n=native[0];
+   if(!n||n.line!==e.line||n.kind!==e.kind||n.actor!==e.nativeActor||JSON.stringify(n.args)!==JSON.stringify(e.args))continue;
+   const id=GEN5.dex.moves.get(n.args[0]).num,actor=n.actor?.split(':')[0],ally=n.args[1]?.split(':')[0];
+   if(![270,495].includes(id)||!/^p[12][ab]$/.test(actor||'')||!/^p[12][ab]$/.test(ally||'')||actor===ally||owner(actor)!==owner(ally)||mon(actor)?.species.num!==548)continue;
+   const stop=native.findIndex((v,i)=>i>0&&['move','cant','turn'].includes(v.kind)),following=native.slice(1,stop<0?undefined:stop);
+   if(following.some(v=>['-fail','-miss','-immune','-notarget'].includes(v.kind)))continue;
+   const kind=id===270?'-singleturn':'-activate',cue=id===270?/helping ?hand/i:/after ?you/i;
+   if(!following.some(v=>v.kind===kind&&v.actor?.split(':')[0]===ally&&cue.test(v.line)))continue;
+   supportEvents548.set(e,{session,battle:session.battle,log,length:log.length,at,line:e.line,id,actor,ally,nativeActor:e.nativeActor,nativeTarget:e.nativeTarget,args:JSON.stringify(e.args),following:JSON.stringify(following.map(v=>({line:v.line,kind:v.kind,actor:v.actor,args:v.args})))});
+  }
+ }
+ function focusSupport548(e){
+  support548=null;supportPaint548=null;const origin=supportEvents548.get(e);if(!origin||origin.at<=(supportConsumed548.get(session)??-1))return;
+  if(origin.session!==session||origin.battle!==session.battle||origin.log!==session.battle.log||origin.length!==origin.log.length||origin.log[origin.at]!==origin.line||e.line!==origin.line||e.nativeActor!==origin.nativeActor||e.nativeTarget!==origin.nativeTarget||JSON.stringify(e.args)!==origin.args)return;
+  const side=owner(origin.actor),targetSide=side==='p1'?'p2':'p1';if(refs[side]!==origin.actor||refs[targetSide]!==origin.ally)return;
+  const held=framingActors(),keys=['p1a','p1b','p2a','p2b'];if(Object.keys(held).sort().join(',')!==keys.join(','))return;
+  for(const key of keys){const a=held[key];if(!a.nativeMon||a.nativeMon.hp<=0||!a.visible||a.hidden||a.faint||a.substitute||a.minimized||!a.bank?.ready||a.bank.pending||!a.bank.data||!a.bank.image||a.graphic!==a.nativeMon.species.num)return;}
+  const generation=()=>window.MoveFX?.generation,bankPins=Object.fromEntries(keys.map(k=>[k,{...held[k],data:held[k].bank.data,image:held[k].bank.image,json:JSON.stringify(held[k].bank.data)}]));
+  const focus={...refs},nativeFocus={...session.focus},selected=session.selectionSlot,roleViews={p1:partner,p2:enemy},states={p1:visualState.p1,p2:visualState.p2};let bound=null,released=false;
+  const token={id:origin.id,side,targetSide,session,battle:origin.battle,actors:Object.freeze(Object.fromEntries(['p1','p2'].map(r=>[r,mon(focus[r])]))),backs:Object.freeze(Object.fromEntries(['p1','p2'].map(r=>[r,owner(focus[r])==='p1']))),slots:Object.freeze({...focus}),
+   current(){
+    if(released||support548!==token||window.DoubleBattles?.readSupport548!==readSupport548||window.DoubleBattles?.framingActors!==framingActors||window.DoubleBattles?.focusEvent!==focusEvent||window.DoubleBattles?.backFor!==backFor||window.BATTLE_EVENTS?.events!==supportEventParser548||window.GEN5?.Session!==supportSession548||!(session instanceof supportSession548)||supportMethods548.some(([name,fn])=>typeof fn!=='function'||session[name]!==fn)||!enabled()||session!==origin.session||session.double!==true||session.multi!==false||session.battle.p1.active.length!==2||session.battle.p2.active.length!==2||session.battle!==origin.battle||session.battle.gameType!=='doubles'||session.battle.activePerHalf!==2||session.battle.log!==origin.log||origin.log.length!==origin.length||origin.log[origin.at]!==origin.line||session.selectionSlot!==selected||session.focus.p1!==nativeFocus.p1||session.focus.p2!==nativeFocus.p2||refs.p1!==focus.p1||refs.p2!==focus.p2||partner!==roleViews.p1||enemy!==roleViews.p2||visualState.p1!==states.p1||visualState.p2!==states.p2||!supportState548(states.p1)||!supportState548(states.p2)||bound!==null&&generation()!==bound)throw Error('Native548 support focus/owner changed');
+    const now=framingActors();for(const key of keys){const a=now[key],h=bankPins[key];if(!a||a.nativeMon!==h.nativeMon||mon(key)!==h.nativeMon||a.nativeMon.getSlot()!==key||a.nativeMon.hp<=0||a.nativeMon.species.num!==h.graphic||a.graphic!==h.graphic||a.back!==h.back||!a.visible||a.hidden||a.faint||a.substitute||a.minimized||a.bank!==h.bank||!a.bank.ready||a.bank.pending||a.bank.data!==h.data||a.bank.image!==h.image||JSON.stringify(h.data)!==h.json)throw Error('Native548 support slot/ally/bank changed');}return true;
+   },
+   matches(p,s,cry){token.current();return p?.species===548&&p.id===origin.id&&s===side&&cry?.p1===bankPins[focus.p1].graphic&&cry?.p2===bankPins[focus.p2].graphic;},
+   matchesSource(s){token.current();return s?.side===side&&s.targetSide===targetSide&&s.miss===false&&(s.variant??0)===0&&!s.effect&&!s.hiddenSides?.length&&(s.context?.phase??0)===0&&!s.context?.preparing&&!s.context?.storing&&Array.isArray(s.context?.events)&&JSON.stringify(s.context.events.map(v=>({line:v.line,kind:v.kind,actor:v.actor,args:v.args})))===origin.following;},
+   bind(value){token.current();if(value!==generation()||bound!==null&&bound!==value)throw Error('Native548 support generation changed');if(bound===null){if(origin.at<=(supportConsumed548.get(origin.session)??-1))throw Error('Native548 support event already consumed');supportConsumed548.set(origin.session,origin.at);}bound=value;return true;},
+   drawn(role,id){if(supportPaint548?.passive)return false;token.current();return !!supportPaint548&&!supportPaint548.passive&&supportPaint548.key===focus[role]&&supportPaint548.role===role&&supportPaint548.mon===token.actors[role]&&supportPaint548.view===roleViews[role]&&supportPaint548.back===token.backs[role]&&String(id)===String(bankPins[focus[role]].graphic);},
+   expired(){return released||session!==origin.session||session?.battle!==origin.battle||bound!==null&&generation()!==bound;},
+   release(){released=true;if(support548===token)support548=null;}
+  };support548=Object.freeze(token);try{token.current();}catch{support548=null;}
+ }
+ function readSupport548(){if(support548?.expired())support548.release();try{if(!support548||support548.current()!==true)return null;return support548;}catch{return null;}}
  const enabled=()=>!!session?.double;
  const ref=(side,slot)=>session.multi?(slot?(side==='p1'?'p3b':'p4b'):side+'a'):side+(slot?'b':'a');
  const owner=key=>/^p[13]/.test(key)?'p1':'p2';
@@ -12,7 +55,7 @@
  function storedStance(key,id){if(stances[key]!==id)return null;const tick=26+(GameSpeed.now()*.06)%40;return id===504?PatratMoves.sample(PatratMoves.bide.store,tick,owner(key)):id===532?ChapterMoves.sample(ChapterMoves.select(532,117,{storing:true}),tick,owner(key)):null;}
  function resetViews(){rememberStances();const previousViews=views,previousPoses=poses;views={};poses={};for(const side of ['p1','p2'])for(let slot=0;slot<2;slot++){const key=ref(side,slot);if(mon(key)){views[key]=snapshot(key);poses[key]=previousViews[key]?.spriteId===views[key].spriteId?previousPoses[key]||{}:{};}}refs={p1:ref('p1',session.selectionSlot),p2:ref('p2',0)};targets=[];restoreStances();}
  function display(){if(!enabled())return;for(const side of ['p1','p2']){const key=refs[side],p=views[key];if(!p)continue;visualState[side]=poses[key]||(poses[key]={});if(side==='p1')partner=p;else enemy=p;}}
- combatant=function(...args){const previous=drawingRole;drawingRole=args[6];try{return baseCombatant(...args);}finally{drawingRole=previous;}};
+ combatant=function(...args){if(support548?.expired())support548.release();const previous=drawingRole,previousPaint=supportPaint548;drawingRole=args[6];const key=passive||refs[drawingRole];supportPaint548=support548?{role:drawingRole,key,mon:mon(key),passive:!!passive,view:args[8]||views[key],back:args[5]}:null;try{return baseCombatant(...args);}finally{supportPaint548=previousPaint;drawingRole=previous;}};
  MoveFX.speciesPose=(side,id)=>passive?storedStance(passive,id):baseSpeciesPose(drawingRole||side,id);
  MoveFX.idleTick=side=>passive?undefined:baseIdleTick(side);
  MoveFX.pose=side=>{if(!passive)return basePose(side);const a=storedStance(passive,views[passive]?.spriteId);return {x:0,y:0,scale:1,alpha:1,...(a?{scaleY:1-a.crouch,scaleX:1+a.crouch*.4,pauseAnimation:true}:{})};};
@@ -35,11 +78,11 @@
   for(const key of Object.values(refs))if(mon(key)){views[key]=snapshot(key);poses[key]??={};}restoreStances();display();
  }
  snapshotPartner=function(){singleSnapshot();if(enabled()){if(!Object.keys(views).length||!busy){resetViews();prepareInput();}display();}};
- function normalizeEvents(events){if(!enabled())return;for(const e of events){e.nativeActor=e.actor;e.nativeTarget=e.args[1];}
+ function normalizeEvents(events){if(!enabled())return;for(const e of events){e.nativeActor=e.actor;e.nativeTarget=e.args[1];}recordSupport548(events);
   for(let i=0;i<events.length;i++){const e=events[i];if(e.kind==='move'){let following=events.slice(i+1),end=following.findIndex(e=>['move','cant','turn'].includes(e.kind));if(end>=0)following=following.slice(0,end);e.doubleTargets=[...new Set(following.filter(f=>['-damage','-unboost','-status','-boost','-heal','-start','-activate'].includes(f.kind)&&/^p[1-4][ab]:/.test(f.nativeActor||'')).map(f=>f.nativeActor.split(':')[0]).filter(k=>k!==e.nativeActor?.split(':')[0]))];}}
   for(const e of events){if(session.multi){const convert=s=>typeof s==='string'?s.replace(/p3[ab]:/g,'p1b:').replace(/p4[ab]:/g,'p2b:'):s;e.actor=convert(e.actor);e.args=e.args.map(convert);e.line=convert(e.line);if(e.kind==='win')e.actor=session.battle.winner;}}
  }
- function focusEvent(e){if(!enabled())return;rememberStances();const actor=e.nativeActor?.split(':')[0],target=e.nativeTarget?.split(':')[0];
+ function focusEvent(e){if(!enabled())return;support548?.release();rememberStances();const actor=e.nativeActor?.split(':')[0],target=e.nativeTarget?.split(':')[0];
   if(e.kind==='move'&&mon(actor)){
    refs={p1:ref('p1',0),p2:ref('p2',0)};const side=owner(actor);refs[side]=actor;targets=e.doubleTargets||[];
    if(mon(target)&&target!==actor)refs[side==='p1'?'p2':'p1']=target;
@@ -47,7 +90,7 @@
   if(mon(actor)){
    let role=Object.keys(refs).find(side=>refs[side]===actor);if(!role){role=owner(actor);refs[role]=actor;}
    e.side=role;if(e.kind==='move'){const m=mon(actor);visualBattleContext[role]={item:m.item,types:m.getTypes(),screens:!!(m.side.sideConditions.reflect||m.side.sideConditions.lightscreen)};}if(e.kind==='switch'||e.kind==='drag'){views[actor]=snapshot(actor);poses[actor]={};}
-   if(!views[actor])views[actor]=snapshot(actor);restoreStances();display();
+   if(!views[actor])views[actor]=snapshot(actor);restoreStances();display();focusSupport548(e);
   }
  }
  function moveMiss(following){return !following.some(e=>['-damage','-unboost','-boost','-status','-heal','-start'].includes(e.kind))&&following.some(e=>['-miss','-immune','-fail','-notarget'].includes(e.kind));}
@@ -79,6 +122,6 @@
   document.getElementById('battle').classList.add('is-double');
  }
  async function partnerBattle(args){const [ally,first,second]=args,team=id=>structuredClone(OPENING_TRAINERS[id].party).map(p=>({...p,item:GEN5.items.find(i=>i.id===p.heldItem)?.key||''}));rival=first===401?'Mila e Michelino':'Team Plasma';await startBattle(true,{story:rival,trainerId:first,doubles:true,aiFlags:OPENING_TRAINERS[first].aiFlags,ally:team(ally),secondFoe:team(second),p1:Journey.configs(),p2:team(first)});session.partnerTrainers=[first,second];resetViews();display();updateBattle();}
- const originalStart=startBattle;startBattle=async function(...args){views={};poses={};stances={};for(const e of extras)e.hidden=true;document.getElementById('battle').classList.remove('is-double');await originalStart(...args);if(enabled()){session.onItemUsed=id=>Journey.consumeItem(id);resetViews();display();updateBattle();}};
- window.DoubleBattles={framingActors,isReserved:index=>enabled()&&session.queued.some((c,i)=>i!==session.selectionSlot&&c==='switch '+index),combatantFor:side=>enabled()?mon(refs[side]):null,captureTarget,prepareInput,normalizeEvents,focusEvent,moveMiss,targetSide,drawIdle,backFor,cards,partner:partnerBattle,undo,slots};
+ const originalStart=startBattle;startBattle=async function(...args){support548?.release();views={};poses={};stances={};for(const e of extras)e.hidden=true;document.getElementById('battle').classList.remove('is-double');await originalStart(...args);if(enabled()){session.onItemUsed=id=>Journey.consumeItem(id);resetViews();display();updateBattle();}};
+ window.DoubleBattles={readSupport548,framingActors,isReserved:index=>enabled()&&session.queued.some((c,i)=>i!==session.selectionSlot&&c==='switch '+index),combatantFor:side=>enabled()?mon(refs[side]):null,captureTarget,prepareInput,normalizeEvents,focusEvent,moveMiss,targetSide,drawIdle,backFor,cards,partner:partnerBattle,undo,slots};
 })();

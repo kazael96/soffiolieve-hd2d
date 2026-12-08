@@ -16,18 +16,8 @@ jobs:
         run: curl --fail --location --retry 3 https://github.com/kazael96/soffiolieve-hd2d/releases/download/v0.8/soffiolieve-demo-v08.zip -o site.zip
       - name: Build exact sources
         run: python3 scripts/build-site.py site.zip _site --native572-tail-partition064
-      - name: Install pinned native Canvas for CPU fixtures
-        run: npm install --no-save --ignore-scripts --package-lock=false @napi-rs/canvas@0.1.100
-      - name: Run all automated regressions
-        run: node scripts/test-deep.cjs _site test-results/deep --python=python3
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: deep-regression-report
-          path: test-results/deep
-          if-no-files-found: ignore
-      - name: Install pinned introduction browser driver
-        run: npm install --no-save --ignore-scripts --package-lock=false playwright@1.62.1
+      - name: Install pinned native Canvas and browser driver for regressions
+        run: npm install --no-save --ignore-scripts --package-lock=false @napi-rs/canvas@0.1.100 playwright@1.62.1
       - name: Check browser system dependencies
         run: |
           test -x /opt/google/chrome/chrome
@@ -144,6 +134,72 @@ jobs:
           name: animation064-browser-report
           path: test-results/animation064-*
           if-no-files-found: ignore
+      - name: Record exact candidate bytes for the Windows suite
+        run: python3 -c "import pathlib,hashlib,json; r=pathlib.Path('_site'); fs=sorted((p for p in r.rglob('*') if p.is_file()),key=lambda p:p.relative_to(r).as_posix()); pathlib.Path('site-deep-manifest.json').write_text(json.dumps([{'relative':p.relative_to(r).as_posix(),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in fs],sort_keys=True),encoding='utf-8')"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: current-deep-candidate
+          path: _site
+          include-hidden-files: true
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: current-deep-candidate-proof
+          path: site-deep-manifest.json
+          if-no-files-found: error
+
+  deep-windows:
+    # Full shared stage inventory, sequential, on the supported owner backend.
+    # Linux browser commands above remain unchanged; no Linux supervisor claim.
+    needs: regression
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/download-artifact@v4
+        with:
+          name: current-deep-candidate
+          path: _site
+      - uses: actions/download-artifact@v4
+        with:
+          name: current-deep-candidate-proof
+          path: input-proof
+      - name: Verify the entire original candidate file domain
+        shell: pwsh
+        run: python -c "import pathlib,hashlib,json; r=pathlib.Path('_site'); want=json.loads(pathlib.Path('input-proof/site-deep-manifest.json').read_text(encoding='utf-8')); actual=[{'relative':p.relative_to(r).as_posix(),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted((p for p in r.rglob('*') if p.is_file()),key=lambda p:p.relative_to(r).as_posix())]; assert actual==want, 'Transferred candidate bytes changed'"
+      - name: Download verified base inputs for the original Python fixtures
+        shell: pwsh
+        run: curl.exe --fail --location --retry 3 https://github.com/kazael96/soffiolieve-hd2d/releases/download/v0.8/soffiolieve-demo-v08.zip -o site.zip
+      - name: Install pinned native Canvas and original isolated browser driver
+        shell: pwsh
+        run: |
+          npm install --no-save --ignore-scripts --package-lock=false @napi-rs/canvas@0.1.100 playwright@1.62.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npx --no-install playwright install chromium
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $qaPython = (python -c "import sys; print(sys.executable)").Trim()
+          $qaBrowser = (node -p "require('playwright').chromium.executablePath()").Trim()
+          if (!(Test-Path -LiteralPath $qaPython -PathType Leaf) -or !(Test-Path -LiteralPath $qaBrowser -PathType Leaf)) { throw 'Missing resolved owner executable' }
+          "QA_PYTHON=$qaPython" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+          "QA_BROWSER=$qaBrowser" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+      - name: Run the entire original shared regression inventory
+        shell: pwsh
+        run: node scripts/test-deep.cjs _site test-results/deep "--python=$env:QA_PYTHON"
+        env:
+          SOFFIOLIEVE_CHROME_EXECUTABLE: ${{ env.QA_BROWSER }}
+          SOFFIOLIEVE_TEST_RESULTS: test-results/deep/substitute-resource064
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: deep-regression-report
+          path: test-results/deep
+          if-no-files-found: ignore
+
 
   native541-windows:
     # The existing owned-process/PowerShell browser backend is Windows-qualified.

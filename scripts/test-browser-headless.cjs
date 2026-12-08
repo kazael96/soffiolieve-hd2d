@@ -13,7 +13,7 @@ function options(argv){
  if(flags.has('fail-fast')&&!['true','false'].includes(flags.get('fail-fast')))throw Error('Invalid fail-fast option');
  const selected=flags.has('viewports')?flags.get('viewports').split(','):viewports.map(v=>v[0]);if(new Set(selected).size!==selected.length||selected.some(name=>!viewports.some(v=>v[0]===name)))throw Error('Invalid or repeated viewport');
  const rates=flags.get('rates');if(rates!==undefined&&(!/^[124](?:,[124])*$/.test(rates)||new Set(rates.split(',')).size!==rates.split(',').length))throw Error('Invalid or repeated battle rates');
- if(rates!==undefined&&cases.some(id=>!['qaBattleActions064','qaEmboarActions064','qaGustActions064','qaTailActions064','qaTailMixedActions064','qaTynamoActions064'].includes(id)))throw Error('Rate subsets require an explicit supported battle case');
+ if(rates!==undefined&&cases.some(id=>!['qaBattleActions064','qaEmboarActions064','qaGustActions064','qaTailActions064','qaTailMixedActions064','qaTynamoActions064','qaSnivyActions064','qaSnivyCutActions064'].includes(id)))throw Error('Rate subsets require an explicit supported battle case');
  return {site,out,cases,timeout,renderer,preview,rates,viewports:selected.map(name=>viewports.find(v=>v[0]===name)),failFast:flags.get('fail-fast')==='true',python:flags.get('python')||'python',playwright:flags.get('playwright')||'playwright',browser:flags.get('browser')};
 }
 function isolatedCaseUrl(url,rates){const u=new URL(url);if(!['127.0.0.1','localhost','[::1]'].includes(u.hostname))throw Error('Only an isolated local QA server is allowed');u.searchParams.set('fieldAudio','1');u.searchParams.set('headless','1');if(rates!==undefined)u.searchParams.set('battleRates064',rates);return u.href;}
@@ -24,6 +24,14 @@ function validate(report,build,viewport,count){
  if(report.build!==build||!report.fixture||report.viewport?.[0]!==viewport.width||report.viewport?.[1]!==viewport.height)throw Error('Wrong build, fixture or viewport');
  if(report.running||report.cases?.length!==count)throw Error('Stale or incomplete browser result');
  return report.cases.at(-1).result==='PASS'&&report.errors?.length===0;
+}
+function validateCase(report,build,viewport,count,rates){
+ validate(report,build,viewport,count);
+ const result=report.cases.at(-1);
+ // A failing case may not produce turn details. Keep its original error;
+ // rate evidence remains mandatory for every successful case.
+ if(result.result==='PASS')validateRateCoverage(result,rates);
+ return result;
 }
 async function startServer(o,fixture){
  const root=path.resolve(__dirname,'..'),server=cp.spawn(o.python,[path.join(__dirname,'serve-browser-qa.py'),o.site,fixture,'--port','0'],{cwd:root,windowsHide:true,stdio:['ignore','pipe','pipe']});
@@ -41,7 +49,7 @@ async function run(o){
     await page.exposeFunction('DeepQAUiScreenshot',async label=>{if(typeof label!=='string'||!/^(?:052|057) [A-Za-z0-9 ]{1,90}$/.test(label))throw Error('Invalid isolated UI screenshot label');const filename=width+'x'+height+'-'+label.replace(/[^a-zA-Z0-9-]/g,'-')+'.png';await page.screenshot({path:path.join(fixture,filename),timeout:15000});return {filename,viewport:[width,height],actualPage:true};});
     await page.goto(isolatedCaseUrl(service.url,o.rates),{waitUntil:'load',timeout:90000});
     row.webgl=await page.evaluate(()=>{const g=renderer.gl,e=g.getExtension('WEBGL_debug_renderer_info');return {vendor:g.getParameter(e?e.UNMASKED_VENDOR_WEBGL:g.VENDOR),renderer:g.getParameter(e?e.UNMASKED_RENDERER_WEBGL:g.RENDERER),version:g.getParameter(g.VERSION)};});
-    for(const id of o.cases){await page.locator('#'+id).click({timeout:45000});await page.waitForFunction(count=>{const p=document.querySelector('#qaReport');if(!p)return false;const r=JSON.parse(p.textContent);return !r.running&&r.cases.length===count;},row.cases.length+1,{timeout:o.timeout});const result=JSON.parse(await page.locator('#qaReport').textContent());validate(result,manifest.revision,{width,height},row.cases.length+1);validateRateCoverage(result.cases.at(-1),o.rates);row.cases=result.cases;row.fixture=result.fixture;row.report=result;fs.writeFileSync(path.join(o.out,name+'.json'),JSON.stringify(result,null,2)+'\n');console.log(result.cases.at(-1).result+' '+name+' '+id+' '+result.cases.at(-1).durationMs+'ms');save();if(o.failFast&&result.cases.at(-1).result!=='PASS')throw Error('Graphical case failed: '+id);}
+    for(const id of o.cases){await page.locator('#'+id).click({timeout:45000});await page.waitForFunction(count=>{const p=document.querySelector('#qaReport');if(!p)return false;const r=JSON.parse(p.textContent);return !r.running&&r.cases.length===count;},row.cases.length+1,{timeout:o.timeout});const result=JSON.parse(await page.locator('#qaReport').textContent());const count=row.cases.length+1;row.cases=result.cases;row.fixture=result.fixture;row.report=result;fs.writeFileSync(path.join(o.out,name+'.json'),JSON.stringify(result,null,2)+'\n');validateCase(result,manifest.revision,{width,height},count,o.rates);console.log(result.cases.at(-1).result+' '+name+' '+id+' '+result.cases.at(-1).durationMs+'ms');save();if(o.failFast&&result.cases.at(-1).result!=='PASS')throw Error('Graphical case failed: '+id+': '+(result.cases.at(-1).error||result.cases.at(-1).result));}
     await page.evaluate(()=>window.DeepQAArtifacts.flush());
     await page.waitForLoadState('networkidle',{timeout:20000});
     if(await page.locator('#deepQA').getAttribute('data-report-sink')==='unavailable')throw Error('The QA artifact sink failed; exported evidence is incomplete');
@@ -55,4 +63,4 @@ async function run(o){
  return report;
 }
 if(require.main===module)run(options(process.argv.slice(2))).then(r=>{console.log(r.result+' background browser QA');process.exitCode=r.result==='PASS'?0:1;}).catch(e=>{console.error(e);process.exitCode=1;});
-module.exports={options,launchOptions,validate,run,completeViewports,isolatedCaseUrl,validateRateCoverage};
+module.exports={options,launchOptions,validate,validateCase,run,completeViewports,isolatedCaseUrl,validateRateCoverage};

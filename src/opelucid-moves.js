@@ -21,7 +21,7 @@
  C.rigs['593-female']={...C.rigs[593],name:'Jellicent-Female',arms:1.13,tail:.83,crouch:.045,mouth:[.08,-.62],hand:[.4,-.3],leaf:[.01,-.87],recoil:.5};
  const recipes={30:'hornJab',56:'hydroJet',76:'energyBall',80:'dance',96:'focus',138:'drainStrong',153:'fireRing',156:'restore',267:'energyBall',285:'seal',288:'focus',302:'counterPalm',304:'soundWave',315:'flameJet',317:'rockVolley',319:'soundWave',363:'seed',367:'focus',369:'bodyRam',389:'ambush',395:'counterPalm',406:'psybeam',409:'counterPalm',413:'flyDive',416:'gigaRush',417:'focus',431:'bodyRam',437:'leafStorm',438:'vineWhip',439:'rockVolley',442:'headRam',477:'psywave',484:'bodyRam',524:'iceWind',529:'hornDrill',543:'headRam'};
  const parts={
-  553:{front:{head:[0],left:[1],right:[2],feet:[3,4,7,8],tail:[5,6]},back:{head:[0],left:[1],right:[2],feet:[5,6],tail:[7,8]}},
+  553:{front:{head:[0],left:[1],right:[2],feet:[3,4,6,7,8],tail:[5]},back:{head:[0],left:[1],right:[2],feet:[5,7],tail:[6,8]}},
   556:{front:{head:[0],left:[5,8],right:[12],feet:[11]},back:{head:[0],left:[1,2],right:[4,5,8],feet:[7]}},
   558:{front:{head:[0],left:[1],right:[2],feet:[4,5,6,7,8],shell:[3]},back:{right:[0],shell:[1],feet:[2,3,4,5]}},
   563:{front:{left:[7,10,13],right:[9,12,14]},back:{head:[0],left:[1,4],right:[2,5]}},

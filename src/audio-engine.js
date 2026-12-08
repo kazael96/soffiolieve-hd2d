@@ -53,6 +53,7 @@
   // The original control envelopes and stereo trajectories are already baked
   // into these finite native clips. Changed scripts/banks require a new review.
   const contracts={
+   52:{"frames":104,"anchor":24,"events":[{"kind":"sfx","id":1426,"channel":1,"target":16,"start":24,"raw":[1426,1,16,0,0,127,0,0,0]},{"kind":"sfx","id":1426,"channel":2,"target":16,"start":44,"raw":[1426,2,16,20,0,60,0,0,0]}],"voices":[[0,1426,1,16,24,104,true,"528b76f813ffb3940b44","528b76f813ffb3940b44","528b76f813ffb3940b44","528b76f813ffb3940b44"],[1,1426,2,16,44,104,true,"072286aaa421788d30a2","072286aaa421788d30a2","072286aaa421788d30a2","072286aaa421788d30a2"]]},
    1:{frames:72,anchor:24,events:[
     {kind:'sfx',id:1420,channel:1,target:16,start:24,raw:[1420,1,16,0,0,115,0,0,0]},
     {kind:'sfx',id:1420,channel:2,target:16,start:32,raw:[1420,2,16,8,300,100,0,0,0]}
@@ -180,8 +181,11 @@
    ]}
   };
   function validate(events,options){
+   if(options.authoredPresentation)return window.BattlePresentation.authoredAudio(options.authoredPresentation,events,options,window.NATIVE_AUDIO_BANK);
    const species=options.cryIds?.[options.side],definition=contracts[options.moveId];
-   const openingStatus=(species===495&&options.moveId===43&&options.profileSpecies===495&&options.profileKey==='snivy-43')||(species===498&&options.moveId===39&&options.profileSpecies===498&&options.profileKey==='tepig-39'),botta1=species===572&&options.moveId===1&&options.profileSpecies===572&&options.profileKey==='minccino-1'&&options.profileKind==='tailPound'&&options.profileMarker==='native572-1-local-column/v1',duration=botta1?108:openingStatus?(species===495?100:108):126,impact=botta1?53:openingStatus?(species===495?46:51):60;
+   const ember52=species===498&&options.moveId===52&&options.profileSpecies===498&&options.profileKey==='tepig-52';
+   if(ember52&&((options.variant??0)!==0||options.nativeWaitGroups!==false||window.NATIVE_AUDIO_BANK?.moves[52]?.length!==1||!window.NATIVE_AUDIO_BANK.moves[52][0].p2))throw Error('Invalid Tepig52 audio variant/bank');
+   const openingStatus=(species===495&&options.moveId===43&&options.profileSpecies===495&&options.profileKey==='snivy-43')||(species===498&&options.moveId===39&&options.profileSpecies===498&&options.profileKey==='tepig-39'),botta1=species===572&&options.moveId===1&&options.profileSpecies===572&&options.profileKey==='minccino-1'&&options.profileKind==='tailPound'&&options.profileMarker==='native572-1-local-column/v1',duration=ember52?120:botta1?108:openingStatus?(species===495?100:108):126,impact=ember52?65:botta1?53:openingStatus?(species===495?46:51):60;
    if(botta1&&((options.variant??0)!==0||options.nativeWaitGroups!==false||window.NATIVE_AUDIO_BANK?.moves[1]?.length!==1||!window.NATIVE_AUDIO_BANK.moves[1][0].p2))throw Error('Invalid private Botta1 audio variant/bank');
    const q=options.nativeSlapContext064,slap=species===572&&options.moveId===3&&options.profileSpecies===572&&options.profileKey==='training-572-3'&&options.profileKind==='palmFlurry'&&options.profileMarker==='private-native-tail-SPA163/v1';
    if(slap&&(!q||Object.keys(q).sort().join(',')!=='hitCount,hitIndex'||!Number.isInteger(q.hitCount)||q.hitCount<0||q.hitCount>5||!Number.isInteger(q.hitIndex)||q.hitIndex<0||(q.hitCount===0?q.hitIndex!==0:q.hitIndex>=q.hitCount)||q.hitCount===0&&options.miss!==true||(options.variant??0)!==0||options.nativeWaitGroups!==false))throw Error('Invalid private native slap audio context');
@@ -191,7 +195,7 @@
    const claw=species===510&&options.moveId===10&&options.profileSpecies===510&&options.profileKey==='training-510-10';
    const tail=options.moveId===39&&[500,503].includes(species)&&options.profileKind==='nativeTailWhipStatus064'&&options.profileMarker==='native500503TailWhip064';
    const tynamo=species===602&&options.profileSpecies===602&&options.profileKind===({33:'bodyRam',86:'electricWave',209:'flameRush',451:'electricWave'}[options.moveId])&&[33,86,209,451].includes(options.moveId);
-   if(!definition||!([205,360].includes(options.moveId)&&species===500||options.moveId===16&&species===521||tail||tynamo||openingStatus||claw||slap||native541||botta1)||options.frames!==duration)throw Error('Unsupported native battle presentation audio');
+   if(!definition||!([205,360].includes(options.moveId)&&species===500||options.moveId===16&&species===521||tail||tynamo||openingStatus||ember52||claw||slap||native541||botta1)||options.frames!==duration)throw Error('Unsupported native battle presentation audio');
    if(![.5,1].includes(options.playbackSpeed)||![1,2,4].includes(options.speed/options.playbackSpeed)||![.5,1,2,4].includes(options.speed))throw Error('Unsupported native battle presentation speed');
    if(!['p1','p2'].includes(options.side)||!['p1','p2'].includes(options.targetSide)||options.targetSide===options.side||!Array.isArray(options.requiredKeys)||options.requiredKeys.length>256||!Number.isInteger(options.variant??0)||(options.variant??0)<0)throw Error('Invalid native battle action contract');
    const keys=Object.freeze([...new Set([0,...options.requiredKeys,duration])].sort((a,b)=>a-b));if(keys.some(k=>!Number.isFinite(k)||k<0||k>duration))throw Error('Invalid native battle audio key');
@@ -222,7 +226,26 @@
    let frame=0,paused=false,awaitResumeDraw=false,cancelled=false,finished=false,finalizedKeys=false,finishJob=null,finishCutoff=null,watcher=null,cancelCleanupTimer=null,resolveFinish,resolveCancel,droppedLogs=0;
    const cancelPromise=new Promise(resolve=>resolveCancel=resolve),ownedEpoch=initial.epoch;
    const log=event=>{if(ledger.length>=512){ledger.shift();droppedLogs++;}ledger.push(event);};
-   const stateValid=()=>{const s=owner.snapshot();return s.context===context&&s.enabled&&s.epoch===ownedEpoch&&context?.state!=='closed';};
+   const authoredBridge=options.authoredPresentation?window.BattlePresentation:null,authoredBank=options.authoredPresentation?window.NATIVE_AUDIO_BANK:null;
+   // A source failure is not an ordinary muted/cancelled audio epoch.
+   // Presence-box the first value, including thrown0/undefined, permanently.
+   let authoredSourceFailure=null,authoredSourceRetired=false;
+   function authoredSourceValid(){
+    if(authoredSourceFailure)return false;if(!authoredBridge)return true;
+    try{if(window.BattlePresentation!==authoredBridge||window.NATIVE_AUDIO_BANK!==authoredBank||authoredBridge.authoredAudioAlive(options.authoredPresentation)!==true)throw Error('Authored native audio source owner changed');return true;}catch(value){authoredSourceFailure={value};return false;}
+   }
+   function retireAuthoredSource(){
+    if(!authoredSourceFailure||authoredSourceRetired)return;authoredSourceRetired=true;
+    try{cancel('authored-native-source-changed',true);}catch(value){try{log({event:'source-cancel-secondary',message:String(value).slice(0,256)});}catch{}}
+    finally{resolveCancel({cancelled:true,reason:'authored-native-source-changed'});resolveFinish?.({cancelled:true,reason:'authored-native-source-changed'});sessions.delete(instance);pendingPreparations.delete(instance);}
+    try{options.onAuthoredSourceFailure?.(authoredSourceFailure.value);}catch(value){try{log({event:'source-callback-secondary',message:String(value).slice(0,256)});}catch{}}
+   }
+   function assertSourceCurrent(){
+    if(authoredSourceFailure){retireAuthoredSource();throw authoredSourceFailure.value;}
+    if(cancelled||finished||records.length===0||!enabled)return true;
+    if(!authoredSourceValid()){retireAuthoredSource();throw authoredSourceFailure.value;}return true;
+   }
+   const stateValid=()=>{const source=authoredSourceValid();if(!source)retireAuthoredSource();const s=owner.snapshot();return source&&s.context===context&&s.enabled&&s.epoch===ownedEpoch&&context?.state!=='closed';};
    const stillOwned=()=>!cancelled&&preparationGeneration===presentationGeneration&&stateValid(),resourceWaiters=new Set();
    const onContextState=()=>{if(context?.state==='closed')cancel('audio-context-closed',true);};
    const closeWatcher=()=>{if(watcher!==null){window.clearInterval(watcher);watcher=null;}context?.removeEventListener?.('statechange',onContextState);};
@@ -290,9 +313,14 @@
     const expected=keys.find(k=>k>value)??null;if(next!==expected)throw Error('Visual/native voice key plans differ');frame=value;if(keys.includes(value))drawn.add(value);if(value===duration)finalizedKeys=true;
    }
    const instance={
-    canPresent(){return cancelled||finished||records.length===0||!enabled||context?.state==='running';},
+    canPresent(){
+     if(authoredSourceFailure)return false;
+     if(cancelled||finished||records.length===0||!enabled)return true;
+     if(!authoredSourceValid()){retireAuthoredSource();return false;}return context?.state==='running';
+    },
+    assertSourceCurrent,
     acknowledge(value,next){
-     if(window.document?.hidden)return false;
+     assertSourceCurrent();if(window.document?.hidden)return false;
      assertFrame(value,next);if(cancelled||finished||paused)return false;
      try{
       if(!stateValid()){cancel('audio-epoch-or-owner-changed');return false;}
@@ -317,7 +345,7 @@
     resume(value=frame){if(!Number.isFinite(value)||value<frame||value>duration)throw Error('Invalid voice resume frame');frame=value;if(cancelled||finished||finishJob)return;if(!paused)return;paused=false;awaitResumeDraw=true;log({event:'resume-awaits-actual-draw',frame,at:context.currentTime});},
     cancel,
     finish(){
-     if(finishJob)return finishJob;if(cancelled)return Promise.resolve({cancelled:true});if(!finalizedKeys)throw Error('Voice finish before final actual draw');if(paused||awaitResumeDraw)throw Error('Voice finish before resume actual draw');
+     assertSourceCurrent();if(finishJob)return finishJob;if(cancelled)return Promise.resolve({cancelled:true});if(!finalizedKeys)throw Error('Voice finish before final actual draw');if(paused||awaitResumeDraw)throw Error('Voice finish before resume actual draw');
      if(!stateValid()){cancel('finish-audio-owner-changed');return Promise.resolve({cancelled:true});}
      const missing=records.filter(r=>r.state==='pending');if(missing.length)throw Error('Final draw omitted a native voice onset');
      // A valid native miss may omit every voice. No audio tail exists, so a

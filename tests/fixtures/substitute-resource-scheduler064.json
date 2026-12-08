@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "previousLF": {
+    "canonicalLFBytes": 12504,
+    "canonicalLFSHA256": "2f65d48a202ec51489f3737d615b47ee0ecc6397eb9b4cba735f2755a55b68e5"
+  },
+  "currentLF": {
+    "canonicalLFBytes": 14058,
+    "canonicalLFSHA256": "79b331b93a539abf2d737436a1273a608a2102811f662759ae8562be8bfcdbbc"
+  },
+  "operation": {
+    "before": "module.exports=ppSlotPersistenceUnitStages;",
+    "after": "// Twenty exact browser cases are removed before the previous66-owner scheduler.\n// This function returns argv only and never creates a hidden Node child.\nfunction substituteResourceUnitStages064(files,options={}){\n const catalog=require('../tests/fixtures/substitute-resource-recovery064/catalog.json'),basename=f=>f.split(/[\\\\/]/).at(-1);\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const names=catalog.cases.map(q=>basename(q.wrapper));if(names.length!==20||new Set(names).size!==20||new Set(catalog.cases.map(q=>q.key)).size!==20)throw Error('Invalid substitute resource catalog');\n const chosen=new Map();for(const f of files)if(names.includes(basename(f))){if(chosen.has(basename(f)))throw Error('Ambiguous substitute resource basename');chosen.set(basename(f),f);}\n if(!chosen.size)return ppSlotPersistenceUnitStages(files,options);\n if(chosen.size!==20)throw Error('Incomplete substitute resource catalog');\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const rest=files.filter(f=>!names.includes(basename(f))),previous=rest.length?ppSlotPersistenceUnitStages(rest,options):[];\n return [...previous,...catalog.cases.map(q=>[q.owner,exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',chosen.get(basename(q.wrapper))]])];\n}\nmodule.exports=substituteResourceUnitStages064;"
+  },
+  "comparisonOnly": true,
+  "compiledHistoricalSource": false
+}

@@ -1,5 +1,6 @@
 'use strict';
-const test=require('node:test'),assert=require('node:assert/strict'),Q=require('./qa-body-actions064.js');
+const test=require('node:test'),assert=require('node:assert/strict'),path=require('node:path'),Q=require(process.env.SOFFIOLIEVE_TEST_QA_BODY||'./qa-body-actions064.js');
+const qaRepo064=path.resolve(process.env.SOFFIOLIEVE_TEST_REPO||path.join(__dirname,'..')),originalHost064=()=>require(path.join(qaRepo064,'tests/helpers/finale-moves-host.cjs')).setup();
 const check=(value,message)=>{if(!value)throw Error(message);};
 const body=(side,extra={})=>({success:true,graphic:503,side,back:side==='p1',contextMatches:true,x:0,y:0,size:1,visible:true,frame:45,duration:126,...extra});
 const completed={success:true,activeMatches:true,visible:true,audit:{actual:'audit'}};
@@ -36,8 +37,20 @@ function environment({fail='start'}={}){
  const e={GEN5,MoveFX,ROM_SPRITE_ANIM:R,GameSpeed:{set:n=>{rate=n;},now:()=>0},check,until:async fn=>{check(fn(),'CPU condition failed');},search:'?battleRates064=2',getArenaDraw:()=>arena,setArenaDraw:fn=>{arena=fn;},finish(){finishes++;},busy:()=>false,session:()=>({active:()=>mon,battle:{get turn(){return nativeTurn;},log:[]}}),async start(team1,team2){new GEN5.Session(team1,team2,{format:'gen5',sentinel:7});if(fail==='start')throw Error('start failure');},async command(){throw Error('DOM command failure');}};
  return{e,GEN5,MoveFX,R,original,NativeSession,get received(){return received;},get result(){return{finishes,cancels,rate,arena};}};
 }
-test('both drivers seed native constructor only and restore all hooks/rate after rejected start',async()=>{
- for(const run of[Q.runTail,Q.runTynamo]){const h=environment();await assert.rejects(run(h.e),/start failure/);assert.equal(h.GEN5.Session,h.NativeSession);assert.equal(h.MoveFX.play,h.original.play);assert.equal(h.R.draw,h.original.draw);assert.equal(h.result.arena,h.original.arena);assert.equal(h.result.rate,1);assert.equal(h.result.finishes,2);assert.equal(h.result.cancels,2);assert.deepEqual(h.received[2],{format:'gen5',sentinel:7,seed:[1,2,3,4]});assert.equal(h.received[0],h.received[1]);}
+test('all drivers seed native constructor only and restore all hooks/rate after rejected start',async()=>{
+ for(const run of[Q.runTail,Q.runTynamo,Q.runSnivy,Q.runSnivyCut]){const h=environment();await assert.rejects(run(h.e),/start failure/);assert.equal(h.GEN5.Session,h.NativeSession);assert.equal(h.MoveFX.play,h.original.play);assert.equal(h.R.draw,h.original.draw);assert.equal(h.result.arena,h.original.arena);assert.equal(h.result.rate,1);assert.equal(h.result.finishes,2);assert.equal(h.result.cancels,2);assert.deepEqual(h.received[2],{format:'gen5',sentinel:7,seed:[1,2,3,4]});assert.equal(h.received[0],h.received[1]);}
+});
+
+test('Snivy initial four moves are legal at level10 and resolve native effects on both roles without supplied outcomes',()=>{
+ const c=originalHost064(),data=c.ROM_BATTLE.species.find(p=>p.id===495),specs=Q.specifications('snivy');
+ assert.deepEqual(specs.map(p=>p.id),[33,43,22,35]);
+ for(const spec of specs){
+  assert.equal(spec.level,10);assert.ok(data.learnset.some(move=>move.id===spec.id&&move.level<=spec.level));
+  const team=[{name:spec.name,level:spec.level,moves:[spec.id]}],session=new c.GEN5.Session(team,team,{seed:spec.seed.slice()}),read=()=>Object.fromEntries(['p1','p2'].map(side=>{const p=session.active(side);return[side,{hp:p.hp,pp:p.moveSlots[0].pp,def:p.boosts.def,status:p.status}];})),before=read(),from=session.battle.log.length;
+  session.act('move 1');const native=session.battle.log.slice(from),played=native.filter(line=>line.startsWith('|move|')).map(line=>({id:spec.id,side:line.split('|')[2].slice(0,2)}));
+  Q.validateTurn('snivy',spec,before,read(),played,native,check);
+  if(spec.id===35)assert.equal(native.filter(line=>line.startsWith('|-activate|')&&line.includes('|move: Wrap|')).length,2,'Native Wrap trapping must activate on both sides');
+ }
 });
 test('failed real-command callback also restores all hooks',async()=>{
  const h=environment({fail:'command'});await assert.rejects(Q.runTail(h.e),/DOM command failure/);assert.equal(h.GEN5.Session,h.NativeSession);assert.equal(h.MoveFX.play,h.original.play);assert.equal(h.R.draw,h.original.draw);assert.equal(h.result.arena,h.original.arena);assert.equal(h.result.rate,1);
@@ -45,7 +58,7 @@ test('failed real-command callback also restores all hooks',async()=>{
 test('observer hooks accept only completed original arena calls; synthetic CPU success restores owners',async()=>{
  // This deliberately synthetic renderer tests observer wiring, not pixels or
  // presentation quality. The real turn simulator below supplies all outcomes.
- const c=require('./helpers/finale-moves-host.cjs').setup(),NativeSession=c.GEN5.Session,shots=[];let session,clock=0,poseFrame=0,arena,originalDrawCalls=0,active=null;
+ const c=originalHost064(),NativeSession=c.GEN5.Session,shots=[];let session,clock=0,poseFrame=0,arena,originalDrawCalls=0,active=null;
  const R={draw(){originalDrawCalls++;return true;}},nativeDraw=R.draw,ctx={globalAlpha:1,canvas:{width:390,height:490}},MoveFX={get active(){return active;},cancel(){active=null;}},speed={set(){},now:()=>clock};
  const baseArena=()=>{for(const side of['p2','p1']){const isActor=side===active.side,a=isActor?{species:active.profile.species,t:poseFrame/126,nativeTailWhip:active.profile.species,nativeTick:0,nativeParentMap:0}:null;R.draw(ctx,active.profile.species,side==='p1',0,0,1,isActor?0:376.812,true,a);}};arena=baseArena;
  const basePlay=async(id,side,options)=>{active={side,moveId:id,cryIds:options.cryIds,start:0,speed:1,profile:{species:options.cryIds[side],id,frames:126,kind:id===39?'nativeTailWhipStatus064':'native-fixture'}};for(const frame of(id===39?[0,25,45,110]:[0,52.5,115])){poseFrame=frame;clock=(id!==39&&frame===52.5?72.72:frame)/.06;arena();}active=null;};MoveFX.play=basePlay;
@@ -62,7 +75,7 @@ test('turn validator rejects swallowed actions, misses, native PP/HP/def failure
  assert.throws(()=>Q.validateTurn('tynamo',{id:86},before,after,played.map(p=>({...p,id:86})),[],check),/paralysis/);
 });
 test('selected Tynamo seeds run real GEN5 turns with two actions and native damage/paralysis; all four moves are level1',()=>{
- const c=require('./helpers/finale-moves-host.cjs').setup(),data=c.ROM_BATTLE.species.find(p=>p.id===602);
+ const c=originalHost064(),data=c.ROM_BATTLE.species.find(p=>p.id===602);
  for(const spec of Q.specifications('tynamo')){
   assert.ok(data.learnset.some(move=>move.id===spec.id&&move.level===1),'native level1 '+spec.id);
   const team=[{name:spec.name,level:54,moves:[spec.id]}],session=new c.GEN5.Session(team,team,{seed:spec.seed.slice()}),read=()=>Object.fromEntries(['p1','p2'].map(side=>{const p=session.active(side);return[side,{hp:p.hp,pp:p.moveSlots[0].pp,def:p.boosts.def,status:p.status}];})),before=read(),from=session.battle.log.length;
@@ -72,4 +85,27 @@ test('selected Tynamo seeds run real GEN5 turns with two actions and native dama
  // Seed1,2,3,4 genuinely fully paralyzes the second Thunder Wave actor.
  // The observer uses the preselected native seed1,2,3,5, never an outcome override.
  const t=[{name:'Tynamo',level:54,moves:[86]}],s=new c.GEN5.Session(t,t,{seed:[1,2,3,4]});s.act('move 1');assert.ok(s.battle.log.some(line=>line.startsWith('|cant|')));assert.deepEqual(Q.specifications('tynamo').find(s=>s.id===86).seed,[1,2,3,5]);
+});
+
+
+test('Snivy Cut is an original compatible machine move at54 with native seeded two-role HP/PP outcomes',()=>{
+ const c=originalHost064(),specs=Q.specifications('snivyCut');
+ assert.deepEqual(specs,[{species:495,id:15,name:'Snivy',level:54,seed:[1,2,3,4]}]);assert.equal(typeof Q.runSnivyCut,'function');assert.equal(c.TRAINING_DATA.levelCap,54);
+ // IRBI machine item420 teaches move15 (Cut/HM01), not TM number15.
+ assert.equal(c.TRAINING_DATA.machines[420],15);assert(c.TRAINING_DATA.compatibility.Snivy.includes(420));assert(c.Training.moves('Snivy').includes(15));
+ const nativeSpecies=c.ROM_BATTLE.species.find(p=>p.id===495);assert(!nativeSpecies.learnset.some(m=>m.id===15),'Do not relabel machine compatibility as natural learning');
+ const spec=specs[0],team=[{name:spec.name,level:spec.level,moves:[spec.id]}],session=new c.GEN5.Session(team,team,{seed:spec.seed.slice()});
+ assert.equal(session.config.p1,team);assert.equal(session.config.p2,team);assert.deepEqual(Array.from(session.config.options.seed),[1,2,3,4]);
+ assert.equal(session.battle.prngSeed,spec.seed.join(','),'Original Battle stores decimal Gen5 seed as an unprefixed comma string');assert.equal(session.battle.prng.startingSeed,session.battle.prngSeed,'Native PRNG must own that starting seed');assert.equal(typeof session.battle.prng.getSeed,'function');
+ const read=()=>Object.fromEntries(['p1','p2'].map(side=>{const p=session.active(side);return[side,{hp:p.hp,pp:p.moveSlots[0].pp,def:p.boosts.def,status:p.status}];})),before=read(),turn=session.battle.turn,from=session.battle.log.length,seedBefore=Array.from(spec.seed),movesBefore=Array.from(team[0].moves);
+ const move=c.GEN5.moves.find(m=>m.id===15);assert(move);for(const side of ['p1','p2']){assert.equal(session.active(side).species.num,495);assert.equal(session.active(side).level,54);assert.equal(before[side].pp,move.pp);assert.equal(before[side].hp,session.active(side).maxhp);}
+ session.act('move 1');
+ const native=session.battle.log.slice(from),played=native.filter(line=>line.startsWith('|move|')).map(line=>({id:15,side:line.split('|')[2].slice(0,2)})),after=read();
+ Q.validateTurn('snivyCut',spec,before,after,played,native,check);assert.equal(session.battle.turn,turn+1);assert.deepEqual(Array.from(played,p=>p.side).sort(),['p1','p2']);
+ for(const side of ['p1','p2']){assert(after[side].hp>0&&after[side].hp<before[side].hp,'Native Cut must damage both surviving actors');assert.equal(after[side].pp,before[side].pp-1);assert.equal(after[side].def,before[side].def);}
+ assert(!native.some(line=>line.startsWith('|-miss|')||line.startsWith('|cant|')),'Predeclared native seed actually missed or prevented action; do not override/reroll');
+ assert.deepEqual(spec.seed,seedBefore);assert.deepEqual(team[0].moves,movesBefore);
+ // Same observer's existing Snivy phase table, not a bespoke Cut window.
+ assert.deepEqual(Q.windows.snivy.map(p=>[p.label,p.from,p.to]),[['start',0,.16],['windup',.18,.31],['impact',.4,.61],['recovery',.82,1]]);
+
 });

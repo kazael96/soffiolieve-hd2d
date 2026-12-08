@@ -1,5 +1,19 @@
 # Ripresa della revisione064 · stato del port541
 
+## Ripresa corrente: Core129 / integrazione110 · 7 dicembre 2026
+
+Sono chiusi i lotti privati 13/124 e addon 4/42, con sorgenti effettivi e pulizia dei proprietari verificati. Il consolidamento conserva otto programmi, 173 regioni principali più sei UI di solo confronto e tutti i 626 oracoli raster. Non costituisce suite completa, verifica della storia, accettazione di intere specie o pubblicazione. C32 sarà la candidata unica successiva; preservare le prove e i FAIL storici.
+
+Per il lavoro residuo usare `remaining29-next-actions-20261207-root-v2`: restano aperti 28 repertori di specie più Blue699. I pilot e i controlli locali non chiudono automaticamente una specie; restano distinti limiti anatomici/artistici, contesti speciali, partita originale GEN5, playback/ascolto e dispositivi fisici. Il pilot552/28 non è incluso nel Core129. Proseguire con comandi e sessioni reali, senza forzare esiti né controllare il PC personale. Prima di pubblicare: collaudo canonico completo 131 CLI / 2606 Node / 96 Python e gate grafici pertinenti. Le sezioni successive sono cronologia sui rispettivi sorgenti.
+
+
+Stato successivo della candidata C27 e del controllo del catalogo:
+[QA-064-C27.md](QA-064-C27.md). La nuova suite completa passa 98 fasi e
+2.464 test Node, con SOURCE_AFTER su 22.728 input invariati. Sono separati
+il primo controllo numerico completo dei 147 record e i pilot privati di
+Lillipup/Pansage; nessuna accettazione visiva globale o pubblicazione deriva
+dal solo risultato della suite. Le sezioni seguenti restano cronologia.
+
 Il documento conserva la cronologia e i FAIL delle revisioni precedenti.
 Lo stato corrente541 e del controllo automatico è consolidato nelle sezioni
 «Raccordo541, comandi reali e limiti attuali» e «Port automatico actual541 su
@@ -1759,3 +1773,294 @@ C21 be31d14b contiene399programmi verificati contro389sorgenti e10programmi ZIP;
 Il sorgente attuale rimuove soltanto le due eccezioni del pitch frontale: ritorna alla regia Taglio esistente verso62°. Test diretti sul canonico: RED69/2, GREEN71/71,83input ricontrollati, owner chiusi. Sono ancora obbligatori nuova build e replay visivo del suo codice; il PASS CPU non certifica il protagonista visibile.
 
 Per Minccino i sei disegni schematici sono respinti per identità. Il corpo nativo conserva invece gli otto fotogrammi RGBA esatti e i quattro estremi legacy nel prototipo separato. La prima decomposizione dinamica della coda conserva OAM/NANR ma fallisce tre confronti RGBA: non è integrata né tollerata. Si studia un unico layer composto prima della trasformazione nativa, senza nuovi contatti495 o ricerche di pose. È materiale di lavoro, non animazione541 completata. PR58 resta DRAFT, pubblico0.63; standby bloccato e nessun controllo del PC.
+## Aggiornamento del1 dicembre2026: Snivy33 e budget del collaudo
+
+La suite C24/r3 completa95fasi con94PASS e il builder scaduto a180s.
+Le54fasi unitarie e i40runtime sono PASS; il processo nativo34 misura
+337064KiB. La successiva R4 viene interrotta dopo il timeout del gruppo6:
+cinque fasi PASS, una FAIL, gruppo7 interrotto e88 non avviate. Non esiste
+un PASS complessivo ottenuto combinando i due rapporti.
+
+La fixture Python evita hash di peer già inammissibili, controlli ripetuti
+della stessa destinazione e nuove interrogazioni dei file durante la pulizia.
+Conserva hash prima degli hardlink, isolamento, protezione da alias/reparse,
+scritture con scollegamento preventivo e chiusura degli iteratori. Dopo i
+RED/GREEN mirati, tutti96test Python passano in99,320s, entro180s. Il
+timeout del gruppo6 resta aperto; questa misura non riguarda gli FPS del gioco.
+
+La prova diagnostica C24 usa comandi GEN5 e menu reali per Snivy495/Azione33
+contro Throh538, nei due ruoli, a390×844 e×1. Conserva tutti399programmi
+originali della candidata; registra18disegni naturali, quattro chiavi sorgente
+e due stati conclusi, in24PNG. Il trasporto RGB-XOR ricostruisce esattamente
+i pixel osservati. Sono state lette tutte quattro le tavole con i18disegni,
+oltre alle due viste d'impatto a dimensione intera. La revisione trova forte
+sovrapposizione dei busti e contatto poco leggibile. Non certifica85pose
+intere, fluidità, tutti i29apprendimenti di Snivy o le147specie complete.
+
+Il segno della rotazione di Azione inclinava la testa all'indietro rispetto
+all'appoggio in entrambe le viste. Il test causale usa gli estratti originali
+Game→R6 e il centro opaco dei tre OAM nativi di HEAD, confrontando la posa
+con la stessa posa priva della sola rotazione globale. Fallisce prima e passa
+dopo la correzione di un solo segno, per colpo riuscito/mancato sui due lati.
+I sei test del modulo passano: conservano anche i dati a ogni frame degli
+altri tre profili e i pixel nativi iniziali/finali di tutti quattro.
+Il riferimento resta immutabile in
+`tests/fixtures/species-moves-before-forward-lean064.js`; il nuovo helper
+`tests/helpers/snivy-forward-lean064.cjs` distingue questo UNIT dal comando
+effettivo. I metadati dei programmi ammettono CRLF→LF, i quattro asset nativi
+495 restano confrontati sui byte originali.
+
+La correzione è nei sorgenti, mentre C24 conserva il codice precedente.
+Nessuna nuova build o pubblicazione è avvenuta. Restano da correggere e
+qualificare distanza, contatto, sovrapposizione, appoggi e recupero; il solo
+segno corretto non completa Azione. Prima dell'accettazione servono la nuova
+candidata del blocco coerente di correzioni, suite completa verde e replay
+pertinenti nei tre formati e alle tre velocità. Le prove sono esterne al sito,
+in `outputs/ci064green`: `c24-deep-r3`, `c24-deep-r4`,
+`c24-builder-fixture-repair-root-v2`, `snivy33-c24-actual-game-runner-b-v1`,
+`snivy33-natural-review-root-v1` e `snivy33-forward-lean-unit-b-v1`.
+
+
+
+## 1 dicembre2026 · Snivy: riproduzione nativa e impatto Frustata
+
+Sorgenti correnti S777b1021/MFXf146b53b/Game46dfd86a: Azione495/33 riusa lo spostamento breve e le pause/scale originali, con gesto anatomico Snivy, senza il precedente attraversamento del corpo avversario. Il clock nativo arriva al renderer tramite il tick effettivo del gioco; gli altri profili conservano l’identità delle pose. Frustata495/22 mostra il lampo soltanto da impatto51, non dagli otto fotogrammi precedenti. Durate, PP, precisione, danni e dati nativi non cambiano.
+
+Controlli mirati:8 callback Species,29 presentazione,6 Oshawott; altri14 file interi/129 callback PASS dopo correzioni delle fixture documentate, senza saltare casi. I23 controlli dei due file QA driver/headless PASS comprendono le quattro mosse iniziali legali al10, turni GEN5 originali sui due lati, PP, PS, difesa e intrappolamento di Avvolgibotta. Il nuovo caso browser `qaSnivyActions064` è predisposto per entrambe le parti e ×1/×2/×4, ma non ancora eseguito sulla nuova candidata. I FAIL precedenti restano nei rapporti.
+
+Revisione CPU di riferimento:868 fotogrammi complessivi delle quattro mosse e due ruoli, figura nativa e Game.monster/combatant estratti, pavimento semplice, nessun comando reale o ascolto. Per Frustata corretta sono stati riesaminati i16 fotogrammi cambiati43–50 e i vicini fino all’impatto; gli altri202 PNG sono byteidentici alla revisione precedente. Non è accettazione del gioco completo, dei formati, della velocità o delle altre25 mosse legali di Snivy più il fallback165.
+
+La diagnostica passiva del gruppo6 completa281/281 casi in131.475s: tutti48 import terminano entro2.500s. Non emerge un import bloccato; il timeout R4 è preservato e non esiste ancora un PASS della suite95 completa. Nessun aumento dei budget, patch allo scheduler o riavvio invariato trasforma quel FAIL in successo.
+
+La C24 conserva il vecchio codice e non certifica questi sorgenti. Preparazione C25 e pulizia H.8 C23 in corso; pubblico invariato. Righe/specie completamente accettate:0/147. Stato ed evidenze correnti in `outputs/ci064green/STATUS-CURRENT.txt`, fuori dalle build.
+
+
+### C25 effettiva · seguito del1 dicembre2026
+
+C25 `ee763e1ad7c925d6`, app51462100byte/SHA db99259407a5fce1f8700905076b302fc3e51da1fdf5c0f64d0f6edbd6e5606d:399 programmi coerenti389+10;32317 file. C23 è stata archiviata e ricostruita integralmente (31983 base+334 delta), poi rimossa soltanto dopo le verifiche di tutti i32317 file e delle dipendenze; C04/C08/C24/C25 conservate, nessuna ROM o rapporto rimosso.
+
+Il caso reale `qaSnivyActions064` sulla C25, telefono verticale×1, completa4 turni nativi con le quattro mosse iniziali nei due ruoli, audio attivo e zero errori audio. Esaminati tutti32 PNG di arena, oltre alla schermata QA finale. Sono finestre approssimative di fase, non un filmato integrale né confronto all’ascolto. Nessun vecchio attraversamento del corpo o taglio evidente in queste immagini.
+
+**Blocco concreto a×2:** Azione495/33 come P2 non presenta una preparazione nella finestra osservata; il caso fallisce dopo il primo turno. Tutti7 PNG esportati esaminati.×4 non eseguito, arresto al primo FAIL. Non allargare le finestre né forzare disegni per ottenere PASS: preparare un clock con ACK delle pose essenziali, riusando il protocollo esistente. È in preparazione una proposta BP/MFX per33/22/35, con chiavi dai gesti e segnali ROM;43 ha già il proprio clock. Nessuna adozione o accettazione di questa proposta ancora avvenuta.
+
+Corretto inoltre il runner QA: un FAIL senza dettagli dei turni conservava il messaggio nel rapporto della fixture, ma veniva mascherato dal controllo delle velocità nel rapporto esterno. Il nuovo controllo conserva il FAIL originale e richiede ancora copertura delle velocità per i PASS; intero file13/13 PASS. Modifica soltanto QA, app C25 invariata. Suite95 C25 ancora da eseguire; nessun rilascio o specie intera approvata. Il punto operativo è `outputs/ci064green/current-02o.json`.
+### Seguito locale del 1 dicembre: tempi di Snivy e Taglio, ancora senza rilascio
+
+La prova con i comandi reali della C25 falliva a ×2 perché mancava una preparazione effettivamente disegnata di Azione avversaria. La proposta privata di clock conserva i gesti e le voci native prima di avanzare: 26 controlli UNIT passano; i nove replay delle quattro mosse iniziali nei tre formati e a ×1/×2/×4 passano. I 288 PNG sono stati esaminati (Root 192, supporto 96). Sono finestre approssimate di disegni originali conclusi, non un giudizio di fluidità continua, un confronto all'ascolto o una certificazione Android. In Avvolgibotta il ritiro finale degli anelli e le occlusioni richiedono ancora la verifica continua: la finestra denominata recovery non coincide necessariamente con la fine.
+
+Taglio di Snivy presentava una traversata generica che sovrapponeva i corpi. Il programma nativo non sposta l'attaccante; la proposta mantiene la radice nativa e il gesto locale, i controlli del bersaglio, camera e audio. Il test causale fallisce sul codice precedente e passa su quello corretto; tutti i 222 fotogrammi del riferimento CPU sono stati esaminati, con la compenetrazione risolta. Due errori della fixture sono preservati e distinti dal RED causale: percorso asset incompleto e conteggio di chiamate attachment errato (l'originale calcola un punto e lo riusa). Il controllo corretto verifica una chiamata e le coordinate restituite dal risolutore originale.
+
+Queste proposte restano esterne al runtime canonico finché non termina la qualificazione. Il pacchetto diagnostico a due sorgenti è `b58d824ee17cfd48`; quello che compone clock e Taglio è `39cd90911644c6c9`, con 396 dei 399 programmi C25 invariati. Non sono build ordinarie né approvazioni del rilascio. Evidenze: `outputs/ci064green/snivy-source-game-probe-b-v1` e `snivy15-clock-composed-b-v1/root-qualification`. Rimangono aperte tutte le 147 righe complete di specie, le altre mosse e le 105 MN; nessun PASS della suite completa 95 è dedotto da queste prove mirate.
+
+### Adozione e regressioni mirate · seguito del 1 dicembre2026
+
+Il seguito corregge anche il rifiuto della sorgente di Taglio durante l'avvio reale: League restituisce descrittori equivalenti nuovi. Il controllo conserva proprietari, metodi, mappe, voci originali e campi esatti, senza richiedere l'identità di allocazione del descrittore restituito. Il RED con l'avvio League originale fallisce nel controllo atteso; il GREEN completa tutti28callback del file di presentazione. I precedenti errori delle fixture e i FAIL reali restano conservati.
+
+Taglio completa ora nove turni GEN5 originali,18azioni sui due lati, nei tre formati e a×1/×2/×4, nel pacchetto diagnostico `773467d21ca3ffaf`. Tutti72PNG di arena sono esaminati: Root48, supporto24. La precedente compenetrazione non compare nei fermi; restano i limiti del campionamento, del movimento continuo e del confronto all'ascolto. Audio attivo con zero errori registrati non certifica l'allineamento PCM percepito.
+
+Adottati nel sorgente canonico S246fb264/MFX42451927/BP655c6ec1 e la migrazione delle fixture strette; Game46dfd86a resta invariato. I17file interi interessati completano168callback PASS, zero errori o skip, con input invariati e tutti i processi propri chiusi. Ricevuta: `outputs/ci064green/snivy-clock-cut-strict-qa-b-v3/root-qualification/canonical-targets-r1/completion-root.json`. Sono regressioni mirate: non sostituiscono nuova build ordinaria, suite95 completa, revisione integrale di Snivy o rilascio. Le altre correzioni di Snivy vengono raggruppate prima della prossima build.
+
+### Snivy, radici native e mosse di stato · 2 dicembre2026
+
+Proposte ancora esterne ai sorgenti canonici: Fendifoglia, Ritorno, Facciata, Schianto, Scontro e Frustrazione mantengono radice, pause, scale, camera e controlli audio dei programmi originali, insieme ai gesti anatomici locali. L'inquadratura495 usa il banco nativo completo e la stessa scala comune; il taglio della coda rilevato su Ritorno non compare nei nuovi campioni. I sei riferimenti CPU completi sono stati esaminati. I comandi reali nei tre formati e a×1/×2/×4 passano per Ritorno, Facciata, Schianto (con il MISS originale di P1), Fendifoglia e Frustrazione. Le immagini mantengono limiti di anatomia e movimento continuo: non costituiscono approvazione completa dei profili.
+
+Scontro usa realmente i PP esauriti di Azione, senza insegnare165. I nove replay strumentati più recenti passano, ma il precedente errore audio intermittente e il superamento180s durante raccolta degli artefatti rimangono senza causa dimostrata; non sono dichiarati risolti. La diagnostica ora conserva il messaggio e salva il FAIL prima delle operazioni successive. Ricevute esterne: `snivy-return-clock-root-v1/completion-return-nine-root.json`, `completion-leaf-frustration18-root.json`, `snivy-extra-native-command-qa-root-v2/completion-facade-nine-root.json`, `snivy-extra-native-command-qa-root-v3/completion-slam-nine-root.json` e `snivy-extra-native-command-qa-root-v5/completion-struggle-nine-root.json`, sotto `outputs/ci064green`.
+
+Crescita e Arrotola perdonovano i controlli nativi di scala e pausa; Arrotola passava inoltre un tempo nativo negativo al renderer durante la preparazione, interrompendo il rendering completo. La proposta privata conserva i gesti locali e il tick esplicitamente fornito a Game.monster; per la sola Arrotola495 mantiene il fotogramma nativo0 fino all'inizio del suo intervallo valido. I34 callback mirati passano in due file interi, ricomponibili byte per byte nell'inventario originale; il tentativo nel singolo processo che supera400MiB resta FAIL. Nessun budget aumentato o caso omesso.
+
+Per Crescita e Arrotola esaminati rispettivamente218 e254 fotogrammi CPU sui due lati. I comandi originali completano18 turni/36 azioni nei tre formati a×1/×2/×4, con PP, PS, stato e incrementi esatti delle statistiche; tutti144 PNG di arena e3 schermate QA sono esaminati dallo stesso agente. Pacchetto diagnostico `5e9449a432531e6d`, ricevute `snivy-self-native-root-root-v2/completion-prefix34-partition-root.json` e `completion-self18-root.json`. Rimangono da giudicare in riproduzione continua le pose intermedie e la lunga preparazione di Arrotola. Audio attivo senza errori non equivale ad ascolto PCM; nessuna certificazione di GPU Android fisica.
+
+Inventario Snivy:29 mosse apprendibili più165 come fallback,30 profili complessivi. Tredici hanno prove mirate, ma17 devono ancora completare questo passaggio e nessuna intera specie è chiusa:0/147. La query diagnostica17 iniziale cercava erroneamente i controlli del corpo fra le particelle; l'estrazione corretta legge la collezione visuale originale, conservando il rapporto precedente come errore del banco. Non si trasferisce un PASS da un inventario a una prova in battaglia. Nessuna C26, suite95 verde, nuova adozione runtime o pubblicazione deriva da questo seguito. Restano conservate C04/C08/C24/C25; standby temporaneamente bloccato, nessun controllo del PC.
+
+
+### Assorbimenti e tre barriere di Snivy · seguito del 2 dicembre2026
+
+Megassorbimento e Gigassorbimento completano le prove mirate con i comandi GEN5 originali nei tre formati a ×1/×2/×4:18 turni,36 azioni,144 PNG di arena e3 schermate QA esaminati. I riferimenti CPU completi comprendono262 e302 fotogrammi. La correzione conserva danni, PP e recupero dei PS; il banco legge una sola volta gli eventi privati/pubblici originali. Il precedente FAIL della fixture che li contava due volte resta conservato. Ricevuta esterna: `snivy-drain-native-root-root-v1/completion-drains18-root.json`.
+
+Schermoluce, Salvaguardia e Riflesso conservano i controlli del corpo, le particelle, la camera e le voci native. La prima proposta supera i controlli tecnici ma fallisce la revisione grafica: la barriera generica ancorata alla bocca copre il volto e il gesto locale è condiviso. La successiva proposta privata compone tre sequenze distinte di testa, arti e coda, con pannelli laterali trasparenti o anelli posteriori, usando le parti ROM originali. È un adattamento autoriale HD-2D, non una coreografia esclusiva estratta dal DS.
+
+La correzione locale supera quattro callback mirati dopo il RED causale; resta conservato anche il FAIL di una fixture che attribuiva erroneamente il disegno di Arrotola a ChapterMoves invece di DemoMoves. Esaminati tutti762 fotogrammi CPU delle tre barriere sui due lati. I comandi reali completano27 turni/54 azioni nei tre formati e alle tre velocità;216 PNG di arena e3 schermate QA esaminati dallo stesso agente. PS, stato, statistiche, PP e durata residua nativa delle protezioni restano verificati. Pacchetto diagnostico `b5525a7f6d780622`, ricevuta `snivy-barriers-native-root-root-v1/local-repair-r2/completion-barriers27-root.json` sotto `outputs/ci064green`.
+
+Snivy arriva a18 profili con prove mirate e12 ancora da completare su29 mosse apprendibili più165 come fallback. Nessuna specie intera è accettata:0/147. La revisione continua normale/rallentata e il confronto PCM restano aperti; audio attivo con zero errori nei replay correnti non risolve il precedente errore intermittente di Scontro. Nessuna C26, adozione runtime, suite95 verde o pubblicazione deriva da queste prove. C04/C08/C24/C25 conservate, nessun controllo del PC; standby temporaneamente bloccato. Stato esterno corrente: `outputs/ci064green/current-02ac.json`.
+
+
+### Gastroacido di Snivy · seguito del 2 dicembre2026
+
+La proposta privata conserva il programma ROM originale380 e aggiunge una sequenza locale distinta: appoggio e coda, arretramento della testa, emissione e recupero. Le reazioni del bersaglio seguono scala, pause e tinta native, eliminando la falsa reazione generica da danno; il disegno duplicato di gocce con ancoraggio HOME è escluso soltanto per questo profilo. Le particelle native restano attive. La coreografia locale è un adattamento HD-2D con le parti ROM, non una sequenza originale estratta.
+
+Tre callback causali passano dopo il RED0/3:358 stati nativi e6 combinazioni ruolo/velocità nel banco mirato. Il file QA completo conserva i20 callback precedenti e aggiunge il21° sul comando GEN5 reale: PS, PP, stati e statistiche invariati, abilità Erbaiuto soppressa sui due lati senza cambiarne identità. Esaminati tutti252 fotogrammi CPU e tutti72 PNG di arena più3 schermate QA dei9 turni reali nei tre formati a ×1/×2/×4. Pacchetto diagnostico `a3fda961ac5067c5`; ricevuta esterna `snivy-gastro-native-root-root-v1/completion-gastro9-root.json` sotto `outputs/ci064green`.
+
+L’effetto verde è sottile nei riferimenti completi: leggibilità in movimento, fluidità normale/rallentata e confronto PCM restano aperti. Audio attivo con zero errori nei replay correnti non risolve il precedente guasto intermittente di Scontro. Snivy19 profili con prove mirate e11 mancanti;0/147 specie completamente accettate. Nessuna adozione runtime, C26, suite95 verde o pubblicazione. Stato corrente esterno `outputs/ci064green/current-02ad.json`.
+
+
+### Flash di Snivy · seguito del 2 dicembre2026
+
+La proposta privata mantiene il programma ROM148 e compone una sequenza locale distinta: arti raccolti, testa e coda-foglia sollevate, apertura e recupero. Il corpo del bersaglio conserva le reazioni native senza falsa animazione da danno. Il programma originale conserva luce dello schermo, camera e audio; è escluso soltanto il disegno generico duplicato di onde elettriche per questo profilo. La posa è un adattamento HD-2D con parti ROM.
+
+RED0/3 seguito da GREEN3/3 nei callback mirati:286 stati corporei nativi e6 combinazioni ruolo/velocità. File QA completo22/22, inclusi i21 precedenti: Flash abbassa solo la precisione di uno stadio e conserva PS, PP e stati. Esaminati tutti254 fotogrammi corporei CPU e72 PNG di arena più3 schermate QA dei9 turni reali nei tre formati a ×1/×2/×4. La luce bianca nativa è presente nei replay reali; il riferimento CPU sul pavimento semplice non compone tutti gli effetti schermo. Pacchetto diagnostico `b07466db79870088`; ricevuta `snivy-flash-native-root-root-v1/completion-flash9-root.json` sotto `outputs/ci064green`.
+
+Ricognizione originale unica dei10 profili successivi, senza alterare semi o risultati:73 è immune nella coppia Snivy–Snivy,241 non riattiva il sole già presente,269 impedisce il secondo attacco;536 applica anche il calo di precisione nativo e437 riduce l’Attacco Speciale. Questi esiti devono restare nelle future prove. Snivy20 profili con prove mirate e10 mancanti,0/147 specie completamente accettate. Fluidità normale/rallentata, confronto PCM e suite95 restano aperti; nessuna adozione runtime, C26 o pubblicazione. Stato corrente esterno `outputs/ci064green/current-02ae.json`.
+
+
+### Tre mosse offensive di Snivy · seguito del 2 dicembre2026
+
+Proposta privata per Strizzata378, Verdebufera437 e Laccioerboso447: parti ROM e programmi nativi preservati, con tre sequenze locali distinte per testa, arti e coda-foglia. Strizzata conserva tutte32 variazioni native della stretta sul bersaglio. I4 callback mirati e tutti23 callback del file QA passano; i test controllano anche PS, PP e il calo nativo di due stadi dell’Attacco Speciale di Verdebufera su entrambi i lati. Conservati i tentativi falliti e le due correzioni delle sole fixture (osservazione del bersaglio e campione prima del confine numerico), senza attribuirle al runtime.
+
+Esaminati878 fotogrammi corporei e216 PNG di arena più3 schermate QA:27 turni reali,54 azioni, tre formati e ×1/×2/×4. Meccanica PASS; giudizio grafico **sospeso**: il nodo a terra di Laccioerboso non è chiaramente leggibile nei quattro campioni di fase effettivi. Questo non dimostra l’assenza di tutti i disegni intermedi; servono diagnosi di tempi e composizione, oltre alla riproduzione normale/rallentata. Nessuna approvazione estetica globale.
+
+Ricevuta esterna `outputs/ci064green/snivy-damage-trio-native-root-root-v1/completion-damage-trio27-root.json`, pacchetto diagnostico `e9efae7f3d25d134`. Snivy23 profili con prove mirate parziali e7 senza nuovo passaggio;0/147 specie completamente accettate. Confronto PCM, Android fisico, suite95 e precedente errore intermittente di Scontro restano aperti. Nessuna adozione runtime, build C26 o pubblicazione. Punto corrente `outputs/ci064green/current-02af.json`.
+
+
+### Nodo a terra di Laccioerboso · seguito del 2 dicembre2026
+
+Proposta privata HD-2D per Snivy447: due liane crescono dal terreno, si incrociano attorno alle caviglie del bersaglio e si rilasciano prima del ritorno neutro. Appoggio ricavato dal pivot nativo del bersaglio, non dallo spostamento locale del corpo; nessun nodo su mossa mancata. Foglie SPA622, corpo, camera, audio e meccaniche ROM preservati. La prima forma piatta è stata rifiutata dopo l’esame dei254 fotogrammi; le curve anteriori della seconda forma producono un intreccio leggibile. Si tratta di adattamento autoriale, non di nuovo sprite estratto.
+
+I3 callback causali passano dopo il fallimento della forma piatta; passano anche i4 callback precedenti. Conservate le correzioni delle sole asserzioni Canvas (alpha quantizzato e confronto dello stato tramite raster). Per la seconda forma esaminati180 fotogrammi cambiati;74 sono identici byte per byte ai precedenti già esaminati. In9 turni reali,18 azioni, tre formati e ×1/×2/×4 sono stati esaminati72 PNG di arena e3 schermate QA. Il nodo è distinguibile soprattutto nei campioni di recupero. Nessuna approvazione del movimento continuo o dell’ascolto; prima dell’adozione cumulativa aggiungere il confine autoriale .78 alle chiavi protette, senza allargare le finestre QA.
+
+Ricevuta esterna `outputs/ci064green/snivy-ground-knot-root-v2/completion-ground-knot9-root.json`, pacchetto diagnostico `46ef2c4a8bf1c1e4`. Restano23 profili di Snivy con prove mirate parziali,7 senza nuovo passaggio e0/147 specie completamente accettate. Nessuna adozione runtime, build C26 o pubblicazione. Punto corrente `outputs/ci064green/current-02ag.json`.
+
+
+### Vorticerba, Aeroassalto e Attaccalite · seguito del 2 dicembre2026
+
+Proposta privata cumulativa per Snivy536/332/259: radice nativa, orbite brevi, reazioni, camera e audio originali mantenuti con gesti distinti di testa, arti e coda. Passano4 callback causali del runtime e24 della fixture di comandi nativi. Esaminati802 fotogrammi corporei e216 PNG di arena più3 schermate QA, in27 turni reali e54 azioni, tre formati e ×1/×2/×4. Conservati PS, PP, calo di precisione nativo e Attaccalite senza perdita di PS.
+
+La leggibilità degli effetti resta aperta: Vorticerba mostra un piccolo anello, Aeroassalto un taglio sottile sullo schermo oscurato. Alcune sagome intermedie del giocatore sono molto piegate; i campioni non certificano la naturalezza continua. Nessuna approvazione estetica completa, ascolto PCM o certificazione Android fisico. Il rilascio .78 del nodo di Laccioerboso è ora protetto nella proposta privata: i3 callback precedenti restano identici e il nuovo callback fallisce sulla versione precedente, poi passa insieme agli altri3 sulla proposta cumulativa.
+
+Ricevuta esterna `outputs/ci064green/snivy-wind-torment-native-root-v1/completion-wind-torment27-root.json`, pacchetto diagnostico `0210b3820abba42c`.26 profili di Snivy con prove mirate parziali,4 senza nuovo passaggio (73/241/164/269),0/147 specie completamente accettate. Nessuna adozione runtime, build C26 o pubblicazione. Punto corrente `outputs/ci064green/current-02ah.json`.
+
+
+### Spirale di foglie di Vorticerba · 2 dicembre2026
+
+Proposta privata `60573f0a8fd6d6f6`: spirale autoriale su due livelli con la texture originale delle foglie, senza modificarla. Restano effetti nativi, corpo, camera, audio e meccaniche. Passano2 callback causali e4 controlli precedenti; esaminati294 fotogrammi CPU e72 PNG di arena più3 schermate QA, in9 turni reali e18 azioni nei tre formati e ×1/×2/×4. Le foglie sono visibili, ma restano sottili in alcune viste; non è approvata la leggibilità continua. Alcune pose intermedie restano molto piegate.
+
+Il banco CPU leggeva texture complete prima della disponibilità dei pixel: la nuova fixture attende il vero `Image.decode()`, senza cambiare dimensioni della spirale o soglie. Questo non certifica retroattivamente tutte le particelle dei precedenti riferimenti corporei. Nessun bug del decoder browser è dedotto dal banco NAPI.
+
+Ricevuta esterna `outputs/ci064green/snivy-leaf-vortex-root-v1/completion-leaf-vortex9-root.json`; punto corrente `outputs/ci064green/current-02ai.json`.26 profili con prove parziali,4 senza passaggio completo mirato (73/241/164/269),0/147 specie completamente accettate. Nessuna adozione runtime, build C26 o pubblicazione.
+
+
+### Ultimi quattro profili di Snivy e Parassiseme · 2 dicembre2026
+
+Proposta privata cumulativa per73/241/164/269: gesti distinti, radice originale, camera, audio e reazioni conservati. Passano4 callback causali del runtime (1188 stati nativi,24 combinazioni lato/velocità) e26 callback del banco QA, inclusi i24 precedenti. Esaminati tutti i1012 fotogrammi corporei. Per le ultime tre sequenze, tavole compatte conservano tutti i pixel dinamici: sfondo statico salvato e ritaglio fisso ricostruiscono ogni originale decodificato esattamente; nessun ridimensionamento o fotogramma saltato.
+
+Parassiseme passa18 turni reali nei due ruoli contro Throh con Focalenergia, tre formati e ×1/×2/×4:18 azioni di Snivy catturate,18 mosse avversarie originali mantenute nei log,72 PNG e3 schermate QA esaminati. Il banco conserva separatamente l’immunità tra due Snivy; nessun tipo, PP o esito viene forzato. Gli effetti restano piccoli e il drenaggio di fine turno non è approvato visivamente da questi campioni. Giornodisole, Sostituto e Provocazione richiedono ancora i comandi effettivi; il riferimento corporeo di Sostituto non certifica la transizione al pupazzo.
+
+Ricevuta esterna `outputs/ci064green/snivy-final-four-native-root-v1/completion-seed18-root.json`, pacchetto diagnostico `1056afc7292bdd1e`.27 profili con prove parziali,3 senza passaggio completo mirato (241/164/269),0/147 specie completamente accettate. Nessuna adozione runtime, build C26 o pubblicazione. Punto corrente `outputs/ci064green/current-02ak.json`.
+
+
+### Giornodisole nei comandi reali · 2 dicembre2026
+
+Giornodisole passa18 turni nei due ruoli contro Throh con Focalenergia, tre formati e ×1/×2/×4.72 PNG di arena e3 schermate QA esaminati: la luce calda nativa compare durante il recupero, mantenendo visibili combattenti e presenze ambientali. Conservati PS, PP e durata del meteo; il fallimento tra due Snivy resta verificato separatamente dal banco nativo, senza fabbricare due azioni riuscite. Le immagini non approvano ancora la transizione luminosa continua o la sua persistenza/rimozione.
+
+Ricevuta esterna `outputs/ci064green/snivy-final-four-native-root-v1/completion-sun18-root.json`, proposta privata `1056afc7292bdd1e`.28 profili con prove parziali,2 senza passaggio completo mirato (164/269),0/147 specie completamente accettate. Nessuna adozione runtime, build C26 o pubblicazione. Punto corrente `outputs/ci064green/current-02al.json`.
+
+
+### Sostituto, Provocazione e spazio di collaudo · 2 dicembre2026
+
+Completati i passaggi mirati di Sostituto e Provocazione nei due ruoli, tre formati e ×1/×2/×4. Per Sostituto il banco aggiunge una prova distinta dalle quattro finestre della mossa: osserva il successivo disegno originale concluso, richiedendo il vero sprite800 e il rivale538, PS90/120 e pupazzo30.18 turni,90 PNG di arena e3 schermate QA esaminati. Il pupazzo è visibile e appoggiato; i tempi continui di sostituzione e gli attacchi successivi restano da verificare. Nessuna800 è accettata come495 nelle finestre originali. La suite QA conserva i26 test precedenti e passa28/28.
+
+Provocazione conserva il blocco nativo di Focalenergia, compresi i PP non spesi.18 turni e72 PNG di arena più3 schermate QA esaminati. Il primo collaudo orizzontale resta FAIL per HTTP507/ENOSPC:23 immagini leggibili esaminate, una immagine e il rapporto generale a zero byte preservati. La seconda esecuzione passa dopo il recupero di spazio mediante compressione NTFS trasparente dei file generati, con SHA invariati. Nessun aumento di limiti o finestre; nessun file cancellato. La rimozione dei profili temporanei era stata rifiutata dalla revisione automatica e non è stata aggirata.
+
+Ricevute esterne `outputs/ci064green/snivy-final-four-native-root-v1/completion-substitute-state18-root.json` e `completion-taunt18-root.json`. Tutti i30 profili di Snivy (29 mosse apprendibili più Scontro come fallback) dispongono ora di prove parziali mirate. Non equivale alla revisione completa del movimento, all'ascolto PCM o alla chiusura della specie:0/147 accettate integralmente. Proposte private non adottate; nessuna C26 o pubblicazione. Punto corrente `outputs/ci064green/current-02am.json`.
+
+
+### Verifica cumulativa dei30 profili di Snivy · 2 dicembre2026
+
+Un solo file UNIT completo passa2/2 callback senza skip:7.546 campioni logici dei corpi nei due ruoli,30 profili e180 avvii/conclusioni del clock protetto (due ruoli × tre velocità). Sessioni GEN5 originali, banchi R6, NativeVisual e NativeAudio reali; il trasporto audio UNIT è dichiarato e i riscontri dell’arena sono manuali, senza certificazione GPU o PCM. Scontro deriva dai PP esauriti, senza essere insegnato. Il confronto degli emettitori conserva anche le mosse native senza particelle.
+
+I due tentativi precedenti restano FAIL del nuovo banco: campi neutri omessi, validatore protetto distinto di Fulmisguardo e ipotesi errata sulla presenza obbligatoria di particelle. Corretta solo la fixture, senza modifiche al runtime, limiti o finestre. Ricevuta `outputs/ci064green/snivy-cumulative30-qualification-root-v1/completion-unit2-root.json`; punto corrente `outputs/ci064green/current-02an.json`. Non è la suite95 né un’accettazione estetica o di specie; proposte ancora private.
+
+
+### Regressione cumulativa e preparazione H.8 · 2 dicembre2026
+
+Il file originale completo dei31 controlli del clock passa31/31 sul codice cumulativo privato, con argv e callback invariati. Preparato un diff reversibile dei quattro sorgenti (SpeciesMoves, MoveFX, BattlePresentation e BattleGround); Game e R6 restano identici. Non è ancora adozione nel checkout o nuova build.
+
+L’archivio H.8 di C24 verifica32.317 file,1.139.030.146 byte ricostruiti,31.983 dipendenze della base C04 e334 file delta. Passa anche la simulazione completa di pulizia. La rimozione esatta è gestita dal proprietario limitato, dopo il controllo delle identità concluse e del relativo hash della simulazione. Restano C04, C08 e C25; i sette riferimenti storici UNIT di C24 sono conservati come file dichiarati, senza simulare una build ancora presente. Ricevute esterne in `outputs/ci064green/c24-h8-preparation-root-v1` e `outputs/ci064green/snivy-cumulative-source-integration-root-v1/completion-neighbor31-root.json`.
+
+
+Chiusura H.8 del2 dicembre2026: rimossa soltanto C24 dopo una seconda verifica completa di32.317 file,31.983 dipendenze base e334 elementi delta. Archivio ricostruibile, simulazione, cancellazione e identità dei processi conclusi conservati in `outputs/ci064green/c24-h8-preparation-root-v1/closure-root.json`. C04/C08/C25, sorgenti, ROM e rapporti preservati. Nuovi proprietari devono dichiarare i riferimenti storici nei percorsi dell’archivio/cache effettivi; la vecchia C24 non viene simulata come presente. Punto corrente `outputs/ci064green/current-02ap.json`.
+
+
+### Risorse del catalogo e Basculin blu · 2 dicembre2026
+
+Completato il controllo delle150 identità grafiche e la lettura delle300 viste neutre fronte/retro, con30 lotti disgiunti e proprietari conclusi. Nessun altro taglio o pezzo mancante evidente nelle pose esaminate. Tynamo/Stunfisk a dimensione diagnostica comune e contrasto delle appendici scure restano limiti di questa lettura, senza approvazione della composizione in arena.
+
+Aggiunte le due immagini statiche originali mancanti di Basculin blu, estratte dalla ROM con controllo550 identico per byte e RGBA. Il nuovo file completo passa2/2 test del catalogo e del fallback Game.monster originale nei due versi. C25 resta immutabile; nessuna nuova build o pubblicazione. [Perimetro, provenienza e limiti](POKEMON-SOURCE-ASSETS-064.md).
+
+Corretta una copia superflua degli atlanti nel solo banco CPU: controllo08 con dieci PNG identici e RSS osservato da468.279.296 a181.768.192 byte. I FAIL precedenti restano conservati, senza aumenti di limiti o esiti trasferiti alla suite95. Ricevute esterne completion-neutral300-root.json e completion-unit2-root.json nei rispettivi percorsi ci064green; punto corrente current-02aq.json. Restano0/147 accettate integralmente. Prossima riproduzione: attacco effettivo successivo a Sostituto.
+
+
+### Attacco successivo a Sostituto · 2 dicembre2026
+
+Riprodotta la perdita del clock su Azione dopo Sostituto: controllo41 disegni protetti, caso dopo Sostituto0/21. Proposta privata di un solo predicato Game, con blocchi del pupazzo visibile/minimizzazione/occultamento/esaustione conservati. Due callback UNIT e32 vettori; nessun altro sorgente della proposta cumulativa modificato.
+
+La prova P1 passa nove coppie formato/velocità,36 turni originali e36 PNG di arena tutti esaminati, con PS/PP/danni/log invariati salvo timestamp. Il primo builder obsoleto e la sovrascrittura dei PNG a velocità diverse restano registrati; quest’ultima richiede ora nomi univoci e8/8 o12/12 immagini. Il banco QA conserva i28 callback e passa31/31 con i tre controlli aggiunti. Non è la suite95. [Perimetro e limiti](SUBSTITUTE-PRESENTATION-064.md).
+
+Pacchetto privato896f01d81c965bcb,399 programmi/394 invariati; Game canonico ancora46df. La query originale P2, seed1234 e IA intatta, sceglie spontaneamente Sostituto poi Azione: pronto il seguito DOM nell’altro ruolo. Ricevuta completion-p1-nine-root.json; punto corrente current-02ar.json. Nessuna C26 o pubblicazione,0/147 accettate integralmente.
+
+
+### Corpo visibile P2, integrazione e registro96 · 2 dicembre2026
+
+Completato il confronto DOM originale P2, IA intatta: nove coppie formato/velocità,36 turni e36 PNG di arena esaminati. Insieme a P1 sono18 coppie ruolo/formato/velocità,72 turni e72 PNG sul medesimo codice privato896f01d81c965bcb. PS/PP/danni/log invariati salvo timestamp. Nessuna approvazione aggiuntiva di movimento continuo, contatto, ascolto o specie completa.
+
+Adottati localmente i cinque programmi qualificati e la migrazione esplicita di19 file, con copie precedenti/inversa. Ammissione finale15/15, provider10/10, clock31/31, geometria/recupero29/29, ambiente32 casi/2340 coppie RGBA. Il nuovo test del corpo dopo Sostituto fallisce sul Game precedente e passa su quello corretto. Il catalogo/fallback e il corpo visibile condividono un processo:3/3,223514624 byte di RSS osservato. [Ambito e prove](SUBSTITUTE-PRESENTATION-064.md).
+
+I due file nuovi sono isolati prima del registro storico:430 file,55 fasi unitarie e96 CLI; tutte le428 assegnazioni di file/54 argv precedenti restano identiche. Scheduler RED9PASS/3FAIL, GREEN12/12, Windows/Linux e Node22/24. Nessun limite aumentato. Partita l’archiviazione verificata di C25 prima della prossima candidata; nessuna eliminazione eseguita da questa preparazione. Punto current-02as.json; C26, suite96 completa e rilascio ancora assenti,0/147 record accettati integralmente.
+
+
+### C26 e collaudo96 effettivo · 2 dicembre2026
+
+C25 archiviata e ricostruita integralmente (32317 file,1139036947 byte,31983 riferimenti C04/334 delta); simulazione e rimozione PowerShell hanno ricontrollato tutti i file e preservato sorgenti, ROM, base e rapporti. Restano C04 obbligatoria, C08 verificata e C26 candidata.
+
+C26 efd03af262b0e3e0 compilata con il builder ordinario:399 programmi,389 da src e10 dalla ZIP base; 32319 file/1139160763 byte. Verificati tutti i programmi emessi e i due PNG blu aggiunti, comprese le voci build.assets. I32319 file indipendenti sono in sola lettura per il fixture builder già esistente; nessun byte o collegamento cambiato, nessun sorgente reso immutabile.
+
+La suite completa96 è in corso con430 file, senza filtri né override privati, guardia prima su22686 input e limiti originali. I primi due gruppi trovano la medesima ammissione mancante nel vecchio helper di inversione C11: il Game corrente viene rifiutato prima del confronto storico. Preparata una sola operazione di proiezione esplicita, senza cambiare hash/letterali/esiti dei contratti vecchi; non adottata durante il collaudo congelato. Tutte le96 fasi e SOURCE_AFTER devono concludersi prima di correggere e ripetere. QA21 diretta su C26 preparata ma non eseguita. Punto current-02at.json; nessun PASS globale, nessuna pubblicazione,0/147 record accettati integralmente.
+
+### Esito C26/r1 e nuova regressione completa · 2 dicembre2026
+
+Il primo collaudo termina tutte le96 fasi:66 PASS e30 FAIL, senza trasferire esiti dai tentativi precedenti. SOURCE_AFTER conferma22686 input e insieme dei file invariati. Il builder completo passa96 callback;39 dei40 runtime passano. I30 fallimenti comprendono ammissioni storiche dei cinque programmi aggiornati e fixture che omettevano gli input ROM nativi ora necessari. Rapporto e log originali restano in outputs/ci064green/c26-deep-r1.
+
+Dopo la chiusura del proprietario, adottate correzioni in nove soli file QA. I confronti storici usano l'inversa esplicita della linea di sorgenti, mantenendo hash e letterali dei contratti originali; i programmi effettivamente eseguiti restano quelli correnti. Le fixture di stato e del runtime avversario caricano visuali, camera e audio nativi reali; la decodifica PNG è attesa prima di dichiarare l'immagine pronta. Aggiunto anche il controllo geometrico495 prima non ammesso, conservando il caso veramente estraneo503. Due errori residui nei guard del banco sono stati corretti dopo i rispettivi FAIL mirati, anch'essi conservati.
+
+Qualificazione mirata:11 file completi,83 callback PASS e zero skip; runtime avversario originale PASS con968 percorsi da log di lotta reali. I21 casi di vita non sono dichiarati tutti verificati dai soli due rappresentanti mirati: vengono rieseguiti integralmente nella nuova suite. Nessuno dei399 programmi del gioco è cambiato rispetto a C26.
+
+Partita una nuova suite completa96/r2, stessi430 file, argv, budget180s/log8MiB e istanza esclusiva. Il risultato resta pendente fino alla conclusione e a SOURCE_AFTER. QA21 passa31/31 callback completi contro la scelta del server C26 originale; preparati sei replay browser isolati per i due ruoli, tre formati e tre velocità, ancora da eseguire sul codice C26 effettivo. Il punto operativo è current-02au.json. Rimangono0/147 record accettati integralmente; questi controlli tecnici non approvano movimento continuo, ascolto PCM, GPU Android fisica o pubblicazione.
+
+### C26/r2 completa e controllo finale dei sorgenti · 2 dicembre2026
+
+Suite standard conclusa in1958779ms:96/96 fasi PASS,55 proprietari unitari con430 file e2442 callback,96 callback Python del builder e40 runtime. Tutti gli exit code sono zero, nessun test saltato e nessuna durata oltre180s. Conservati argv, limiti e ordine del registro. Il limite heap del processo padre non è una misura RSS globale dei figli ordinari. Il primo rapporto66PASS/30FAIL rimane conservato.
+
+SOURCE_AFTER passa su22691 input del secondo pacchetto, con zero modifiche, stesso insieme dei file e stesso diff di runtime/tests/scripts/CI. Il conteggio22686 appartiene al primo pacchetto: il secondo include ulteriori riferimenti di prova e i propri metadati. I399 programmi effettivamente emessi restano quelli di C26 efd03af262b0e3e0. Tutti i proprietari del collaudo e del controllo finale sono conclusi; ricevuta outputs/ci064green/c26-full96-packet-root-v2/completion-root.json.
+
+Proseguono in sequenza i sei replay browser sulla C26 originale in sola lettura, con il server originale e soltanto due sorgenti QA sostituiti nella fixture privata. Nessuna sostituzione del runtime o dell'IA. Il primo desktop P1 passa tutte le tre velocità,12 campioni di arena esaminati dal principale e corpo/pupazzo integri nelle viste fornite; non è approvazione del contatto o del movimento continuo. Preparato anche il pilot anatomico Braciere/Tepig:242 campioni interi nei due versi, forniti al Game.monster/R6 originale, distinto dal comando effettivo e dagli effetti/audio. Punto current-02av.json;0/147 specie accettate integralmente e nessuna nuova pubblicazione.
+
+### C26 effettiva nei due ruoli e Braciere di Tepig · 2 dicembre2026
+
+Conclusi tutti i sei replay successivi a Sostituto sulla C26 esatta:18 coppie ruolo/formato/velocità,72 turni GEN5 originali,36 azioni successive osservate e72 PNG di arena esaminati. IA invariata anche nel ruolo avversario, con Sostituto seguito spontaneamente da Azione; PS/PP/danni/log coerenti con il riferimento, esclusi i timestamp. Zero errori JavaScript, richieste o audio. Ricevuta `outputs/ci064green/c26-actual-followup-root-v1/completion-root.json`. Il pupazzo avversario ancora visibile resta un contesto non coperto da questa prova.
+
+Il pilot anatomico di Braciere ha ora tutti i242 campioni interi esaminati nelle due viste, anche su fondo chiaro: corpo, orecchie e coda completi, recupero e appoggio del riferimento coerenti. La prova effettiva C26 trova però due fasi mancanti: emissione P2 e impatto P1. Conservati FAIL,8 PNG parziali e interfaccia diagnostica. La prima proposta privata protegge il clock ma viene rifiutata dal contratto audio: nessun disegno di arena e nessuna validazione disattivata.
+
+La seconda proposta privata aggiunge un contratto audio esatto per le due voci1426 native, inoltra l'identità di Tepig–Braciere e conserva emissioni, anatomia, R6, PCM e simulatore GEN5. Trasporto reale con399 programmi,396 invariati, revisione privata `0f02491920ee6f1e`; nessuna copia degli asset o nuova build standard. Passano13 callback mirati di clock/audio/recupero,37 del solo osservatore e2 del trasporto. I FAIL dei banchi negativi e della comparazione CRLF/LF restano conservati con le correzioni esplicite delle fixture.
+
+Comando effettivo originale:9 turni,18 azioni sui due lati, tutte le9 combinazioni desktop/verticale/orizzontale e×1/×2/×4. Le cinque fasi sono presenti e il clock realmente disegnato conserva i gesti e gli attacchi audio richiesti. Tutti i90 PNG di arena sono stati esaminati, senza tagli o distacchi osservati; emissione dal muso e impatto sul corpo corretto, osservatori lontani e completi. Alcuni campioni di attesa mostrano il salto nativo sopra l'ombra. Zero errori audio, uscita degli altoparlanti silenziata. Ricevuta `outputs/ci064green/tepig52-clock-pilot-root-v2/completion-targeted-root.json`, punto `current-02ay.json`.
+
+Questi risultati sono limitati alla proposta privata e alle fasi osservate: restano separati movimento continuo normale/rallentato, ascolto PCM, GPU Android fisica, contesti speciali e resto del repertorio. Nessuna nuova adozione canonica, C27 o pubblicazione. Restano0/147 record accettati integralmente. Il catalogo4365 comprende147 fallback Scontro e4218 altre coppie: Scontro non viene insegnato come mossa ordinaria.
+
+### Repertorio completo di Tepig e corpo immobile in Rocciotomba · 3 dicembre2026
+
+Interrogate tutte le29 voci di Tepig:28 mosse utilizzabili più Scontro esclusivamente da PP esauriti, senza insegnarlo. Il motore GEN5 originale risolve57 turni con IA e seed invariati; una lotta termina prima del secondo avanzamento. Il primo banco presumeva erroneamente un incremento anche alla vittoria: il suo FAIL rimane conservato, mentre il seguito verifica espressamente il log terminale originale. Nessuna modifica a mosse, livelli o meccaniche.
+
+Sei proprietari CPU sequenziali percorrono7294 fotogrammi interi, nelle58 viste delle29 voci, con Game.monster/R6 originali: corpo presente, margini completi e trasformazioni finite. Esaminati tutti i464 campioni anatomici chiave su fondo chiaro, con immagini native non ridimensionate. Questo non significa che siano stati esaminati visivamente tutti i7294 fotogrammi. Rocciotomba317 rivela un difetto preciso: una sola immagine RGBA per tutti i127 fotogrammi in ciascuna vista. Le altre pose aggiuntive richiedono ancora giudizio nella scena composta; il solo campione delle parti non certifica Ricciolscudo, Boato o la distinzione delle coreografie complete.
+
+La proposta privata corregge317 con sguardo verso il suolo, compensazione di orecchie/coda, sollevamento dello zoccolo nativo fino a2,5 pixel e ritorno al contatto all'impatto60/126. La regressione fallisce sul codice precedente e passa su7294 disegni effettivi: tutte le28 voci vicine rimangono identiche per RGBA in ogni fotogramma dei due versi. Esaminati anche tutti i254 fotogrammi interi corretti di317, non soltanto le pose chiave. Nessun nuovo arto, ritaglio, asset o parametro della lotta. Ricevute esterne `outputs/ci064green/tepig-repertoire-root-v1/completion-anatomy-partial-root.json` e `outputs/ci064green/tepig317-body-pilot-root-v1/source-review-root.json`.
+
+Composti i due interventi privati in399 programmi,394 invariati, revisione54c195492802e086. Il contratto firmato di317 conserva audio nativo e clock, includendo il controllo delle funzioni di Tepig. Tre callback dedicati e due del trasporto passano. Il banco osservatore completo passa41 callback: conserva i37 precedenti e aggiunge turni nativi, fasi, clock e una regressione sull'effettiva struttura bodies[side] del captureGate. Restano conservati il vecchio alias errato, il superamento RSS400MiB dovuto a una seconda VM GEN5 non necessaria al solo campionamento e il riuso di una directory di output. La versione successiva usa gli stessi quattro programmi puri di posa e un output nuovo, senza alzare i limiti o cancellare le prove precedenti.
+
+La prima lotta desktop×1 di317 passa sui due lati, con PS142→88/80, PP10→9 e Velocità−1 originali. Tutti i dieci PNG completi di arena e l'interfaccia diagnostica sono esaminati; corpo, gesto e clock risultano presenti. Rimane un limite grafico: nei campioni i massi sono piccoli e poco leggibili. La texture originale SPA487 è una roccia completa64×64; la proiezione delle particelle usa ancora il fattore del viewport, mentre il Pokémon ha una propria densità di pixel nativi.
+
+Preparato un pilot separato che, soltanto per317 posseduta da Tepig e SPA487, allinea l'unità spaziale all'altezza proiettata del bersaglio divisa per la sua estensione opaca nativa fissa, già usata da R6. Non ricalibra riquadri alpha mobili né cambia nascite, fisica SPL, texture, colori, audio o coreografia. È un adattamento della proiezione HD-2D, non una riproduzione dichiarata della camera3D DS. Passano quattro callback unitari; la prima asserzione sull'algebra equivalente di R6 conservava un errore di un ULP, ora confrontato entro quattro epsilon macchina. Il collaudo effettivo di questo nuovo codice resta distinto e pendente. Nessuna adozione canonica, C27 o pubblicazione;0/147 record accettati integralmente.
+
+### Seguito Tepig52/317 · 3 dicembre2026
+
+Il pilot con proiezione corretta, revisione `ddb11a21b8feef20`, completa18 combinazioni mossa/formato/velocità,18 turni GEN5 originali e36 azioni nei due ruoli. Esaminati tutti180 PNG completi di arena e cinque schermate diagnostiche: massi distinguibili sul bersaglio corretto, corpo/orecchie/coda/zoccolo completi, Braciere leggibile, osservatori lontani e non tagliati. Le cinque esecuzioni chiudono browser e server, conservano tutti gli input e riportano zero errori JavaScript, di richiesta o del motore audio. Ricevuta `outputs/ci064green/tepig-composed-pilot-root-v2/completion-targeted-root.json`. Rimangono assenti il confronto all'ascolto, la prova su Android fisico e l'approvazione del movimento continuo normale/rallentato.
+
+Adottati byte per byte i cinque programmi qualificati: SpeciesMoves, TepigMoves, BattlePresentation, MoveFX e AudioEngine. Game, R6, simulatore GEN5, PCM, dati nativi e le altre394 voci del trasporto restano invariati rispetto a C26. I contratti precedenti restano conservati e ricostruibili per inversione; i programmi funzionali eseguiti sono quelli correnti. Dopo il FAIL del testimone sovrapposto, il provider completo passa10/10; il banco corrente passa17 test di clock/audio/proiezione/lineage e un processo separato con7294 disegni effettivi, RSS osservata190656512 byte. Il nuovo registro passa15/15, inclusi i dodici controlli precedenti:432 file,57 processi unitari,98 CLI complessive. La suite98 e la candidata standard seguono separatamente; questi PASS mirati non trasferiscono il PASS96 di C26. Nessuna nuova pubblicazione;0/147 record integralmente accettati.

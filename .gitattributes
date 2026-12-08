@@ -10,3 +10,6 @@
 
 # Immutable native reference inputs retain RAW JSON/PNG bytes.
 tests/fixtures/native572-original064/assets/animated/* -text
+
+# Preserve this actual pre-SOURCE9 R6 reference byte-for-byte, never a projection.
+tests/fixtures/source9-native-loop064/original-r6-before.js -text

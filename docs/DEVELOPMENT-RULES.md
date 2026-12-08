@@ -1,5 +1,26 @@
 # Regole permanenti di sviluppo
 
+## C32: suite conservata e correzioni QA mirate
+
+La candidata C32 `41dec8d24c4641a0` conserva il risultato completo R2: 132 fasi, 124 PASS e otto FAIL, con 96 Python e tutti i 40 runtime superati. Non dichiararla nuova suite completa riuscita. I successivi controlli delle sette correzioni alle fixture passano nei cinque file originali completi, 62 callback; restano immutati i 246 digest numerici originali e i 30.770 fotogrammi del controllo roccia. Le correzioni del supervisore e dello scheduler passano separatamente 31 callback, incluse quattro prove browser reali e i 3.715 disegni Source9. Le prove sono circoscritte e non trasferiscono accettazione a specie intere o pubblicazione.
+
+Il supervisore Python resta il proprietario Windows del Job e delle identità PID+nascita. Il port usa le sue osservazioni atomiche fresche per evitare la duplicazione della scansione PowerShell durante la fase; i controlli di appartenenza, nascita, campioni monotoni, RSS e chiusura dei membri restano vincolanti. Un record terminale assente o incoerente fallisce; una chiusura successiva non trasforma in GONE una precedente osservazione RUNNING. Conservare separatamente le ricevute kernel e quelle PowerShell. Non attribuire a questo controllo la memoria complessiva di Chrome o un limite kernel di RSS.
+
+Riferimenti locali: `outputs/ci064green/c32-deep-r2/report.json`, `c32-post-r2-five-fullfiles-root-v1/report.json` e `c32-kernel-canonical-qualification-independent-audit-agent-v1/manifest.json`, nella stessa cartella di rapporti. Le nuove proposte Bide532/117, Cinccino573/21 e ground-brush552/28 restano private fino alla propria integrazione e qualifica. I risultati di singole mosse non chiudono i repertori delle 28 specie e della forma alternativa.
+
+## Consolidamento Core129 e prove mirate · 7 dicembre 2026
+
+L’integrazione110 conserva 173 regioni principali più sei UI, le precedenti 143 regioni / 35 proprietà e i 626 oracoli. Le inverse restano esclusivamente confronti: non compilare proiezioni storiche. I lotti chiusi 13/124 e addon 4/42 sono qualifiche tecniche sui sorgenti e contesti indicati; non trasferiscono accettazione estetica, storia, specie intere, suite completa o pubblicazione.
+
+Il supervisore Windows mantiene 180 s, heap/RSS osservato dove previsto di 400 MiB, due CPU, log 8 MiB e nessun retry; l’opt-in corrente è limitato a 27 nomi espliciti. Linux resta non armato per questo esecutore. Non dichiarare un ceiling kernel o RSS sommata di Chrome. Una ricevuta GONE non rende riusciti gli assert: conservare temp e log quando un callback fallisce; rimuovere soltanto la propria temp dopo il successo completo. I FAIL precedenti restano prova. Applicare H.8 alla sola candidata consolidata; le lacune artistiche e i contesti speciali ancora aperti mantengono i rispettivi limiti.
+
+
+### Proprietario Source9 per i cicli originali · seguito del3 dicembre2026
+
+`tests/source9-native-loop064.test.cjs` ha un nuovo proprietario sequenziale dedicato, aggiunto dopo i64 precedenti senza modificarne gli argv. Un callback conserva3715 disegni per i cicli544/334–546/75 e la geometria553. Conservare180s, heap/RSS400MiB,8MiB di log, `--expose-gc`, isolamento disattivato con il flag corretto Node22/24 e concorrenza1. Registro atteso:440 file/65 unitari/106CLI,2573 callback Node e96 test Python. I PASS privati RAW/LF e i test del registro non sostituiscono la suite completa.
+
+I programmi di questo proprietario usano tuple esplicite canonicalLF con provenienza RAW separata; eseguire sempre i byte effettivamente letti. Gli asset nativi mantengono hash RAW. La sola copia `tests/fixtures/source9-native-loop064/original-r6-before.js` conserva l'originale RAW tramite `-text`: non è codice ricostruito mediante inverse. Verificare anche il trasporto Git e rifiutare programmi sconosciuti, modifiche sostanziali, downgrade ad asset e normalizzazioni dell'archivio. Il backend Canvas nativo ha un crash accertato su PNG troncati: il caso valido non certifica il recupero dal decoder malformato, che richiede prove browser separate.
+
 Richieste dall'utente il27 ottobre 2026. Valgono per la demo, le revisioni successive e la futura versione completa. Sono criteri di accettazione, non semplici preferenze. La resa rimane HD-2D; queste richieste autorizzano ad adattare la messa in scena originale.
 
 ## Progressione fra città e limite di livello
@@ -362,3 +383,40 @@ vecchie dediche e i cataloghi vita/recovery rimangono invariati. Nessuna
 modifica al builder, alla CI, ai runtime o a un'asserzione funzionale deriva
 dal registro. Il run privato precedente14/14 è evidenza mirata, non PASS
 del port16 o della nuova suite94, né una certificazione del movimento.
+
+
+### Isolamento dei ritorni fisici C24 · 1 dicembre2026
+
+La suite C24/r2 completa94fasi:92PASS e2FAIL, tutti40runtime PASS e22734input invariati. Conservare il FAIL del gruppo5 a180566ms e quello nativo455764KiB. La successiva ricollocazione del solo bounded-QA non basta: il gruppo scade ancora e quel tentativo viene rimosso. I rispettivi RED/GREEN dei controlli strutturali non certificavano il suo budget complessivo.
+
+La diagnostica sincrona osserva18callback completi di `opelucid-returns` per83930ms; il19esimo è ancora attivo al timeout. Il file contiene21callback e23ambienti con159programmi ciascuno, entro la cache256voci/96MiB: non emerge un overflow della cache o uno stallo di Yamask. Non aggiungere GC, yield o nuovi limiti per mascherare questi dati.
+
+Il file dei ritorni fisici ha ora un processo CPU dedicato, come gli itinerari del Percorso10. L'estrazione avviene dopo il raggruppamento storico: tutti gli altri52argv restano identici; reinserendo il file si ricostruiscono tutti53argv originali. Restano428file, ognuno una volta, otto gruppi ordinari e tutte le dediche precedenti. Il totale diventa54fasi unitarie, un builder e40runtime:95CLI. Conservare180s/log8MiB per fase, flag originali Windows/Linux/Node22/24 e assenza di gruppi vuoti. Il nuovo owner mantiene i flag ordinari: e' isolamento CPU, non una misura o un limite RSS400MiB.
+
+Solo il manual UNIT locale572 usa cataloghi completi moves/species derivati una volta dai programmi GEN5 originali, verificati e clonati indipendentemente per host. Nessuna Session/Dex sostitutiva; accessi alle API non offerte falliscono. Gli altri programmi, gli asset R6, i33corpi precedenti e il cleanup restano invariati. Il controllo aggiuntivo d'integrita' porta la coppia a34callback; il comando standard richiede34PASS/zero skip e rifiuta16/33parziali, conservando180s/heap400MiB/RSS409600KiB/log8MiB. Il confronto diretto passa a361028KiB; quello standard a333828KiB. Sono prove UNIT locali, non approvazione grafica o misura degli FPS del gioco.
+
+I nuovi controlli dello scheduler devono fallire sulla vecchia collocazione, poi provare ricostruzione storica, unicita', flag e inventari piccoli/solo-CPU/custom. L'isolamento richiede ancora l'esecuzione dei due processi interessati e la nuova suite95 completa; non trasferire un PASS dai tentativi precedenti o dalla sola preparazione del codice.
+
+### Processi Tepig: clock/audio e confronto raster · 3 dicembre2026
+
+Il successivo lotto di diciotto corpi aggiunge quattro proprietari dopo tutti i sessanta precedenti: applicare [ORIGINAL-BODIES-064.md](ORIGINAL-BODIES-064.md). Il registro corrente diventa439file/64unitari/builder1/runtime40,105CLI; preservare integralmente i vecchi argv e i limiti. I65controlli nativi e i due confronti raster sono prove mirate, non certificazione estetica dei147record. Conservare il FAIL27/28 dell'ammissione Finale e il precedente99/101 completo C28. La correzione del quarto programma richiede confronto esatto con il suo originale, senza compilare la proiezione storica o rimuovere controlli. C28 è ritirata con tutti32319file ricostruibili; C27 verificata e C04 obbligatoria restano conservate.
+
+I due nuovi file `tepig-native064.test.cjs` e `tepig-body064.test.cjs` hanno due proprietari sequenziali distinti, rispettivamente `unit-tepig-native064` e `unit-tepig-body064`. Rimuoverli prima del registro storico, poi aggiungerli in quest'ordine: tutte le55 assegnazioni precedenti restano identiche. Il registro completo comprende432 file,57 processi unitari, un builder e40 runtime:98 CLI. Conservare180s, heap400MiB,8MiB di log, isolamento disattivato con il flag corretto Node22/24, `--expose-gc` e `--test-concurrency=1` per i due proprietari su entrambi i sistemi. Il confronto raster misura anche RSS400MiB; non attribuire questa misura a tutta la suite.
+
+Il primo file verifica17 callback sul clock, sulle voci native e sul recupero di Braciere, sul clock firmato e le fabbriche corporee di Rocciotomba, sulla proiezione a pixel nativi fissi e sull'inversione esatta delle sole cinque modifiche dichiarate. Il secondo disegna7294 pose con Game.monster/R6 effettivi:28 repertori vicini restano identici per RGBA nei due versi, mentre317 conserva le254 pose corrette già esaminate. Le proiezioni storiche sono soltanto confronti; i test funzionali compilano i programmi correnti. Nessuna certificazione estetica globale deriva dai digest.
+
+Conservare il RED dello scheduler:12 callback precedenti PASS, tre nuovi FAIL sul registro senza i proprietari Tepig. Il GREEN completo passa15/15 e controlla assegnazione unica, determinismo, parent esatto, inventari piccoli, cataloghi incompleti e Node22/24 su Windows/Linux. Conservare anche il FAIL9/10 del provider: alcuni testimoni Snivy erano sovrapposti alle nuove modifiche. I testimoni correnti derivano dalle operazioni dichiarate e restano fuori dalla zona NativeTynamoFrame prima dell'inversione; il codice RAW corrente continua a essere eseguito. Il successivo10/10 mirato e i nuovi17+1 callback non sostituiscono la suite98 della nuova candidata.
+
+### Catalogo nativo e corpo visibile dopo Sostituto · 2 dicembre2026
+
+I due nuovi file `native-roster-assets064.test.cjs` e `battle-visible-body064.test.cjs` condividono un solo processo sequenziale `unit-native-roster064`: ordine catalogo, corpo visibile; `--expose-gc`, heap400MiB, isolamento disattivato con il flag corretto Node22/24 e `--test-concurrency=1`, su Windows e Linux. È una prova di integrità/fallback e ammissione del corpo; non certifica le coreografie complete o tutte le GPU Android.
+
+Rimuovere entrambi i file prima del registro storico e aggiungere il nuovo proprietario soltanto alla fine. Tutti i 428 file e le 54 assegnazioni precedenti restano identici. Il registro corrente comprende 430 file, 55 fasi unitarie, un builder e 40 runtime: 96 CLI. Non ridistribuire i vecchi gruppi per inserire i nuovi file. Cataloghi incompleti o basename ambigui vengono rifiutati; preservare inventari piccoli, ordinamento, flag e ricostruzione del registro precedente. Il RED dello scheduler passa i nove callback storici e fallisce i tre nuovi; il GREEN completo passa 12/12. Il processo reale dei due file passa 3/3 nei limiti originali. Questi esiti non sostituiscono la suite96 completa della candidata esatta; i rapporti precedenti95 restano storici.
+
+### Codifica dei riferimenti originali · 3 dicembre2026
+
+I metadati JSON e JavaScript UTF-8 richiedono codifica esplicita in ogni lettura e scrittura. In Python usare `read_text(encoding="utf-8-sig")` per i metadati che ammettono BOM e `write_text(..., encoding="utf-8")`; in JavaScript specificare `utf8`. Non dipendere dalla code page Windows e non correggere i nomi del gioco per adattarli a un riferimento letto male. I pin RAW rimangono distinti dalle equivalenze CRLF→LF ammesse per i testi; PNG, JSON nativi e programmi originali conservano i propri byte di provenienza.
+
+La selezione dei profili e le guard devono confrontare anche il nome con il provider effettivamente installato e i dati GEN5 originali. Conservare tutti i campi e gli assert: un riferimento corrotto si corregge alla fonte, senza escludere `name` dal confronto. Nel controllo del decoder includere una sentinella italiana non ASCII, come la mossa244 `Psicamisù`, anche se i nomi della selezione corrente sono ASCII. Conservare i tentativi falliti e la provenienza delle correzioni dei metadati.
+
+Il caso505 ha dimostrato una divergenza nei metadati/selector di prova: il sorgente proposto conteneva già il nome corretto. Non attribuire una modifica o un difetto al runtime dal solo errore del riferimento; verificare i byte originali e i valori realmente selezionati.

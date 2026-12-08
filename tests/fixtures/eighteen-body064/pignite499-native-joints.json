@@ -1,0 +1,3208 @@
+{
+  "schema": 1,
+  "scope": "499_LOCAL_GAME_R6_BODY_NOT_COMMAND_PLAYBACK_AUDIO_OR_SPECIES_APPROVAL",
+  "profiles": [
+    {
+      "profile": {
+        "species": 499,
+        "id": 33,
+        "name": "Azione",
+        "kind": "bodyRam",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-33",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 89,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "15061caef879276c65ace5cdc67adc29eb34143fdc1e50185a88f76a3bbcbed8",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "b5d350a22e166b2ab25e39acbe4c8cb0892d2ebde97e450f68a8fd8d4a49d578",
+          "717f3086863fa956f396f609f1344dbc480872ad70ab24f4d2a3e08e67b46d22",
+          "e6f654b29c7ae6668a0fcf30c47c65f474375726a8237dc26a8623864f7e9238",
+          "df6b558192a1674b436ac57f21de500ed25da3ccb8703f31aafba20e06b1d57b",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "32576be656717d6053adb75e51f4203af79de0d412d8c0bbe72278dfa5ae530e",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ebb29fe04c6c6e2c7b8b0e40ec641091fdce8f1bc454ec26326cac764d833975",
+          "e5cabb634d4f6ab7494973d85aee17c40d049b4b3aac47ae771310349c9c7a79",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 36,
+        "name": "Riduttore",
+        "kind": "bodyRam",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-36",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 90,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "15061caef879276c65ace5cdc67adc29eb34143fdc1e50185a88f76a3bbcbed8",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "b5d350a22e166b2ab25e39acbe4c8cb0892d2ebde97e450f68a8fd8d4a49d578",
+          "717f3086863fa956f396f609f1344dbc480872ad70ab24f4d2a3e08e67b46d22",
+          "e6f654b29c7ae6668a0fcf30c47c65f474375726a8237dc26a8623864f7e9238",
+          "df6b558192a1674b436ac57f21de500ed25da3ccb8703f31aafba20e06b1d57b",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "32576be656717d6053adb75e51f4203af79de0d412d8c0bbe72278dfa5ae530e",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ebb29fe04c6c6e2c7b8b0e40ec641091fdce8f1bc454ec26326cac764d833975",
+          "e5cabb634d4f6ab7494973d85aee17c40d049b4b3aac47ae771310349c9c7a79",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 39,
+        "name": "Colpocoda",
+        "kind": "tailPound",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-39",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": false,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 91,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "1f4a764d3e7035fa8d0a3f4c0064668127fcc05e3c53f08dad1fdb2def5fed48",
+          "8b6865185f401465d5297c955004c940d9dfcd25b068f56abef174fcb1331422",
+          "d199e74ae8a54c3a99df7e782e12d68f7b608acea947af8e12761ed2a9876d2a",
+          "a4ebff3f88b9f17e6ba31e0db0cb19f9f74ee3e53dc12a4941a6b5c9a01ce678",
+          "8d4ce4e50843da512ebf28a8a32a216ad658c66054f6398803ff603f01f1ef63",
+          "79a8d4b346054884cce2fbbc95dd09dd3012c4ad9fcc0f934ee60c3a0c9c4cf1",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "86cd65d7f4ae0f592c49973667d08b32bf2f9fa114b58b947b45bd5c7333521f",
+          "50f5abcd464f7272028e9f22d153cdf9b91371a6522b25a230fdec2d8a45c872",
+          "630b1bd887d64cd6c6f5457233e74d263ce7a076f93ace25c8716eb8c7a83004",
+          "45270a88c921d417ebc0dff792d6091cc0c4b13e24d5fe484c13ccce33d33586",
+          "fc06ad9957db52b24e372bf0366bec869ddbb5216b0cc306c2c2ca4a96bc63ea",
+          "4ae9a6c2e8e1f4c773e9f79315ccf26f150e86621c033adb954dffc93de0645f",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 46,
+        "name": "Boato",
+        "kind": "roar",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-46",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": false,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 92,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "04139b0267f5211596eb47e7f2f056559f632fc1f1eadc7390b7c2215cdbec81",
+          "fd722bacfe30ed2e36025a63e736657a8b6aaf69bc22b7b3ffd1ae081bfb7acd",
+          "2a974df556db479a28beb2459cdf7e6bb74f0b18f4c2242f49c6a2e4f5b2479f",
+          "8bd3e10768c5e0b8492bb228f4bd97dde6886ff206562bd307918958680682f3",
+          "a015010feecd1e930436e594c26df0883831000eeb8825f87c971d7b120f390f",
+          "36a73273abec5594aeb2d976263408dbcfaf27884d00bfe6763f19c03d6fc450",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "b444f16c2ea302e953e72ed4278ff31724911008956c42c83ec31dd2b6ea87b7",
+          "fce688b0c8f40dde926396dd5b20f181f047f44f824fc67063db83837b7bae37",
+          "540aec4932d5bedcd7182c583a504b67f5b97c801479120f63ff5204ab35cb80",
+          "0d36ceab96062cc36e51661ab4589e0d38c097eaf6b55cadd52d0bf37bf86fd8",
+          "44b8dcd27f5b7d34099d967ed018d5ac43e54344ada81b156a926dfe43d356bd",
+          "1a2b5b7b656df614e946b437931217e141b6f3d9a77867816a4229d6eaeb807c",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 52,
+        "name": "Braciere",
+        "kind": "flameJet",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-52",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#ffad6a"
+      },
+      "catalogIndex": 93,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "dec03b5fc43199a7965a5b7e0b149db11062efc0fc939bad10b19e2bf51746b7",
+          "dc964e9fd36ae6ad02ddcd7d62a7483198979bb67145c756148eb7db05e4d32c",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "270f690b66fb5c01b530049ff3a35586c745e0992330b5cf58b05a8fac7e2a57",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "e3a214bf2eded35c9e99c75b76f6a2f4b0699126358b06e29133eb7beb19945f",
+          "8276b636d2dd73449f74cca48d8c6e46cac93fa32f5bac4d49d6447b27e0422a",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "449ffd175d71e9e9400381ee401e58f5bead22007cd0b9733b3d10e03eb37d89",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 53,
+        "name": "Lanciafiamme",
+        "kind": "flameJet",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-53",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#ffad6a"
+      },
+      "catalogIndex": 94,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "dec03b5fc43199a7965a5b7e0b149db11062efc0fc939bad10b19e2bf51746b7",
+          "dc964e9fd36ae6ad02ddcd7d62a7483198979bb67145c756148eb7db05e4d32c",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "270f690b66fb5c01b530049ff3a35586c745e0992330b5cf58b05a8fac7e2a57",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "e3a214bf2eded35c9e99c75b76f6a2f4b0699126358b06e29133eb7beb19945f",
+          "8276b636d2dd73449f74cca48d8c6e46cac93fa32f5bac4d49d6447b27e0422a",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "449ffd175d71e9e9400381ee401e58f5bead22007cd0b9733b3d10e03eb37d89",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 111,
+        "name": "Ricciolscudo",
+        "kind": "curl",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-111",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "self",
+        "damage": false,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 95,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "b9985711676fbd17ab21dcaf6d9a81b085a2a76b11ccaa244e46e13de5af056e",
+          "5845d6d1f28487ecac032d7f0b7230eaa59eaed0dfe76dea2ea6ce36ef1d0860",
+          "4008041b58dfa3c5b312e4571c9cd8951f7812468fc9dcd5cb5c355309851286",
+          "4008041b58dfa3c5b312e4571c9cd8951f7812468fc9dcd5cb5c355309851286",
+          "4008041b58dfa3c5b312e4571c9cd8951f7812468fc9dcd5cb5c355309851286",
+          "a9c0e8b63ccdf263f39a4281100097bc2a6ae5cf1d9992bd292b16e4c17e2766",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "706c8c68bb53630d4938ab0cb59c4eb28629eeec1ce503370024d7f12f736795",
+          "154cf93e9f06a536bdf3f96bb35b31f39180b585da73fd03217d7e9925abf5cc",
+          "77783fd7fd3bc8b050094e55348940364f6bdf3469fb314c61fbabd5a79a71cb",
+          "77783fd7fd3bc8b050094e55348940364f6bdf3469fb314c61fbabd5a79a71cb",
+          "77783fd7fd3bc8b050094e55348940364f6bdf3469fb314c61fbabd5a79a71cb",
+          "74e08a4c049b65f9765cc02907dc4143cc17c15977d382fdd1341ec3fcf05173",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 123,
+        "name": "Smog",
+        "kind": "smoke",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-123",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#b98bd5"
+      },
+      "catalogIndex": 96,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "dec03b5fc43199a7965a5b7e0b149db11062efc0fc939bad10b19e2bf51746b7",
+          "dc964e9fd36ae6ad02ddcd7d62a7483198979bb67145c756148eb7db05e4d32c",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "270f690b66fb5c01b530049ff3a35586c745e0992330b5cf58b05a8fac7e2a57",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "e3a214bf2eded35c9e99c75b76f6a2f4b0699126358b06e29133eb7beb19945f",
+          "8276b636d2dd73449f74cca48d8c6e46cac93fa32f5bac4d49d6447b27e0422a",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "449ffd175d71e9e9400381ee401e58f5bead22007cd0b9733b3d10e03eb37d89",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 126,
+        "name": "Fuocobomba",
+        "kind": "flameJet",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-126",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#ffad6a"
+      },
+      "catalogIndex": 97,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "dec03b5fc43199a7965a5b7e0b149db11062efc0fc939bad10b19e2bf51746b7",
+          "dc964e9fd36ae6ad02ddcd7d62a7483198979bb67145c756148eb7db05e4d32c",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "a45ed7411502a157a8d47de35cd157a7d8f4aa10727203eb4059469afc0921a7",
+          "270f690b66fb5c01b530049ff3a35586c745e0992330b5cf58b05a8fac7e2a57",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "e3a214bf2eded35c9e99c75b76f6a2f4b0699126358b06e29133eb7beb19945f",
+          "8276b636d2dd73449f74cca48d8c6e46cac93fa32f5bac4d49d6447b27e0422a",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "f4b09d999df2caf7643ea087cc944db2dde84bb0920e7f543dd4e0c383bfabf4",
+          "449ffd175d71e9e9400381ee401e58f5bead22007cd0b9733b3d10e03eb37d89",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 164,
+        "name": "Sostituto",
+        "kind": "shellGuard",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-164",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "self",
+        "damage": false,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 98,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "d0eb1e4bf7c760f2b8c65ea809b66199012f63c83dfe0f2f83e8e5d0c773e17a",
+          "5845d6d1f28487ecac032d7f0b7230eaa59eaed0dfe76dea2ea6ce36ef1d0860",
+          "4008041b58dfa3c5b312e4571c9cd8951f7812468fc9dcd5cb5c355309851286",
+          "4008041b58dfa3c5b312e4571c9cd8951f7812468fc9dcd5cb5c355309851286",
+          "4008041b58dfa3c5b312e4571c9cd8951f7812468fc9dcd5cb5c355309851286",
+          "a9c0e8b63ccdf263f39a4281100097bc2a6ae5cf1d9992bd292b16e4c17e2766",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "ce809b7fba7048a2fb8b04c14ba747b0445a6a9b83b678ce1fc9994f2810a4de",
+          "154cf93e9f06a536bdf3f96bb35b31f39180b585da73fd03217d7e9925abf5cc",
+          "77783fd7fd3bc8b050094e55348940364f6bdf3469fb314c61fbabd5a79a71cb",
+          "77783fd7fd3bc8b050094e55348940364f6bdf3469fb314c61fbabd5a79a71cb",
+          "77783fd7fd3bc8b050094e55348940364f6bdf3469fb314c61fbabd5a79a71cb",
+          "74e08a4c049b65f9765cc02907dc4143cc17c15977d382fdd1341ec3fcf05173",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 165,
+        "name": "Scontro",
+        "kind": "struggle",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-165",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 99,
+      "fallbackOnly": true,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "15061caef879276c65ace5cdc67adc29eb34143fdc1e50185a88f76a3bbcbed8",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "b5d350a22e166b2ab25e39acbe4c8cb0892d2ebde97e450f68a8fd8d4a49d578",
+          "717f3086863fa956f396f609f1344dbc480872ad70ab24f4d2a3e08e67b46d22",
+          "e6f654b29c7ae6668a0fcf30c47c65f474375726a8237dc26a8623864f7e9238",
+          "df6b558192a1674b436ac57f21de500ed25da3ccb8703f31aafba20e06b1d57b",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "32576be656717d6053adb75e51f4203af79de0d412d8c0bbe72278dfa5ae530e",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ebb29fe04c6c6e2c7b8b0e40ec641091fdce8f1bc454ec26326cac764d833975",
+          "e5cabb634d4f6ab7494973d85aee17c40d049b4b3aac47ae771310349c9c7a79",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 205,
+        "name": "Rotolamento",
+        "kind": "roll",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-205",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#c5b48f"
+      },
+      "catalogIndex": 100,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "957dc2d72d29fb4090bd2dec23a0f380a69db831d3cfe0f6c123fde4314fc9a2",
+          "28caa83c26e767bd6170e9393143016e137db3f664410373fb105b233ea08ff0",
+          "0c22edbbf06a5c273aab266b6aac1c82257ac49de5268a9d04f2f3853e263988",
+          "0c22edbbf06a5c273aab266b6aac1c82257ac49de5268a9d04f2f3853e263988",
+          "0c22edbbf06a5c273aab266b6aac1c82257ac49de5268a9d04f2f3853e263988",
+          "4d659ce81e167ecacf4fcef899487b1f544b5b04b23557195357bd4845958b9c",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "177b7376cf1ca7b66c569957426adffa36af26dd45d884ab4ff73ded3f3f56d3",
+          "c98d5dea33909684ad18d24cc3eadda584607385128d81b0fc44966fb22acc8c",
+          "c2a475020bd039ce2b217acaef1df1d27bf11eb45e0c648c8ecc67f12ecee1c1",
+          "c2a475020bd039ce2b217acaef1df1d27bf11eb45e0c648c8ecc67f12ecee1c1",
+          "c2a475020bd039ce2b217acaef1df1d27bf11eb45e0c648c8ecc67f12ecee1c1",
+          "646e8690e4b1cd087a7d7324de4bbd4ef8ced270f0f56a11c1a9da51bbcf8083",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 216,
+        "name": "Ritorno",
+        "kind": "bodyRam",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-216",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 101,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "15061caef879276c65ace5cdc67adc29eb34143fdc1e50185a88f76a3bbcbed8",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "b5d350a22e166b2ab25e39acbe4c8cb0892d2ebde97e450f68a8fd8d4a49d578",
+          "717f3086863fa956f396f609f1344dbc480872ad70ab24f4d2a3e08e67b46d22",
+          "e6f654b29c7ae6668a0fcf30c47c65f474375726a8237dc26a8623864f7e9238",
+          "df6b558192a1674b436ac57f21de500ed25da3ccb8703f31aafba20e06b1d57b",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "32576be656717d6053adb75e51f4203af79de0d412d8c0bbe72278dfa5ae530e",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ebb29fe04c6c6e2c7b8b0e40ec641091fdce8f1bc454ec26326cac764d833975",
+          "e5cabb634d4f6ab7494973d85aee17c40d049b4b3aac47ae771310349c9c7a79",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 218,
+        "name": "Frustrazione",
+        "kind": "bodyRam",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-218",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 102,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "15061caef879276c65ace5cdc67adc29eb34143fdc1e50185a88f76a3bbcbed8",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "b5d350a22e166b2ab25e39acbe4c8cb0892d2ebde97e450f68a8fd8d4a49d578",
+          "717f3086863fa956f396f609f1344dbc480872ad70ab24f4d2a3e08e67b46d22",
+          "e6f654b29c7ae6668a0fcf30c47c65f474375726a8237dc26a8623864f7e9238",
+          "df6b558192a1674b436ac57f21de500ed25da3ccb8703f31aafba20e06b1d57b",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "32576be656717d6053adb75e51f4203af79de0d412d8c0bbe72278dfa5ae530e",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ebb29fe04c6c6e2c7b8b0e40ec641091fdce8f1bc454ec26326cac764d833975",
+          "e5cabb634d4f6ab7494973d85aee17c40d049b4b3aac47ae771310349c9c7a79",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 241,
+        "name": "Giornodisole",
+        "kind": "sunCall",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-241",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "self",
+        "damage": false,
+        "color": "#ffad6a"
+      },
+      "catalogIndex": 103,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "2bddd35c97a64b8e1ba6f6fa15f2c4acbb9fa15859acb1ccbeb7cac2865cef33",
+          "752424079d7da3b293e9def844c768dcf90fba37ab4a7b53b129a55adfe25dd7",
+          "f6436498145c39ea2d107260e4abea9c35b361c7a214037da2feafbfaa81c927",
+          "1760c9ddf2673e502db1af589915a2f1b830919b0c8a59f14254949ab2301f5c",
+          "051c1bc81c80677e18508bba4c8a2d8834d452e463304556f1afe94d691e2699",
+          "bbbd5a9faf2d3e783f0f5e01c9445b1dfed2337fa986bff8120b5e3431757e97",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "fc3b1c49adc27c1e0781300f65b92392a7c2efba8f2834878d203c763a16ad18",
+          "ed695ca232d10b8ee39b2d9ea523ed6d73e7bcd7e32512f0ede023c7b71c9cd7",
+          "7504c78b12ec109189f9edaa03a0504db878bed714e953e19fc0a19220e66d54",
+          "994114fa85aafa8ac061cf5bccb910addb7552e4866ee761082342b85badb39b",
+          "d3f528d8bc73e938cbb2e4603d1263c9260e9c51ed58e591be5349a45bd28dba",
+          "db31c4cb92de1c2898b433723b14529b03caf037233549d183fbff359fdfd1ac",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 249,
+        "name": "Spaccaroccia",
+        "kind": "counterPalm",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-249",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "hand",
+        "target": "foe",
+        "damage": true,
+        "color": "#eeb887"
+      },
+      "catalogIndex": 104,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "15061caef879276c65ace5cdc67adc29eb34143fdc1e50185a88f76a3bbcbed8",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "b5d350a22e166b2ab25e39acbe4c8cb0892d2ebde97e450f68a8fd8d4a49d578",
+          "717f3086863fa956f396f609f1344dbc480872ad70ab24f4d2a3e08e67b46d22",
+          "e6f654b29c7ae6668a0fcf30c47c65f474375726a8237dc26a8623864f7e9238",
+          "df6b558192a1674b436ac57f21de500ed25da3ccb8703f31aafba20e06b1d57b",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "32576be656717d6053adb75e51f4203af79de0d412d8c0bbe72278dfa5ae530e",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ebb29fe04c6c6e2c7b8b0e40ec641091fdce8f1bc454ec26326cac764d833975",
+          "e5cabb634d4f6ab7494973d85aee17c40d049b4b3aac47ae771310349c9c7a79",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 261,
+        "name": "Fuocofatuo",
+        "kind": "spiritWind",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-261",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": false,
+        "color": "#ffad6a"
+      },
+      "catalogIndex": 105,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "7aa1d4e0361f63acd416000a4f6f44643b0a893690ae32d5e7b46e770f2b6756",
+          "2e8172ecb793de4357e019e8ebf664f4d2a8b8c318cb330f702630527d8231b6",
+          "126fd5e594635a67eb9e92de4d452df583c817ab9180b457c943d1de50a7f6a1",
+          "1e61e4f27b182854de39a4ea93484aa2e63242cc02a6b6182b00267985b06de6",
+          "e918b0c6eeff5cf040650455aba5e8c4bb3e2fc2765055b8588159a6fe3f4d83",
+          "e86f8ddda9784e063c3a889030ae81471f6a2e1f5894c67d1ba740721a0069ef",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "1317b0379760654c00a32da35ea4504300f7339f83a3a98dbdeb95bc93d5e710",
+          "e90f72e39974958b074f9cadbbf9f7e9ecc0dc656fba3e949bea244b25d0ea34",
+          "daa0b177debfcf8e04b5708f06b437db574ffc945f030cb34599f65a797a1eed",
+          "b921568723574f9aa9697635203a2611eb4a06c8f7968dae35c484deab4b5074",
+          "58506981bacd0cdf3d6f844ad3bf7d1eb0f32fc36d211222dc85b9969199c379",
+          "42b0f919dfae3e9647afdf0fdfb8c3fe6c2bcf25c6d32e5432f55aed07bf7213",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 263,
+        "name": "Facciata",
+        "kind": "bodyRam",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-263",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 106,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "15061caef879276c65ace5cdc67adc29eb34143fdc1e50185a88f76a3bbcbed8",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "b5d350a22e166b2ab25e39acbe4c8cb0892d2ebde97e450f68a8fd8d4a49d578",
+          "717f3086863fa956f396f609f1344dbc480872ad70ab24f4d2a3e08e67b46d22",
+          "e6f654b29c7ae6668a0fcf30c47c65f474375726a8237dc26a8623864f7e9238",
+          "df6b558192a1674b436ac57f21de500ed25da3ccb8703f31aafba20e06b1d57b",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "32576be656717d6053adb75e51f4203af79de0d412d8c0bbe72278dfa5ae530e",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ebb29fe04c6c6e2c7b8b0e40ec641091fdce8f1bc454ec26326cac764d833975",
+          "e5cabb634d4f6ab7494973d85aee17c40d049b4b3aac47ae771310349c9c7a79",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 269,
+        "name": "Provocazione",
+        "kind": "roar",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-269",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": false,
+        "color": "#b3a1d5"
+      },
+      "catalogIndex": 107,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "04139b0267f5211596eb47e7f2f056559f632fc1f1eadc7390b7c2215cdbec81",
+          "fd722bacfe30ed2e36025a63e736657a8b6aaf69bc22b7b3ffd1ae081bfb7acd",
+          "2a974df556db479a28beb2459cdf7e6bb74f0b18f4c2242f49c6a2e4f5b2479f",
+          "8bd3e10768c5e0b8492bb228f4bd97dde6886ff206562bd307918958680682f3",
+          "a015010feecd1e930436e594c26df0883831000eeb8825f87c971d7b120f390f",
+          "36a73273abec5594aeb2d976263408dbcfaf27884d00bfe6763f19c03d6fc450",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "b444f16c2ea302e953e72ed4278ff31724911008956c42c83ec31dd2b6ea87b7",
+          "fce688b0c8f40dde926396dd5b20f181f047f44f824fc67063db83837b7bae37",
+          "540aec4932d5bedcd7182c583a504b67f5b97c801479120f63ff5204ab35cb80",
+          "0d36ceab96062cc36e51661ab4589e0d38c097eaf6b55cadd52d0bf37bf86fd8",
+          "44b8dcd27f5b7d34099d967ed018d5ac43e54344ada81b156a926dfe43d356bd",
+          "1a2b5b7b656df614e946b437931217e141b6f3d9a77867816a4229d6eaeb807c",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 280,
+        "name": "Breccia",
+        "kind": "karate",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-280",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#eeb887"
+      },
+      "catalogIndex": 108,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "7b07ac9eb8021b4a5d701a1dcc5efbcb8b1940520ae870f1a1b6fce478712276",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "d202b2e9bfc1fd757e791775ae4e43952606139a6245f6bad4866f59ddbb1514",
+          "d07ecbc6178f111f23fe727f7d32fd9bdba600ab4b2656dacbb1c1ad0ada65ef",
+          "8213b9be50da49114354b1d77df7c1a4f56139c0a4cad9a4d0c8cd04848cc532",
+          "057f139aacd8d25ee22c3dfd57a867a567c608c9ec1fe7024596ed7b97daae8f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "d0c22db903825444c8b8a0cef69120bd4adee672711969014006ac544297470a",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ea272c2191cf5a6539c5c5a311bda47c4aa1bf9ef6e53d14b9ae8fc3fa6d97c3",
+          "2b56c18dbdb614df1c6c7ff74417af9d818899d4c7d808250dd495b1531b53a3",
+          "92daaff262d42d52a750079a1783200aeb52309d2d91406e8c1ee07b4c9a85fa",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 292,
+        "name": "Sberletese",
+        "kind": "palmFlurry",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-292",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "hand",
+        "target": "foe",
+        "damage": true,
+        "color": "#eeb887"
+      },
+      "catalogIndex": 109,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "8336eab87d342fc85c4d62015589225adf8ea6ca4e67c105bfff19b75796132e",
+          "f9ce871a18020e0daa5e40f354352d3f560dae5a98488701540ff79b1783d974",
+          "d202b2e9bfc1fd757e791775ae4e43952606139a6245f6bad4866f59ddbb1514",
+          "c277b92825a9b7f7bb82d6cd0df06edc6babc4512e26cec1b0c7db27f85278d7",
+          "d850d88fd67eca3159dd624267b3cb0af6f672ffa50971df3c7e06ccc0a0869c",
+          "4c166015bbf13eb3805535ef581d0df590462507027cc1d3ad88ce504c413da8",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "b16ac8158049c0db7428c3120045434c02220441d41ba6fd86d70ce94d29a4a9",
+          "0e554da667b7f2a203cde53cfe966a9f0ea91d8cabafdfc0737a3ad2d3300c73",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "33168f4795eb556b045f9f91f4a70b05f86f67f12c48893cde3ae3b861c37ed6",
+          "48f7e877dc37434c713f03b7ecad9ecc714f1c54ea6803e9cc6d159f87f9e5bd",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 316,
+        "name": "Segugio",
+        "kind": "watch",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-316",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": false,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 110,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "809c394f890afff0e4e0b0befa60f7bafe9c7b971aaf17a3e0b851d6318eab47",
+          "4f3056d2b84387f91c97f2ba98e00bf666ca2fc3388c13fe1e27595ca74dfc49",
+          "e17c3c12cfa5165c3f1adae8788aa6a325ed2c07b4d4c92a2a54bdf9a204a7af",
+          "e17c3c12cfa5165c3f1adae8788aa6a325ed2c07b4d4c92a2a54bdf9a204a7af",
+          "e17c3c12cfa5165c3f1adae8788aa6a325ed2c07b4d4c92a2a54bdf9a204a7af",
+          "3827b6fa71b83017e0de91f36ae305dca423e37fdd8358d80bedf28e0b937b6e",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "23ed255e123bee3ff74ced793bb860af174406739b1ccbb39d9a2e700fd3bbc0",
+          "1b4eec760dccc2395660e2284b8db9db4c22759fa0ca7a6da6e752ee5e6dabe3",
+          "85d57a3b24c71990164274ba3df2ab3ecb0f3723a47e0570597957805d00eb74",
+          "85d57a3b24c71990164274ba3df2ab3ecb0f3723a47e0570597957805d00eb74",
+          "85d57a3b24c71990164274ba3df2ab3ecb0f3723a47e0570597957805d00eb74",
+          "b323efc99eb68871f6c89fa3d9f4be2236bba883b6e4e0c331de3e3363569237",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 317,
+        "name": "Rocciotomba",
+        "kind": "rockVolley",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-317",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#c5b48f"
+      },
+      "catalogIndex": 111,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "46d13c84a92e4a1bfbd9b31b45b0aacb59e2beb1f6ea23a6abc3975574deba11",
+          "ff4d25d4ecdb16a6145dd4dbff8d0349e73ff050ca94390b74df23bf3d4127f2",
+          "bf500fbf5362636bf977cd91d9a393a14faf187a3ffb2bae5f037101efb4969e",
+          "6db01a7c00024ffbd9047742e1f0b079ec45c6570007191e4fe1784e52e40753",
+          "62692391bf07033e91aa8c39179228e8bcd5c294cac5a6585651aff18d13b173",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "d1924da840ab7fee66aa5037d4cee1d1e26a0e54502c72e7b716ef8fc2a7f2f7",
+          "84eab1d43e5c82634fc969d3886f4644d884e37a920053b29fa2ded8dc3278ac",
+          "eea6d2cd1209e08c9a0deed1b5f5b916696bbe903407224903b8665307d1e19c",
+          "64058985e01efeac841c8020595854a7d9283c22c39f95f789ce53b80d82bf9b",
+          "28c5649214e1bedf45f28f83756880a1a47f3818a8f496782ba6a66ba56c119b",
+          "f01014c61d0c35f6be24a73834f04a20589b7c21ff1e932a6e281504da9f8f75",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 360,
+        "name": "Vortexpalla",
+        "kind": "gyro",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-360",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "hand",
+        "target": "foe",
+        "damage": true,
+        "color": "#d2dfe0"
+      },
+      "catalogIndex": 112,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "ed5fdfc7f7eef85612f6e90f40d63cdfbd128627919d67fe09f0d209d36cd200",
+          "a7b9cb8f6290f2f17edb43fccaa6646e6b959714be3d00b5f5f5c9750778f6eb",
+          "d9e302076ff23db4687c16d093ece84edfb0b66b88f3de28178b108c71316d9b",
+          "612d56a8f83a43bf6bfa7237bfda7877def202636c6674f1450d9688ca49991c",
+          "628afcfe23446625017e2d34b5d229a297af1e5b538831261b61d2c6ee304c67",
+          "a643b398c174878090864af2e28c6759ccf72c013dba7401fd01b8cddf8a9602",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "3d720ebf08806c128b012917af9e2a35c54b25a8db10c2ff18584c393c389eaf",
+          "462bf1ac537321b4de38b490565a8a9348782bfdf578cac62ef15c52638ad150",
+          "11ff01978283ef748bbbec889cfff05bb3325e4ab4d962766d58481bbdaf9cd1",
+          "c2e8569791e66c89ec860463fb77fa89983196a3d3ae4c7a00a97ea5b533b255",
+          "497b8e0a5a352c9fb1b01412007a87cee925fc3448ce18899b9017c250c2556d",
+          "a05da16dc653a3c3e465ab42e6e4188dd9d2bf7491fe0dd518185228df7fe95a",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 372,
+        "name": "Garanzia",
+        "kind": "ambush",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-372",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#b3a1d5"
+      },
+      "catalogIndex": 113,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "15061caef879276c65ace5cdc67adc29eb34143fdc1e50185a88f76a3bbcbed8",
+          "c297cac9a7559cc3b918a7a86be04f30f223bf25dc3dd1bb9d648b132ca69e9f",
+          "b5d350a22e166b2ab25e39acbe4c8cb0892d2ebde97e450f68a8fd8d4a49d578",
+          "717f3086863fa956f396f609f1344dbc480872ad70ab24f4d2a3e08e67b46d22",
+          "e6f654b29c7ae6668a0fcf30c47c65f474375726a8237dc26a8623864f7e9238",
+          "df6b558192a1674b436ac57f21de500ed25da3ccb8703f31aafba20e06b1d57b",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "32576be656717d6053adb75e51f4203af79de0d412d8c0bbe72278dfa5ae530e",
+          "7a1e510dc0d45a2e776fde9ed5c4f466541083d92dd4c07c79a5320943bdae93",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "ebb29fe04c6c6e2c7b8b0e40ec641091fdce8f1bc454ec26326cac764d833975",
+          "e5cabb634d4f6ab7494973d85aee17c40d049b4b3aac47ae771310349c9c7a79",
+          "8765759ce47b7781ca10edfe7ad0dc5e66d28e68b1e9b8fbe7b6136643d1e779",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 374,
+        "name": "Lancio",
+        "kind": "throw",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-374",
+        "frames": 152,
+        "impact": 73,
+        "attachment": "hand",
+        "target": "foe",
+        "damage": true,
+        "color": "#b3a1d5"
+      },
+      "catalogIndex": 114,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        8,
+        27,
+        46,
+        68,
+        91,
+        125,
+        152
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "dd8e6f8473177117cb11da34da3ee6061825be19bd635b3c1e402a981609591d",
+          "c6677eccbc13dfeec74a124a9eff46a9c14e1165d022b57a5a03840ffcaf7f0c",
+          "d202b2e9bfc1fd757e791775ae4e43952606139a6245f6bad4866f59ddbb1514",
+          "535fff455409331a5d22e60fc02fe1c9552ff3b1e9aad411e36ed9437f3364be",
+          "ade1105c4296f8bd133f5a304ee823d5627a4db0b80521c69330e1052c0c7781",
+          "b63dc349b684ba4a2d12173ad2d0382b9648e5296b5ca72fb18f1ed6cbb73f0f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "e57bea397a26e555cdd1c22bee650b36a2472c82e8c0b84130105e0c5db95787",
+          "bdb34a2cdc4b882748cbd8e5e10153effe9474be5dffee3522e283f71673f5dc",
+          "8c6d5ed4a5bd773d791ecdc9735e51cf31e0661f3d9aa059eeb69abe0efe54c8",
+          "27034ea958cabb30cb8acbf082f1c9a9214737801692615f4fb91cd8459cc860",
+          "f6508e46961b2ba1239a4041c32bd8a953553c141c0b694306c38a87264971ba",
+          "be9ac4a08226068261b1a59a796c9c2df260cd48969574556f3bca5455e5989b",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 394,
+        "name": "Fuococarica",
+        "kind": "flameRush",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-394",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#ffad6a"
+      },
+      "catalogIndex": 115,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "3c70eebabadf7274cb6d644aea27bf7856eecd9bf5365212a58fcdf1d28f2f11",
+          "dca64f4b16a95a9b9e4878245c19c73f27f408a7f4a4e78a685c8d0e2bd4aa34",
+          "66379aaf9579536906eb3e2bbfebac5785fc9eb0a923eb68fe05f1570f76a99d",
+          "c6aec117315cacd1a6fbd67b4929e648436bf31ac3306a3ef369117a56d14000",
+          "556983e99c93b57494ca5e4b1ee1b9c846fa489401e5671e64d03f3ac8dea74e",
+          "04714d67eb92f884d2b108ac6177976a5856177412b5cb820f30b8b72a2b636f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "b210f005ecba0c2da9c6fd5e5c565631d7763b9a3aca9982fe1d381c8c65e2b1",
+          "2f6b22e94faa0289ca78b808157b21207d053a2c8eed89cd1b122222acb08ef3",
+          "3404156d3a1345f969c309409c37db6ba7d380b5252bba55fcc602d04caa7026",
+          "03931e5ab76373a8047922bd28f7ddfc7a68d575d33ca0cc170db8618284c151",
+          "9cb7c5884b150c7b0d24713980e6aa5d19a50f117041dde6460620aacc5b4e56",
+          "5e26b12410d4522e5ac1c66cc51995f6a608ae6936c0b8f71614cbb266547f92",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 447,
+        "name": "Laccioerboso",
+        "kind": "vineWhip",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-447",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "leaf",
+        "target": "foe",
+        "damage": true,
+        "color": "#abdb75"
+      },
+      "catalogIndex": 116,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "18536413333719a86cb888aaf9e086c7d4e5309e63e56d71cf596c091d04dfd2",
+          "2d2b2bb751a76a73e3a40669410f2c9e473e5a531641f89c351956aa68411105",
+          "98a37af4533d88df920ca2396e646ef3ebd0cad297c9cd677257ecb474ea28e1",
+          "6298a2d59919381e3ac04b34794db70b675b0de64553f219839c7421d50b7714",
+          "a5d983103518ed93e7bc63ca4c868bae8841b44d237cc0341af0033a4ea767f3",
+          "3886229314224751a9dbe0586dcd2f7c4fdc479cba31a9145bc3e673e00dc047",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "91d3244683c64c65061010a7cb6d29cd0238b291172330736c1f904ee344e64d",
+          "75af3859f855089205b61ca3e68c53765c5f3ec7b25f0d160d465bf4c03347bd",
+          "3d4cf1d9ff090bc4f4dc9c47c735174416d01bb0cc5910023f8c64a124b0eaf8",
+          "f8368a5ee90c52f45ecd0bf285d07b6d91be22d0f84b37ed1e7a23fe54e9bb71",
+          "04f2a68314aae8547938e37d191115868b8bda36eeb0f1337e6544f4eb6042fd",
+          "5a852f01ec3bb68833c82133d33959a230f7c10623f0ada8a9c2b75e744e0aae",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 457,
+        "name": "Zuccata",
+        "kind": "headRam",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-457",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#c5b48f"
+      },
+      "catalogIndex": 117,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "48856c2b40a8939224e190a2128238bfae732ae8fdaf01f50d0bb0ad9a745d94",
+          "c42dae7316f3005115b1bb4476fdb6d382316637713759c03fee5893e2d405f5",
+          "db1e4000f706e17dda8ae068d5524c086cdd2cdbe50262ad1312656f4451d2ec",
+          "53ff1526fb7acb75d1ecb3ebb0e3dfaa78b96de3606e4852333880ece2c6d473",
+          "04d40959329e7dc98f7a5b5a8250d999a0431e658cfbbe3cb29c054f9fa2c6e2",
+          "5ebb5783dc026f70bb7de38245c6d37b8aaed5bbc0c74ec9fb5da6e7cd7884e1",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "bb06dfa25941bd0421fb676550c84fa8db9fee6d22c9a4779c5cf4c9f673ae80",
+          "572f24743011cc3ff59fe091b0f2d9aeeb90147963e6e0ac32be1524c708ecb0",
+          "111797238e33247fc862eb9614dc6b75b5ee40b26b48405ec6e32daa426dd06b",
+          "6e7e3a3991b3a92ac910f0d3db2b7801e87b19dcef48eef7fb7ddbe0b7afe6d7",
+          "c5de8230e2c28e206f3723a48616781484b983e557291ed737b8e7c5cefc0c9d",
+          "056b58fb152cb55f0ed0c030b07598b628603f72870cfa90ca9eb287b79a8610",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 488,
+        "name": "Nitrocarica",
+        "kind": "flameRush",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-488",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#ffad6a"
+      },
+      "catalogIndex": 118,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "3c70eebabadf7274cb6d644aea27bf7856eecd9bf5365212a58fcdf1d28f2f11",
+          "dca64f4b16a95a9b9e4878245c19c73f27f408a7f4a4e78a685c8d0e2bd4aa34",
+          "66379aaf9579536906eb3e2bbfebac5785fc9eb0a923eb68fe05f1570f76a99d",
+          "c6aec117315cacd1a6fbd67b4929e648436bf31ac3306a3ef369117a56d14000",
+          "556983e99c93b57494ca5e4b1ee1b9c846fa489401e5671e64d03f3ac8dea74e",
+          "04714d67eb92f884d2b108ac6177976a5856177412b5cb820f30b8b72a2b636f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "b210f005ecba0c2da9c6fd5e5c565631d7763b9a3aca9982fe1d381c8c65e2b1",
+          "2f6b22e94faa0289ca78b808157b21207d053a2c8eed89cd1b122222acb08ef3",
+          "3404156d3a1345f969c309409c37db6ba7d380b5252bba55fcc602d04caa7026",
+          "03931e5ab76373a8047922bd28f7ddfc7a68d575d33ca0cc170db8618284c151",
+          "9cb7c5884b150c7b0d24713980e6aa5d19a50f117041dde6460620aacc5b4e56",
+          "5e26b12410d4522e5ac1c66cc51995f6a608ae6936c0b8f71614cbb266547f92",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 523,
+        "name": "Battiterra",
+        "kind": "groundStamp",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-523",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "ground",
+        "target": "foe",
+        "damage": true,
+        "color": "#cbb182"
+      },
+      "catalogIndex": 119,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "ee316c084f8f05ad343598c78213a668b3f5507adde7bc21e975fea2113db6c9",
+          "ab8b9981b96675b861f86ea81ff34287697e03071f1260192056f209ec6e7067",
+          "4829daa5957a43eb75f5e26b570af99144cca73ad2de5d9bfe5f95c73bd79d99",
+          "44195c0e220094aaf8ab16c91e0c6c1f5e6281bdad2eb0e12aed7dec1711dfd5",
+          "6952a3df94717d2a9e361c7d7619248201f4c079413a2b32ce1d0d35b1186b65",
+          "a0ca53d5c3f4a2ea27508e2833967ef4c36d8e1b5ca46e725c2d04b8900da94e",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "3dd6352e5f7b8e6fd9da1a6606793fd9f56c2262bde89d58fcfbb59629629810",
+          "e26b8d5f88817236816071020fc5dc8d109b3ae94b0605994f1a6410cace8327",
+          "fb11fb994ead653e4428585f3d3d5177084511aa8b1349bf59e82143e5e86748",
+          "d6c2a361ca9d02ba3e7a85150911e021f7497ad24c5ae24a554871145d4ddf1f",
+          "24c35bbce0c25339df057b49ac6f2695e9514c162c381453fbca9a5d5a002b33",
+          "e109d30cb6401b7c437a6634609ba4132656aa36e44f630a68486902dead4e96",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 526,
+        "name": "Cuordileone",
+        "kind": "rally",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-526",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "self",
+        "damage": false,
+        "color": "#e5edf4"
+      },
+      "catalogIndex": 120,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "04139b0267f5211596eb47e7f2f056559f632fc1f1eadc7390b7c2215cdbec81",
+          "fd722bacfe30ed2e36025a63e736657a8b6aaf69bc22b7b3ffd1ae081bfb7acd",
+          "2a974df556db479a28beb2459cdf7e6bb74f0b18f4c2242f49c6a2e4f5b2479f",
+          "8bd3e10768c5e0b8492bb228f4bd97dde6886ff206562bd307918958680682f3",
+          "a015010feecd1e930436e594c26df0883831000eeb8825f87c971d7b120f390f",
+          "36a73273abec5594aeb2d976263408dbcfaf27884d00bfe6763f19c03d6fc450",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "b444f16c2ea302e953e72ed4278ff31724911008956c42c83ec31dd2b6ea87b7",
+          "fce688b0c8f40dde926396dd5b20f181f047f44f824fc67063db83837b7bae37",
+          "540aec4932d5bedcd7182c583a504b67f5b97c801479120f63ff5204ab35cb80",
+          "0d36ceab96062cc36e51661ab4589e0d38c097eaf6b55cadd52d0bf37bf86fd8",
+          "44b8dcd27f5b7d34099d967ed018d5ac43e54344ada81b156a926dfe43d356bd",
+          "1a2b5b7b656df614e946b437931217e141b6f3d9a77867816a4229d6eaeb807c",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 528,
+        "name": "Sprizzalampo",
+        "kind": "flameRush",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-528",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#ffec86"
+      },
+      "catalogIndex": 121,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "3c70eebabadf7274cb6d644aea27bf7856eecd9bf5365212a58fcdf1d28f2f11",
+          "dca64f4b16a95a9b9e4878245c19c73f27f408a7f4a4e78a685c8d0e2bd4aa34",
+          "66379aaf9579536906eb3e2bbfebac5785fc9eb0a923eb68fe05f1570f76a99d",
+          "c6aec117315cacd1a6fbd67b4929e648436bf31ac3306a3ef369117a56d14000",
+          "556983e99c93b57494ca5e4b1ee1b9c846fa489401e5671e64d03f3ac8dea74e",
+          "04714d67eb92f884d2b108ac6177976a5856177412b5cb820f30b8b72a2b636f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "b210f005ecba0c2da9c6fd5e5c565631d7763b9a3aca9982fe1d381c8c65e2b1",
+          "2f6b22e94faa0289ca78b808157b21207d053a2c8eed89cd1b122222acb08ef3",
+          "3404156d3a1345f969c309409c37db6ba7d380b5252bba55fcc602d04caa7026",
+          "03931e5ab76373a8047922bd28f7ddfc7a68d575d33ca0cc170db8618284c151",
+          "9cb7c5884b150c7b0d24713980e6aa5d19a50f117041dde6460620aacc5b4e56",
+          "5e26b12410d4522e5ac1c66cc51995f6a608ae6936c0b8f71614cbb266547f92",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    },
+    {
+      "profile": {
+        "species": 499,
+        "id": 535,
+        "name": "Marchiafuoco",
+        "kind": "flameRush",
+        "chapter": true,
+        "training": true,
+        "nativeEffects": true,
+        "key": "training-499-535",
+        "frames": 126,
+        "impact": 60,
+        "attachment": "mouth",
+        "target": "foe",
+        "damage": true,
+        "color": "#ffad6a"
+      },
+      "catalogIndex": 122,
+      "fallbackOnly": false,
+      "keys": [
+        0,
+        6,
+        23,
+        38,
+        57,
+        76,
+        103,
+        126
+      ],
+      "beforeBySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      },
+      "reviewedP1BySide": {
+        "p1": [
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f",
+          "3c70eebabadf7274cb6d644aea27bf7856eecd9bf5365212a58fcdf1d28f2f11",
+          "dca64f4b16a95a9b9e4878245c19c73f27f408a7f4a4e78a685c8d0e2bd4aa34",
+          "66379aaf9579536906eb3e2bbfebac5785fc9eb0a923eb68fe05f1570f76a99d",
+          "c6aec117315cacd1a6fbd67b4929e648436bf31ac3306a3ef369117a56d14000",
+          "556983e99c93b57494ca5e4b1ee1b9c846fa489401e5671e64d03f3ac8dea74e",
+          "04714d67eb92f884d2b108ac6177976a5856177412b5cb820f30b8b72a2b636f",
+          "33194e1f751ea548dff8a2772f803ffc4ae2a9476e5053f7e2a57e251672562f"
+        ],
+        "p2": [
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6",
+          "b210f005ecba0c2da9c6fd5e5c565631d7763b9a3aca9982fe1d381c8c65e2b1",
+          "2f6b22e94faa0289ca78b808157b21207d053a2c8eed89cd1b122222acb08ef3",
+          "3404156d3a1345f969c309409c37db6ba7d380b5252bba55fcc602d04caa7026",
+          "03931e5ab76373a8047922bd28f7ddfc7a68d575d33ca0cc170db8618284c151",
+          "9cb7c5884b150c7b0d24713980e6aa5d19a50f117041dde6460620aacc5b4e56",
+          "5e26b12410d4522e5ac1c66cc51995f6a608ae6936c0b8f71614cbb266547f92",
+          "f712cd27eafb4131ca9e76c0a66d2b8f2cb5211530da5bcc2c86318af0e8a1b6"
+        ]
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "species": 495,
+      "id": 15,
+      "context": {},
+      "kind": "impact",
+      "duration": 32,
+      "nativeMove": {
+        "category": 1,
+        "target": 0
+      }
+    },
+    {
+      "species": 498,
+      "id": 52,
+      "context": {},
+      "kind": "fire",
+      "duration": 32,
+      "nativeMove": {
+        "category": 2,
+        "target": 0
+      }
+    },
+    {
+      "species": 501,
+      "id": 55,
+      "context": {},
+      "kind": "water",
+      "duration": 32,
+      "nativeMove": {
+        "category": 2,
+        "target": 0
+      }
+    },
+    {
+      "species": 504,
+      "id": 44,
+      "context": {},
+      "kind": "bite",
+      "duration": 32,
+      "nativeMove": {
+        "category": 1,
+        "target": 0
+      }
+    },
+    {
+      "species": 495,
+      "id": 35,
+      "context": {},
+      "kind": "constricted",
+      "duration": 54,
+      "nativeMove": {
+        "category": 1,
+        "target": 0
+      }
+    },
+    {
+      "species": 495,
+      "id": 43,
+      "context": {},
+      "kind": "intimidated",
+      "duration": 38,
+      "nativeMove": {
+        "category": 0,
+        "target": 5
+      }
+    },
+    {
+      "species": 495,
+      "id": 148,
+      "context": {},
+      "kind": "distracted",
+      "duration": 38,
+      "nativeMove": {
+        "category": 0,
+        "target": 0
+      }
+    },
+    {
+      "species": 495,
+      "id": 73,
+      "context": {},
+      "kind": "alert",
+      "duration": 38,
+      "nativeMove": {
+        "category": 0,
+        "target": 0
+      }
+    },
+    {
+      "species": 495,
+      "id": 22,
+      "context": {},
+      "kind": "whip",
+      "duration": 32,
+      "nativeMove": {
+        "category": 1,
+        "target": 0
+      }
+    },
+    {
+      "species": 501,
+      "id": 59,
+      "context": {},
+      "kind": "ice",
+      "duration": 32,
+      "nativeMove": {
+        "category": 2,
+        "target": 5
+      }
+    },
+    {
+      "species": 562,
+      "id": 466,
+      "context": {},
+      "kind": "spectral",
+      "duration": 32,
+      "nativeMove": {
+        "category": 2,
+        "target": 0
+      }
+    },
+    {
+      "species": 499,
+      "id": 523,
+      "context": {},
+      "kind": "ground",
+      "duration": 32,
+      "nativeMove": {
+        "category": 1,
+        "target": 4
+      }
+    },
+    {
+      "species": 504,
+      "id": 117,
+      "context": {
+        "phase": 1
+      },
+      "kind": "release",
+      "duration": 32,
+      "reason": "Future qualified native Bide release admission required; old target7 filtering is the concrete RED, never the final expected null",
+      "nativeMove": {
+        "category": 1,
+        "target": 7
+      }
+    }
+  ],
+  "reactionFractions": [
+    0,
+    0.05,
+    0.18,
+    0.3,
+    0.45,
+    0.6,
+    0.82,
+    1
+  ],
+  "reachableReactionKinds": 13,
+  "views": {
+    "front": {
+      "jsonRelative": "assets/animated/499-front.json",
+      "pngRelative": "assets/animated/499-front.png",
+      "jsonRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\fidelity-build-064-animation-candidate-31\\assets\\animated\\499-front.json",
+        "bytes": 7261,
+        "sha256": "8c988bfa0a8adba71eaf6797c7ae3ff1655ec61af3b4d95eae181ea2eb90022a"
+      },
+      "pngRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\fidelity-build-064-animation-candidate-31\\assets\\animated\\499-front.png",
+        "bytes": 2448,
+        "sha256": "df8d01abdb688b9d27871dcbc0ccd18673285b41cc759be412426f8790dd3e02"
+      },
+      "rows": [
+        [
+          1,
+          -1,
+          -27,
+          33
+        ],
+        [
+          11,
+          12,
+          0,
+          288
+        ],
+        [
+          8,
+          10,
+          -12,
+          544
+        ],
+        [
+          6,
+          14,
+          -29,
+          800
+        ],
+        [
+          4,
+          0,
+          -17,
+          1056
+        ],
+        [
+          3,
+          -1,
+          -27,
+          1312
+        ],
+        [
+          2,
+          -1,
+          -27,
+          1568
+        ],
+        [
+          0,
+          -1,
+          -27,
+          1824
+        ],
+        [
+          5,
+          -10,
+          -30,
+          2080
+        ],
+        [
+          10,
+          -9,
+          -2,
+          2336
+        ],
+        [
+          7,
+          -8,
+          -15,
+          2592
+        ],
+        [
+          9,
+          9,
+          -14,
+          2848
+        ]
+      ],
+      "links": [
+        {
+          "name": "head",
+          "tracks": [
+            0,
+            4
+          ],
+          "point": [
+            3.5,
+            -25.5
+          ],
+          "originalRGBA": {
+            "0": [
+              238,
+              115,
+              41,
+              255
+            ],
+            "4": [
+              115,
+              98,
+              16,
+              255
+            ]
+          }
+        },
+        {
+          "name": "armA",
+          "tracks": [
+            4,
+            5
+          ],
+          "point": [
+            -13.5,
+            -26.5
+          ],
+          "originalRGBA": {
+            "4": [
+              238,
+              197,
+              57,
+              255
+            ],
+            "5": [
+              189,
+              90,
+              49,
+              255
+            ]
+          }
+        },
+        {
+          "name": "armB",
+          "tracks": [
+            4,
+            6
+          ],
+          "point": [
+            13.5,
+            -26.5
+          ],
+          "originalRGBA": {
+            "4": [
+              189,
+              90,
+              49,
+              255
+            ],
+            "6": [
+              189,
+              90,
+              49,
+              255
+            ]
+          }
+        },
+        {
+          "name": "legA",
+          "tracks": [
+            4,
+            7
+          ],
+          "point": [
+            -9.5,
+            -14.5
+          ],
+          "originalRGBA": {
+            "4": [
+              16,
+              16,
+              16,
+              255
+            ],
+            "7": [
+              189,
+              90,
+              49,
+              255
+            ]
+          }
+        },
+        {
+          "name": "legB",
+          "tracks": [
+            4,
+            8
+          ],
+          "point": [
+            11.5,
+            -12.5
+          ],
+          "originalRGBA": {
+            "4": [
+              57,
+              32,
+              32,
+              255
+            ],
+            "8": [
+              238,
+              115,
+              41,
+              255
+            ]
+          }
+        },
+        {
+          "name": "tail",
+          "tracks": [
+            4,
+            9
+          ],
+          "point": [
+            10.5,
+            -13.5
+          ],
+          "originalRGBA": {
+            "4": [
+              57,
+              32,
+              32,
+              255
+            ],
+            "9": [
+              57,
+              57,
+              57,
+              255
+            ]
+          }
+        }
+      ],
+      "sameRestMatrixGroups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "fixedToes": []
+    },
+    "back": {
+      "jsonRelative": "assets/animated/499-back.json",
+      "pngRelative": "assets/animated/499-back.png",
+      "jsonRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\fidelity-build-064-animation-candidate-31\\assets\\animated\\499-back.json",
+        "bytes": 7151,
+        "sha256": "abec7fc571e758d1eb6d8fdf91927a97bc2fb28d40d9101b79cce0ee58909fba"
+      },
+      "pngRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\fidelity-build-064-animation-candidate-31\\assets\\animated\\499-back.png",
+        "bytes": 2182,
+        "sha256": "c4f886638fa2070fad3eb131ebfc7800130452f7154cc8e8c33d6e47441730c9"
+      },
+      "rows": [
+        [
+          9,
+          -5,
+          -12,
+          32
+        ],
+        [
+          10,
+          11,
+          0,
+          288
+        ],
+        [
+          7,
+          11,
+          -13,
+          544
+        ],
+        [
+          5,
+          11,
+          -29,
+          800
+        ],
+        [
+          4,
+          2,
+          -17,
+          1056
+        ],
+        [
+          0,
+          0,
+          -32,
+          1312
+        ],
+        [
+          1,
+          0,
+          -32,
+          1568
+        ],
+        [
+          2,
+          0,
+          -32,
+          1824
+        ],
+        [
+          3,
+          0,
+          -32,
+          2080
+        ],
+        [
+          6,
+          -7,
+          -29,
+          2336
+        ],
+        [
+          11,
+          -5,
+          -2,
+          2592
+        ],
+        [
+          8,
+          -4,
+          -13,
+          2848
+        ]
+      ],
+      "links": [
+        {
+          "name": "head",
+          "tracks": [
+            0,
+            4
+          ],
+          "point": [
+            0.5,
+            -34.5
+          ],
+          "originalRGBA": {
+            "0": [
+              189,
+              90,
+              49,
+              255
+            ],
+            "4": [
+              189,
+              90,
+              49,
+              255
+            ]
+          }
+        },
+        {
+          "name": "armA",
+          "tracks": [
+            4,
+            5
+          ],
+          "point": [
+            14.5,
+            -29.5
+          ],
+          "originalRGBA": {
+            "4": [
+              57,
+              32,
+              32,
+              255
+            ],
+            "5": [
+              189,
+              90,
+              49,
+              255
+            ]
+          }
+        },
+        {
+          "name": "armB",
+          "tracks": [
+            4,
+            6
+          ],
+          "point": [
+            -8.5,
+            -29.5
+          ],
+          "originalRGBA": {
+            "4": [
+              189,
+              90,
+              49,
+              255
+            ],
+            "6": [
+              238,
+              115,
+              41,
+              255
+            ]
+          }
+        },
+        {
+          "name": "legA",
+          "tracks": [
+            4,
+            7
+          ],
+          "point": [
+            12.5,
+            -13.5
+          ],
+          "originalRGBA": {
+            "4": [
+              57,
+              32,
+              32,
+              255
+            ],
+            "7": [
+              238,
+              115,
+              41,
+              255
+            ]
+          }
+        },
+        {
+          "name": "legB",
+          "tracks": [
+            4,
+            8
+          ],
+          "point": [
+            -5.5,
+            -13.5
+          ],
+          "originalRGBA": {
+            "4": [
+              57,
+              32,
+              32,
+              255
+            ],
+            "8": [
+              57,
+              32,
+              32,
+              255
+            ]
+          }
+        },
+        {
+          "name": "tail",
+          "tracks": [
+            4,
+            9
+          ],
+          "point": [
+            -9.5,
+            -15.5
+          ],
+          "originalRGBA": {
+            "4": [
+              57,
+              32,
+              32,
+              255
+            ],
+            "9": [
+              57,
+              57,
+              57,
+              255
+            ]
+          }
+        }
+      ],
+      "sameRestMatrixGroups": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          11
+        ]
+      ],
+      "fixedToes": []
+    }
+  },
+  "fallback165NotTeachable": true,
+  "beforeReport": {
+    "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\pignite499-private-raster-preparation-agent-v1\\before\\render\\report.json",
+    "bytes": 2318694,
+    "sha256": "368858af8a900e9e3bf39c025599657736a6faf9c208e5279b0be2dd3626b3ff"
+  },
+  "afterReport": {
+    "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\pignite499-private-raster-preparation-agent-v1\\after\\render\\report.json",
+    "bytes": 2318703,
+    "sha256": "c6880b399b722ab04d2401ab4f744f6d437aab82e1e1f38e079a5e975428c4ef"
+  }
+}

@@ -94,3 +94,21 @@ test('direct real nativeTail541.prepare checks its OWN awaited R.prepare without
 require('./helpers/native572-local064/tail541.cases.cjs');
 require('./helpers/native572-local064/botta1.cases.cjs');
 require('./helpers/native572-local064/botta-audio.cases.cjs');
+
+// Metadata optimization is local UNIT scope, not a simulator or memory PASS.
+test('local manual UNIT metadata retains complete authentic records and isolated host catalogs',()=>{
+ const Catalog=require('./helpers/native572-local064/catalog-metadata.cjs'),a=Catalog.fresh(),b=Catalog.fresh();
+ Catalog.assertExact(a);Catalog.assertExact(b);
+ const seen=new WeakSet();function separate(left,right){if(left===null||typeof left!=='object'||seen.has(left))return;seen.add(left);assert.notEqual(left,right,'Host metadata nodes must never be shared');for(const key of Reflect.ownKeys(left))separate(Object.getOwnPropertyDescriptor(left,key).value,Object.getOwnPropertyDescriptor(right,key).value);}
+ separate(a,b);
+ const originalName=b.moves[0].name,originalHP=b.species[0].baseStats.hp;
+ a.moves[0].name='UNIT mutation';a.species[0].baseStats.hp=originalHP+1;
+ assert.equal(b.moves[0].name,originalName);assert.equal(b.species[0].baseStats.hp,originalHP);Catalog.assertExact(b);Catalog.assertExact(Catalog.fresh());
+ assert.throws(()=>Catalog.assertExact(a),/primitive changed/);
+ const missing=Catalog.fresh();delete missing.moves[0].pp;assert.throws(()=>Catalog.assertExact(missing),/own fields/);
+ const wrongType=Catalog.fresh();wrongType.moves[0].pp=String(wrongType.moves[0].pp);assert.throws(()=>Catalog.assertExact(wrongType),/type/);
+ for(const key of ['Session','dex','set','abilities','items','unknown'])assert.throws(()=>b[key],/does not provide GEN5/);
+ assert.throws(()=>{b.fakeSession=true;},/Unexpected GEN5/);
+ assert.throws(()=>Object.defineProperty(b,'fakeDex',{value:{}}),/Unexpected GEN5/);
+ Catalog.assertExact(b);
+});

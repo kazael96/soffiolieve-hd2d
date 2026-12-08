@@ -23,18 +23,29 @@ def _sha_file(path):
 
 
 def _readonly(path):
-    value = Path(path).stat()
+    return _readonly_stat(Path(path).stat())
+
+
+def _readonly_stat(value):
     if os.name == 'nt':
         return bool(value.st_file_attributes & stat.FILE_ATTRIBUTE_READONLY)
     return not bool(value.st_mode & 0o222)
 
 
+def _regular_stat(path):
+    # One no-follow query rejects directories, symlinks and every Windows
+    # reparse type without repeatedly querying the same filesystem entry.
+    try:
+        value = Path(path).lstat()
+    except OSError:
+        return None
+    if stat.S_ISREG(value.st_mode) and not bool(getattr(value, 'st_file_attributes', 0) & 0x400):
+        return value
+    return None
+
+
 def _regular(path):
-    path = Path(path)
-    if not path.is_file() or path.is_symlink() or getattr(path, 'is_junction', lambda: False)():
-        return False
-    value = path.stat(follow_symlinks=False)
-    return not bool(getattr(value, 'st_file_attributes', 0) & 0x400)
+    return _regular_stat(path) is not None
 
 
 def _unlink_generated_file(path):
@@ -76,14 +87,15 @@ def _readonly_entries(root):
     pending = [root]
     while pending:
         folder = pending.pop()
-        for entry in os.scandir(folder):
-            value = entry.stat(follow_symlinks=False)
-            if entry.name == '.git' or entry.is_symlink() or getattr(value, 'st_file_attributes', 0) & 0x400:
-                raise ValueError('Generated cleanup refuses Git/reparse entry')
-            if entry.is_dir(follow_symlinks=False):
-                pending.append(Path(entry.path))
-            elif entry.is_file(follow_symlinks=False) and _readonly(entry.path):
-                yield Path(entry.path)
+        with os.scandir(folder) as entries:
+            for entry in entries:
+                value = entry.stat(follow_symlinks=False)
+                if entry.name == '.git' or entry.is_symlink() or getattr(value, 'st_file_attributes', 0) & 0x400:
+                    raise ValueError('Generated cleanup refuses Git/reparse entry')
+                if entry.is_dir(follow_symlinks=False):
+                    pending.append(Path(entry.path))
+                elif entry.is_file(follow_symlinks=False) and _readonly_stat(value):
+                    yield Path(entry.path)
 
 
 @contextmanager
@@ -117,14 +129,17 @@ def immutable_build_fixture(builder, reference_site=None):
             raise ValueError('Fixture destination resolves outside generated scope')
         return True
 
-    def peer_for(relative, expected, size, mutable_source=None):
+    def eligible_peer(relative, size, mutable_source=None, source_stat=None):
         peer = reference / relative
-        if not _regular(peer) or peer.resolve() != peer or not _readonly(peer) or peer.stat().st_size != size:
+        # Reject unusable peers before resolving/hashing them or their source.
+        # Content equality remains mandatory immediately before every link.
+        # Inspect the current entry once; do not cache identity, attributes or
+        # content across copies. All three checks concern this same fresh stat.
+        value = _regular_stat(peer)
+        if value is None or not _readonly_stat(value) or value.st_size != size or peer.resolve() != peer:
             return None
-        if mutable_source is not None and os.path.samefile(mutable_source, peer):
+        if mutable_source is not None and os.path.samestat(source_stat or mutable_source.stat(), value):
             raise ValueError('Editable source shares immutable reference inode')
-        if _sha_file(peer) != expected:
-            return None
         return peer
 
     def detach(path):
@@ -138,37 +153,39 @@ def immutable_build_fixture(builder, reference_site=None):
             # A private writable old output may also be replaced by the proven link.
             _unlink_generated_file(destination)
         os.link(peer, destination)
-        if not os.path.samefile(peer, destination) or not _readonly(peer) or not _readonly(destination):
+        peer_stat, destination_stat = peer.stat(), destination.stat()
+        if not os.path.samestat(peer_stat, destination_stat) or not _readonly_stat(peer_stat) or not _readonly_stat(destination_stat):
             raise AssertionError('Immutable fixture hardlink identity failed')
         peers.add(peer)
 
     def copy(src, dst, *args, **kwargs):
         src, dst = Path(src).absolute(), Path(dst).absolute()
-        if generated(dst) and source in src.parents and _regular(src):
-            expected = _sha_file(src)
-            peer = peer_for(src.relative_to(source), expected, src.stat().st_size, src)
-            if peer is not None:
+        is_generated = generated(dst)
+        source_stat = _regular_stat(src) if is_generated and source in src.parents else None
+        if source_stat is not None:
+            peer = eligible_peer(src.relative_to(source), source_stat.st_size, src, source_stat)
+            if peer is not None and _sha_file(src) == _sha_file(peer):
                 link(peer, dst)
                 stats['linkedCopies'] += 1
                 return str(dst)
-        if generated(dst):
+        if is_generated:
             detach(dst)
         return original_copy(src, dst, *args, **kwargs)
 
     def write_bytes(dst, raw):
         dst = Path(dst).absolute()
-        if generated(dst) and dst.name.endswith('-pack.bin'):
+        is_generated = generated(dst)
+        if is_generated and dst.name.endswith('-pack.bin'):
             root = next(root for root in reversed(owned) if root in dst.parents)
             relative = dst.relative_to(root)
             if 'assets' in relative.parts:
                 relative = Path(*relative.parts[relative.parts.index('assets'):])
-                expected = hashlib.sha256(raw).hexdigest()
-                peer = peer_for(relative, expected, len(raw))
-                if peer is not None:
+                peer = eligible_peer(relative, len(raw))
+                if peer is not None and hashlib.sha256(raw).hexdigest() == _sha_file(peer):
                     link(peer, dst)
                     stats['linkedPacks'] += 1
                     return len(raw)
-        if generated(dst):
+        if is_generated:
             detach(dst)
         return original_write(dst, raw)
 
@@ -201,5 +218,6 @@ def immutable_build_fixture(builder, reference_site=None):
         if owned:
             raise AssertionError('Immutable fixture escaped its staging lifetime')
         for peer in peers:
-            if not peer.exists() or not _readonly(peer):
+            value = _regular_stat(peer)
+            if value is None or not _readonly_stat(value):
                 raise AssertionError('Immutable reference readonly peer was changed')

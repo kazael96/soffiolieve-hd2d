@@ -1,0 +1,6596 @@
+{
+  "scope": "CANONICAL_READY_FIXTURE_DATA_ONLY_QUALIFY_PRIVATE_BEFORE_ADOPTION_NO_SPECIES_APPROVAL",
+  "native117SHA256": "99d163a62883ec6f7ae96e2a04d7903320d6cd757697017297088051ed08c8f4",
+  "stages": [
+    {
+      "name": "prepare",
+      "context": {},
+      "variant": 0
+    },
+    {
+      "name": "store",
+      "context": {
+        "phase": 0,
+        "storing": true
+      },
+      "variant": 0
+    },
+    {
+      "name": "release",
+      "context": {
+        "phase": 1
+      },
+      "variant": 1
+    }
+  ],
+  "fractions": [
+    0,
+    0.05,
+    0.18,
+    0.3,
+    0.45,
+    0.6,
+    0.82,
+    1
+  ],
+  "profiles": [
+    505,
+    504
+  ],
+  "roles": [
+    "p1",
+    "p2"
+  ],
+  "expectedContexts": 24,
+  "expectedRED": "Original505 store produces missing metadata / NaN, while prepare/release finite; preserve all old callbacks. RED must fail actualfinite assertion, not setup or text/hash.",
+  "expectedGREEN": "24real native event contexts /192key groups, 8Session24turns4hit4fail; PP1/native117target7/damage2x/purity preserved, no store release or audio injection.",
+  "expectedNativeSessions": 8,
+  "expectedNativeTurns": 24,
+  "sourceContexts": "Actual GEN5.Session505/504 native Bide prepare event and original PatratMoves.bideEvent store/release;4hit4no-damage-fail; no injected phase/outcome",
+  "inlineDefinitions": {
+    "scope": "PRIVATE_SIX_BODY_AUTHORED_CLOCK_ONLY_NOT_EXCLUSIVITY_OR_COMMAND_APPROVAL",
+    "bodySpecies": [
+      496,
+      499,
+      502,
+      505,
+      507,
+      509
+    ],
+    "bodyProfileVariants": 194,
+    "preserved509Controls": [
+      10,
+      45
+    ],
+    "incomingRealNativeProfiles": 13,
+    "definitions": [
+      {
+        "profile": {
+          "species": 496,
+          "id": 15,
+          "name": "Taglio",
+          "kind": "leafBlade",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-15",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:15:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 21,
+          "name": "Schianto",
+          "kind": "tailSlam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-21",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:21:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 22,
+          "name": "Frustata",
+          "kind": "vineWhip",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-22",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "496:22:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 33,
+          "name": "Azione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-33",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:33:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 35,
+          "name": "Avvolgibotta",
+          "kind": "squeeze",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-35",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:35:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 43,
+          "name": "Fulmisguardo",
+          "kind": "meanLook",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-43",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:43:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 72,
+          "name": "Megassorbim.",
+          "kind": "drain",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-72",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "496:72:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 73,
+          "name": "Parassiseme",
+          "kind": "seed",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-73",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": false,
+          "color": "#abdb75"
+        },
+        "catalogKey": "496:73:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 74,
+          "name": "Crescita",
+          "kind": "grow",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-74",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:74:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 113,
+          "name": "Schermoluce",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-113",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#f5b5e6"
+        },
+        "catalogKey": "496:113:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 115,
+          "name": "Riflesso",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-115",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#f5b5e6"
+        },
+        "catalogKey": "496:115:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 148,
+          "name": "Flash",
+          "kind": "electricWave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-148",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:148:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 164,
+          "name": "Sostituto",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-164",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:164:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 165,
+          "name": "Scontro",
+          "kind": "struggle",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-165",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:165:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 202,
+          "name": "Gigassorbim.",
+          "kind": "drain",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-202",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "496:202:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 216,
+          "name": "Ritorno",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-216",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:216:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 218,
+          "name": "Frustrazione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-218",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:218:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 219,
+          "name": "Salvaguardia",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-219",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:219:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 241,
+          "name": "Giornodisole",
+          "kind": "sunCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-241",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "496:241:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 259,
+          "name": "Attaccalite",
+          "kind": "roar",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-259",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "496:259:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 263,
+          "name": "Facciata",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-263",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:263:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 269,
+          "name": "Provocazione",
+          "kind": "roar",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-269",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "496:269:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 332,
+          "name": "Aeroassalto",
+          "kind": "airCut",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-332",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#cde9ef"
+        },
+        "catalogKey": "496:332:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 348,
+          "name": "Fendifoglia",
+          "kind": "leafBlade",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-348",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "496:348:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 378,
+          "name": "Strizzata",
+          "kind": "squeeze",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-378",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "496:378:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 380,
+          "name": "Gastroacido",
+          "kind": "sludgeJet",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-380",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#b98bd5"
+        },
+        "catalogKey": "496:380:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 437,
+          "name": "Verdebufera",
+          "kind": "leafStorm",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-437",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "496:437:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 447,
+          "name": "Laccioerboso",
+          "kind": "vineWhip",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-447",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "496:447:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 489,
+          "name": "Arrotola",
+          "kind": "coil",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-489",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#b98bd5"
+        },
+        "catalogKey": "496:489:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 496,
+          "id": 536,
+          "name": "Vorticerba",
+          "kind": "leafVortex",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-496-536",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "496:536:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 33,
+          "name": "Azione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-33",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:33:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 36,
+          "name": "Riduttore",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-36",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:36:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 39,
+          "name": "Colpocoda",
+          "kind": "tailPound",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-39",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:39:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 46,
+          "name": "Boato",
+          "kind": "roar",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-46",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:46:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 52,
+          "name": "Braciere",
+          "kind": "flameJet",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-52",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "499:52:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 53,
+          "name": "Lanciafiamme",
+          "kind": "flameJet",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-53",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "499:53:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 111,
+          "name": "Ricciolscudo",
+          "kind": "curl",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-111",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:111:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 123,
+          "name": "Smog",
+          "kind": "smoke",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-123",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b98bd5"
+        },
+        "catalogKey": "499:123:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 126,
+          "name": "Fuocobomba",
+          "kind": "flameJet",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-126",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "499:126:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 164,
+          "name": "Sostituto",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-164",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:164:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 165,
+          "name": "Scontro",
+          "kind": "struggle",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-165",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:165:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 205,
+          "name": "Rotolamento",
+          "kind": "roll",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-205",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#c5b48f"
+        },
+        "catalogKey": "499:205:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 216,
+          "name": "Ritorno",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-216",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:216:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 218,
+          "name": "Frustrazione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-218",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:218:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 241,
+          "name": "Giornodisole",
+          "kind": "sunCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-241",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "499:241:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 249,
+          "name": "Spaccaroccia",
+          "kind": "counterPalm",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-249",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "499:249:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 261,
+          "name": "Fuocofatuo",
+          "kind": "spiritWind",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-261",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "499:261:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 263,
+          "name": "Facciata",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-263",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:263:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 269,
+          "name": "Provocazione",
+          "kind": "roar",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-269",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "499:269:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 280,
+          "name": "Breccia",
+          "kind": "karate",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-280",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "499:280:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 292,
+          "name": "Sberletese",
+          "kind": "palmFlurry",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-292",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "499:292:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 316,
+          "name": "Segugio",
+          "kind": "watch",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-316",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:316:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 317,
+          "name": "Rocciotomba",
+          "kind": "rockVolley",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-317",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#c5b48f"
+        },
+        "catalogKey": "499:317:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 360,
+          "name": "Vortexpalla",
+          "kind": "gyro",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-360",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#d2dfe0"
+        },
+        "catalogKey": "499:360:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 372,
+          "name": "Garanzia",
+          "kind": "ambush",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-372",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "499:372:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 374,
+          "name": "Lancio",
+          "kind": "throw",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-374",
+          "frames": 152,
+          "impact": 73,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "499:374:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 394,
+          "name": "Fuococarica",
+          "kind": "flameRush",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-394",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "499:394:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 447,
+          "name": "Laccioerboso",
+          "kind": "vineWhip",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-447",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "499:447:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 457,
+          "name": "Zuccata",
+          "kind": "headRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-457",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#c5b48f"
+        },
+        "catalogKey": "499:457:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 488,
+          "name": "Nitrocarica",
+          "kind": "flameRush",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-488",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "499:488:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 523,
+          "name": "Battiterra",
+          "kind": "groundStamp",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-523",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "ground",
+          "target": "foe",
+          "damage": true,
+          "color": "#cbb182"
+        },
+        "catalogKey": "499:523:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 526,
+          "name": "Cuordileone",
+          "kind": "rally",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-526",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "499:526:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 528,
+          "name": "Sprizzalampo",
+          "kind": "flameRush",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-528",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffec86"
+        },
+        "catalogKey": "499:528:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 535,
+          "name": "Marchiafuoco",
+          "kind": "flameRush",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-535",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "499:535:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 14,
+          "name": "Danzaspada",
+          "kind": "swordDance",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-14",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:14:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 15,
+          "name": "Taglio",
+          "kind": "leafBlade",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-15",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:15:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 33,
+          "name": "Azione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-33",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:33:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 39,
+          "name": "Colpocoda",
+          "kind": "tailPound",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-39",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:39:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 55,
+          "name": "Pistolacqua",
+          "kind": "waterPulse",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-55",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:55:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 56,
+          "name": "Idropompa",
+          "kind": "hydroJet",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-56",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:56:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 57,
+          "name": "Surf",
+          "kind": "waterPulse",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-57",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:57:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 59,
+          "name": "Bora",
+          "kind": "iceWind",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-59",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b5ecff"
+        },
+        "catalogKey": "502:59:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 91,
+          "name": "Fossa",
+          "kind": "burrow",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-91",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#cbb182"
+        },
+        "catalogKey": "502:91:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 116,
+          "name": "Focalenergia",
+          "kind": "focus",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-116",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:116:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 164,
+          "name": "Sostituto",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-164",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:164:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 165,
+          "name": "Scontro",
+          "kind": "struggle",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-165",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:165:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 210,
+          "name": "Tagliofuria",
+          "kind": "furySlash",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-210",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#c3db77"
+        },
+        "catalogKey": "502:210:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 216,
+          "name": "Ritorno",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-216",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:216:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 218,
+          "name": "Frustrazione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-218",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:218:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 227,
+          "name": "Ripeti",
+          "kind": "encourage",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-227",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:227:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 240,
+          "name": "Pioggiadanza",
+          "kind": "rainCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-240",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:240:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 249,
+          "name": "Spaccaroccia",
+          "kind": "counterPalm",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-249",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "502:249:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 258,
+          "name": "Grandine",
+          "kind": "hailCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-258",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#b5ecff"
+        },
+        "catalogKey": "502:258:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 263,
+          "name": "Facciata",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-263",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:263:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 269,
+          "name": "Provocazione",
+          "kind": "roar",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-269",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "502:269:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 279,
+          "name": "Vendetta",
+          "kind": "counterPalm",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-279",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "502:279:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 332,
+          "name": "Aeroassalto",
+          "kind": "airCut",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-332",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#cde9ef"
+        },
+        "catalogKey": "502:332:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 346,
+          "name": "Docciascudo",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-346",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:346:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 352,
+          "name": "Idropulsar",
+          "kind": "waterPulse",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-352",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:352:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 374,
+          "name": "Lancio",
+          "kind": "throw",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-374",
+          "frames": 152,
+          "impact": 73,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "502:374:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 401,
+          "name": "Idrondata",
+          "kind": "tailSlam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-401",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:401:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 404,
+          "name": "Forbice X",
+          "kind": "furySlash",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-404",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#c3db77"
+        },
+        "catalogKey": "502:404:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 447,
+          "name": "Laccioerboso",
+          "kind": "vineWhip",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-447",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "502:447:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 453,
+          "name": "Acquagetto",
+          "kind": "waterRush",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-453",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:453:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 503,
+          "name": "Idrovampata",
+          "kind": "waterPulse",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-503",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:503:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 514,
+          "name": "Nemesi",
+          "kind": "retaliate",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-514",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "502:514:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 502,
+          "id": 534,
+          "name": "Conchilama",
+          "kind": "shellSlash",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-502-534",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "502:534:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 15,
+          "name": "Taglio",
+          "kind": "leafBlade",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-15",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:15:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 21,
+          "name": "Schianto",
+          "kind": "tailSlam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-21",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:21:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 28,
+          "name": "Turbosabbia",
+          "kind": "sandKick",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-28",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": false,
+          "color": "#cbb182"
+        },
+        "catalogKey": "505:28:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 33,
+          "name": "Azione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-33",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:33:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 43,
+          "name": "Fulmisguardo",
+          "kind": "meanLook",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-43",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:43:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 44,
+          "name": "Morso",
+          "kind": "crunch",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-44",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "505:44:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 67,
+          "name": "Colpo Basso",
+          "kind": "lowKick",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-67",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "505:67:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 86,
+          "name": "Tuononda",
+          "kind": "electricWave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-86",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#ffec86"
+        },
+        "catalogKey": "505:86:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 87,
+          "name": "Tuono",
+          "kind": "electricWave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-87",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffec86"
+        },
+        "catalogKey": "505:87:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 91,
+          "name": "Fossa",
+          "kind": "burrow",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-91",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#cbb182"
+        },
+        "catalogKey": "505:91:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 95,
+          "name": "Ipnosi",
+          "kind": "hypnosis",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-95",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#f5b5e6"
+        },
+        "catalogKey": "505:95:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 109,
+          "name": "Stordiraggio",
+          "kind": "psybeam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-109",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#b9a1ed"
+        },
+        "catalogKey": "505:109:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 113,
+          "name": "Schermoluce",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-113",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#f5b5e6"
+        },
+        "catalogKey": "505:113:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 117,
+          "name": "Pazienza",
+          "kind": "bide",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-117",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": true,
+          "color": "#e5edf4",
+          "phase": 0,
+          "storing": false
+        },
+        "catalogKey": "505:117:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 148,
+          "name": "Flash",
+          "kind": "electricWave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-148",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:148:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 158,
+          "name": "Iperzanna",
+          "kind": "crunch",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-158",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:158:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 162,
+          "name": "Superzanna",
+          "kind": "superFang",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-162",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:162:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 164,
+          "name": "Sostituto",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-164",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:164:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 165,
+          "name": "Scontro",
+          "kind": "struggle",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-165",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:165:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 197,
+          "name": "Individua",
+          "kind": "watch",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-197",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#eeb887"
+        },
+        "catalogKey": "505:197:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 212,
+          "name": "Malosguardo",
+          "kind": "meanLook",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-212",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:212:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 216,
+          "name": "Ritorno",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-216",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:216:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 218,
+          "name": "Frustrazione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-218",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:218:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 226,
+          "name": "Staffetta",
+          "kind": "encourage",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-226",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:226:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 240,
+          "name": "Pioggiadanza",
+          "kind": "rainCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-240",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#8bdded"
+        },
+        "catalogKey": "505:240:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 241,
+          "name": "Giornodisole",
+          "kind": "sunCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-241",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "505:241:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 242,
+          "name": "Sgranocchio",
+          "kind": "crunch",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-242",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "505:242:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 244,
+          "name": "Psicamis\u00f9",
+          "kind": "focus",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-244",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:244:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 247,
+          "name": "Palla Ombra",
+          "kind": "psywave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-247",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b9a1ed"
+        },
+        "catalogKey": "505:247:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 249,
+          "name": "Spaccaroccia",
+          "kind": "counterPalm",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-249",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "505:249:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 263,
+          "name": "Facciata",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-263",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:263:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 374,
+          "name": "Lancio",
+          "kind": "throw",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-374",
+          "frames": 152,
+          "impact": 73,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "505:374:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 447,
+          "name": "Laccioerboso",
+          "kind": "vineWhip",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-447",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "505:447:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 495,
+          "name": "Cortesia",
+          "kind": "bow",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-495",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:495:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 514,
+          "name": "Nemesi",
+          "kind": "retaliate",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-514",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:514:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 526,
+          "name": "Cuordileone",
+          "kind": "rally",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-526",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "505:526:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 117,
+          "name": "Pazienza",
+          "kind": "bide",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-117",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": true,
+          "color": "#e5edf4",
+          "phase": 0,
+          "storing": true
+        },
+        "catalogKey": "505:117:bide-store",
+        "context": {
+          "storing": true
+        },
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 505,
+          "id": 117,
+          "name": "Pazienza",
+          "kind": "bide",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-505-117",
+          "frames": 160,
+          "impact": 49,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4",
+          "phase": 1,
+          "storing": false
+        },
+        "catalogKey": "505:117:bide-release",
+        "context": {
+          "phase": 1
+        },
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 33,
+          "name": "Azione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-33",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:33:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 36,
+          "name": "Riduttore",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-36",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:36:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 43,
+          "name": "Fulmisguardo",
+          "kind": "meanLook",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-43",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:43:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 44,
+          "name": "Morso",
+          "kind": "crunch",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-44",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "507:44:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 46,
+          "name": "Boato",
+          "kind": "roar",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-46",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:46:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 57,
+          "name": "Surf",
+          "kind": "waterPulse",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-57",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#8bdded"
+        },
+        "catalogKey": "507:57:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 86,
+          "name": "Tuononda",
+          "kind": "electricWave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-86",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#ffec86"
+        },
+        "catalogKey": "507:86:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 91,
+          "name": "Fossa",
+          "kind": "burrow",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-91",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#cbb182"
+        },
+        "catalogKey": "507:91:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 164,
+          "name": "Sostituto",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-164",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:164:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 165,
+          "name": "Scontro",
+          "kind": "struggle",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-165",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:165:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 179,
+          "name": "Contropiede",
+          "kind": "flail",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-179",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "507:179:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 216,
+          "name": "Ritorno",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-216",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:216:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 218,
+          "name": "Frustrazione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-218",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:218:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 240,
+          "name": "Pioggiadanza",
+          "kind": "rainCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-240",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#8bdded"
+        },
+        "catalogKey": "507:240:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 241,
+          "name": "Giornodisole",
+          "kind": "sunCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-241",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "507:241:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 242,
+          "name": "Sgranocchio",
+          "kind": "crunch",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-242",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "507:242:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 247,
+          "name": "Palla Ombra",
+          "kind": "psywave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-247",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b9a1ed"
+        },
+        "catalogKey": "507:247:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 249,
+          "name": "Spaccaroccia",
+          "kind": "counterPalm",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-249",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#eeb887"
+        },
+        "catalogKey": "507:249:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 263,
+          "name": "Facciata",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-263",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:263:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 270,
+          "name": "Altruismo",
+          "kind": "encourage",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-270",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:270:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 316,
+          "name": "Segugio",
+          "kind": "watch",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-316",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:316:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 317,
+          "name": "Rocciotomba",
+          "kind": "rockVolley",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-317",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#c5b48f"
+        },
+        "catalogKey": "507:317:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 332,
+          "name": "Aeroassalto",
+          "kind": "airCut",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-332",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#cde9ef"
+        },
+        "catalogKey": "507:332:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 387,
+          "name": "Ultimascelta",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-387",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:387:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 416,
+          "name": "Gigaimpatto",
+          "kind": "gigaRush",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-416",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:416:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 514,
+          "name": "Nemesi",
+          "kind": "retaliate",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-514",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:514:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 526,
+          "name": "Cuordileone",
+          "kind": "rally",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-526",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "507:526:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 507,
+          "id": 528,
+          "name": "Sprizzalampo",
+          "kind": "flameRush",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-507-528",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#ffec86"
+        },
+        "catalogKey": "507:528:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 0,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 15,
+          "name": "Taglio",
+          "kind": "leafBlade",
+          "chapter": true,
+          "nativeEffects": true,
+          "key": "chapter-509-15",
+          "frames": 110,
+          "impact": 52,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5ffc2"
+        },
+        "catalogKey": "509:15:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 28,
+          "name": "Turbosabbia",
+          "kind": "sandKick",
+          "frames": 112,
+          "impact": 58,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "purrloin-28",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:28:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 86,
+          "name": "Tuononda",
+          "kind": "electricWave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-86",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#ffec86"
+        },
+        "catalogKey": "509:86:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 154,
+          "name": "Sfuriate",
+          "kind": "furySlash",
+          "frames": 124,
+          "impact": 55,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "nativeEffects": true,
+          "key": "purrloin-154",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:154:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 163,
+          "name": "Lacerazione",
+          "kind": "furySlash",
+          "frames": 112,
+          "impact": 52,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "nativeEffects": true,
+          "key": "purrloin-163",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:163:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 164,
+          "name": "Sostituto",
+          "kind": "shellGuard",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-164",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "509:164:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 165,
+          "name": "Scontro",
+          "kind": "struggle",
+          "frames": 126,
+          "impact": 59,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "nativeEffects": true,
+          "key": "purrloin-165",
+          "color": "#e4d3bf",
+          "phase": 0
+        },
+        "catalogKey": "509:165:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 168,
+          "name": "Furto",
+          "kind": "thief",
+          "chapter": true,
+          "nativeEffects": true,
+          "key": "route3-509-168",
+          "frames": 126,
+          "impact": 59,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e9f2ff"
+        },
+        "catalogKey": "509:168:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 216,
+          "name": "Ritorno",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-216",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "509:216:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 218,
+          "name": "Frustrazione",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-218",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "509:218:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 228,
+          "name": "Inseguimento",
+          "kind": "ambush",
+          "frames": 106,
+          "impact": 48,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "nativeEffects": true,
+          "key": "purrloin-228",
+          "color": "#ba9bcf",
+          "phase": 0
+        },
+        "catalogKey": "509:228:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 240,
+          "name": "Pioggiadanza",
+          "kind": "rainCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-240",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#8bdded"
+        },
+        "catalogKey": "509:240:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 241,
+          "name": "Giornodisole",
+          "kind": "sunCall",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-241",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "color": "#ffad6a"
+        },
+        "catalogKey": "509:241:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 247,
+          "name": "Palla Ombra",
+          "kind": "psywave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-247",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b9a1ed"
+        },
+        "catalogKey": "509:247:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 252,
+          "name": "Bruciapelo",
+          "kind": "counterPalm",
+          "frames": 86,
+          "impact": 35,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "nativeEffects": true,
+          "key": "purrloin-252",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:252:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 259,
+          "name": "Attaccalite",
+          "kind": "roar",
+          "frames": 124,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "purrloin-259",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:259:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 263,
+          "name": "Facciata",
+          "kind": "bodyRam",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-263",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5edf4"
+        },
+        "catalogKey": "509:263:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 269,
+          "name": "Provocazione",
+          "kind": "roar",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-269",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "509:269:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 274,
+          "name": "Assistente",
+          "kind": "encourage",
+          "frames": 116,
+          "impact": 54,
+          "attachment": "hand",
+          "target": "self",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "purrloin-274",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:274:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 289,
+          "name": "Scippo",
+          "kind": "watch",
+          "frames": 132,
+          "impact": 62,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "purrloin-289",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:289:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 332,
+          "name": "Aeroassalto",
+          "kind": "airCut",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-332",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#cde9ef"
+        },
+        "catalogKey": "509:332:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 372,
+          "name": "Garanzia",
+          "kind": "ambush",
+          "frames": 118,
+          "impact": 57,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "nativeEffects": true,
+          "key": "purrloin-372",
+          "color": "#ba9bcf",
+          "phase": 0
+        },
+        "catalogKey": "509:372:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 373,
+          "name": "Divieto",
+          "kind": "seal",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-373",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#b3a1d5"
+        },
+        "catalogKey": "509:373:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 389,
+          "name": "Sbigoattacco",
+          "kind": "ambush",
+          "frames": 100,
+          "impact": 44,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "nativeEffects": true,
+          "key": "purrloin-389",
+          "color": "#ba9bcf",
+          "phase": 0
+        },
+        "catalogKey": "509:389:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 400,
+          "name": "Nottesferza",
+          "kind": "furySlash",
+          "frames": 128,
+          "impact": 63,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "nativeEffects": true,
+          "key": "purrloin-400",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:400:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 417,
+          "name": "Congiura",
+          "kind": "focus",
+          "frames": 134,
+          "impact": 65,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "purrloin-417",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:417:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 421,
+          "name": "Ombrartigli",
+          "kind": "furySlash",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-421",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "hand",
+          "target": "foe",
+          "damage": true,
+          "color": "#b9a1ed"
+        },
+        "catalogKey": "509:421:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 445,
+          "name": "Incanto",
+          "kind": "bow",
+          "frames": 130,
+          "impact": 62,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "purrloin-445",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:445:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 447,
+          "name": "Laccioerboso",
+          "kind": "vineWhip",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-509-447",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#abdb75"
+        },
+        "catalogKey": "509:447:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 468,
+          "name": "Unghiaguzze",
+          "kind": "swordDance",
+          "frames": 132,
+          "impact": 64,
+          "attachment": "hand",
+          "target": "self",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "purrloin-468",
+          "color": "#ffedba",
+          "phase": 0
+        },
+        "catalogKey": "509:468:catalog",
+        "context": {},
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 509,
+          "id": 289,
+          "name": "Scippo",
+          "kind": "watch",
+          "frames": 132,
+          "impact": 62,
+          "attachment": "mouth",
+          "target": "self",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "purrloin-289",
+          "color": "#ffedba",
+          "phase": 1
+        },
+        "catalogKey": "509:289:snatch-phase1",
+        "context": {
+          "phase": 1
+        },
+        "incomingOnly": false,
+        "nativeMap": 1,
+        "preservedWholeCompositeControl": false
+      },
+      {
+        "profile": {
+          "species": 495,
+          "id": 15,
+          "name": "Taglio",
+          "kind": "leafBlade",
+          "chapter": true,
+          "nativeEffects": true,
+          "key": "chapter-495-15",
+          "frames": 110,
+          "impact": 52,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": true,
+          "color": "#e5ffc2"
+        },
+        "caseKind": "impact",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 498,
+          "id": 52,
+          "name": "Braciere",
+          "frames": 120,
+          "impact": 65,
+          "key": "tepig-52"
+        },
+        "caseKind": "fire",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 501,
+          "id": 55,
+          "name": "Pistolacqua",
+          "frames": 126,
+          "impact": 68,
+          "key": "oshawott-55"
+        },
+        "caseKind": "water",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 504,
+          "id": 44,
+          "name": "Morso",
+          "frames": 126,
+          "impact": 60,
+          "kind": "attack",
+          "phase": 0,
+          "key": "patrat-44"
+        },
+        "caseKind": "bite",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 495,
+          "id": 35,
+          "name": "Avvolgibotta",
+          "frames": 138,
+          "impact": 72,
+          "key": "snivy-35"
+        },
+        "caseKind": "constricted",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 495,
+          "id": 43,
+          "name": "Fulmisguardo",
+          "frames": 100,
+          "impact": 46,
+          "key": "snivy-43"
+        },
+        "caseKind": "intimidated",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 495,
+          "id": 148,
+          "name": "Flash",
+          "kind": "electricWave",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-495-148",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": false,
+          "color": "#e5edf4"
+        },
+        "caseKind": "distracted",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 495,
+          "id": 73,
+          "name": "Parassiseme",
+          "kind": "seed",
+          "frames": 124,
+          "impact": 70,
+          "attachment": "leaf",
+          "target": "foe",
+          "damage": false,
+          "nativeEffects": true,
+          "key": "snivy-73",
+          "color": "#a4dd68",
+          "phase": 0
+        },
+        "caseKind": "alert",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 495,
+          "id": 22,
+          "name": "Frustata",
+          "frames": 108,
+          "impact": 51,
+          "key": "snivy-22"
+        },
+        "caseKind": "whip",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 501,
+          "id": 59,
+          "name": "Bora",
+          "kind": "iceWind",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-501-59",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b5ecff"
+        },
+        "caseKind": "ice",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 562,
+          "id": 466,
+          "name": "Funestovento",
+          "kind": "spiritWind",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-562-466",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "mouth",
+          "target": "foe",
+          "damage": true,
+          "color": "#b9a1ed"
+        },
+        "caseKind": "spectral",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 499,
+          "id": 523,
+          "name": "Battiterra",
+          "kind": "groundStamp",
+          "chapter": true,
+          "training": true,
+          "nativeEffects": true,
+          "key": "training-499-523",
+          "frames": 126,
+          "impact": 60,
+          "attachment": "ground",
+          "target": "foe",
+          "damage": true,
+          "color": "#cbb182"
+        },
+        "caseKind": "ground",
+        "sourceContext": {},
+        "incomingOnly": true,
+        "nativeMap": null
+      },
+      {
+        "profile": {
+          "species": 504,
+          "id": 117,
+          "name": "Pazienza",
+          "frames": 144,
+          "impact": 67,
+          "kind": "release",
+          "phase": 1,
+          "target": "foe",
+          "damage": true,
+          "key": "patrat-117-release"
+        },
+        "caseKind": "release",
+        "sourceContext": {
+          "phase": 1
+        },
+        "incomingOnly": true,
+        "nativeMap": null
+      }
+    ],
+    "nativePrograms": {
+      "14": {
+        "sha256": "6c2ac109b0cde4ca21aedf02e6bf2b858bbbda442e379efc1eaa45cdbd6edd9d",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          133
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "15": {
+        "sha256": "af7ce3e8f85e5e72dd6acf1346409f5bd905e5a2c3380cfbf840f4e253c52aa8",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          80
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "21": {
+        "sha256": "c23da33b60529eda8f66921931b635cc1d1326120e3a08a9b90bc32c21f5a4fc",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          76
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "22": {
+        "sha256": "7e18970a776a77f3cac71ff6e757fbada050ad002ea695aa4e5fc990c9073e46",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          100
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "28": {
+        "sha256": "05ced75dd265c61d3358a87dfe4fd528a65f9837861e933cdedb6b446f3f3e51",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          128
+        ],
+        "voiceCountsP1": [
+          5
+        ],
+        "voiceCountsP2": [
+          5
+        ]
+      },
+      "33": {
+        "sha256": "1fbf69c465d0490960eab8643b800dbcb97d5ded0d3de1c6cf85f0cf35785f02",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          72
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "35": {
+        "sha256": "021c73b79dac6ded0e292071d9f998a389d53e9deb820fe1fc65a0f81710fe1f",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          196
+        ],
+        "voiceCountsP1": [
+          11
+        ],
+        "voiceCountsP2": [
+          11
+        ]
+      },
+      "36": {
+        "sha256": "5bd561aae8eaa688fe713bc277a3177372d6676c713eb37de35aaa1764ec5846",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          79
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "39": {
+        "sha256": "812c44307042b8df07aefe878abe0cbd94a5738a67194e6e634d90b03e3899ea",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          88
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "43": {
+        "sha256": "dd5f5bb0af1067a2fcdd513f5e417c88dcaaa9f33af3dc3b2bbc4bbadb6e1e0f",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          126
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "44": {
+        "sha256": "f70fdb68846d6afc22aae17527575cc6d7fb6357cee8b8fd41a37f754d69d897",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          40
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "46": {
+        "sha256": "36537d91db1ed052673061ba2abb69ce4818eed588c03064c5592411388b11d3",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          200
+        ],
+        "voiceCountsP1": [
+          0
+        ],
+        "voiceCountsP2": [
+          0
+        ]
+      },
+      "52": {
+        "sha256": "7086ea96bf30c423bd7e9ad86ea86b888e473b89ee4b402694776513373188ec",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          104
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "53": {
+        "sha256": "e0dbd9b04602478fd1e417249881b075e3655aa1c1e09c19a4342098caef92d2",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          147
+        ],
+        "voiceCountsP1": [
+          6
+        ],
+        "voiceCountsP2": [
+          6
+        ]
+      },
+      "55": {
+        "sha256": "d3c52a5e18480628044cf9032a17ad75208c644201422029df1a91186c4095ab",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          85
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "56": {
+        "sha256": "78d5803880ae4159fb6fdd4c80acbf3a99548198d70dbe52c50fad04dcc86f33",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          179
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "57": {
+        "sha256": "be3715751dd30af28187b0cf49c217aa93028948b1d8bc25c30b15ab2a579608",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          211
+        ],
+        "voiceCountsP1": [
+          5
+        ],
+        "voiceCountsP2": [
+          5
+        ]
+      },
+      "59": {
+        "sha256": "513734bc122bf10ab88cab4c2b1bb4099ce168cd8535add1eaf37841569332e7",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          236
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "67": {
+        "sha256": "42b2f20b92673f42399368e4bc1c03f0fbd863ae206341cef558d1e76de76648",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          90
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "72": {
+        "sha256": "494980818b3bc50db374dcfce8091527a0a42d0e9a54202ffe637c9b7f22df90",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          181
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "73": {
+        "sha256": "6c74846e28fa60720cd7e5c499dd27e93e457e9202bd98e3f4e41cc82cfe090c",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          168
+        ],
+        "voiceCountsP1": [
+          7
+        ],
+        "voiceCountsP2": [
+          7
+        ]
+      },
+      "74": {
+        "sha256": "fe8185e1c3146fc757f2d0095d8eedd4cbae8ec7de5f6a14188b4b553a3010ba",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          102
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "86": {
+        "sha256": "9540eae0743723b8ef0516c0c31773e79eb3862e0823a8cd7545543cb15960fb",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          205
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "87": {
+        "sha256": "73a79b82ce19d2336f59fc2a5c5ea7cc826338c17fd3059221fcd9f8608bf502",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          162
+        ],
+        "voiceCountsP1": [
+          5
+        ],
+        "voiceCountsP2": [
+          5
+        ]
+      },
+      "91": {
+        "sha256": "93a9270ecee924d2f234befa1836849f003e9b16735aecef3f22b6646a1bf760",
+        "variantCount": 2,
+        "phaseMap": [
+          0,
+          1
+        ],
+        "nativeFrames": [
+          179,
+          310
+        ],
+        "voiceCountsP1": [
+          3,
+          4
+        ],
+        "voiceCountsP2": [
+          3,
+          4
+        ]
+      },
+      "95": {
+        "sha256": "5c4f72980a3b897845bc175732d298f312f4692f389b60fee75d8d496a97ac83",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          146
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "109": {
+        "sha256": "54331e58a4cc46309299e1f87d7f255c19da68be0d45cc7d97b8582c65b47490",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          259
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "111": {
+        "sha256": "723961cacace71b20ff4c6427b11dec1308045d9d81b05ce67e3bea1c75760ef",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          137
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "113": {
+        "sha256": "631fa473dfa521e51b26356aebf1e83b9b3fc44cecd863448580093d67f029af",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          180
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "115": {
+        "sha256": "0738ea6dd581f4ee13bd1b24963bf591fa7695670aae5f253a78b4005428d38a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          123
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "116": {
+        "sha256": "627cae3d265a185c497d320d2b81cfcb1247f5d4387c7b9f2963780073551348",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          111
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "117": {
+        "sha256": "99d163a62883ec6f7ae96e2a04d7903320d6cd757697017297088051ed08c8f4",
+        "variantCount": 2,
+        "phaseMap": [
+          0,
+          1
+        ],
+        "nativeFrames": [
+          191,
+          72
+        ],
+        "voiceCountsP1": [
+          4,
+          3
+        ],
+        "voiceCountsP2": [
+          4,
+          3
+        ]
+      },
+      "123": {
+        "sha256": "ccd3f77d5dd6c4226bde679043c15ad0dbbfb4b70389238de0124f326c78ef34",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          126
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "126": {
+        "sha256": "00378f57506fc5830b5715c62204da4d856a004208ab2933a6609d89de3582cf",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          213
+        ],
+        "voiceCountsP1": [
+          6
+        ],
+        "voiceCountsP2": [
+          6
+        ]
+      },
+      "148": {
+        "sha256": "b468e6d1f1ee4ad0562b9661809d48d59bfb282afa7d3de396dd5e569b7d500a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          142
+        ],
+        "voiceCountsP1": [
+          8
+        ],
+        "voiceCountsP2": [
+          8
+        ]
+      },
+      "154": {
+        "sha256": "80fefd70b5e0967912c262f30d740fdb60287c8d7f8abd3d584893629a53e0f6",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          34
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "158": {
+        "sha256": "eb1789843c9c1190e7ab0fd180e42ad7a10cdf43c83fe274d488a0e11eff1d86",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          96
+        ],
+        "voiceCountsP1": [
+          1
+        ],
+        "voiceCountsP2": [
+          1
+        ]
+      },
+      "162": {
+        "sha256": "fbc2a483a5e8f43c6879ffe6a49ac5971805e0851941115417e798134593a0bc",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          85
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "163": {
+        "sha256": "03b9c7bb876ea9c96b930b4176ab214c25aaf8ff213efde065e495159474ca47",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          94
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "164": {
+        "sha256": "0af56a7d32c9f4f7d3ed64c6aecd8a1f19b9b4f2d804926abeb7bffe19d3d675",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          93
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "165": {
+        "sha256": "f2c46e151a02916a68e9392bef70bf03c41cb2af67623ee0c573ebf85074a580",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          132
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "168": {
+        "sha256": "53a9fa30afc8531dbe56fdf872d10217b12f2ef0f029ef866d53a1c3033c75f7",
+        "variantCount": 2,
+        "phaseMap": [
+          0,
+          1
+        ],
+        "nativeFrames": [
+          121,
+          215
+        ],
+        "voiceCountsP1": [
+          3,
+          5
+        ],
+        "voiceCountsP2": [
+          3,
+          5
+        ]
+      },
+      "179": {
+        "sha256": "13251f9ee7a92a639a95f872e79a272fb79c3306c350f360ffae0495fa23208e",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          288
+        ],
+        "voiceCountsP1": [
+          7
+        ],
+        "voiceCountsP2": [
+          7
+        ]
+      },
+      "197": {
+        "sha256": "eace3762a2bfb26b98314a5a4c3c38c2cd5eb1de03c215da8a868f6625b180f0",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          137
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "202": {
+        "sha256": "2364378a44cdeb77cda7414c95ca79dcaa38b9fe31a9be723fc1a0bd21b87de3",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          156
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "205": {
+        "sha256": "32b1fb984afe1982f59d8576a297cedbdaa5074292251399039c050d50bffbb4",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          112
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "210": {
+        "sha256": "8a16d09eb363ed9cc153a5750c0ca014d0778fb4ae8a8a1897cabc4c27616592",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          141
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "212": {
+        "sha256": "47845fffdc7dfc0584f5b2751dcdcc124bb26a62c53b563ed0d64e88ad8c3662",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          152
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "216": {
+        "sha256": "ea25ffb5fe8edec50101f39fac6b65e1464a9cc2fbfed3f450ca89d069169765",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          137
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "218": {
+        "sha256": "c06e25564e48376b3239a873008fd06edc9b89fca8b0e178d9f8e51b1ff106e8",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          251
+        ],
+        "voiceCountsP1": [
+          7
+        ],
+        "voiceCountsP2": [
+          7
+        ]
+      },
+      "219": {
+        "sha256": "9f73ab2b6a7799b63e40eea113f41d61b80817c1b32a62262b0eaa42501bd9c2",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          137
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "226": {
+        "sha256": "a1b480f69dcea0a8cd5a37332953fba6425f3046f21f551b8db2e2b72b7f6b2a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          120
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "227": {
+        "sha256": "4228b5cf8288564d1f73370b33e6cb2caee0189302ae119c446bab6533f8e6de",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          177
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "228": {
+        "sha256": "7fcd97ee350567c95eb538cb7e4e24e9045596e7f979e6569615987676ef975f",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          124
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "240": {
+        "sha256": "70728699be3449d94743f82447203c9513f3882e51e1b875e85cf3627030cba9",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          156
+        ],
+        "voiceCountsP1": [
+          1
+        ],
+        "voiceCountsP2": [
+          1
+        ]
+      },
+      "241": {
+        "sha256": "50a7c750ed5a60dedec491d361bd3f5be848529e27259463f75f07753fa9541a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          145
+        ],
+        "voiceCountsP1": [
+          5
+        ],
+        "voiceCountsP2": [
+          5
+        ]
+      },
+      "242": {
+        "sha256": "a92d660a4c13a7be6302357b05ebfad19274ad8335ef5d23162bf616261db98a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          115
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "244": {
+        "sha256": "e6285f048008b6c0fe815ddc1108e13a4d6300ba2a48fc359f76cb1eacc94ae7",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          157
+        ],
+        "voiceCountsP1": [
+          1
+        ],
+        "voiceCountsP2": [
+          1
+        ]
+      },
+      "247": {
+        "sha256": "509a4e2d74f552f93750349d2074809131e3fd3c5fa2052a7bfeef0728ea5fad",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          161
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "249": {
+        "sha256": "18d78cb53fba39ab0fee799a7a57f011f84a112ae2bf8c09cbc3fd95ee8add5b",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          182
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "252": {
+        "sha256": "ea88bd26847db6374def9e2fb91959754d10e0225c7d0e5ffd19f06de9ca64b3",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          114
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "258": {
+        "sha256": "5629335eacdc330e6261cb0894fd8e2ae5805b7ab6752f814c84ce61a9ab605b",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          176
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "259": {
+        "sha256": "c916ea36b35f5f030cbea7953747087e32e0d97414578cf12014347233b7a42c",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          185
+        ],
+        "voiceCountsP1": [
+          7
+        ],
+        "voiceCountsP2": [
+          7
+        ]
+      },
+      "261": {
+        "sha256": "2bafe3392b59490cf738f34125087a7c16f442a1814630fe0abba30086e41ad2",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          118
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "263": {
+        "sha256": "0fab09d81ecb4d7eb4306e4c9125b0dccf01be6d0b324b40b78fabe1d6fc62b1",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          114
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "269": {
+        "sha256": "7a55c4c8dff1c1895b43f4a97ca9acb18ce9d20186d69688589fc4de19415e78",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          184
+        ],
+        "voiceCountsP1": [
+          7
+        ],
+        "voiceCountsP2": [
+          7
+        ]
+      },
+      "270": {
+        "sha256": "31dcf8ec17b88a426e32954a0f925ccafa3f04af75a866e03201a2ca86526a36",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          86
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "274": {
+        "sha256": "560432a2898bab151282ac4070930c91087cd42f8d68bfb838c66f126fe6d523",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          161
+        ],
+        "voiceCountsP1": [
+          11
+        ],
+        "voiceCountsP2": [
+          11
+        ]
+      },
+      "279": {
+        "sha256": "f186d6656d0c2a75ca9dd7c448711afc515a35f071dd48188545bfce4d9642d4",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          253
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "280": {
+        "sha256": "116b7983b1e99dfcd1327ee054e28236e367439d9722ef3b2616b197f34fa5e6",
+        "variantCount": 2,
+        "phaseMap": [
+          0,
+          1
+        ],
+        "nativeFrames": [
+          151,
+          132
+        ],
+        "voiceCountsP1": [
+          3,
+          2
+        ],
+        "voiceCountsP2": [
+          3,
+          2
+        ]
+      },
+      "289": {
+        "sha256": "cdcc25a8b84c8684624b8ccc56c5ffa0e686e7d903b1db60b57b9981df895647",
+        "variantCount": 2,
+        "phaseMap": [
+          0,
+          1
+        ],
+        "nativeFrames": [
+          54,
+          96
+        ],
+        "voiceCountsP1": [
+          1,
+          4
+        ],
+        "voiceCountsP2": [
+          1,
+          4
+        ]
+      },
+      "292": {
+        "sha256": "0d0fd593951ddd5c84c74ce77ce7cf834d4df7a2d4cce73324f750993aa2afee",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          56
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "316": {
+        "sha256": "58860aaf573c4b571f5492e6a6fbd3ac4d65a8b6e8587398f97f29867bf01518",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          92
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "317": {
+        "sha256": "bef5919e14ba3012f8e1954af122b289022c542914c6e030db083dcf5807f40e",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          125
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "332": {
+        "sha256": "9dee7970e8e358b040446860ee029a6c3a42a6eca1a45dac0abc6c8b949bb4b4",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          118
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "346": {
+        "sha256": "6d067223e28f1f21bd1d0ba484af8e7dcf63157c3ec900b633dc29f4b64ae961",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          175
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "348": {
+        "sha256": "8db22c3037548d46fdd7812fbf9a28de182860823a8f1f94869a80b3f4b87f25",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          189
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "352": {
+        "sha256": "901b6d9799110e666d4f9885b0b2d74bf0578f56d829f5d06cb10113f2bd8a23",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          255
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "360": {
+        "sha256": "d7dd8d0f0e99d1939cdd2cfa8b9541764c67749ac377fb67d3e1867c2e78ccb4",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          135
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "372": {
+        "sha256": "d58f3412ab1ebe666bc2a28482e8bd728319e7432a06ece90a5f1812cf0cc558",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          100
+        ],
+        "voiceCountsP1": [
+          5
+        ],
+        "voiceCountsP2": [
+          5
+        ]
+      },
+      "373": {
+        "sha256": "1182b24c7b43895858bc559db641c177684fc0900f993998a7f53aa9e7baa5d3",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          131
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "374": {
+        "sha256": "f74385b75267d3d1fabaccf2780a1fd5d770635ca6ea016d1af7e8d0edf29c2a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          111
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "378": {
+        "sha256": "468af1d4e936beecf3a8202b3eee10779e97d830b7277aa320c424dfe87a50c5",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          138
+        ],
+        "voiceCountsP1": [
+          1
+        ],
+        "voiceCountsP2": [
+          1
+        ]
+      },
+      "380": {
+        "sha256": "40ed95c3c39ee52de54da8577d609b00592a693b4a26fed2cff9c0de4652bf96",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          178
+        ],
+        "voiceCountsP1": [
+          6
+        ],
+        "voiceCountsP2": [
+          6
+        ]
+      },
+      "387": {
+        "sha256": "1f78c62841d09e3a1d744a4434c35cda0ba71ea65fff23deaa197ba906e5256a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          136
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "389": {
+        "sha256": "7e4dd9ba8e792c4b71fa59a84a222e662cfb126b4b19898e32614319889e7b3b",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          87
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "394": {
+        "sha256": "9bec12b51fddd3e923daf397e8899323f872331295caba25b96a1ba1634389c2",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          208
+        ],
+        "voiceCountsP1": [
+          8
+        ],
+        "voiceCountsP2": [
+          8
+        ]
+      },
+      "400": {
+        "sha256": "313c053762334a8cb4a3ee7787e07bec4c5455c02d16bc9e45b2af78e023d9ef",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          129
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "401": {
+        "sha256": "6e2c01af2f8cadc05189b54e934f48b26c787a32fd9aea929ee76a93b9b4e1e0",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          169
+        ],
+        "voiceCountsP1": [
+          5
+        ],
+        "voiceCountsP2": [
+          5
+        ]
+      },
+      "404": {
+        "sha256": "06acc9fb29a20acdce282e76569f432908ada572cbfd3fb533fcc5e1c9c13972",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          102
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "416": {
+        "sha256": "2ef57d3e7d03790edb8f933f7409fd30b7bb2b413878db0bb045d15c78b5a9fd",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          182
+        ],
+        "voiceCountsP1": [
+          7
+        ],
+        "voiceCountsP2": [
+          7
+        ]
+      },
+      "417": {
+        "sha256": "0bbdaf91f316597e33ba5e9d6b6a89166cc4e650819c190a79c221b5fc977517",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          149
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "421": {
+        "sha256": "a5bd63ea7be45b968eb3eeb5bdfcc24008146503a200d2f7dd90f11ef8b508ca",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          110
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "437": {
+        "sha256": "ebec97a5a5210a8cd08a424d92b87b603f8018f558dcbce7e116237fa626a6be",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          175
+        ],
+        "voiceCountsP1": [
+          5
+        ],
+        "voiceCountsP2": [
+          5
+        ]
+      },
+      "445": {
+        "sha256": "845e7ac10ab9801a9ba346620814eebfb16958196ccdce0149bcd47eaba584bb",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          140
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "447": {
+        "sha256": "3608b3a233b60759e61d8fed7b3da59c5c8b98d0736944a8ea32977200948504",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          99
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "453": {
+        "sha256": "f232f853bd5310ff1ec9be39ae1a20efab1c7be55d0bbf03796eeadfa8259dac",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          177
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "457": {
+        "sha256": "e7249df28755cc1fffeb2b313759dbff24260641a3058823c0692f791bdbf97a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          142
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "466": {
+        "sha256": "3cafaad6e4fc2ef4cda5d2ceed6024ff7d28f53eccc358d242a2918a6b71362e",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          146
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "468": {
+        "sha256": "5eb335a1425d2b6b04954e3143bb3e7fed5a47456d34030c97e5c6d6dce66e29",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          160
+        ],
+        "voiceCountsP1": [
+          18
+        ],
+        "voiceCountsP2": [
+          18
+        ]
+      },
+      "488": {
+        "sha256": "0ed86ded62110934af5ed34d0216495ebca1221775923d1110d18cda25228812",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          268
+        ],
+        "voiceCountsP1": [
+          8
+        ],
+        "voiceCountsP2": [
+          8
+        ]
+      },
+      "489": {
+        "sha256": "b5fa1e5800ccc0558891d464f2973debdf36d8b1e63fb5fa83883f30b7902424",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          177
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "495": {
+        "sha256": "42485a3f05bdd572a6d5947e570e990de007621d1f669378a6c06a231102e5b8",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          177
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "503": {
+        "sha256": "ceb463980b553bd4591a0b4a17dd25b51928b446737617c2eae1babd460f2fd4",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          188
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "514": {
+        "sha256": "958688f6566bc614918c3e92fd1ea3fe9b8715de3b8b88284277d36e11354b38",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          119
+        ],
+        "voiceCountsP1": [
+          8
+        ],
+        "voiceCountsP2": [
+          8
+        ]
+      },
+      "523": {
+        "sha256": "b7c98a436f6f9353c12a3db0319da08f6ab8f2b3d7e1ab2e0976178bd4ea2aa5",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          84
+        ],
+        "voiceCountsP1": [
+          5
+        ],
+        "voiceCountsP2": [
+          5
+        ]
+      },
+      "526": {
+        "sha256": "e6e3088232d7682ff2f27bf51731e5e3eac635538fd1ef316439ac4e1b40864a",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          176
+        ],
+        "voiceCountsP1": [
+          2
+        ],
+        "voiceCountsP2": [
+          2
+        ]
+      },
+      "528": {
+        "sha256": "5b820347330c7cbd8648d1787597f6a6f5ff39b31c14696616565c2267425a28",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          212
+        ],
+        "voiceCountsP1": [
+          6
+        ],
+        "voiceCountsP2": [
+          6
+        ]
+      },
+      "534": {
+        "sha256": "c792dbf6ce5193f26cd791800dd2da048ff529ed0d38b6a79c69ebf9e06edae5",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          114
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      },
+      "535": {
+        "sha256": "e2034e8483501121b3e262f7de46c80fa4c216fc0d1247ea0cd4379eef361949",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          153
+        ],
+        "voiceCountsP1": [
+          4
+        ],
+        "voiceCountsP2": [
+          4
+        ]
+      },
+      "536": {
+        "sha256": "7b9554169d5726519b5c19978ed5157ea550235d4d80368991038ee2de8f4b14",
+        "variantCount": 1,
+        "phaseMap": [
+          0
+        ],
+        "nativeFrames": [
+          164
+        ],
+        "voiceCountsP1": [
+          3
+        ],
+        "voiceCountsP2": [
+          3
+        ]
+      }
+    },
+    "realSourceLandmarks": {
+      "coreWind": [
+        0,
+        0.05,
+        0.18,
+        0.2,
+        0.23,
+        0.3,
+        0.45,
+        0.57,
+        0.6,
+        0.74,
+        0.82,
+        0.92,
+        0.94,
+        1
+      ],
+      "sourceLines": [
+        "DemoMoves.sample34-44",
+        "TrainingMoves.sample133-153",
+        "SpeciesMoves.part local consumers full6",
+        "reviewed original8key source sheets"
+      ],
+      "extraKeys": "Actual impact,contact release+0.08, sinusoid zero/extrema only from active recipe, real BR age keys, original NativeVisual task edges/steps and actual mapped audio starts/stops. All<=duration and<=256.",
+      "notExclusivityProof": true
+    },
+    "storePrerequisite": "Species.timeline store nativeAnchor0/customImpact0 exact proposed c045..; audio[]/events/visual/frames unmodified.",
+    "metadataEncoding": "UTF8 explicit / JSON ensure_ascii=True / nativeRAW original",
+    "originalParentMaps": {
+      "496": 0,
+      "499": 0,
+      "502": 1,
+      "505": 0,
+      "507": 0,
+      "509": 1
+    }
+  },
+  "metadataEncoding": "UTF8_JSON_ASCII_ESCAPED_NATIVE_BYTES_DISTINCT_FROM_LF_TEXT"
+}

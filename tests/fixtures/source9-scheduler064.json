@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "currentLF": {
+    "bytes": 11402,
+    "sha256": "5e87f4e0541a4b905ade52fa2bd2337eb7ef71e84f5d09223686a0df49b47781"
+  },
+  "originalActualBeforeRAW": {
+    "bytes": 10458,
+    "sha256": "8a6f08ae6aaf607576a51da5990f21c2519dd937711ecee21960dde666ed8adf"
+  },
+  "originalActualBeforeLF": {
+    "bytes": 10458,
+    "sha256": "8a6f08ae6aaf607576a51da5990f21c2519dd937711ecee21960dde666ed8adf"
+  },
+  "beforeArchive": "source9-scheduler064/actual-before.cjs",
+  "operation": {
+    "before": "module.exports=eighteenBodyUnitStages;",
+    "after": "function source9NativeLoopUnitStages(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const name='source9-native-loop064.test.cjs',selected=files.filter(f=>f.split(/[\\\\/]/).at(-1)===name);\n if(!selected.length)return eighteenBodyUnitStages(files,options);if(selected.length!==1)throw Error('Ambiguous SOURCE9 native-loop test basename');\n const rest=files.filter(f=>f!==selected[0]),previous=rest.length?eighteenBodyUnitStages(rest,options):[],{exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;\n if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n return [...previous,['unit-source9-native-loop064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected[0]]]];\n}\nmodule.exports=source9NativeLoopUnitStages;",
+    "inverseExact": true
+  },
+  "newFile": "source9-native-loop064.test.cjs",
+  "oldFiles": 439,
+  "newFiles": 440,
+  "oldUnitOwners": 64,
+  "newUnitOwners": 65,
+  "CLI": 106,
+  "Node": 2573,
+  "Python": 96
+}

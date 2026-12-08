@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "beforeLF": {
+    "bytes": 15430,
+    "sha256": "fba33b7e8f45fe148c026ef14971a2b8ddcae8b7e6a10fc362a07743b5d5ca46"
+  },
+  "currentLF": {
+    "bytes": 16672,
+    "sha256": "8a93d58a13c7af9b4b382c9ac49c2b9db594ae4a21a06615de229f99d69ece33"
+  },
+  "operation": {
+    "before": "module.exports=scolipedeSubstituteFourUnitStages064;",
+    "after": "// Form the entire historical map first. Remove only BP from its assigned\n// ordinary argv; never rebalance any other file or protected owner.\nfunction battlePresentationBoundedUnitStages064(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const name='battle-presentation064.test.cjs',selected=files.filter(f=>f.split(/[\\\\/]/).at(-1)===name);if(selected.length>1)throw Error('Ambiguous BP presentation test basename');\n const previous=scolipedeSubstituteFourUnitStages064(files,options);if(!selected.length)return previous;\n const file=selected[0],owners=previous.filter(q=>q[2].includes(file));if(owners.length!==1||!/^unit-\\d+-of-\\d+$/.test(owners[0][0]))throw Error('BP presentation must have exactly one ordinary owner');\n const owner=owners[0],pruned=previous.flatMap(q=>{if(q!==owner)return[q];const args=q[2].filter(a=>a!==file);return args.some(a=>a.endsWith('.test.cjs'))?[[q[0],q[1],args]]:[];});\n return [...pruned,['unit-battle-presentation064',owner[1],['--expose-gc','--max-old-space-size=400','--test',isolationFlag(options.nodeVersion),'--test-concurrency=1',file]]];\n}\nmodule.exports=battlePresentationBoundedUnitStages064;"
+  },
+  "comparisonOnly": true,
+  "scope": "Only one ordinary argv loses BP. All other old assignments/argv remain exact. Current full inventory466/91unit/132CLI/2607Node/96Python.",
+  "Node": 2607,
+  "Python": 96,
+  "files": 466,
+  "unitOwners": 91,
+  "CLI": 132,
+  "ownedNames": 27,
+  "owner": "unit-battle-presentation064"
+}

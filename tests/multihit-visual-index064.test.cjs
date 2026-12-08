@@ -9,7 +9,7 @@ function host(){
  vm.runInContext(fs.readFileSync(path.resolve(__dirname,'../src/battle-events.js'),'utf8'),c,{filename:'battle-events.js'});
  const start=ui.indexOf('async function playBattleEvents('),end=ui.indexOf("\n$('animationSpeed')",start);assert.ok(start>=0&&end>start);
  const lines=ui.split(/\r?\n/),fn=prefix=>{const line=lines.find(s=>s.startsWith(prefix));assert.ok(line,prefix);return line;};
- vm.runInContext(ui.slice(start,end)+'\n'+fn('function captureVisualContext(')+'\n'+fn('function moveVisualMultihit(')+'\n'+fn('function moveVisualHitEvents(')+'\n'+fn('function moveVisualContext(')+'\n'+fn('async function playNativeMove('),c,{filename:'actual-battle-ui-functions.js'});
+ require('./helpers/current-substitute-ui-dependencies064.cjs')(c,ui);vm.runInContext(ui.slice(start,end)+'\n'+fn('function captureVisualContext(')+'\n'+fn('function moveVisualMultihit(')+'\n'+fn('function moveVisualHitEvents(')+'\n'+fn('function moveVisualContext(')+'\n'+fn('async function playNativeMove('),c,{filename:'actual-battle-ui-functions.js'});
  return{c,calls,pauses};
 }
 

@@ -14,7 +14,7 @@ function read(file,variant='candidate'){
  }
  if(!['game.js','battle-ground.js','double-battles.js'].includes(file))return current;
  let controlled=current,shared=null;if(file==='battle-ground.js'){shared=section(current,contract.fullStart,contract.fullEnd);controlled=replace(controlled,shared,'');}
- const inverse=contract.operations.filter(op=>op.file===file).slice().reverse();assert(inverse.length,'Missing declared native602 inverse');for(const op of inverse)controlled=replace(controlled,op.after,op.before,op.count);
+ const inverse=contract.operations.filter(op=>op.file===file).map(op=>{if(file!=='double-battles.js'||op.after!=='window.DoubleBattles={framingActors,')return op;const lineage=require('./native-rocktomb-four-lineage064.cjs');lineage.whole(file,current);const witness=lineage.currentChunk064(file,current,op.after),after='window.DoubleBattles={readSupport548,framingActors,';assert.equal(witness.split(after).length,2,'Only the exact declared current support-reader export may surround native602 framing');assert.equal(op.before,'window.DoubleBattles={');assert.equal(op.count,1);return{...op,after,before:'window.DoubleBattles={readSupport548,'};}).reverse();assert(inverse.length,'Missing declared native602 inverse');for(const op of inverse)controlled=replace(controlled,op.after,op.before,op.count);
  if(shared){controlled=replace(controlled,contract.fullEnd,shared+contract.fullEnd);assert.equal(section(controlled,contract.fullStart,contract.fullEnd),shared,'Every control must retain the identical current full-silhouette helper bytes');}
  // Prove the baseline differs only by the reviewed602 changes, even if an
  // unrelated future C11 correction changes other current source bytes.

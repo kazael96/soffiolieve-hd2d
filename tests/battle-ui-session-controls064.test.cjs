@@ -45,6 +45,7 @@ const uiSource=fs.readFileSync(sourcePath('battle-ui.js'),'utf8');
 function extract(from,to){const a=uiSource.indexOf(from),b=uiSource.indexOf(to,a);assert(a>=0&&b>a);return uiSource.slice(a,b);}
 function ui(h){const c=h.c,mutations=[],caption={hidden:false,textContent:'new-action'};
  Object.assign(c,{busy:false,finished:false,storyBattle:null,labBattle:false,trainer:false,escapedBattle:false,partner:{spriteId:572,name:'Minccino'},enemy:{spriteId:510,name:'Liepard'},visualState:{p1:{},p2:{}},visualBattleContext:{},captureVisualContext(){},syncVisualVolatiles(){mutations.push(['sync',c.session]);},snapshotPartner(){mutations.push(['snapshot',c.session]);},updateBattle(){mutations.push(['update',c.session]);},log(text){mutations.push(['log',c.session,text]);},$:()=>caption});
+ require('./helpers/current-substitute-ui-dependencies064.cjs')(c,uiSource);
  c.session.battle.log=[];c.session.act=()=>c.session.battle.log.push('old-turn-event');return{c,mutations,caption};
 }
 function installTurn(h){vm.runInContext(extract('async function turn(', '\nfunction renderParty'),h.c,{filename:'battle-ui.js:actual-turn'});}

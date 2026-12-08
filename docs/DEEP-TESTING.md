@@ -1,5 +1,21 @@
 # Collaudo approfondito e riproducibile
 
+## Isolamento del solo BP34 dopo la mappa90 · 7 dicembre 2026
+
+Attesi466 file,91 processi unitari, un builder e40 runtime:132 CLI,2606 callback Node e96 test Python. Il file reale `battle-presentation064.test.cjs` contiene34 callback e viene estratto soltanto dopo aver formato tutti i90 argv storici: il suo bucket ordinario perde quel solo percorso, gli altri file non sono ridistribuiti e gli82 owner protetti conservano gli argv esatti.
+
+Il nuovo `unit-battle-presentation064` usa `--expose-gc --max-old-space-size=400 --test` con isolamento direttamente posseduto, concorrenza1 e il backend già esistente:180s, RSS400MiB, CPU2, log8MiB, nessun retry. I nomi espliciti del supervisore diventano27. Il proprietario storico `unit-native-tail541` conserva esattamente gli argv e i34 callback, ma passa allo stesso backend Windows per applicare dal vivo il limite RSS400MiB già dichiarato. Il precedente massimo499236KiB resta un FAIL; il solo riepilogo stampato non ammette il processo. Il job Linux focused conserva il proprio comando e verificatore originali, senza nuovo ownedBudget. Non si aggiungono GC nei callback, né callback, sorgenti runtime o limiti maggiori. I20 test del registro conservano le precedenti asserzioni e aggiungono nello stesso callback finale la verifica diretta della mappa91, degli argv e dei negativi.
+
+La precedente C32 con registro131 resta una prova storica distinta: nei primi tre gruppi ordinari quattro callback BP hanno fallito il controllo RSS. Il PASS privato isolato34 sul medesimo file e programmi non certifica automaticamente il nuovo registro o il backend: servono i controlli reali Scheduler20 e owned-mode dopo l'integrazione. Non sono dedotti PASS Linux, nuova suite completa, qualità grafica o pubblicazione.
+
+
+## Registro dopo integrazione110 · 7 dicembre 2026
+
+Attesi 466 file, 90 processi unitari, un builder e 40 runtime: 131 CLI, 2606 callback Node e 96 test Python. I cinque callback reali del supervisore si aggiungono ai 2601 precedenti, senza un nuovo proprietario dedicato; gli 82 argv protetti restano identici e gli otto bucket ordinari includono il nuovo file reale. Le qualifiche private chiuse sono 13 proprietari / 124 callback e addon quattro / 42, compresi i 17 callback del figlio Tepig verificati dal parent StageRunner. Non sono una nuova suite completa.
+
+Il workflow conserva l’unico build e i 19 comandi browser Linux nel loro ordine. L’intero sito passa a Windows con confronto di inventario, byte e SHA-256; il runner completo rimane seriale e Pages attende entrambi i gate. Il supervisore è Windows-only, con 25 nomi espliciti: nessun PASS Linux è dedotto. La suite permanente sulla candidata C32 resta da eseguire; nessun esito CLI certifica ascolto PCM, Android fisico, qualità globale o pubblicazione.
+
+
 La suite distingue test del motore, della storia, degli asset e dei pixel del browser. Un esito positivo vale per la build e gli scenari indicati, non significa assenza assoluta di bug.
 
 ## Esecuzione automatica
@@ -106,3 +122,23 @@ C21 be31d14b contiene399programmi verificati contro389sorgenti e10programmi ZIP;
 Il sorgente attuale rimuove soltanto le due eccezioni del pitch frontale: ritorna alla regia Taglio esistente verso62°. Test diretti sul canonico: RED69/2, GREEN71/71,83input ricontrollati, owner chiusi. Sono ancora obbligatori nuova build e replay visivo del suo codice; il PASS CPU non certifica il protagonista visibile.
 
 Per Minccino i sei disegni schematici sono respinti per identità. Il corpo nativo conserva invece gli otto fotogrammi RGBA esatti e i quattro estremi legacy nel prototipo separato. La prima decomposizione dinamica della coda conserva OAM/NANR ma fallisce tre confronti RGBA: non è integrata né tollerata. Si studia un unico layer composto prima della trasformazione nativa, senza nuovi contatti495 o ricerche di pose. È materiale di lavoro, non animazione541 completata. PR58 resta DRAFT, pubblico0.63; standby bloccato e nessun controllo del PC.
+
+
+### Isolamento dei ritorni fisici C24 · 1 dicembre2026
+
+La suite C24/r2 completa94fasi:92PASS e2FAIL, tutti40runtime PASS e22734input invariati. Conservare il FAIL del gruppo5 a180566ms e quello nativo455764KiB. La successiva ricollocazione del solo bounded-QA non basta: il gruppo scade ancora e quel tentativo viene rimosso. I rispettivi RED/GREEN dei controlli strutturali non certificavano il suo budget complessivo.
+
+La diagnostica sincrona osserva18callback completi di `opelucid-returns` per83930ms; il19esimo è ancora attivo al timeout. Il file contiene21callback e23ambienti con159programmi ciascuno, entro la cache256voci/96MiB: non emerge un overflow della cache o uno stallo di Yamask. Non aggiungere GC, yield o nuovi limiti per mascherare questi dati.
+
+Il file dei ritorni fisici ha ora un processo CPU dedicato, come gli itinerari del Percorso10. L'estrazione avviene dopo il raggruppamento storico: tutti gli altri52argv restano identici; reinserendo il file si ricostruiscono tutti53argv originali. Restano428file, ognuno una volta, otto gruppi ordinari e tutte le dediche precedenti. Il totale diventa54fasi unitarie, un builder e40runtime:95CLI. Conservare180s/log8MiB per fase, flag originali Windows/Linux/Node22/24 e assenza di gruppi vuoti. Il nuovo owner mantiene i flag ordinari: e' isolamento CPU, non una misura o un limite RSS400MiB.
+
+Solo il manual UNIT locale572 usa cataloghi completi moves/species derivati una volta dai programmi GEN5 originali, verificati e clonati indipendentemente per host. Nessuna Session/Dex sostitutiva; accessi alle API non offerte falliscono. Gli altri programmi, gli asset R6, i33corpi precedenti e il cleanup restano invariati. Il controllo aggiuntivo d'integrita' porta la coppia a34callback; il comando standard richiede34PASS/zero skip e rifiuta16/33parziali, conservando180s/heap400MiB/RSS409600KiB/log8MiB. Il confronto diretto passa a361028KiB; quello standard a333828KiB. Sono prove UNIT locali, non approvazione grafica o misura degli FPS del gioco.
+
+I nuovi controlli dello scheduler devono fallire sulla vecchia collocazione, poi provare ricostruzione storica, unicita', flag e inventari piccoli/solo-CPU/custom. L'isolamento richiede ancora l'esecuzione dei due processi interessati e la nuova suite95 completa; non trasferire un PASS dai tentativi precedenti o dalla sola preparazione del codice.
+# Estensione del registro nativo · 2 dicembre2026
+
+Il registro corrente contiene 430 file e 55 processi unitari: con builder e 40 controlli runtime sono 96 fasi CLI. I due nuovi file `native-roster-assets064.test.cjs` e `battle-visible-body064.test.cjs` condividono `unit-native-roster064`, eseguito dopo tutte le 54 assegnazioni precedenti, che restano identiche. Il processo mantiene heap400MiB, isolamento disattivato con il flag Node22/24 appropriato e concorrenza1. I 12 callback completi dello scheduler passano, compresi inventario completo, Windows/Linux, piccoli inventari, coppia incompleta e basename ambiguo. Il processo dei due file passa 3/3: questo esito mirato non certifica la suite96 completa o le animazioni di tutte le specie. I rapporti95 precedenti rimangono storici.
+
+# Estensione Tepig · 3 dicembre2026
+
+Il registro attuale comprende432 file e98 CLI:57 processi unitari, un builder,40 runtime. I due nuovi proprietari Tepig eseguono17 controlli di presentazione/audio/proiezione/lineage e un confronto separato di7294 disegni R6. Tutte le55 assegnazioni precedenti rimangono identiche; vedere DEVELOPMENT-RULES. Il PASS96 di C26 resta storico: la nuova candidata richiede la propria esecuzione completa e i replay del codice servito.

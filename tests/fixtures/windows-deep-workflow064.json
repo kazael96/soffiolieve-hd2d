@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "status": "CURRENT_WINDOWS_WORKFLOW_WITH_YAML_ONLY_COMPARATIVE_INVERSE",
+  "workflows": {
+    "qa.yml": {
+      "currentLF": {
+        "bytes": 19284,
+        "sha256": "7b73866b5fad031da0d65bb544e1bd39191f82743749d03c5ef4b9db57fdf3b3"
+      },
+      "priorLF": {
+        "bytes": 16008,
+        "sha256": "faefcbf7e25e1df5bd5b136da53b72a1f5489196859bd46480281dd663d70d81"
+      },
+      "inverseOperations": [
+        {
+          "afterLine": 33,
+          "before": "      - name: Run all automated regressions\n        run: node scripts/test-deep.cjs _site test-results/deep --python=python3\n        env:\n          SOFFIOLIEVE_CHROME_EXECUTABLE: /opt/google/chrome/chrome\n          SOFFIOLIEVE_TEST_RESULTS: test-results/deep/substitute-resource064\n      - uses: actions/upload-artifact@v4\n        if: always()\n        with:\n          name: deep-regression-report\n          path: test-results/deep\n          if-no-files-found: ignore\n",
+          "after": ""
+        },
+        {
+          "afterLine": 136,
+          "before": "",
+          "after": "      - name: Record exact candidate bytes for the Windows suite\n        run: python3 -c \"import pathlib,hashlib,json; r=pathlib.Path('_site'); fs=sorted((p for p in r.rglob('*') if p.is_file()),key=lambda p:p.relative_to(r).as_posix()); pathlib.Path('site-deep-manifest.json').write_text(json.dumps([{'relative':p.relative_to(r).as_posix(),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in fs],sort_keys=True),encoding='utf-8')\"\n      - uses: actions/upload-artifact@v4\n        with:\n          name: current-deep-candidate\n          path: _site\n          include-hidden-files: true\n          if-no-files-found: error\n      - uses: actions/upload-artifact@v4\n        with:\n          name: current-deep-candidate-proof\n          path: site-deep-manifest.json\n          if-no-files-found: error\n\n  deep-windows:\n    # Full shared stage inventory, sequential, on the supported owner backend.\n    # Linux browser commands above remain unchanged; no Linux supervisor claim.\n    needs: regression\n    runs-on: windows-2022\n    steps:\n      - uses: actions/checkout@v6\n      - uses: actions/setup-node@v6\n        with:\n          node-version: '22'\n      - uses: actions/setup-python@v6\n        with:\n          python-version: '3.13'\n      - uses: actions/download-artifact@v4\n        with:\n          name: current-deep-candidate\n          path: _site\n      - uses: actions/download-artifact@v4\n        with:\n          name: current-deep-candidate-proof\n          path: input-proof\n      - name: Verify the entire original candidate file domain\n        shell: pwsh\n        run: python -c \"import pathlib,hashlib,json; r=pathlib.Path('_site'); want=json.loads(pathlib.Path('input-proof/site-deep-manifest.json').read_text(encoding='utf-8')); actual=[{'relative':p.relative_to(r).as_posix(),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted((p for p in r.rglob('*') if p.is_file()),key=lambda p:p.relative_to(r).as_posix())]; assert actual==want, 'Transferred candidate bytes changed'\"\n      - name: Download verified base inputs for the original Python fixtures\n        shell: pwsh\n        run: curl.exe --fail --location --retry 3 https://github.com/kazael96/soffiolieve-hd2d/releases/download/v0.8/soffiolieve-demo-v08.zip -o site.zip\n      - name: Install pinned native Canvas and original isolated browser driver\n        shell: pwsh\n        run: |\n          npm install --no-save --ignore-scripts --package-lock=false @napi-rs/canvas@0.1.100 playwright@1.62.1\n          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }\n          npx --no-install playwright install chromium\n          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }\n          $qaPython = (python -c \"import sys; print(sys.executable)\").Trim()\n          $qaBrowser = (node -p \"require('playwright').chromium.executablePath()\").Trim()\n          if (!(Test-Path -LiteralPath $qaPython -PathType Leaf) -or !(Test-Path -LiteralPath $qaBrowser -PathType Leaf)) { throw 'Missing resolved owner executable' }\n          \"QA_PYTHON=$qaPython\" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append\n          \"QA_BROWSER=$qaBrowser\" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append\n      - name: Run the entire original shared regression inventory\n        shell: pwsh\n        run: node scripts/test-deep.cjs _site test-results/deep \"--python=$env:QA_PYTHON\"\n        env:\n          SOFFIOLIEVE_CHROME_EXECUTABLE: ${{ env.QA_BROWSER }}\n          SOFFIOLIEVE_TEST_RESULTS: test-results/deep/substitute-resource064\n      - uses: actions/upload-artifact@v4\n        if: always()\n        with:\n          name: deep-regression-report\n          path: test-results/deep\n          if-no-files-found: ignore\n\n"
+        }
+      ]
+    },
+    "pages.yml": {
+      "currentLF": {
+        "bytes": 15809,
+        "sha256": "db2a7bbc8d22a67e2cf2e1ca0e5da5fa31362aeee9301e67b534ae034cf9fb7b"
+      },
+      "priorLF": {
+        "bytes": 12541,
+        "sha256": "738c6dfbb55f1accf4d4957e03f4b67d1e60a869ef48db2b28a92db9280ba3d5"
+      },
+      "inverseOperations": [
+        {
+          "afterLine": 41,
+          "before": "      - name: Run all automated regressions on the built site\n        run: node scripts/test-deep.cjs _site test-results/deep --python=python3\n        env:\n          SOFFIOLIEVE_CHROME_EXECUTABLE: /opt/google/chrome/chrome\n          SOFFIOLIEVE_TEST_RESULTS: test-results/deep/substitute-resource064\n      - uses: actions/upload-artifact@v4\n        if: always()\n        with:\n          name: pages-regression-report\n          path: test-results/deep\n          if-no-files-found: ignore\n",
+          "after": ""
+        },
+        {
+          "afterLine": 144,
+          "before": "",
+          "after": "      - name: Record exact candidate bytes for the Windows suite\n        run: python3 -c \"import pathlib,hashlib,json; r=pathlib.Path('_site'); fs=sorted((p for p in r.rglob('*') if p.is_file()),key=lambda p:p.relative_to(r).as_posix()); pathlib.Path('site-deep-manifest.json').write_text(json.dumps([{'relative':p.relative_to(r).as_posix(),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in fs],sort_keys=True),encoding='utf-8')\"\n      - uses: actions/upload-artifact@v4\n        with:\n          name: current-deep-candidate\n          path: _site\n          include-hidden-files: true\n          if-no-files-found: error\n      - uses: actions/upload-artifact@v4\n        with:\n          name: current-deep-candidate-proof\n          path: site-deep-manifest.json\n          if-no-files-found: error\n"
+        },
+        {
+          "afterLine": 160,
+          "before": "",
+          "after": "  deep-windows:\n    # Full shared stage inventory, sequential, on the supported owner backend.\n    # Linux browser commands above remain unchanged; no Linux supervisor claim.\n    needs: build\n    runs-on: windows-2022\n    steps:\n      - uses: actions/checkout@v6\n      - uses: actions/setup-node@v6\n        with:\n          node-version: '22'\n      - uses: actions/setup-python@v6\n        with:\n          python-version: '3.13'\n      - uses: actions/download-artifact@v4\n        with:\n          name: current-deep-candidate\n          path: _site\n      - uses: actions/download-artifact@v4\n        with:\n          name: current-deep-candidate-proof\n          path: input-proof\n      - name: Verify the entire original candidate file domain\n        shell: pwsh\n        run: python -c \"import pathlib,hashlib,json; r=pathlib.Path('_site'); want=json.loads(pathlib.Path('input-proof/site-deep-manifest.json').read_text(encoding='utf-8')); actual=[{'relative':p.relative_to(r).as_posix(),'bytes':p.stat().st_size,'sha256':hashlib.sha256(p.read_bytes()).hexdigest()} for p in sorted((p for p in r.rglob('*') if p.is_file()),key=lambda p:p.relative_to(r).as_posix())]; assert actual==want, 'Transferred candidate bytes changed'\"\n      - name: Download verified base inputs for the original Python fixtures\n        shell: pwsh\n        run: curl.exe --fail --location --retry 3 https://github.com/kazael96/soffiolieve-hd2d/releases/download/v0.8/soffiolieve-demo-v08.zip -o site.zip\n      - name: Install pinned native Canvas and original isolated browser driver\n        shell: pwsh\n        run: |\n          npm install --no-save --ignore-scripts --package-lock=false @napi-rs/canvas@0.1.100 playwright@1.62.1\n          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }\n          npx --no-install playwright install chromium\n          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }\n          $qaPython = (python -c \"import sys; print(sys.executable)\").Trim()\n          $qaBrowser = (node -p \"require('playwright').chromium.executablePath()\").Trim()\n          if (!(Test-Path -LiteralPath $qaPython -PathType Leaf) -or !(Test-Path -LiteralPath $qaBrowser -PathType Leaf)) { throw 'Missing resolved owner executable' }\n          \"QA_PYTHON=$qaPython\" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append\n          \"QA_BROWSER=$qaBrowser\" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append\n      - name: Run the entire original shared regression inventory\n        shell: pwsh\n        run: node scripts/test-deep.cjs _site test-results/deep \"--python=$env:QA_PYTHON\"\n        env:\n          SOFFIOLIEVE_CHROME_EXECUTABLE: ${{ env.QA_BROWSER }}\n          SOFFIOLIEVE_TEST_RESULTS: test-results/deep/substitute-resource064\n      - uses: actions/upload-artifact@v4\n        if: always()\n        with:\n          name: pages-regression-report\n          path: test-results/deep\n          if-no-files-found: ignore\n\n"
+        },
+        {
+          "afterLine": 213,
+          "before": "    needs: build\n",
+          "after": "    needs: [build, deep-windows]\n"
+        }
+      ]
+    }
+  },
+  "runtimeCanonicalLF": {
+    "battle-presentation.js": {
+      "bytes": 770002,
+      "sha256": "9909d7debcebba2f4b0c016f8815785eed6d25e26be40773915ff59a39e12dd3"
+    },
+    "double-battles.js": {
+      "bytes": 20902,
+      "sha256": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9"
+    },
+    "double-rules.js": {
+      "bytes": 6659,
+      "sha256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+    },
+    "game.js": {
+      "bytes": 27177,
+      "sha256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+    },
+    "move-fx.js": {
+      "bytes": 150762,
+      "sha256": "6b915a0402313abd675d237e0cf46fd4024ddb4d6db4e39d6ce0e9cee1bc4d9e"
+    },
+    "pokemon-anim.js": {
+      "bytes": 1103652,
+      "sha256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+    },
+    "species-moves.js": {
+      "bytes": 656707,
+      "sha256": "2e411d32fc885699392caf937952bc2d06e45d02c76545dfbc025b887b3691ca"
+    },
+    "battle-ui.js": {
+      "bytes": 46102,
+      "sha256": "e0fcfddee053f9ac4fb9747c6ccc18ed616e50decc51c0474ef1f7b5a255a9b4"
+    }
+  },
+  "historicalJSCompiled": false,
+  "oldWorkflow98UsedForComparisonOnly": true
+}

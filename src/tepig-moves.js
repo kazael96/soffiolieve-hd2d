@@ -17,7 +17,7 @@
   // The tail cord and ball have the same original pivot: transform them together.
   if(role==='tail')return{rotation:a.tail*a.dir};
   if(role==='ears')return{rotation:(a.ears+sign*a.sniff*.09)*a.dir};
-  if(role==='feet'){const pivot=(back?{4:[1,-4],5:[-2,-11],6:[-12,-12]}:{4:[0,-4],5:[-1,-3],6:[0,-11]})[track];return{rotation:a.feet*sign,pivotX:pivot[0],pivotY:pivot[1]};}
+  if(role==='feet'){const pivot=(back?{4:[1,-4],5:[-2,-11],6:[-12,-12]}:{4:[0,-4],5:[-1,-3],6:[0,-11]})[track];const hoof=track===4?a.tepigRockTomb064:null;return{rotation:a.feet*sign+(hoof?hoof.forehoofRotation*a.dir:0),pivotX:pivot[0],pivotY:pivot[1],...(hoof?{y:-hoof.forehoofLift}: {})};}
   if(role==='body')return{scaleX:1+a.breath,scaleY:1+a.breath*.35};return null;
  }
  function muzzle(side,a){

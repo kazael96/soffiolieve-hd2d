@@ -6,7 +6,9 @@
    {...format,id:'soffiolievemulti',name:'Soffiolieve Multi',gameType:'multi',playerCount:4}]);
   class Session extends Single{
    constructor(p1,p2,options={}){
-    super(p1,p2,options);this.focus={p1:0,p2:0};this.selectionSlot=0;this.queued=[];
+    super(p1,p2,options);
+    for(const mon of this.battle.getAllPokemon())if(!mon.transformed&&!mon.moveSlots.some(slot=>slot.virtual))mon.baseMoveSlots=mon.moveSlots.slice();
+    this.focus={p1:0,p2:0};this.selectionSlot=0;this.queued=[];
     if(!options.doubles&&!options.ally)return;
     this.double=true;this.multi=!!options.ally;
     const previous=this.battle,Battle=previous.constructor;
@@ -24,7 +26,7 @@
      if(data.hp!==undefined)mon.sethp(Math.max(1,Math.min(mon.maxhp,data.hp)));
      if(data.status)mon.setStatus(data.status,mon,null,true);
      for(const slot of mon.moveSlots){const move=G.byMoveKey[slot.id];slot.maxpp=Math.floor(move.pp*(5+(data.ppUps||0))/5);slot.pp=Math.min(slot.maxpp,data.pp?.find(m=>m.key===slot.id)?.left??slot.maxpp);}
-     mon.baseMoveSlots=mon.moveSlots.map(m=>({...m}));
+     if(!mon.transformed&&!mon.moveSlots.some(slot=>slot.virtual))mon.baseMoveSlots=mon.moveSlots.slice();
     }
     this.cursor=0;
    }

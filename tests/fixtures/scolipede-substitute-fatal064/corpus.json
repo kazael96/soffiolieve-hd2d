@@ -1,0 +1,1862 @@
+{
+  "schema": 1,
+  "status": "PROPOSED_CORE129_BINDING_NOT_QUALIFIED",
+  "scope": "Only two original545164 fatal native UI roles; original controller/assertions unchanged; no fullscene art or all26 claim Core129 Species552188 metadata-only binding; prior qualifications not transferred.",
+  "budgets": {
+    "seconds": 180,
+    "RSSMiB": 400,
+    "CPU": 2,
+    "logMiB": 8,
+    "retry": 0
+  },
+  "expectedCore8": {
+    "battle-presentation.js": {
+      "canonicalLFBytes": 770002,
+      "canonicalLFSHA256": "9909d7debcebba2f4b0c016f8815785eed6d25e26be40773915ff59a39e12dd3"
+    },
+    "double-battles.js": {
+      "canonicalLFBytes": 20902,
+      "canonicalLFSHA256": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9"
+    },
+    "double-rules.js": {
+      "canonicalLFBytes": 6659,
+      "canonicalLFSHA256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+    },
+    "game.js": {
+      "canonicalLFBytes": 27177,
+      "canonicalLFSHA256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+    },
+    "move-fx.js": {
+      "canonicalLFBytes": 150762,
+      "canonicalLFSHA256": "6b915a0402313abd675d237e0cf46fd4024ddb4d6db4e39d6ce0e9cee1bc4d9e"
+    },
+    "pokemon-anim.js": {
+      "canonicalLFBytes": 1103652,
+      "canonicalLFSHA256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+    },
+    "species-moves.js": {
+      "canonicalLFBytes": 656707,
+      "canonicalLFSHA256": "2e411d32fc885699392caf937952bc2d06e45d02c76545dfbc025b887b3691ca"
+    },
+    "battle-ui.js": {
+      "canonicalLFBytes": 46102,
+      "canonicalLFSHA256": "e0fcfddee053f9ac4fb9747c6ccc18ed616e50decc51c0474ef1f7b5a255a9b4"
+    }
+  },
+  "core8Provenance": {
+    "id": "CORE129_PROPOSED_UNQUALIFIED",
+    "sourceMiniSHA256": "f83285a29603439c84eb71042b2cd508974a42a2c1acd114df8fd7e3d19eb8f2",
+    "base127SHA256": "c80906b472848bc7b6f6ccf7f54a7a05fd12cd4c8f77109b5517250a6d582399",
+    "onlySpecies552188Delta": true,
+    "noSource127PASStransfer": true
+  },
+  "programs": [
+    {
+      "relative": "assets/battle-data.js",
+      "canonicalLFBytes": 536719,
+      "canonicalLFSHA256": "917d9bc973f0d12bcb661a57c5ab919f00394508e406026792623b286bb226c7"
+    },
+    {
+      "relative": "battle-sim.js",
+      "canonicalLFBytes": 6650777,
+      "canonicalLFSHA256": "c7d74cd5ad50c62389db91176e74e095a71a0b75b5ac910c710ccd6ad697ebb9"
+    },
+    {
+      "relative": "training-data.js",
+      "canonicalLFBytes": 42996,
+      "canonicalLFSHA256": "8d20396f42cc664d5d404e317be97c672ccfcfad88290a36c0a17d73f40eed75"
+    },
+    {
+      "relative": "league-data.js",
+      "canonicalLFBytes": 853932,
+      "canonicalLFSHA256": "b0511381dfb504da4175a6cd199fdcb94e543b4e8969300221e5ba2c66696458"
+    },
+    {
+      "relative": "finale-data.js",
+      "canonicalLFBytes": 855556,
+      "canonicalLFSHA256": "9a9a66d24e46e059f42603e1fe727840105da03556524b2e434402451cff12dd"
+    },
+    {
+      "relative": "pokemon-visuals.js",
+      "canonicalLFBytes": 3311,
+      "canonicalLFSHA256": "2d9864b42b38c743d3907d30268bc75c6e7d52beebc7d37bed04d7061252d342"
+    },
+    {
+      "relative": "training.js",
+      "canonicalLFBytes": 2861,
+      "canonicalLFSHA256": "04e152a193bb38cc2c8c46b0d31ce359fd718d4a665a76f5eac0f23e027d8eb7"
+    },
+    {
+      "relative": "purrloin-moves.js",
+      "canonicalLFBytes": 2231,
+      "canonicalLFSHA256": "d71a7670ded4fd75ae3dfd4e9c5f9b893d92b714770bed8eccbaa54dbac1eb2c"
+    },
+    {
+      "relative": "demo-moves.js",
+      "canonicalLFBytes": 14858,
+      "canonicalLFSHA256": "ad481c28635e0844a883de044f0da5f85c3f2bf5f606851ab667ebab68ea16e3"
+    },
+    {
+      "relative": "chapter-moves.js",
+      "canonicalLFBytes": 4972,
+      "canonicalLFSHA256": "a138d50df7aec766843e64f8f3dfb58025d94cbedb921caaa767e93f92d1544a"
+    },
+    {
+      "relative": "route3-moves.js",
+      "canonicalLFBytes": 6984,
+      "canonicalLFSHA256": "89d9b01bfa5b18bb08ad9256374cdb79b4b60fa3eebdb65447eb09ff3f8d2111"
+    },
+    {
+      "relative": "species-moves.js",
+      "canonicalLFBytes": 656707,
+      "canonicalLFSHA256": "2e411d32fc885699392caf937952bc2d06e45d02c76545dfbc025b887b3691ca"
+    },
+    {
+      "relative": "tepig-moves.js",
+      "canonicalLFBytes": 8430,
+      "canonicalLFSHA256": "c4256268124e8a5287e30b624a37217eae0161eef518bba05003bcc1e00edbc4"
+    },
+    {
+      "relative": "oshawott-moves.js",
+      "canonicalLFBytes": 6567,
+      "canonicalLFSHA256": "5ca68634c416af079328aecd1910bafa88d63269f17cfeb7b12bba593bbc8ad2"
+    },
+    {
+      "relative": "patrat-moves.js",
+      "canonicalLFBytes": 9369,
+      "canonicalLFSHA256": "6e3a77b8bb4156b89775e529f23dbbcfd25c9ec0d59e264b636730212450e4fe"
+    },
+    {
+      "relative": "lillipup-moves.js",
+      "canonicalLFBytes": 4296,
+      "canonicalLFSHA256": "2ba479e28b00fa249f360938b5a2e1761dca157d3b01f3afda5942ff4ac6b418"
+    },
+    {
+      "relative": "opelucid-moves.js",
+      "canonicalLFBytes": 7706,
+      "canonicalLFSHA256": "cb3eeaeaf8b4a8e3b2b86b2399b27c6034b70d6ae79fd237e6bf78adc8fb9d51"
+    },
+    {
+      "relative": "league-moves.js",
+      "canonicalLFBytes": 7596,
+      "canonicalLFSHA256": "362eb7bcc7427dcd09ee9ecaf0c1ada58d574a3c6303a4d3c4d372a7daec16de"
+    },
+    {
+      "relative": "finale-moves.js",
+      "canonicalLFBytes": 7539,
+      "canonicalLFSHA256": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa"
+    },
+    {
+      "relative": "training-moves.js",
+      "canonicalLFBytes": 44845,
+      "canonicalLFSHA256": "fb3fec22dd8a331fb194ba60f26ec68edee3c6235689e005416863df08e8f212"
+    },
+    {
+      "relative": "liepard-moves.js",
+      "canonicalLFBytes": 588509,
+      "canonicalLFSHA256": "07c57c2cb21eb740731ea37c88dcb63cff5bde34bcc2d2d70a911b917bebabfe"
+    },
+    {
+      "relative": "minccino-moves.js",
+      "canonicalLFBytes": 77299,
+      "canonicalLFSHA256": "9abb18705b169bcc8a44110cc08ed2c5e0d08a236b0b60d2a2e9e22e8d7f6ada"
+    },
+    {
+      "relative": "battle-reactions.js",
+      "canonicalLFBytes": 4717,
+      "canonicalLFSHA256": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba"
+    },
+    {
+      "relative": "assets/move-fx-data.js",
+      "canonicalLFBytes": 2771440,
+      "canonicalLFSHA256": "4d6185f28404cec92f2e26078796aef3e88a3df0c02e03da19ff0ce311fc7b48"
+    },
+    {
+      "relative": "assets/native-audio-bank.js",
+      "canonicalLFBytes": 1344713,
+      "canonicalLFSHA256": "9b30888a34e0b386a64794db50f1c1494e5c227c4684ea5ca430c4e451a95af5"
+    },
+    {
+      "relative": "native-audio.js",
+      "canonicalLFBytes": 3093,
+      "canonicalLFSHA256": "56f3c872b42108212ecfe6f180df119a2e1c76741f6caab46bfb217c791403b7"
+    },
+    {
+      "relative": "native-visual.js",
+      "canonicalLFBytes": 9758,
+      "canonicalLFSHA256": "9dc52f843e1829204832e6c31b83601dcca98bbfa51500d84d0a9467e58422ff"
+    },
+    {
+      "relative": "battle-presentation.js",
+      "canonicalLFBytes": 770002,
+      "canonicalLFSHA256": "9909d7debcebba2f4b0c016f8815785eed6d25e26be40773915ff59a39e12dd3"
+    },
+    {
+      "relative": "move-fx.js",
+      "canonicalLFBytes": 150762,
+      "canonicalLFSHA256": "6b915a0402313abd675d237e0cf46fd4024ddb4d6db4e39d6ce0e9cee1bc4d9e"
+    },
+    {
+      "relative": "pokemon-anim.js",
+      "canonicalLFBytes": 1103652,
+      "canonicalLFSHA256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+    },
+    {
+      "relative": "emboar-moves.js",
+      "canonicalLFBytes": 9669,
+      "canonicalLFSHA256": "5ce4bc8bab7237c771e0392b686272dee848f1a9effcdde99a075bdadae90a3e"
+    },
+    {
+      "relative": "unfezant-moves.js",
+      "canonicalLFBytes": 25769,
+      "canonicalLFSHA256": "b9f7b4ce7505a08aa077c681a57de4d4772702be62c0def8409926ca5c8aed45"
+    },
+    {
+      "relative": "battle-context.js",
+      "canonicalLFBytes": 2267,
+      "canonicalLFSHA256": "6a9d83272c2b8599dafcbc05155b6f196bcf6a66549511c5f4525fb1b90d56d9"
+    },
+    {
+      "relative": "battle-events.js",
+      "canonicalLFBytes": 437,
+      "canonicalLFSHA256": "24d17714b589ce91f508da29190af3531d9175a0c0678142f19b590f0c27ccc2"
+    },
+    {
+      "relative": "battle-ground.js",
+      "canonicalLFBytes": 146749,
+      "canonicalLFSHA256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+    },
+    {
+      "relative": "game.js",
+      "canonicalLFBytes": 27177,
+      "canonicalLFSHA256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+    },
+    {
+      "relative": "native-forms.js",
+      "canonicalLFBytes": 1599,
+      "canonicalLFSHA256": "cb6c033229dda60e875a67d8b3dd0568bf9b26dcd0ecb19e78e5927e2d2bd836"
+    },
+    {
+      "relative": "assets/form-sprites.js",
+      "canonicalLFBytes": 13212,
+      "canonicalLFSHA256": "367630b77e72900647c7da7a2c81643b63ebe10940001e03d723c5cfd4d6a0c1"
+    },
+    {
+      "relative": "double-rules.js",
+      "canonicalLFBytes": 6659,
+      "canonicalLFSHA256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+    },
+    {
+      "relative": "assets/visual-camera.js",
+      "canonicalLFBytes": 1624,
+      "canonicalLFSHA256": "6748d199dc9863e53b61259062ee1813422e360322b412ee1fbd6354f39f87ac"
+    },
+    {
+      "relative": "particle-spl.js",
+      "canonicalLFBytes": 6693,
+      "canonicalLFSHA256": "c23b17e35100e810a43315ab0e54279e64f78b5857360a0f1bc48bb4131cb075"
+    },
+    {
+      "relative": "native-capture.js",
+      "canonicalLFBytes": 6395,
+      "canonicalLFSHA256": "1d33c614510068cfb45ec5dfa841386d12727cf39a73c2a6a87e1e47e6a11984"
+    },
+    {
+      "relative": "battle-environment-assets.js",
+      "canonicalLFBytes": 38212,
+      "canonicalLFSHA256": "0e51e94c98e1ce3223f3465c6c55bf874d504790c063211ff1d59c27e27a8ad1"
+    },
+    {
+      "relative": "battle-environment.js",
+      "canonicalLFBytes": 15091,
+      "canonicalLFSHA256": "2f4345a6e706b0573c2620e6029d1b99f3fec1d18721b2ffde90ea62f6e84c8e"
+    },
+    {
+      "relative": "assets/scene.js",
+      "canonicalLFBytes": 679916,
+      "canonicalLFSHA256": "f086c81e2326dc77b6053a57856cf39e8add0cb79160a4e9f71af9b8ea5f55be"
+    },
+    {
+      "relative": "opening-sprites.js",
+      "canonicalLFBytes": 6345,
+      "canonicalLFSHA256": "04ff9a6e666212ae7a305073bc2b0d3fbf2464e511dc6ba8a9964c86bad254da"
+    },
+    {
+      "relative": "opening-assets.js",
+      "canonicalLFBytes": 1599685,
+      "canonicalLFSHA256": "1c88673e96a59aa9b74263c55d94c57683572d61ca02d0a87d97e6cd930bb58f"
+    },
+    {
+      "relative": "opening-data.js",
+      "canonicalLFBytes": 4162,
+      "canonicalLFSHA256": "54022edc925131a1236b7e5b8f8de89251f73962b9d40b81fe5b87d98c445985"
+    },
+    {
+      "relative": "route3-assets.js",
+      "canonicalLFBytes": 2495041,
+      "canonicalLFSHA256": "daa5444b445e2d66d0ed56749f48c037cb1e9c3216db5ec548b0e031a79d5161"
+    },
+    {
+      "relative": "route3-data.js",
+      "canonicalLFBytes": 29305,
+      "canonicalLFSHA256": "a68a0d119efc5804892ebb162eacf880b65f2184dda560f4796d5f488e50c917"
+    },
+    {
+      "relative": "route3-bootstrap.js",
+      "canonicalLFBytes": 2204,
+      "canonicalLFSHA256": "1af20cce01c3613f5b97bd71fc6b4e606aafaed50d33bbdb62b6dbbac81f3dc9"
+    },
+    {
+      "relative": "battle-diorama.js",
+      "canonicalLFBytes": 29310,
+      "canonicalLFSHA256": "e36f3903827cedcb0ebced1d747d3ea1c21f79fa6c982a341e4ed77de57ead9f"
+    },
+    {
+      "relative": "battle-ui.js",
+      "canonicalLFBytes": 46102,
+      "canonicalLFSHA256": "e0fcfddee053f9ac4fb9747c6ccc18ed616e50decc51c0474ef1f7b5a255a9b4"
+    },
+    {
+      "relative": "game-speed.js",
+      "canonicalLFBytes": 2222,
+      "canonicalLFSHA256": "78c93eaeb124efc431b0ed8a48c0e58efb61f933985ab49fd744eda0eda791e8"
+    },
+    {
+      "relative": "runtime-assets.js",
+      "canonicalLFBytes": 9654,
+      "canonicalLFSHA256": "e7130d01eb54b1f7b72ecb889db5c708778e32975b866e904373ce43291568c9"
+    }
+  ],
+  "nativeAssets": [
+    {
+      "relative": "assets/animated/519-front.json",
+      "bytes": 7204,
+      "sha256": "779ee7247d76a1ffcf85a3b00a3e9ee7e089fc931a23f6cf29898a811bd47717"
+    },
+    {
+      "relative": "assets/animated/519-front.png",
+      "bytes": 1522,
+      "sha256": "fe8663c03076746f1e85a121d02f94adbc1ae773eb9dae1d9c5a967cad0a56da"
+    },
+    {
+      "relative": "assets/animated/519-back.json",
+      "bytes": 7123,
+      "sha256": "ff69af805ba906f3096a514cb8333798da9af23df50f1ba2bcf399d8b4ebde52"
+    },
+    {
+      "relative": "assets/animated/519-back.png",
+      "bytes": 1545,
+      "sha256": "ebd43cfac7dbcb1cff119ac1018eb763c6ea04c641edcb98a31a4efeddc43a75"
+    },
+    {
+      "relative": "assets/animated/520-front.json",
+      "bytes": 11123,
+      "sha256": "fe54435016ee075869a6d08d96b8a729bc2f4603c1ee26675705056f13cafc3b"
+    },
+    {
+      "relative": "assets/animated/520-front.png",
+      "bytes": 2110,
+      "sha256": "46ef80e14551510949d707ae7fb51d30697572fad747a11a9d87ea3ba691e581"
+    },
+    {
+      "relative": "assets/animated/520-back.json",
+      "bytes": 10230,
+      "sha256": "e155cd87ebc1209ad55d0f4081b01ec146e4b0e66f54a94c5c789e7ee7cb762e"
+    },
+    {
+      "relative": "assets/animated/520-back.png",
+      "bytes": 2066,
+      "sha256": "13b77586d5f59d850f5a1fd43460632c50cbfb1679c86fa0a248eb1bbec08316"
+    },
+    {
+      "relative": "assets/animated/531-front.json",
+      "bytes": 9552,
+      "sha256": "ffed990c9f4160376d9e418c4aed8e901ea4d8a737f514cd09435ea4aaccc39b"
+    },
+    {
+      "relative": "assets/animated/531-front.png",
+      "bytes": 3985,
+      "sha256": "59185ff2e03b39486ca1d0ee9852af8c4726d42c1e08fbb6bb8518adf45205e1"
+    },
+    {
+      "relative": "assets/animated/531-back.json",
+      "bytes": 7946,
+      "sha256": "6b1bdad0b1bb80a35ac5798fea8eebfe8e7b78ef5ffa18c4587fb364ad200815"
+    },
+    {
+      "relative": "assets/animated/531-back.png",
+      "bytes": 2575,
+      "sha256": "cb55dba9440eb678ee94ea57e0f05ee599e60640927830a25f4ceb33cc40a2ca"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-gake01a.png",
+      "bytes": 710,
+      "sha256": "897b8fe853557067caf647435ac5309d6f9d2d3a5804ee493ed9186272881315"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-gake1_1.png",
+      "bytes": 572,
+      "sha256": "38fbcf735ff7a37f521eea1d17260c8b78adbdcf68326608b5f353c4a84808ab"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-grass01ax.png",
+      "bytes": 5746,
+      "sha256": "2ee7f8488695e0718a266f306ea7115a2c48fedda147d075ceb904bdda521fee"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-hana01_1.png",
+      "bytes": 719,
+      "sha256": "b6badcfd16faf7537ca7f30a3c1fbda9fa13eca39a61bac921c1e9d7a18d41fb"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-ike01.png",
+      "bytes": 624,
+      "sha256": "573ea8fe0bf392e47e4497820750250a2a6ab88f87118b87ea2aa1baad63b1c1"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-kage_out.png",
+      "bytes": 297,
+      "sha256": "df615a4193cefdadb76ccdc5e5d090f4530ca8fee2b47691627f1d122eaf4c09"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-kaidan01a.png",
+      "bytes": 549,
+      "sha256": "81f8e72dd6e47ee16cf6c8cae32329e41b6d9ce62554409a11f2fc218c7daef8"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-ki02ax.png",
+      "bytes": 2774,
+      "sha256": "4bd315124bae8002bf628fe5916b4c0067cbc15b29d6fdc2cbb379986f6ca3a3"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-ki02bx.png",
+      "bytes": 1590,
+      "sha256": "0dbcf37ebd8bbd48e04fd7ab40f38c6635af40a9857c223f61c18a0e9cfd7844"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-ki02c.png",
+      "bytes": 1354,
+      "sha256": "d7f96f39f0e00749a25c82e3bad57885a1698533a03873ec58d1224b1548f645"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-ki02dx.png",
+      "bytes": 890,
+      "sha256": "7784a1863a8249b6fe7f8e54f01b5a2116af56dddff527a9140365baf2a85598"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-michi01a.png",
+      "bytes": 991,
+      "sha256": "dd05dce539963c4741ffe33b6d2ae7f7b1c56684499c67cecedd960aaf66882b"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-michi01b.png",
+      "bytes": 548,
+      "sha256": "f5356840f01b915a87196faa87ddcab32291ecaf8f33b11daeb54dbed9268468"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-michi02a.png",
+      "bytes": 708,
+      "sha256": "f6119bffb6bf01510431ee9ad1585988bfb6bcfd2444b386952710bd20f0440d"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-michi02b.png",
+      "bytes": 394,
+      "sha256": "ea7c5a6fd628092328225e1888ec4b6b7b3c64e5798c451e20cb61ab576d9b0a"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-michi_isi.png",
+      "bytes": 557,
+      "sha256": "78ec34753102aad20d9dd713cebf68a5416072c1410e1b39555f22c4d6b693ee"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-mizu_sita2.png",
+      "bytes": 3054,
+      "sha256": "620dfc53445c060015aafeaffee109b7be28f91a7c8ba7172b15d57e7578c6c5"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-plant01.png",
+      "bytes": 1343,
+      "sha256": "e6c1e0506b2836d1ba41a6ae6ac5c1962979ed01c6c28d3a937651c36cf4a4a3"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-saku01a.png",
+      "bytes": 1209,
+      "sha256": "86c2a57c92cb0b2891fa0781012ad4af11d9a0402158147a8493d6451dfe47c6"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-shore01.png",
+      "bytes": 489,
+      "sha256": "9158950999751bdcee04cac1d952e98776b3f8e6fc98e06fa5dba481713d0997"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-ue_grass00.png",
+      "bytes": 581,
+      "sha256": "3f17e68300753fb55441e2aa16123146a8af50e969581901cf037cda2426acfd"
+    },
+    {
+      "relative": "assets/route3/acc-map-12-ue_grass01.png",
+      "bytes": 763,
+      "sha256": "9b2d1a2139c991daf58f2090ac7e9ad359297e306b0a62a0818fc7a2a44c4b93"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-gake01a.png",
+      "bytes": 710,
+      "sha256": "897b8fe853557067caf647435ac5309d6f9d2d3a5804ee493ed9186272881315"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-gake1_0.png",
+      "bytes": 500,
+      "sha256": "a84d18201c863a856b730ad1c3be4a0f704c54096ad63d3445fd032eecbc6c79"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-gake1_1.png",
+      "bytes": 572,
+      "sha256": "38fbcf735ff7a37f521eea1d17260c8b78adbdcf68326608b5f353c4a84808ab"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-grass01ax.png",
+      "bytes": 5746,
+      "sha256": "2ee7f8488695e0718a266f306ea7115a2c48fedda147d075ceb904bdda521fee"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-kage_out.png",
+      "bytes": 297,
+      "sha256": "df615a4193cefdadb76ccdc5e5d090f4530ca8fee2b47691627f1d122eaf4c09"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-kaidan01a.png",
+      "bytes": 549,
+      "sha256": "81f8e72dd6e47ee16cf6c8cae32329e41b6d9ce62554409a11f2fc218c7daef8"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-ki02ax.png",
+      "bytes": 2774,
+      "sha256": "4bd315124bae8002bf628fe5916b4c0067cbc15b29d6fdc2cbb379986f6ca3a3"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-ki02bx.png",
+      "bytes": 1590,
+      "sha256": "0dbcf37ebd8bbd48e04fd7ab40f38c6635af40a9857c223f61c18a0e9cfd7844"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-ki02c.png",
+      "bytes": 1354,
+      "sha256": "d7f96f39f0e00749a25c82e3bad57885a1698533a03873ec58d1224b1548f645"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-ki02dx.png",
+      "bytes": 890,
+      "sha256": "7784a1863a8249b6fe7f8e54f01b5a2116af56dddff527a9140365baf2a85598"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-kusa_ec1.png",
+      "bytes": 796,
+      "sha256": "661de50a340a7bf1c7e1b025f13570e25c5bf6e7e7fc75af7f55c0e3f257769b"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-kusa_ec2.png",
+      "bytes": 880,
+      "sha256": "4a59c21234fe4bebb9fec526f3ea54add596ea362222422e6a734d500a042cc2"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-kusa_ec3.png",
+      "bytes": 534,
+      "sha256": "6fa0ee9f86a4a00cd6e3d587990a99dc59d239fe079d47bb19523661d342ebd7"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-michi01a.png",
+      "bytes": 991,
+      "sha256": "dd05dce539963c4741ffe33b6d2ae7f7b1c56684499c67cecedd960aaf66882b"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-michi01b.png",
+      "bytes": 548,
+      "sha256": "f5356840f01b915a87196faa87ddcab32291ecaf8f33b11daeb54dbed9268468"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-michi_isi.png",
+      "bytes": 557,
+      "sha256": "78ec34753102aad20d9dd713cebf68a5416072c1410e1b39555f22c4d6b693ee"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-plant01.png",
+      "bytes": 1343,
+      "sha256": "e6c1e0506b2836d1ba41a6ae6ac5c1962979ed01c6c28d3a937651c36cf4a4a3"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-saku01a.png",
+      "bytes": 1209,
+      "sha256": "86c2a57c92cb0b2891fa0781012ad4af11d9a0402158147a8493d6451dfe47c6"
+    },
+    {
+      "relative": "assets/route3/acc-map-13-ue_grass00.png",
+      "bytes": 581,
+      "sha256": "3f17e68300753fb55441e2aa16123146a8af50e969581901cf037cda2426acfd"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-dansa01a.png",
+      "bytes": 696,
+      "sha256": "40ba09c6fa2d9fae8ed5475882f4d0deaa168dfa990fb2812abe442cb5ed2d3c"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-doukutu01.png",
+      "bytes": 2147,
+      "sha256": "5cc82266639ac94fbeed148a2845094ae81bbcfb9a8b7cbb3e3fd487d78e32c4"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-gake01a.png",
+      "bytes": 710,
+      "sha256": "897b8fe853557067caf647435ac5309d6f9d2d3a5804ee493ed9186272881315"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-gake1_0.png",
+      "bytes": 500,
+      "sha256": "a84d18201c863a856b730ad1c3be4a0f704c54096ad63d3445fd032eecbc6c79"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-gake1_1.png",
+      "bytes": 572,
+      "sha256": "38fbcf735ff7a37f521eea1d17260c8b78adbdcf68326608b5f353c4a84808ab"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-gake_futa.png",
+      "bytes": 783,
+      "sha256": "51aee273c30a14a889059940051f93cc90e57d780588cf8318d4c63efa7604cf"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-grass01ax.png",
+      "bytes": 5746,
+      "sha256": "2ee7f8488695e0718a266f306ea7115a2c48fedda147d075ceb904bdda521fee"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-ki02ax.png",
+      "bytes": 2774,
+      "sha256": "4bd315124bae8002bf628fe5916b4c0067cbc15b29d6fdc2cbb379986f6ca3a3"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-ki02bx.png",
+      "bytes": 1590,
+      "sha256": "0dbcf37ebd8bbd48e04fd7ab40f38c6635af40a9857c223f61c18a0e9cfd7844"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-ki02c.png",
+      "bytes": 1354,
+      "sha256": "d7f96f39f0e00749a25c82e3bad57885a1698533a03873ec58d1224b1548f645"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-ki02dx.png",
+      "bytes": 890,
+      "sha256": "7784a1863a8249b6fe7f8e54f01b5a2116af56dddff527a9140365baf2a85598"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-kusa_ec1.png",
+      "bytes": 796,
+      "sha256": "661de50a340a7bf1c7e1b025f13570e25c5bf6e7e7fc75af7f55c0e3f257769b"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-kusa_ec2.png",
+      "bytes": 880,
+      "sha256": "4a59c21234fe4bebb9fec526f3ea54add596ea362222422e6a734d500a042cc2"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-kusa_ec3.png",
+      "bytes": 534,
+      "sha256": "6fa0ee9f86a4a00cd6e3d587990a99dc59d239fe079d47bb19523661d342ebd7"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-michi01a.png",
+      "bytes": 991,
+      "sha256": "dd05dce539963c4741ffe33b6d2ae7f7b1c56684499c67cecedd960aaf66882b"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-michi01b.png",
+      "bytes": 548,
+      "sha256": "f5356840f01b915a87196faa87ddcab32291ecaf8f33b11daeb54dbed9268468"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-michi_isi.png",
+      "bytes": 557,
+      "sha256": "78ec34753102aad20d9dd713cebf68a5416072c1410e1b39555f22c4d6b693ee"
+    },
+    {
+      "relative": "assets/route3/acc-map-14-ue_grass00.png",
+      "bytes": 581,
+      "sha256": "3f17e68300753fb55441e2aa16123146a8af50e969581901cf037cda2426acfd"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-gake01a.png",
+      "bytes": 710,
+      "sha256": "897b8fe853557067caf647435ac5309d6f9d2d3a5804ee493ed9186272881315"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-gake1_1.png",
+      "bytes": 572,
+      "sha256": "38fbcf735ff7a37f521eea1d17260c8b78adbdcf68326608b5f353c4a84808ab"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-grass01ax.png",
+      "bytes": 5746,
+      "sha256": "2ee7f8488695e0718a266f306ea7115a2c48fedda147d075ceb904bdda521fee"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-hana01_1.png",
+      "bytes": 719,
+      "sha256": "b6badcfd16faf7537ca7f30a3c1fbda9fa13eca39a61bac921c1e9d7a18d41fb"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-hashi01a.png",
+      "bytes": 900,
+      "sha256": "54089dba283d1d15caed683b60122cfcb17b059d9c1309291f1a6ed0395ba775"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-ike01.png",
+      "bytes": 624,
+      "sha256": "573ea8fe0bf392e47e4497820750250a2a6ab88f87118b87ea2aa1baad63b1c1"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-kaidan01a.png",
+      "bytes": 549,
+      "sha256": "81f8e72dd6e47ee16cf6c8cae32329e41b6d9ce62554409a11f2fc218c7daef8"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-ki02ax.png",
+      "bytes": 2774,
+      "sha256": "4bd315124bae8002bf628fe5916b4c0067cbc15b29d6fdc2cbb379986f6ca3a3"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-ki02bx.png",
+      "bytes": 1590,
+      "sha256": "0dbcf37ebd8bbd48e04fd7ab40f38c6635af40a9857c223f61c18a0e9cfd7844"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-ki02c.png",
+      "bytes": 1354,
+      "sha256": "d7f96f39f0e00749a25c82e3bad57885a1698533a03873ec58d1224b1548f645"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-ki02dx.png",
+      "bytes": 890,
+      "sha256": "7784a1863a8249b6fe7f8e54f01b5a2116af56dddff527a9140365baf2a85598"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-kusa_ec1.png",
+      "bytes": 796,
+      "sha256": "661de50a340a7bf1c7e1b025f13570e25c5bf6e7e7fc75af7f55c0e3f257769b"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-kusa_ec2.png",
+      "bytes": 880,
+      "sha256": "4a59c21234fe4bebb9fec526f3ea54add596ea362222422e6a734d500a042cc2"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-kusa_ec3.png",
+      "bytes": 534,
+      "sha256": "6fa0ee9f86a4a00cd6e3d587990a99dc59d239fe079d47bb19523661d342ebd7"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-michi01a.png",
+      "bytes": 991,
+      "sha256": "dd05dce539963c4741ffe33b6d2ae7f7b1c56684499c67cecedd960aaf66882b"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-michi01b.png",
+      "bytes": 548,
+      "sha256": "f5356840f01b915a87196faa87ddcab32291ecaf8f33b11daeb54dbed9268468"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-michi_isi.png",
+      "bytes": 557,
+      "sha256": "78ec34753102aad20d9dd713cebf68a5416072c1410e1b39555f22c4d6b693ee"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-mizu_sita2.png",
+      "bytes": 3054,
+      "sha256": "620dfc53445c060015aafeaffee109b7be28f91a7c8ba7172b15d57e7578c6c5"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-saku01a.png",
+      "bytes": 1209,
+      "sha256": "86c2a57c92cb0b2891fa0781012ad4af11d9a0402158147a8493d6451dfe47c6"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-shore01.png",
+      "bytes": 489,
+      "sha256": "9158950999751bdcee04cac1d952e98776b3f8e6fc98e06fa5dba481713d0997"
+    },
+    {
+      "relative": "assets/route3/acc-map-15-ue_grass00.png",
+      "bytes": 581,
+      "sha256": "3f17e68300753fb55441e2aa16123146a8af50e969581901cf037cda2426acfd"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-gake1_1.png",
+      "bytes": 572,
+      "sha256": "38fbcf735ff7a37f521eea1d17260c8b78adbdcf68326608b5f353c4a84808ab"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-grass01ax.png",
+      "bytes": 5746,
+      "sha256": "2ee7f8488695e0718a266f306ea7115a2c48fedda147d075ceb904bdda521fee"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-hashi01a.png",
+      "bytes": 900,
+      "sha256": "54089dba283d1d15caed683b60122cfcb17b059d9c1309291f1a6ed0395ba775"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-ike01.png",
+      "bytes": 624,
+      "sha256": "573ea8fe0bf392e47e4497820750250a2a6ab88f87118b87ea2aa1baad63b1c1"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-ki02ax.png",
+      "bytes": 2774,
+      "sha256": "4bd315124bae8002bf628fe5916b4c0067cbc15b29d6fdc2cbb379986f6ca3a3"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-ki02bx.png",
+      "bytes": 1590,
+      "sha256": "0dbcf37ebd8bbd48e04fd7ab40f38c6635af40a9857c223f61c18a0e9cfd7844"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-ki02c.png",
+      "bytes": 1354,
+      "sha256": "d7f96f39f0e00749a25c82e3bad57885a1698533a03873ec58d1224b1548f645"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-ki02dx.png",
+      "bytes": 890,
+      "sha256": "7784a1863a8249b6fe7f8e54f01b5a2116af56dddff527a9140365baf2a85598"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-kusa_ec1.png",
+      "bytes": 796,
+      "sha256": "661de50a340a7bf1c7e1b025f13570e25c5bf6e7e7fc75af7f55c0e3f257769b"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-kusa_ec1s.png",
+      "bytes": 1012,
+      "sha256": "60b643885342d2041431593ea3870b25279e9460eb5aff6bdecff04ad9dfb0e9"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-kusa_ec2.png",
+      "bytes": 880,
+      "sha256": "4a59c21234fe4bebb9fec526f3ea54add596ea362222422e6a734d500a042cc2"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-kusa_ec2s.png",
+      "bytes": 851,
+      "sha256": "7021283846001e150f005c0aadd66ddc87ab295f784d75950ab34395b43bdb62"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-kusa_ec3.png",
+      "bytes": 534,
+      "sha256": "6fa0ee9f86a4a00cd6e3d587990a99dc59d239fe079d47bb19523661d342ebd7"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-michi01a.png",
+      "bytes": 991,
+      "sha256": "dd05dce539963c4741ffe33b6d2ae7f7b1c56684499c67cecedd960aaf66882b"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-michi01b.png",
+      "bytes": 548,
+      "sha256": "f5356840f01b915a87196faa87ddcab32291ecaf8f33b11daeb54dbed9268468"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-michi_isi.png",
+      "bytes": 557,
+      "sha256": "78ec34753102aad20d9dd713cebf68a5416072c1410e1b39555f22c4d6b693ee"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-mizu_sita2.png",
+      "bytes": 3054,
+      "sha256": "620dfc53445c060015aafeaffee109b7be28f91a7c8ba7172b15d57e7578c6c5"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-saku01a.png",
+      "bytes": 1209,
+      "sha256": "86c2a57c92cb0b2891fa0781012ad4af11d9a0402158147a8493d6451dfe47c6"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-shore01.png",
+      "bytes": 489,
+      "sha256": "9158950999751bdcee04cac1d952e98776b3f8e6fc98e06fa5dba481713d0997"
+    },
+    {
+      "relative": "assets/route3/acc-map-16-ue_grass00.png",
+      "bytes": 581,
+      "sha256": "3f17e68300753fb55441e2aa16123146a8af50e969581901cf037cda2426acfd"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-18-001.png",
+      "bytes": 1683,
+      "sha256": "1bf15d4b12e61bca1e2585ac9286f8b9b055cef6996bca1cce46b3651a8130f2"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-18-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-18-h_mado.png",
+      "bytes": 681,
+      "sha256": "3554d1aef6cbaf8fba543437f22eb536551b571d450950b6a0bab33cd82114a2"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-18-tex003.png",
+      "bytes": 637,
+      "sha256": "68bd4c9e58de91b2d6931910ee13b36c805165b847a6695fffba10798f18597c"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-90-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-90-h_mado.png",
+      "bytes": 681,
+      "sha256": "3554d1aef6cbaf8fba543437f22eb536551b571d450950b6a0bab33cd82114a2"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-90-nshasira.png",
+      "bytes": 1025,
+      "sha256": "9bfa769d30b8c114f83e885115ba5ce8b53614a6a0e1d7326605553675639d42"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-90-nskabe.png",
+      "bytes": 1681,
+      "sha256": "7590110218387ba27dc1af58ad4239b98893e94dffd6bb99fe027eef9e374c29"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-90-nsyane.png",
+      "bytes": 773,
+      "sha256": "e987330ab7fc34f585bbd1bad70c2a89544cf81caa1cbb4e52877aa27b534dfd"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-91-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-91-tex001.png",
+      "bytes": 596,
+      "sha256": "d8c5508924de3c4eb8d826a4ea44aa4f3c264cbfdc01d2427930c25e6a9c07c6"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-91-tex002.png",
+      "bytes": 544,
+      "sha256": "82aab9ccae17ceb8173735124c229b24b61aad20811174df12caab2e05551957"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-91-tex004.png",
+      "bytes": 651,
+      "sha256": "7771d0063607969e0148019e7abf2210ee258ce12c83319696232d58dffb8131"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-91-tex005.png",
+      "bytes": 703,
+      "sha256": "dffdff7f94f330598169a43bf5c4a61c93b944eedcb65854ba7d50b38fcb0892"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-92-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-92-sand_tex001.png",
+      "bytes": 2215,
+      "sha256": "2fd743ba2ae62455eca3fcdc3157e9a448ff42e4ada6f63a8d8636d73c724c7e"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-92-sand_tex002.png",
+      "bytes": 405,
+      "sha256": "94c58cedf561d192c4ca2aeec2a91c81d6da8161b3116a027e7bc3e569d3b16c"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-92-sand_tex003.png",
+      "bytes": 459,
+      "sha256": "ef92c597ab6521fbbedb57de0d8cb344e5a11015d4c8eec34139f2fce8f1c634"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-92-sand_tex004.png",
+      "bytes": 546,
+      "sha256": "37baddb0cd3bc9e49a9753fdd44413ace7388270337047889491312a8d86ec62"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-98-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-98-nkabe.png",
+      "bytes": 1215,
+      "sha256": "f232dd3dc8e931f20b1de9790318a306ac5fb90b3f7603839d4f77e537976b2b"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-98-nkabe2.png",
+      "bytes": 570,
+      "sha256": "31b00c8eb934bf173ec9a85dd00681a36b414700f28ef021126b7079d06e8ece"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-98-nkabe3.png",
+      "bytes": 906,
+      "sha256": "8541a8afc1f29ff92920c42ebc5ee2b80c679541ccf14d2ef71c00f8862534bd"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-99-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-99-nkabe2b.png",
+      "bytes": 596,
+      "sha256": "73c46af289ff90c9f70c90052152a0a7f9a01535c92321e88c3798c0ae60f805"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-1-99-r3fence.png",
+      "bytes": 1050,
+      "sha256": "79861f36e35b7c7c9f781020f731f746b482113dd3c6138d2b0ef03b80a64d78"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-1-gate_1.png",
+      "bytes": 1957,
+      "sha256": "8317592ef4ef3b89162667739189bda4891cf9ac7a3fd015055222088d3cd635"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-1-gate_4.png",
+      "bytes": 1709,
+      "sha256": "afb81adc23befbe345ab543628e699b2d5e6bb0918f4a8881d46ca2cc2412155"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-1-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-151-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-151-sign01a.png",
+      "bytes": 1300,
+      "sha256": "e783078cd52e0eb494f173920dd162511576bcc34e87ccbf271e3eab8897b366"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-153-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-153-sign03a.png",
+      "bytes": 1102,
+      "sha256": "b62344fc43565a9b153eedb23b119d60895d22b90d934f2ee0f504115f5b15b7"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-154-h_kage.png",
+      "bytes": 256,
+      "sha256": "851c9f83288e2c2ed3730a261f4df9d0facbcec61d94a1277532fb5cd9859d88"
+    },
+    {
+      "relative": "assets/route3/route3-prop-True-5-154-sign04a.png",
+      "bytes": 1265,
+      "sha256": "f23dc056da48deb5d1623ca2fc5fe224ee4d43f88ac472680caa9126289b44c0"
+    },
+    {
+      "relative": "assets/pokemon/519-front.png",
+      "bytes": 564,
+      "sha256": "8dbe3500ba744d6a83d08b7b5000b149849c7cdae323952f6388a35f2935ef93"
+    },
+    {
+      "relative": "assets/pokemon/522-front.png",
+      "bytes": 711,
+      "sha256": "68318a916b9c3996ff6cfeca1e6f7eb3e809c82dc9c569f83491bbc6b6d2b962"
+    },
+    {
+      "relative": "assets/animated/522-front.json",
+      "bytes": 11558,
+      "sha256": "6f1fe6147e4acab9db3dfc8a5ea547d2f2b2d3016a6c4b2efb913df414737b55"
+    },
+    {
+      "relative": "assets/animated/522-front.png",
+      "bytes": 2137,
+      "sha256": "8d13bd0dd70eb34f3f6d8af835ff11fae4884690ed4e0849991f25e72cbc58ec"
+    },
+    {
+      "relative": "assets/pokemon/504-front.png",
+      "bytes": 712,
+      "sha256": "8e2c60d9497ad8cab9448e21d94f6ec0a636c5211c94d79aac9e98b8f52c4c86"
+    },
+    {
+      "relative": "assets/animated/504-front.json",
+      "bytes": 10423,
+      "sha256": "60ff547d29ca6b4ca2b0a53339fbb974a543802e79cff90bd4fdb6906a25ed31"
+    },
+    {
+      "relative": "assets/animated/504-front.png",
+      "bytes": 1988,
+      "sha256": "45609c2e2d38a2fe1fc060492cbee0b89ac5f2930c997affbfca9f349bd463dc"
+    },
+    {
+      "relative": "assets/animated/544-front.json",
+      "bytes": 7030,
+      "sha256": "0b5216d0233f7b0ccf64c874abfc2639150e12a6b8f3447148640522a7ed4d88"
+    },
+    {
+      "relative": "assets/animated/544-front.png",
+      "bytes": 3357,
+      "sha256": "e01c4fbfff4bea4c5ca9b98664701d8cfff05e0fa75fe30e687be0bff86bddc7"
+    },
+    {
+      "relative": "assets/animated/544-back.json",
+      "bytes": 7195,
+      "sha256": "b1d6f5883c71e406611683264ff85ced829900fc6e95b0f3e1b2c4429ff392c5"
+    },
+    {
+      "relative": "assets/animated/544-back.png",
+      "bytes": 3341,
+      "sha256": "8e191eaa07753e24451411e5a305db66c8a4d6a6c36ce220142763d860a5134b"
+    },
+    {
+      "relative": "assets/animated/545-front.json",
+      "bytes": 45161,
+      "sha256": "22205a8ff4686792a975acd8fd3e37720cd2c98f9b37f829899afe98cefb0f63"
+    },
+    {
+      "relative": "assets/animated/545-front.png",
+      "bytes": 5310,
+      "sha256": "7e4ea0f26c88a976c2ec6c000c6cef3113731af03a4063794e2471aa688401ef"
+    },
+    {
+      "relative": "assets/animated/545-back.json",
+      "bytes": 39940,
+      "sha256": "bff5dbf8a661b201d74307b0e627d7373aaffa5a1365d793823582c821d9b007"
+    },
+    {
+      "relative": "assets/animated/545-back.png",
+      "bytes": 5042,
+      "sha256": "3c809301087cf31feaf5305d1951f353394779be98a0a47683ce7bd33396539b"
+    },
+    {
+      "relative": "assets/animated/546-front.json",
+      "bytes": 8732,
+      "sha256": "6e162c0a993391af0f194e80c024ac824fa5c633c20bc4d0074e9c558a6677de"
+    },
+    {
+      "relative": "assets/animated/546-front.png",
+      "bytes": 3183,
+      "sha256": "eac6e4134a0e3d3761fa06c7916c79901e9f9a80c5f09b2029ccb1a32d940a84"
+    },
+    {
+      "relative": "assets/animated/546-back.json",
+      "bytes": 7915,
+      "sha256": "f1ada31fa08b130117b5a7414a5a565dc7203650ece5c2e68ac5f05efb8e5651"
+    },
+    {
+      "relative": "assets/animated/546-back.png",
+      "bytes": 2404,
+      "sha256": "b51a80fa386c72a6c0b99202b54d724828f53d81f6f4ba17b8adfa0f60293f7e"
+    },
+    {
+      "relative": "assets/animated/800-front.json",
+      "bytes": 363,
+      "sha256": "6e681c9c4c7908186d407b2fb369b29fca3cc7ddd50b1461bfb39c93263f5356"
+    },
+    {
+      "relative": "assets/animated/800-front.png",
+      "bytes": 703,
+      "sha256": "449e79dccf490594227650abffbeda5bb2398905c89db1ca6fab9ac95f160b69"
+    },
+    {
+      "relative": "assets/animated/800-back.json",
+      "bytes": 363,
+      "sha256": "e3b5dada40a95a1f6972136c5b731617485916a587542e0ee161b15ea5e628cb"
+    },
+    {
+      "relative": "assets/animated/800-back.png",
+      "bytes": 608,
+      "sha256": "fd311a949cd6d15bff17b97768191169b32e48e9242a41570905167916da2049"
+    },
+    {
+      "relative": "assets/animated/550-front.json",
+      "bytes": 8657,
+      "sha256": "1d9396aa16b7753b57b0d54538b767651ac3d101a0d5e674f8485ec6fd970296"
+    },
+    {
+      "relative": "assets/animated/550-front.png",
+      "bytes": 1536,
+      "sha256": "20cadf590fb8e9af2613d3a18c6378005c895a1bb8be0406fba1e08db259e5f5"
+    },
+    {
+      "relative": "assets/animated/550-back.json",
+      "bytes": 8781,
+      "sha256": "63c5cd3eee029c721306dbf7f7377aebb0e8e10c14576c374a0f02e31ee686c1"
+    },
+    {
+      "relative": "assets/animated/550-back.png",
+      "bytes": 1518,
+      "sha256": "d3723af93cd1a818c9e596430c041dc80557a0684f1ce09f690249fdbf97f00e"
+    },
+    {
+      "relative": "assets/animated/699-front.json",
+      "bytes": 8653,
+      "sha256": "83753eb4c3c2a359745313158e0ada0da9f50fcc2e5e5f00ee6d65ae390debf6"
+    },
+    {
+      "relative": "assets/animated/699-front.png",
+      "bytes": 1414,
+      "sha256": "1e97ac735b9cd403ec1607d285568fe6c19f99aa42a32355c3d6fb1b8ce75630"
+    },
+    {
+      "relative": "assets/animated/699-back.json",
+      "bytes": 8866,
+      "sha256": "8514327bd750f9232a43fc96e0cd87e644e3b76bb9ca5d7327ecf848af0d79e3"
+    },
+    {
+      "relative": "assets/animated/699-back.png",
+      "bytes": 1647,
+      "sha256": "97a2f4cbcc0073ca7b25527fe8b15cfed87044c0c61612e4939ad35f8535ba5e"
+    },
+    {
+      "bytes": 13276,
+      "sha256": "18e9c282f09b63a9c5138d3b1c26dd0886743a35ede23b4ff66329c156174f9f",
+      "relative": "assets/animated/573-front.json"
+    },
+    {
+      "bytes": 3101,
+      "sha256": "82d7e27b859201f09ee5790a5e0f6f4868120fbba1086d44b0394c63e7813b1e",
+      "relative": "assets/animated/573-front.png"
+    },
+    {
+      "bytes": 11612,
+      "sha256": "29097c38ce1739284b455bc39a5bd90164be00c7fe0ea386235b8d02b028f12c",
+      "relative": "assets/animated/573-back.json"
+    },
+    {
+      "bytes": 2798,
+      "sha256": "d25a7332e87ab26ef3471b7927734f0bb36a7406c58fcd5755f2dcf82e967c5d",
+      "relative": "assets/animated/573-back.png"
+    },
+    {
+      "relative": "assets/animated/561-front.json",
+      "bytes": 8230,
+      "sha256": "bd618b43835cd4b5a456d0238ac830e1e02dddea5392ab5c99e759e4dfdbf3a8"
+    },
+    {
+      "relative": "assets/animated/561-front.png",
+      "bytes": 2882,
+      "sha256": "5c3cfdaf4b0621cbfb9e179fe1e81e2e7eb6f69fec5d03511e4d1abc4d7b33a0"
+    },
+    {
+      "relative": "assets/pokemon/561-front.png",
+      "bytes": 1567,
+      "sha256": "213b131d9c1312dd3ff57b43cda784cf3dedb7764ea91a79b747c14f3ffe1333"
+    },
+    {
+      "relative": "assets/animated/561-back.json",
+      "bytes": 8093,
+      "sha256": "047adccb273505b9dd7c7965f04113e6d85ed3155e76ce0e06eb877d88721772"
+    },
+    {
+      "relative": "assets/animated/561-back.png",
+      "bytes": 2981,
+      "sha256": "59097a2763f37d79d47d90f84d865848f24c1fb05f41b990372b6e804be58b39"
+    },
+    {
+      "relative": "assets/pokemon/561-back.png",
+      "bytes": 1658,
+      "sha256": "af0d1f04f6f9c705f34ce6d07c65972835c8807900574893019c66de4157aeb2"
+    },
+    {
+      "relative": "assets/pokemon/800-front.png",
+      "bytes": 744,
+      "sha256": "e2e0d1332da0dc7cf921bcd95c5e704524e59bb70b230f18c9a8687031ab3cfd"
+    },
+    {
+      "relative": "assets/pokemon/800-back.png",
+      "bytes": 612,
+      "sha256": "bd28a3b5a8f9d0a7406227424db8ac107d7a24e96c5044b45eb7356890d0d3ec"
+    }
+  ],
+  "effectImages": [
+    {
+      "relative": "assets/move-fx/177-0.png",
+      "bytes": 117,
+      "sha256": "9ee0639f49e0176dedbb1ad2abca9f6ca68414acb6c92e454de6b8c51ae4b08b"
+    },
+    {
+      "relative": "assets/move-fx/177-1.png",
+      "bytes": 1349,
+      "sha256": "c9b9d4c9a09b1595426c509fe9a519a565769fa125998d07ca073f5251d9a50e"
+    },
+    {
+      "relative": "assets/move-fx/540-0.png",
+      "bytes": 387,
+      "sha256": "8a8838b3b79f56a712358ff332d77cc7dc8f739175f27f4537ae1ae2b09bb226"
+    },
+    {
+      "relative": "assets/move-fx/540-1.png",
+      "bytes": 8129,
+      "sha256": "07880dce5ac2af5af67f8a3d30633a906453a193895d78c09901cea1d09231a6"
+    },
+    {
+      "relative": "assets/move-fx/206-0.png",
+      "bytes": 1469,
+      "sha256": "8ea48f8b463aaf7154a19e3c5e86736adf925c2c9c5452391afd0ce46d2b076c"
+    },
+    {
+      "relative": "assets/move-fx/206-1.png",
+      "bytes": 514,
+      "sha256": "3123367ce749e0eb0c63282e250d65e74f9fb2f8cb140aae3a05c19d1f8aecd7"
+    },
+    {
+      "relative": "assets/move-fx/331-0.png",
+      "bytes": 416,
+      "sha256": "94b1d078911b958fb9f4abdb33863a96e056069fe5ae3c3abf60a74723fbf7f6"
+    },
+    {
+      "relative": "assets/move-fx/201-0.png",
+      "bytes": 875,
+      "sha256": "c1d6a7d399405de675529c7c018204df87cbd69c19207c5ba10f064a7790ab3e"
+    },
+    {
+      "relative": "assets/move-fx/201-1.png",
+      "bytes": 1021,
+      "sha256": "97849988b3e812e92f315b4b8b966e9db34dd976c4d25776a67f7b9058f9fb92"
+    },
+    {
+      "relative": "assets/move-fx/201-2.png",
+      "bytes": 585,
+      "sha256": "721343b9489d775fe811ce4c8e1a2363ee7e4512b1ff971413b1f6258df41b34"
+    },
+    {
+      "relative": "assets/move-fx/233-0.png",
+      "bytes": 248,
+      "sha256": "4512993f2adb378915dd99540e241ce1876851383fb385fc83251986b336220e"
+    },
+    {
+      "relative": "assets/move-fx/233-1.png",
+      "bytes": 174,
+      "sha256": "96b05b9dd4523e1b2e2cf40b2a56137ec28b4b3dc041b5cdb936e612d21e3262"
+    },
+    {
+      "relative": "assets/move-fx/233-2.png",
+      "bytes": 334,
+      "sha256": "821d254235fd9419df0169063431f87c984892f158c06ae1d94ecd537e82c6c8"
+    },
+    {
+      "relative": "assets/move-fx/487-0.png",
+      "bytes": 1238,
+      "sha256": "03d5f910c62c475877360af83fe489e027657931d67ac7d42c3915c0893e0c6f"
+    },
+    {
+      "relative": "assets/move-fx/161-0.png",
+      "bytes": 260,
+      "sha256": "a9b13c92da3a5c8bc5b499f6ec66262bc9c1801cc61459bea739dfe7eb6abb25"
+    },
+    {
+      "relative": "assets/move-fx/161-1.png",
+      "bytes": 342,
+      "sha256": "db49dc2d723ea7843e71e6790d6fc1c654f88a51581a18e12877f850e5e86d57"
+    },
+    {
+      "relative": "assets/move-fx/161-2.png",
+      "bytes": 416,
+      "sha256": "94b1d078911b958fb9f4abdb33863a96e056069fe5ae3c3abf60a74723fbf7f6"
+    },
+    {
+      "relative": "assets/move-fx/163-0.png",
+      "bytes": 342,
+      "sha256": "db49dc2d723ea7843e71e6790d6fc1c654f88a51581a18e12877f850e5e86d57"
+    },
+    {
+      "relative": "assets/move-fx/163-1.png",
+      "bytes": 292,
+      "sha256": "93c510260003b00d81215808d76eef1bdb66f9ac93216afedd2216556b3ae78e"
+    },
+    {
+      "relative": "assets/move-fx/163-2.png",
+      "bytes": 284,
+      "sha256": "a71d8d4cd8f71c51c55c3949a4ea8e09172562a76279c83a8b74426e4339a7d2"
+    },
+    {
+      "relative": "assets/move-fx/163-3.png",
+      "bytes": 195,
+      "sha256": "6ca90e0c22075070dcbce05aacd6f90a1abdc744dd74ce960ae168e5a13f84c5"
+    },
+    {
+      "relative": "assets/move-fx/163-4.png",
+      "bytes": 281,
+      "sha256": "89ea27898fdf364478291f51930d3059fefcdfe56d9dea75a8be22738dc42471"
+    },
+    {
+      "relative": "assets/move-fx/163-5.png",
+      "bytes": 281,
+      "sha256": "de6fe8f31990849a66a1e280b38d26f99f28b2b31c4f13ebc2e64c172bb46330"
+    },
+    {
+      "relative": "assets/move-fx/163-6.png",
+      "bytes": 937,
+      "sha256": "b58e3599c3936898d9acc7795e02fba44b0b595db4ac27c06692270783e3e2ed"
+    },
+    {
+      "relative": "assets/move-fx/163-7.png",
+      "bytes": 853,
+      "sha256": "61f3eb79f681ce28e35410b622afca97d0678bb8d21043ec5fcba171c89425ea"
+    },
+    {
+      "relative": "assets/move-fx/195-0.png",
+      "bytes": 973,
+      "sha256": "dacc05f949cc122d234205618b6aa495505e332e13842804dab1d4d0bffb956c"
+    },
+    {
+      "relative": "assets/move-fx/195-1.png",
+      "bytes": 398,
+      "sha256": "0a1230a90d7577b39a090ec5cfd9c4af4068037b9dd7d6fac261b01e8ef36f3f"
+    },
+    {
+      "relative": "assets/move-fx/195-2.png",
+      "bytes": 1021,
+      "sha256": "97849988b3e812e92f315b4b8b966e9db34dd976c4d25776a67f7b9058f9fb92"
+    },
+    {
+      "relative": "assets/move-fx/195-3.png",
+      "bytes": 937,
+      "sha256": "b58e3599c3936898d9acc7795e02fba44b0b595db4ac27c06692270783e3e2ed"
+    },
+    {
+      "relative": "assets/move-fx/195-4.png",
+      "bytes": 1167,
+      "sha256": "cb80a37f3f9dc5e513f5470c31847c13e6fa7384c27f1671d7e6e5bc0f45f6a8"
+    },
+    {
+      "relative": "assets/move-fx/330-0.png",
+      "bytes": 706,
+      "sha256": "eb137e15a3fc424674ae03d43ca147cdd74c894eb74c1384de4871579cccf252"
+    },
+    {
+      "relative": "assets/move-fx/350-0.png",
+      "bytes": 448,
+      "sha256": "da3e9fd7ba7c1721a4b88b94d659b94bfca61008e1dde69d41487c06137b3ebb"
+    },
+    {
+      "relative": "assets/move-fx/350-1.png",
+      "bytes": 519,
+      "sha256": "ee26b3740d17ecfb7280910afb1b5e8ef9d3e67e8a58ae305fe37f37bce46a0b"
+    },
+    {
+      "relative": "assets/move-fx/350-2.png",
+      "bytes": 620,
+      "sha256": "90c594284d69de1d6d2eeb0cad6e8cef9e8ce1c3c25ca47cc7d3ddcaa44d1803"
+    },
+    {
+      "relative": "assets/move-fx/261-0.png",
+      "bytes": 973,
+      "sha256": "dacc05f949cc122d234205618b6aa495505e332e13842804dab1d4d0bffb956c"
+    },
+    {
+      "relative": "assets/move-fx/261-1.png",
+      "bytes": 1119,
+      "sha256": "826be17ea1b993ac02b75c30e182b612dc96d081025aabcb8c31377db4bef6dc"
+    },
+    {
+      "relative": "assets/move-fx/261-2.png",
+      "bytes": 771,
+      "sha256": "bd7ab7eb1156a630db0e572ed3a4de81f344b8828627974d7a184c698954bb2a"
+    },
+    {
+      "relative": "assets/move-fx/424-0.png",
+      "bytes": 398,
+      "sha256": "0a1230a90d7577b39a090ec5cfd9c4af4068037b9dd7d6fac261b01e8ef36f3f"
+    },
+    {
+      "relative": "assets/move-fx/424-1.png",
+      "bytes": 445,
+      "sha256": "0e48cc5b652bc5358ac16805b28f2cf43a6be31ea7fbc881c870915c4eaa4290"
+    },
+    {
+      "relative": "assets/move-fx/424-2.png",
+      "bytes": 1646,
+      "sha256": "32ce46bedd389c1601e8f9495b368a8c6751a4f7bf7e750d0e55520c8f9105a2"
+    },
+    {
+      "relative": "assets/move-fx/424-3.png",
+      "bytes": 1199,
+      "sha256": "0eb234dd4d591eb0e1d40e12f24b29810201d0bd28a13ab51674084a2c76ffd9"
+    },
+    {
+      "relative": "assets/move-fx/386-0.png",
+      "bytes": 1469,
+      "sha256": "8ea48f8b463aaf7154a19e3c5e86736adf925c2c9c5452391afd0ce46d2b076c"
+    },
+    {
+      "relative": "assets/move-fx/386-1.png",
+      "bytes": 1119,
+      "sha256": "826be17ea1b993ac02b75c30e182b612dc96d081025aabcb8c31377db4bef6dc"
+    },
+    {
+      "relative": "assets/move-fx/386-2.png",
+      "bytes": 1199,
+      "sha256": "0eb234dd4d591eb0e1d40e12f24b29810201d0bd28a13ab51674084a2c76ffd9"
+    },
+    {
+      "relative": "assets/move-fx/276-0.png",
+      "bytes": 673,
+      "sha256": "c9c2e0fdf924b5dc369c43efd1c6e426b0df310d42197102bf2dcf585a1df49b"
+    },
+    {
+      "relative": "assets/move-fx/276-1.png",
+      "bytes": 1044,
+      "sha256": "8572ea304c9ec9f9a095a7a27794e59cc4f44cb039fe6c22f80fdcec252cf115"
+    },
+    {
+      "relative": "assets/move-fx/276-2.png",
+      "bytes": 1021,
+      "sha256": "7ba7a0039ec0bd7b13c7413aa364f29052d45fc6a05ff1059464fba2e9e36648"
+    }
+  ],
+  "audioContract": {
+    "status": "ACTUAL_PRODUCTION_AUDIO_ASSERTFRAME_SOURCE_ONLY",
+    "startMarker": "   function assertFrame(value,next){",
+    "endMarker": "   const instance={",
+    "finishUnitRequirement": "Every protected key actually drawn AND final duration; no PCM/WebAudio claim",
+    "relative": "audio-engine.js",
+    "canonicalLFBytes": 58864,
+    "canonicalLFSHA256": "e337fc4c81edb8259072493fb90caf98cdaf3dd0f43e79ef9b56ab34585044b3",
+    "functionLFBytes": 365,
+    "functionLFSHA256": "0e751bc73ed7bc29ef65a74201f2bcd154d276e8654505088f23a233cf5ba46b"
+  },
+  "helpers": {
+    "chromeCanonicalDriver": {
+      "relative": "scripts/test-browser-headless.cjs",
+      "canonicalLFBytes": 11436,
+      "canonicalLFSHA256": "6183aa6ced6839a80797f0fe096ab50cb9967893c3bc39c0c600e62db20be083"
+    },
+    "chromeCleanup": {
+      "relative": "scripts/close-owned-browser.cjs",
+      "canonicalLFBytes": 1159,
+      "canonicalLFSHA256": "f1cf6f245819aee0f75add70e10f63e0ba664334d451ffabf690c61294231768"
+    }
+  },
+  "controller": {
+    "bytes": 31541,
+    "sha256": "c49c7a10a022f65af63c828fb5c3a307b6bd70e465905a08e8eb12a89c254e3a",
+    "relative": "browser-controller.js"
+  },
+  "actualUI": {
+    "sourceLFBytes": 46102,
+    "sourceLFSHA256": "e0fcfddee053f9ac4fb9747c6ccc18ed616e50decc51c0474ef1f7b5a255a9b4",
+    "functions": {
+      "hit": {
+        "start": 38505,
+        "end": 39017,
+        "UTF8Bytes": 512,
+        "sha256": "87ec56943ca13013021d5f19469b51df25699a1900e83722f665b617c71d24f4",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "context": {
+        "start": 39018,
+        "end": 40772,
+        "UTF8Bytes": 1754,
+        "sha256": "28b99f38886615a3f34d3446041735de0338e6d1bef43611cf7d86e694bca0c0",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "play": {
+        "start": 44581,
+        "end": 46055,
+        "UTF8Bytes": 1474,
+        "sha256": "4d898d2301d2540910acfc6a0b57afd9a6903751445389820bbef26cd86ca03e",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "events": {
+        "start": 15501,
+        "end": 24716,
+        "UTF8Bytes": 9216,
+        "sha256": "4c01a2a2024dc27d897086a8ff1e1d34865e5bb8987651cb0ea147245f95d02f",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "multihit": {
+        "start": 38324,
+        "end": 38504,
+        "UTF8Bytes": 180,
+        "sha256": "bb3c12d4fa5420ce902a7e4728fdd28881714aab5157258f6066b78c667bd5da",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "visualMon": {
+        "start": 708,
+        "end": 1063,
+        "UTF8Bytes": 355,
+        "sha256": "6a66073179eb6f03f8c6864503f1f2557560461fc575dac12aed0430314384e2",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      }
+    },
+    "captureVisualContext": {
+      "start": 37833,
+      "end": 38323,
+      "UTF8Bytes": 490,
+      "sha256": "7ef9a29eb3d1528fa08accd8172fe1c66d2e7c7d24be0f6c0fd3ea4255046f7a",
+      "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+    },
+    "additions": {
+      "turn": {
+        "start": 8622,
+        "end": 10908,
+        "UTF8Bytes": 2287,
+        "sha256": "b47b8faf0f6bb25083cf671cb52f312875fec3507f20337c22257a3d53d23583",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "snapshotPartner": {
+        "start": 1064,
+        "end": 1483,
+        "UTF8Bytes": 419,
+        "sha256": "3acb29b944c93cc93e7017b2a0786a90f0f7e9799920826ee34f3f82409e986c",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "syncVisualVolatiles": {
+        "start": 40774,
+        "end": 41025,
+        "UTF8Bytes": 251,
+        "sha256": "4846dc12cdb7195ffd2153e77b463272ad2e7011dee5c5bade70be9883efe6af",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "card": {
+        "start": 1484,
+        "end": 2084,
+        "UTF8Bytes": 604,
+        "sha256": "adb1088486f08f3180394c0b8a28a141b15ded9a83f8419af30b4b5535f02828",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "updateBattle": {
+        "start": 2085,
+        "end": 4081,
+        "UTF8Bytes": 2011,
+        "sha256": "9b2e821df50adc7ccf6cbce9cc1d76fe4363405a8803eeb02b112c6505a47810",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "nativeBattleMessage": {
+        "start": 365,
+        "end": 616,
+        "UTF8Bytes": 251,
+        "sha256": "25665264de620fbae251b3c1124e6f18a94bf8163eddda948da2f530f0318e46",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "log": {
+        "start": 215,
+        "end": 364,
+        "UTF8Bytes": 149,
+        "sha256": "9451d5db54916b371b11e8ce57fe6e0b013b0ac6e97f1276115c3a07e7778416",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "renderParty": {
+        "start": 10909,
+        "end": 11399,
+        "UTF8Bytes": 491,
+        "sha256": "824988005be9f0f66366aefc8e883ee60b58ca0079c6acb7b651668993ef8db1",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "showOpeningTrainerHint": {
+        "start": 44156,
+        "end": 44579,
+        "UTF8Bytes": 423,
+        "sha256": "c69aca19114f206ab40806c0765cc4d9a05c3a8d12c91381a9cfda207bfbac33",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      }
+    },
+    "constants": {
+      "start": 617,
+      "end": 707,
+      "UTF8Bytes": 90,
+      "sha256": "60ee904a35702d5cb734c3a2f672e8ba934456835da009b0c4388593f3ca7024",
+      "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+    }
+  },
+  "chromeHostPrefix": [
+    "assets/battle-data.js",
+    "battle-sim.js",
+    "training-data.js",
+    "league-data.js",
+    "finale-data.js",
+    "double-rules.js",
+    "pokemon-visuals.js",
+    "native-forms.js",
+    "training.js"
+  ],
+  "chromeHostSuffix": [
+    "purrloin-moves.js",
+    "demo-moves.js",
+    "chapter-moves.js",
+    "route3-moves.js",
+    "species-moves.js",
+    "tepig-moves.js",
+    "oshawott-moves.js",
+    "patrat-moves.js",
+    "lillipup-moves.js",
+    "opelucid-moves.js",
+    "league-moves.js",
+    "finale-moves.js",
+    "training-moves.js",
+    "liepard-moves.js",
+    "minccino-moves.js",
+    "battle-reactions.js"
+  ],
+  "afterHostInstallOrder": [
+    "assets/move-fx-data.js",
+    "assets/native-audio-bank.js",
+    "native-audio.js",
+    "native-visual.js",
+    "battle-presentation.js",
+    "move-fx.js",
+    "pokemon-anim.js",
+    "emboar-moves.js",
+    "unfezant-moves.js",
+    "battle-context.js",
+    "battle-events.js",
+    "battle-ground.js"
+  ],
+  "arenaExtraPrograms": [
+    "assets/scene.js",
+    "opening-sprites.js",
+    "opening-assets.js",
+    "opening-data.js",
+    "route3-assets.js",
+    "route3-data.js",
+    "route3-bootstrap.js",
+    "assets/visual-camera.js",
+    "particle-spl.js",
+    "native-capture.js",
+    "battle-environment-assets.js",
+    "battle-diorama.js",
+    "battle-environment.js"
+  ],
+  "arenaContext": {
+    "id": "route3",
+    "terrain": "grass",
+    "zone": 321
+  },
+  "privateRepositoryInputs": {
+    "opelucid-moves.js": {
+      "relative": "src/opelucid-moves.js",
+      "canonicalLFBytes": 7706,
+      "canonicalLFSHA256": "cb3eeaeaf8b4a8e3b2b86b2399b27c6034b70d6ae79fd237e6bf78adc8fb9d51"
+    },
+    "training-moves.js": {
+      "relative": "src/training-moves.js",
+      "canonicalLFBytes": 44845,
+      "canonicalLFSHA256": "fb3fec22dd8a331fb194ba60f26ec68edee3c6235689e005416863df08e8f212"
+    },
+    "battle-reactions.js": {
+      "relative": "src/battle-reactions.js",
+      "canonicalLFBytes": 4717,
+      "canonicalLFSHA256": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba"
+    },
+    "native-forms.js": {
+      "relative": "src/native-forms.js",
+      "canonicalLFBytes": 1599,
+      "canonicalLFSHA256": "cb6c033229dda60e875a67d8b3dd0568bf9b26dcd0ecb19e78e5927e2d2bd836"
+    },
+    "particle-spl.js": {
+      "relative": "src/particle-spl.js",
+      "canonicalLFBytes": 6693,
+      "canonicalLFSHA256": "c23b17e35100e810a43315ab0e54279e64f78b5857360a0f1bc48bb4131cb075"
+    },
+    "native-capture.js": {
+      "relative": "src/native-capture.js",
+      "canonicalLFBytes": 6395,
+      "canonicalLFSHA256": "1d33c614510068cfb45ec5dfa841386d12727cf39a73c2a6a87e1e47e6a11984"
+    },
+    "battle-environment-assets.js": {
+      "relative": "src/battle-environment-assets.js",
+      "canonicalLFBytes": 38212,
+      "canonicalLFSHA256": "0e51e94c98e1ce3223f3465c6c55bf874d504790c063211ff1d59c27e27a8ad1"
+    },
+    "battle-environment.js": {
+      "relative": "src/battle-environment.js",
+      "canonicalLFBytes": 15091,
+      "canonicalLFSHA256": "2f4345a6e706b0573c2620e6029d1b99f3fec1d18721b2ffde90ea62f6e84c8e"
+    },
+    "opening-sprites.js": {
+      "relative": "src/opening-sprites.js",
+      "canonicalLFBytes": 6345,
+      "canonicalLFSHA256": "04ff9a6e666212ae7a305073bc2b0d3fbf2464e511dc6ba8a9964c86bad254da"
+    },
+    "opening-assets.js": {
+      "relative": "src/opening-assets.js",
+      "canonicalLFBytes": 1599685,
+      "canonicalLFSHA256": "1c88673e96a59aa9b74263c55d94c57683572d61ca02d0a87d97e6cd930bb58f"
+    },
+    "opening-data.js": {
+      "relative": "src/opening-data.js",
+      "canonicalLFBytes": 4162,
+      "canonicalLFSHA256": "54022edc925131a1236b7e5b8f8de89251f73962b9d40b81fe5b87d98c445985"
+    },
+    "route3-assets.js": {
+      "relative": "src/route3-assets.js",
+      "canonicalLFBytes": 2495041,
+      "canonicalLFSHA256": "daa5444b445e2d66d0ed56749f48c037cb1e9c3216db5ec548b0e031a79d5161"
+    },
+    "route3-data.js": {
+      "relative": "src/route3-data.js",
+      "canonicalLFBytes": 29305,
+      "canonicalLFSHA256": "a68a0d119efc5804892ebb162eacf880b65f2184dda560f4796d5f488e50c917"
+    },
+    "route3-bootstrap.js": {
+      "relative": "src/route3-bootstrap.js",
+      "canonicalLFBytes": 2204,
+      "canonicalLFSHA256": "1af20cce01c3613f5b97bd71fc6b4e606aafaed50d33bbdb62b6dbbac81f3dc9"
+    },
+    "battle-diorama.js": {
+      "relative": "src/battle-diorama.js",
+      "canonicalLFBytes": 29310,
+      "canonicalLFSHA256": "e36f3903827cedcb0ebced1d747d3ea1c21f79fa6c982a341e4ed77de57ead9f"
+    },
+    "game-speed.js": {
+      "relative": "src/game-speed.js",
+      "canonicalLFBytes": 2222,
+      "canonicalLFSHA256": "78c93eaeb124efc431b0ed8a48c0e58efb61f933985ab49fd744eda0eda791e8"
+    },
+    "runtime-assets.js": {
+      "relative": "src/runtime-assets.js",
+      "canonicalLFBytes": 9654,
+      "canonicalLFSHA256": "e7130d01eb54b1f7b72ecb889db5c708778e32975b866e904373ce43291568c9"
+    }
+  },
+  "scolipedeProfile": {
+    "species": 545,
+    "id": 164,
+    "name": "Sostituto",
+    "kind": "shellGuard",
+    "chapter": true,
+    "training": true,
+    "nativeEffects": true,
+    "key": "training-545-164",
+    "frames": 126,
+    "impact": 60,
+    "attachment": "mouth",
+    "target": "self",
+    "damage": false,
+    "color": "#e5edf4"
+  },
+  "manualKeys": [
+    0,
+    18,
+    34,
+    48,
+    60,
+    78,
+    102,
+    126
+  ],
+  "scolipedeCases": [
+    {
+      "caseId": "545-164",
+      "side": "p1",
+      "fault": "native-target-frame-fault-retry"
+    },
+    {
+      "caseId": "545-164",
+      "side": "p2",
+      "fault": "native-target-frame-fault-retry"
+    }
+  ]
+}

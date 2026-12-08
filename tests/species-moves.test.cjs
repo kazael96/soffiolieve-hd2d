@@ -1,4 +1,4 @@
-const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const S=require('../src/species-moves.js');
 const layout={p1:{x:300,y:380,height:150,w:1000,h:475},p2:{x:640,y:285,height:110,w:1000,h:475}};
 test('Snivy coverage is exactly its four level-10 moves; unimplemented species retain native effects',()=>{
@@ -16,11 +16,14 @@ test('all four choreographies deform named original parts and return to rest on 
  }
  assert.equal(new Set(signatures).size,4);
 });
-test('misses never recoil or bind the target; tackle stops before contact',()=>{
+test('misses never recoil or bind the target; native tackle reference stays HOME',()=>{
  for(const p of Object.values(S.profiles))for(const side of ['p1','p2'])for(let f=0;f<=p.frames;f++){
   const v=S.pose(p,f,side==='p1'?'p2':'p1',side,true,layout);assert.ok(Math.abs(v.x)===0);assert.ok(Math.abs(v.rotation)===0);
  }
- assert.ok(S.sample(S.profiles[33],38,'p1',true).reach<S.sample(S.profiles[33],38,'p1',false).reach);
+ for(const side of ['p1','p2'])for(const miss of [false,true])for(const f of [0,38,84]){
+  const a=S.sample(S.profiles[33],f,side,miss),home=S.pose(S.profiles[33],f,side,side,miss,layout);
+  assert.equal(a.reach,0,'Native33 reference contains no anchor-distance traversal');assert.equal(home.x,0);assert.equal(home.groundX,0);assert.equal(home.groundY,0);assert.equal(home.pauseAnimation,true);assert.equal(home.nativeSnivyAnatomyReference064,true);
+ }
 });
 test('sound scheduling follows authored impact while retaining original control events',()=>{
  const seq={frames:200,audio:[{kind:'sfx',start:20,id:123},{kind:'control',start:25,raw:[1]},{kind:'cry',start:10}],events:[]};
@@ -29,8 +32,20 @@ test('sound scheduling follows authored impact while retaining original control 
  const wrap=S.timeline({frames:196,audio:[{kind:'sfx',target:16,start:24},{kind:'sfx',target:16,start:144}]},S.profiles[35]);assert.ok(wrap.audio[1].start<138,'late original wrap sounds must remain audible before the action ends');
 });
 test('MoveFX preview selects species profile only for the actual attacking Snivy',async()=>{
- const window={SpeciesMoves:S,ROM_MOVE_FX:{moves:{33:{id:33,variants:[{commands:[]}]}},spas:{}}};
- const context={window,SpeciesMoves:S,Image:class{},setTimeout,clearTimeout,performance};vm.runInNewContext(fs.readFileSync(require.resolve('../src/move-fx.js'),'utf8'),context);
+ const window={SpeciesMoves:S};
+ const context={window,SpeciesMoves:S,Image:class{constructor(){this.complete=true;this.naturalWidth=1;}},setTimeout,clearTimeout,performance};vm.createContext(context);
+ const sourceRoot=path.resolve(__dirname,'../src'),site=process.env.SOFFIOLIEVE_TEST_SITE||path.resolve(__dirname,'../_site');
+ for(const name of ['assets/move-fx-data.js','assets/visual-camera.js','native-visual.js']){const source=path.join(sourceRoot,name),file=fs.existsSync(source)?source:path.join(site,name);vm.runInContext(fs.readFileSync(file,'utf8'),context,{filename:file});}
+ vm.runInContext(fs.readFileSync(require.resolve('../src/move-fx.js'),'utf8'),context);
  await window.MoveFX.preview(33,'p1',0,{cryIds:{p1:495,p2:572}});assert.equal(window.MoveFX.active.profile.key,'snivy-33');assert.equal(window.MoveFX.speciesPose('p2',495),null);assert.ok(window.MoveFX.speciesPose('p1',495));
  await window.MoveFX.preview(33,'p2',0,{cryIds:{p1:495,p2:572}});assert.equal(window.MoveFX.active.profile,null);window.MoveFX.cancel();
 });
+
+// Native HEAD pixel regression through the original Game/R6 renderer.
+require('./helpers/snivy-forward-lean064.cjs');
+
+// Real ROM/native-task playback and idle binding, both roles and miss.
+require('./helpers/snivy-native-playback064.cjs');
+
+// Native Cut root and NANR regression uses actual MFX/compiler/Game body.
+require('./helpers/snivy-native-cut064.cjs');

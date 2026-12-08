@@ -1,0 +1,4135 @@
+{
+  "status": "PORTABLE_CANONICAL_PREPARATION_DATA_NOT_QUALIFIED_CANONICAL",
+  "rows": [
+    {
+      "actorRole": "p1",
+      "opponentRole": "p2",
+      "species": 527,
+      "move": 19,
+      "nativeActs": [
+        {
+          "args": [
+            "move 1"
+          ],
+          "before": {
+            "p1": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 15,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 35,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "after": {
+            "p1": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {
+                "twoturnmove": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                },
+                "fly": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                }
+              },
+              "weather": ""
+            },
+            "p2": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 34,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeLog": [
+            "|",
+            "|t:|1796358829",
+            "|move|p1a: Woobat|Fly||[still]",
+            "|-prepare|p1a: Woobat|Fly",
+            "|move|p2a: Patrat|Tackle|p1a: Woobat|[miss]",
+            "|-miss|p2a: Patrat|p1a: Woobat",
+            "|",
+            "|upkeep",
+            "|turn|2"
+          ]
+        },
+        {
+          "args": [
+            "move 1"
+          ],
+          "before": {
+            "p1": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {
+                "twoturnmove": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                },
+                "fly": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                }
+              },
+              "weather": ""
+            },
+            "p2": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 34,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "after": {
+            "p1": {
+              "species": 527,
+              "hp": 92,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 504,
+              "hp": 57,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 33,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeLog": [
+            "|",
+            "|t:|1796358834",
+            "|move|p1a: Woobat|Fly|p2a: Patrat|[from] lockedmove",
+            "|split|p2",
+            "|-damage|p2a: Patrat|57/120",
+            "|-damage|p2a: Patrat|57/120",
+            "|move|p2a: Patrat|Tackle|p1a: Woobat",
+            "|split|p1",
+            "|-damage|p1a: Woobat|92/131",
+            "|-damage|p1a: Woobat|92/131",
+            "|",
+            "|upkeep",
+            "|turn|3"
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "stage": "idle-hidden",
+          "actualSuccessfulR6Draw": false,
+          "actorDrawCount": 0,
+          "reason": "Original Game.combatant returned before R6 while UI.hidden and MFX inactive",
+          "width": 390,
+          "height": 490,
+          "completedOriginalArena": true,
+          "visible": true,
+          "ui": {
+            "p1": {
+              "idleClock": 215.68200000017882,
+              "idleUpdated": 13739,
+              "attack": 10859.39999999851,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": true
+            },
+            "p2": {
+              "idleClock": 373.7820000001786,
+              "idleUpdated": 13738.70000000298,
+              "attack": 13704,
+              "attacking": true,
+              "moveHeld": false
+            }
+          },
+          "owners": {
+            "layoutSupported": true,
+            "available": true,
+            "roles": {
+              "p1": {
+                "graphic": 527,
+                "altered": true,
+                "bankReady": true
+              },
+              "p2": {
+                "graphic": 504,
+                "altered": false,
+                "bankReady": true
+              }
+            },
+            "nativeSpecies": {
+              "p1": 527,
+              "p2": 504
+            }
+          },
+          "nativeNow": {
+            "p1": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {
+                "twoturnmove": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                },
+                "fly": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                }
+              },
+              "weather": ""
+            },
+            "p2": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 34,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeStateTiming": "GEN5 turn has already resolved before playback; this is NOT historical per-event volatile state",
+          "active": null,
+          "rawPoses": {
+            "p2": {
+              "x": 0,
+              "y": 0,
+              "rotation": 0,
+              "scale": 1,
+              "scaleX": 1,
+              "scaleY": 1,
+              "alpha": 1,
+              "pauseAnimation": false,
+              "speciesPose": null
+            },
+            "p1": {
+              "x": 0,
+              "y": 0,
+              "rotation": 0,
+              "scale": 1,
+              "scaleX": 1,
+              "scaleY": 1,
+              "alpha": 1,
+              "pauseAnimation": false,
+              "speciesPose": null
+            }
+          },
+          "draws": [
+            {
+              "side": "p2",
+              "graphic": 504,
+              "back": false,
+              "x": 0,
+              "y": 0,
+              "size": 0.5035097292347888,
+              "tick": 373.7820000001786,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1,
+                0,
+                0,
+                1,
+                249.60000610351562,
+                294
+              ],
+              "success": true,
+              "pose": null
+            }
+          ],
+          "ground": {
+            "p1": {
+              "x": 120.9,
+              "y": 392,
+              "height": 60.14095336919919,
+              "world": [
+                3.8675969147499742,
+                0.020000000000000018,
+                -0.5993191812411771
+              ]
+            },
+            "p2": {
+              "x": 249.6,
+              "y": 294,
+              "height": 40.2807783387831,
+              "world": [
+                5.242592676990021,
+                0.020000000000000018,
+                -3.0551179772015864
+              ]
+            }
+          },
+          "combatants": {
+            "p1": {
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "visual": {
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "eye": [
+                27443,
+                27443,
+                70861
+              ],
+              "target": [
+                0,
+                10650,
+                0
+              ]
+            },
+            "background": {
+              "id": null,
+              "visible": false,
+              "x": 0,
+              "y": 0,
+              "tint": 0,
+              "color": 0,
+              "worldTint": 0,
+              "worldColor": 0,
+              "hideSky": false,
+              "hideGround": false
+            }
+          }
+        },
+        {
+          "stage": "opponent-hidden-miss",
+          "actualSuccessfulR6Draw": true,
+          "observedDraw": {
+            "side": "p1",
+            "graphic": 527,
+            "back": true,
+            "x": 0,
+            "y": 0,
+            "size": 0.7517619171149899,
+            "tick": 230.87400000035765,
+            "grounded": true,
+            "alpha": 1,
+            "ctm": [
+              1,
+              0,
+              0,
+              1,
+              120.9000015258789,
+              392
+            ],
+            "success": true,
+            "pose": null,
+            "delta": {
+              "changedPixels": 3346,
+              "bounds": [
+                62,
+                339,
+                197,
+                400
+              ],
+              "margins": {
+                "left": 62,
+                "top": 339,
+                "right": 193,
+                "bottom": 90
+              },
+              "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+            }
+          },
+          "play": {
+            "move": 33,
+            "side": "p2",
+            "options": {
+              "miss": true,
+              "cryIds": {
+                "p1": 527,
+                "p2": 504
+              },
+              "context": {
+                "item": "",
+                "types": [
+                  "Normal"
+                ],
+                "screens": false,
+                "hitIndex": 0,
+                "weather": "",
+                "events": [
+                  {
+                    "line": "|-miss|p2a: Patrat|p1a: Woobat",
+                    "kind": "-miss",
+                    "actor": "p2a: Patrat",
+                    "args": [
+                      "p1a: Woobat"
+                    ],
+                    "side": "p2"
+                  },
+                  {
+                    "line": "|",
+                    "kind": "",
+                    "args": [],
+                    "side": "p2"
+                  },
+                  {
+                    "line": "|upkeep",
+                    "kind": "upkeep",
+                    "args": [],
+                    "side": "p2"
+                  }
+                ],
+                "chargeMove": false,
+                "preparing": false,
+                "combo": false
+              },
+              "hiddenSides": [
+                "p1"
+              ],
+              "targetSide": "p1",
+              "hold": false
+            },
+            "optionKeys": [
+              "miss",
+              "cryIds",
+              "context",
+              "hiddenSides",
+              "targetSide",
+              "hold"
+            ],
+            "contextKeys": [
+              "item",
+              "types",
+              "screens",
+              "hitIndex",
+              "weather",
+              "events",
+              "chargeMove",
+              "preparing",
+              "combo"
+            ],
+            "uiAtPlay": {
+              "p1": {
+                "idleClock": 213.3120000001788,
+                "idleUpdated": 13699.5,
+                "attack": 10859.39999999851,
+                "attacking": false,
+                "moveHeld": false,
+                "hidden": true
+              },
+              "p2": {
+                "idleClock": 371.4120000001786,
+                "idleUpdated": 13699.20000000298,
+                "attack": 13704,
+                "attacking": true,
+                "moveHeld": false
+              }
+            },
+            "nativeAtPlay": {
+              "p1": {
+                "species": 527,
+                "hp": 131,
+                "maxhp": 131,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "fly",
+                    "pp": 14,
+                    "maxpp": 15
+                  }
+                ],
+                "volatiles": {
+                  "twoturnmove": {
+                    "duration": 1,
+                    "hp": null,
+                    "hitCount": null
+                  },
+                  "fly": {
+                    "duration": 1,
+                    "hp": null,
+                    "hitCount": null
+                  }
+                },
+                "weather": ""
+              },
+              "p2": {
+                "species": 504,
+                "hp": 120,
+                "maxhp": 120,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "tackle",
+                    "pp": 34,
+                    "maxpp": 35
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              }
+            }
+          },
+          "frame": null,
+          "width": 390,
+          "height": 490,
+          "completedOriginalArena": true,
+          "visible": true,
+          "ui": {
+            "p1": {
+              "idleClock": 230.87400000035765,
+              "idleUpdated": 13992.20000000298,
+              "attack": 10859.39999999851,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": true
+            },
+            "p2": {
+              "idleClock": 386.55600000008917,
+              "idleUpdated": 13991.60000000149,
+              "attack": 13704,
+              "attacking": true,
+              "moveHeld": false
+            }
+          },
+          "owners": {
+            "layoutSupported": true,
+            "available": true,
+            "roles": {
+              "p1": {
+                "graphic": 527,
+                "altered": true,
+                "bankReady": true
+              },
+              "p2": {
+                "graphic": 504,
+                "altered": false,
+                "bankReady": true
+              }
+            },
+            "nativeSpecies": {
+              "p1": 527,
+              "p2": 504
+            }
+          },
+          "nativeNow": {
+            "p1": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {
+                "twoturnmove": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                },
+                "fly": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                }
+              },
+              "weather": ""
+            },
+            "p2": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 34,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeStateTiming": "GEN5 turn has already resolved before playback; this is NOT historical per-event volatile state",
+          "active": {
+            "moveId": 33,
+            "side": "p2",
+            "targetSide": "p1",
+            "miss": true,
+            "hiddenSides": [
+              "p1"
+            ],
+            "profile": {
+              "species": 504,
+              "id": 33,
+              "name": "Azione",
+              "frames": 96,
+              "impact": 44,
+              "kind": "attack",
+              "phase": 0,
+              "key": "patrat-33"
+            },
+            "preview": false,
+            "clockPresent": false
+          },
+          "rawPoses": {
+            "p2": {
+              "x": 0.7803341335720487,
+              "y": -0.5941938235435958,
+              "rotation": 0,
+              "scale": 1,
+              "scaleX": 1.0125550810486283,
+              "scaleY": 0.9686122973784289,
+              "alpha": 1,
+              "groundY": -0.5941938235435958,
+              "pauseAnimation": true,
+              "speciesPose": {
+                "species": 504,
+                "t": 0.0240625,
+                "dir": -1,
+                "miss": true,
+                "wind": 0.03327178955078125,
+                "hit": 0,
+                "lean": 0,
+                "crouch": 0.03138770262157113,
+                "reach": -0.0023646488896122693,
+                "lift": 0,
+                "head": 0.0019963073730468748,
+                "arms": -0.007319793701171875,
+                "feet": 0,
+                "tail": -0.009981536865234375,
+                "jaw": 0,
+                "glare": 0,
+                "aura": 0,
+                "phase": 0,
+                "kind": "attack"
+              }
+            },
+            "p1": {
+              "x": 0,
+              "y": 0,
+              "scale": 1,
+              "alpha": 1,
+              "speciesPose": null
+            }
+          },
+          "draws": [
+            {
+              "side": "p2",
+              "graphic": 504,
+              "back": false,
+              "x": 0,
+              "y": 0,
+              "size": 0.5035097292347888,
+              "tick": 386.55600000008917,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1.0125551223754883,
+                0,
+                0,
+                0.9686123132705688,
+                249.90432739257812,
+                293.76824951171875
+              ],
+              "success": true,
+              "pose": {
+                "species": 504,
+                "t": 0.02412500000093132,
+                "dir": -1,
+                "miss": true,
+                "wind": 0.03343802203419945,
+                "hit": 0,
+                "lean": 0,
+                "crouch": 0.03146760040117477,
+                "reach": -0.0023764381105142525,
+                "lift": 0,
+                "head": 0.0020062813220519666,
+                "arms": -0.007356364847523878,
+                "feet": 0,
+                "tail": -0.010031406610259834,
+                "jaw": 0,
+                "glare": 0,
+                "aura": 0,
+                "phase": 0,
+                "kind": "attack"
+              }
+            },
+            {
+              "side": "p1",
+              "graphic": 527,
+              "back": true,
+              "x": 0,
+              "y": 0,
+              "size": 0.7517619171149899,
+              "tick": 230.87400000035765,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1,
+                0,
+                0,
+                1,
+                120.9000015258789,
+                392
+              ],
+              "success": true,
+              "pose": null,
+              "delta": {
+                "changedPixels": 3346,
+                "bounds": [
+                  62,
+                  339,
+                  197,
+                  400
+                ],
+                "margins": {
+                  "left": 62,
+                  "top": 339,
+                  "right": 193,
+                  "bottom": 90
+                },
+                "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+              }
+            }
+          ],
+          "ground": {
+            "p1": {
+              "x": 120.9,
+              "y": 392,
+              "height": 60.14095336919919,
+              "world": [
+                3.8675969147499742,
+                0.020000000000000018,
+                -0.5993191812411771
+              ]
+            },
+            "p2": {
+              "x": 249.6,
+              "y": 294,
+              "height": 40.2807783387831,
+              "world": [
+                5.242592676990021,
+                0.020000000000000018,
+                -3.0551179772015864
+              ]
+            }
+          },
+          "combatants": {
+            "p1": {
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "visual": {
+            "move": 33,
+            "attacker": "p2",
+            "species": 504,
+            "profile": "patrat-33",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            },
+            "background": {}
+          }
+        },
+        {
+          "stage": "release-start",
+          "actualSuccessfulR6Draw": true,
+          "observedDraw": {
+            "side": "p1",
+            "graphic": 527,
+            "back": true,
+            "x": 0,
+            "y": 0,
+            "size": 0.7517619171149899,
+            "tick": 376.96800000026826,
+            "grounded": true,
+            "alpha": 1,
+            "ctm": [
+              0.9999999929639874,
+              0.00011862556651627023,
+              -0.00011862556651627023,
+              0.9999999929639874,
+              120.9000015258789,
+              391.9996032714844
+            ],
+            "success": true,
+            "pose": {
+              "species": 527,
+              "t": 0.004934210526315789,
+              "dir": 1,
+              "miss": false,
+              "wind": 0.001360958187748684,
+              "hit": 0.001360958187748684,
+              "head": -0.0001360958187748684,
+              "arms": 0.00022062816865489536,
+              "tail": 0,
+              "feet": 0,
+              "ears": 0,
+              "breath": 0,
+              "cheeks": 0,
+              "hip": 0,
+              "jaw": 0,
+              "sniff": 0,
+              "glare": 0,
+              "coil": 0,
+              "lean": 0.00012248623689738156,
+              "crouch": 0,
+              "reach": 0,
+              "lift": 7.172554469419505e-06,
+              "graphic": 527
+            },
+            "delta": {
+              "changedPixels": 3383,
+              "bounds": [
+                66,
+                332,
+                175,
+                392
+              ],
+              "margins": {
+                "left": 66,
+                "top": 332,
+                "right": 215,
+                "bottom": 98
+              },
+              "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+            }
+          },
+          "play": {
+            "move": 19,
+            "side": "p1",
+            "options": {
+              "miss": false,
+              "cryIds": {
+                "p1": 527,
+                "p2": 504
+              },
+              "context": {
+                "item": "",
+                "types": [
+                  "Psychic",
+                  "Flying"
+                ],
+                "screens": false,
+                "hitIndex": 0,
+                "weather": "",
+                "events": [
+                  {
+                    "line": "|-damage|p2a: Patrat|57/120",
+                    "kind": "-damage",
+                    "actor": "p2a: Patrat",
+                    "args": [
+                      "57/120"
+                    ],
+                    "side": "p2"
+                  }
+                ],
+                "chargeMove": true,
+                "preparing": false,
+                "combo": false
+              },
+              "hiddenSides": [
+                "p1"
+              ],
+              "targetSide": "p2",
+              "hold": false
+            },
+            "optionKeys": [
+              "miss",
+              "cryIds",
+              "context",
+              "hiddenSides",
+              "targetSide",
+              "hold"
+            ],
+            "contextKeys": [
+              "item",
+              "types",
+              "screens",
+              "hitIndex",
+              "weather",
+              "events",
+              "chargeMove",
+              "preparing",
+              "combo"
+            ],
+            "uiAtPlay": {
+              "p1": {
+                "idleClock": 374.0220000001789,
+                "idleUpdated": 16378,
+                "attack": 16388.5,
+                "attacking": true,
+                "moveHeld": false,
+                "hidden": true,
+                "substitute": false,
+                "minimized": false
+              },
+              "p2": {
+                "idleClock": 433.48800000026796,
+                "idleUpdated": 16377.70000000298,
+                "attack": 13704,
+                "attacking": false,
+                "moveHeld": false,
+                "hidden": false,
+                "substitute": false,
+                "minimized": false
+              }
+            },
+            "nativeAtPlay": {
+              "p1": {
+                "species": 527,
+                "hp": 92,
+                "maxhp": 131,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "fly",
+                    "pp": 14,
+                    "maxpp": 15
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              },
+              "p2": {
+                "species": 504,
+                "hp": 57,
+                "maxhp": 120,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "tackle",
+                    "pp": 33,
+                    "maxpp": 35
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              }
+            }
+          },
+          "frame": 0.75,
+          "width": 390,
+          "height": 490,
+          "completedOriginalArena": true,
+          "visible": true,
+          "ui": {
+            "p1": {
+              "idleClock": 376.96800000026826,
+              "idleUpdated": 16446.70000000298,
+              "attack": 16388.5,
+              "attacking": true,
+              "moveHeld": false,
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "idleClock": 437.5920000001786,
+              "idleUpdated": 16446.10000000149,
+              "attack": 13704,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "owners": {
+            "layoutSupported": true,
+            "available": true,
+            "roles": {
+              "p1": {
+                "graphic": 527,
+                "altered": true,
+                "bankReady": true
+              },
+              "p2": {
+                "graphic": 504,
+                "altered": false,
+                "bankReady": true
+              }
+            },
+            "nativeSpecies": {
+              "p1": 527,
+              "p2": 504
+            }
+          },
+          "nativeNow": {
+            "p1": {
+              "species": 527,
+              "hp": 92,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 504,
+              "hp": 57,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 33,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeStateTiming": "GEN5 turn has already resolved before playback; this is NOT historical per-event volatile state",
+          "active": {
+            "moveId": 19,
+            "side": "p1",
+            "targetSide": "p2",
+            "miss": false,
+            "hiddenSides": [
+              "p1"
+            ],
+            "profile": {
+              "species": 527,
+              "id": 19,
+              "name": "Volo",
+              "kind": "flyDive",
+              "chapter": true,
+              "training": true,
+              "nativeEffects": true,
+              "key": "training-527-19",
+              "frames": 152,
+              "impact": 73,
+              "attachment": "hand",
+              "target": "foe",
+              "damage": true,
+              "color": "#cde9ef",
+              "preparing": false,
+              "phase": 1
+            },
+            "preview": false,
+            "clockPresent": false
+          },
+          "rawPoses": {
+            "p2": {
+              "x": 0,
+              "y": 0,
+              "scale": 1,
+              "alpha": 1,
+              "speciesPose": null
+            },
+            "p1": {
+              "x": 0,
+              "y": -0.0010540621421119142,
+              "rotation": 0.00011862556679448722,
+              "scale": 1,
+              "scaleX": 1,
+              "scaleY": 1,
+              "alpha": 1,
+              "groundY": 0,
+              "pauseAnimation": true,
+              "speciesPose": {
+                "species": 527,
+                "t": 0.004855263159659348,
+                "dir": 1,
+                "miss": false,
+                "wind": 0.0013180618532720803,
+                "hit": 0.0013180618532720803,
+                "head": -0.00013180618532720803,
+                "arms": 0.00021028212920187303,
+                "tail": 0,
+                "feet": 0,
+                "ears": 0,
+                "breath": 0,
+                "cheeks": 0,
+                "hip": 0,
+                "jaw": 0,
+                "sniff": 0,
+                "glare": 0,
+                "coil": 0,
+                "lean": 0.00011862556679448722,
+                "crouch": 0,
+                "reach": 0,
+                "lift": 6.8353461725164595e-06,
+                "graphic": 527
+              }
+            }
+          },
+          "draws": [
+            {
+              "side": "p2",
+              "graphic": 504,
+              "back": false,
+              "x": 0,
+              "y": 0,
+              "size": 0.5035097292347888,
+              "tick": 437.5920000001786,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1,
+                0,
+                0,
+                1,
+                249.60000610351562,
+                294
+              ],
+              "success": true,
+              "pose": null
+            },
+            {
+              "side": "p1",
+              "graphic": 527,
+              "back": true,
+              "x": 0,
+              "y": 0,
+              "size": 0.7517619171149899,
+              "tick": 376.96800000026826,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                0.9999999929639874,
+                0.00011862556651627023,
+                -0.00011862556651627023,
+                0.9999999929639874,
+                120.9000015258789,
+                391.9996032714844
+              ],
+              "success": true,
+              "pose": {
+                "species": 527,
+                "t": 0.004934210526315789,
+                "dir": 1,
+                "miss": false,
+                "wind": 0.001360958187748684,
+                "hit": 0.001360958187748684,
+                "head": -0.0001360958187748684,
+                "arms": 0.00022062816865489536,
+                "tail": 0,
+                "feet": 0,
+                "ears": 0,
+                "breath": 0,
+                "cheeks": 0,
+                "hip": 0,
+                "jaw": 0,
+                "sniff": 0,
+                "glare": 0,
+                "coil": 0,
+                "lean": 0.00012248623689738156,
+                "crouch": 0,
+                "reach": 0,
+                "lift": 7.172554469419505e-06,
+                "graphic": 527
+              },
+              "delta": {
+                "changedPixels": 3383,
+                "bounds": [
+                  66,
+                  332,
+                  175,
+                  392
+                ],
+                "margins": {
+                  "left": 66,
+                  "top": 332,
+                  "right": 215,
+                  "bottom": 98
+                },
+                "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+              }
+            }
+          ],
+          "ground": {
+            "p1": {
+              "x": 120.9,
+              "y": 392,
+              "height": 60.14095336919919,
+              "world": [
+                3.8675969147499742,
+                0.020000000000000018,
+                -0.5993191812411771
+              ]
+            },
+            "p2": {
+              "x": 249.6,
+              "y": 294,
+              "height": 40.2807783387831,
+              "world": [
+                5.242592676990021,
+                0.020000000000000018,
+                -3.0551179772015864
+              ]
+            }
+          },
+          "combatants": {
+            "p1": {
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "visual": {
+            "move": 19,
+            "attacker": "p1",
+            "species": 527,
+            "profile": "training-527-19",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "eye": [
+                27443,
+                27443,
+                70861
+              ],
+              "target": [
+                0,
+                10650,
+                0
+              ]
+            },
+            "background": {
+              "id": null,
+              "visible": false,
+              "x": 0,
+              "y": 0,
+              "tint": 0,
+              "color": 0,
+              "worldTint": 0,
+              "worldColor": 0,
+              "hideSky": false,
+              "hideGround": false
+            }
+          }
+        },
+        {
+          "stage": "release-return",
+          "actualSuccessfulR6Draw": true,
+          "observedDraw": {
+            "side": "p1",
+            "graphic": 527,
+            "back": true,
+            "x": 0,
+            "y": 0,
+            "size": 0.7514385118732146,
+            "tick": 376.96800000026826,
+            "grounded": true,
+            "alpha": 1,
+            "ctm": [
+              1.1400067660827284,
+              0.027540196385969398,
+              -0.027540196385969398,
+              1.1400067660827284,
+              111.13657306345704,
+              396.58834457390185
+            ],
+            "success": true,
+            "pose": {
+              "species": 527,
+              "t": 0.9116052631602475,
+              "dir": 1,
+              "miss": false,
+              "wind": 0.2681647453204892,
+              "hit": 0.2681647453204892,
+              "head": -0.02681647453204892,
+              "arms": -0.10039945414539764,
+              "tail": 0,
+              "feet": 0,
+              "ears": 0,
+              "breath": 0,
+              "cheeks": 0,
+              "hip": 0,
+              "jaw": 0,
+              "sniff": 0,
+              "glare": 0,
+              "coil": 0,
+              "lean": 0.024134827078844026,
+              "crouch": 0,
+              "reach": 0.0012906617929717746,
+              "lift": 0.024995424318227037,
+              "graphic": 527
+            },
+            "delta": {
+              "changedPixels": 4382,
+              "bounds": [
+                50,
+                327,
+                174,
+                396
+              ],
+              "margins": {
+                "left": 50,
+                "top": 327,
+                "right": 216,
+                "bottom": 94
+              },
+              "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+            }
+          },
+          "play": {
+            "move": 19,
+            "side": "p1",
+            "options": {
+              "miss": false,
+              "cryIds": {
+                "p1": 527,
+                "p2": 504
+              },
+              "context": {
+                "item": "",
+                "types": [
+                  "Psychic",
+                  "Flying"
+                ],
+                "screens": false,
+                "hitIndex": 0,
+                "weather": "",
+                "events": [
+                  {
+                    "line": "|-damage|p2a: Patrat|57/120",
+                    "kind": "-damage",
+                    "actor": "p2a: Patrat",
+                    "args": [
+                      "57/120"
+                    ],
+                    "side": "p2"
+                  }
+                ],
+                "chargeMove": true,
+                "preparing": false,
+                "combo": false
+              },
+              "hiddenSides": [
+                "p1"
+              ],
+              "targetSide": "p2",
+              "hold": false
+            },
+            "optionKeys": [
+              "miss",
+              "cryIds",
+              "context",
+              "hiddenSides",
+              "targetSide",
+              "hold"
+            ],
+            "contextKeys": [
+              "item",
+              "types",
+              "screens",
+              "hitIndex",
+              "weather",
+              "events",
+              "chargeMove",
+              "preparing",
+              "combo"
+            ],
+            "uiAtPlay": {
+              "p1": {
+                "idleClock": 374.0220000001789,
+                "idleUpdated": 16378,
+                "attack": 16388.5,
+                "attacking": true,
+                "moveHeld": false,
+                "hidden": true,
+                "substitute": false,
+                "minimized": false
+              },
+              "p2": {
+                "idleClock": 433.48800000026796,
+                "idleUpdated": 16377.70000000298,
+                "attack": 13704,
+                "attacking": false,
+                "moveHeld": false,
+                "hidden": false,
+                "substitute": false,
+                "minimized": false
+              }
+            },
+            "nativeAtPlay": {
+              "p1": {
+                "species": 527,
+                "hp": 92,
+                "maxhp": 131,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "fly",
+                    "pp": 14,
+                    "maxpp": 15
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              },
+              "p2": {
+                "species": 504,
+                "hp": 57,
+                "maxhp": 120,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "tackle",
+                    "pp": 33,
+                    "maxpp": 35
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              }
+            }
+          },
+          "frame": 138.56400000035762,
+          "width": 390,
+          "height": 490,
+          "completedOriginalArena": true,
+          "visible": true,
+          "ui": {
+            "p1": {
+              "idleClock": 376.96800000026826,
+              "idleUpdated": 18743.70000000298,
+              "attack": 16388.5,
+              "attacking": true,
+              "moveHeld": false,
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "idleClock": 540.2160000000891,
+              "idleUpdated": 18743.5,
+              "attack": 13704,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "owners": {
+            "layoutSupported": true,
+            "available": true,
+            "roles": {
+              "p1": {
+                "graphic": 527,
+                "altered": true,
+                "bankReady": true
+              },
+              "p2": {
+                "graphic": 504,
+                "altered": false,
+                "bankReady": true
+              }
+            },
+            "nativeSpecies": {
+              "p1": 527,
+              "p2": 504
+            }
+          },
+          "nativeNow": {
+            "p1": {
+              "species": 527,
+              "hp": 92,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 504,
+              "hp": 57,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 33,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeStateTiming": "GEN5 turn has already resolved before playback; this is NOT historical per-event volatile state",
+          "active": {
+            "moveId": 19,
+            "side": "p1",
+            "targetSide": "p2",
+            "miss": false,
+            "hiddenSides": [
+              "p1"
+            ],
+            "profile": {
+              "species": 527,
+              "id": 19,
+              "name": "Volo",
+              "kind": "flyDive",
+              "chapter": true,
+              "training": true,
+              "nativeEffects": true,
+              "key": "training-527-19",
+              "frames": 152,
+              "impact": 73,
+              "attachment": "hand",
+              "target": "foe",
+              "damage": true,
+              "color": "#cde9ef",
+              "preparing": false,
+              "phase": 1
+            },
+            "preview": false,
+            "clockPresent": false
+          },
+          "rawPoses": {
+            "p2": {
+              "x": 0,
+              "y": 0,
+              "scale": 1,
+              "alpha": 1,
+              "speciesPose": null
+            },
+            "p1": {
+              "x": 0.4299004600809683,
+              "y": -4.1864524587194385,
+              "rotation": 0.024153225705138608,
+              "scale": 0.9995698036380769,
+              "scaleX": 1,
+              "scaleY": 1,
+              "alpha": 1,
+              "groundY": -0.32735233168558586,
+              "pauseAnimation": true,
+              "speciesPose": {
+                "species": 527,
+                "t": 0.9115657894754488,
+                "dir": 1,
+                "miss": false,
+                "wind": 0.2683691745015401,
+                "hit": 0.2683691745015401,
+                "head": -0.02683691745015401,
+                "arms": -0.10014943770759963,
+                "tail": 0,
+                "feet": 0,
+                "ears": 0,
+                "breath": 0,
+                "cheeks": 0,
+                "hip": 0,
+                "jaw": 0,
+                "sniff": 0,
+                "glare": 0,
+                "coil": 0,
+                "lean": 0.024153225705138608,
+                "crouch": 0,
+                "reach": 0.0013027286669120253,
+                "lift": 0.02502536067733845,
+                "graphic": 527
+              }
+            }
+          },
+          "draws": [
+            {
+              "side": "p2",
+              "graphic": 504,
+              "back": false,
+              "x": 0,
+              "y": 0,
+              "size": 0.5035097292347888,
+              "tick": 540.2160000000891,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1.1403393745422363,
+                0,
+                0,
+                1.1403393745422363,
+                257.7070711118431,
+                286.6969418525696
+              ],
+              "success": true,
+              "pose": null
+            },
+            {
+              "side": "p1",
+              "graphic": 527,
+              "back": true,
+              "x": 0,
+              "y": 0,
+              "size": 0.7514385118732146,
+              "tick": 376.96800000026826,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1.1400067660827284,
+                0.027540196385969398,
+                -0.027540196385969398,
+                1.1400067660827284,
+                111.13657306345704,
+                396.58834457390185
+              ],
+              "success": true,
+              "pose": {
+                "species": 527,
+                "t": 0.9116052631602475,
+                "dir": 1,
+                "miss": false,
+                "wind": 0.2681647453204892,
+                "hit": 0.2681647453204892,
+                "head": -0.02681647453204892,
+                "arms": -0.10039945414539764,
+                "tail": 0,
+                "feet": 0,
+                "ears": 0,
+                "breath": 0,
+                "cheeks": 0,
+                "hip": 0,
+                "jaw": 0,
+                "sniff": 0,
+                "glare": 0,
+                "coil": 0,
+                "lean": 0.024134827078844026,
+                "crouch": 0,
+                "reach": 0.0012906617929717746,
+                "lift": 0.024995424318227037,
+                "graphic": 527
+              },
+              "delta": {
+                "changedPixels": 4382,
+                "bounds": [
+                  50,
+                  327,
+                  174,
+                  396
+                ],
+                "margins": {
+                  "left": 50,
+                  "top": 327,
+                  "right": 216,
+                  "bottom": 94
+                },
+                "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+              }
+            }
+          ],
+          "ground": {
+            "p1": {
+              "x": 120.9,
+              "y": 392,
+              "height": 60.14095336919919,
+              "world": [
+                3.8675969147499742,
+                0.020000000000000018,
+                -0.5993191812411771
+              ]
+            },
+            "p2": {
+              "x": 249.6,
+              "y": 294,
+              "height": 40.2807783387831,
+              "world": [
+                5.242592676990021,
+                0.020000000000000018,
+                -3.0551179772015864
+              ]
+            }
+          },
+          "combatants": {
+            "p1": {
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "visual": {
+            "move": 19,
+            "attacker": "p1",
+            "species": 527,
+            "profile": "training-527-19",
+            "camera": {
+              "x": 1.13983154296875,
+              "y": -36.358154296875,
+              "zoom": 1.14033935546875,
+              "eye": [
+                27131.75,
+                28211,
+                38926
+              ],
+              "target": [
+                -311.25,
+                11418,
+                -31935
+              ]
+            },
+            "background": {
+              "id": null,
+              "visible": false,
+              "x": 0,
+              "y": 0,
+              "tint": 0,
+              "color": 0,
+              "worldTint": 0,
+              "worldColor": 0,
+              "hideSky": false,
+              "hideGround": false
+            }
+          }
+        }
+      ],
+      "seed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "input": "Original LOTTA/move-slot DOM clicks; native GEN5 turn/seed, no supplied outcomes"
+    },
+    {
+      "actorRole": "p2",
+      "opponentRole": "p1",
+      "species": 527,
+      "move": 19,
+      "nativeActs": [
+        {
+          "args": [
+            "move 1"
+          ],
+          "before": {
+            "p1": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 35,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 15,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "after": {
+            "p1": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 34,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {
+                "twoturnmove": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                },
+                "fly": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                }
+              },
+              "weather": ""
+            }
+          },
+          "nativeLog": [
+            "|",
+            "|t:|1796358841",
+            "|move|p2a: Woobat|Fly||[still]",
+            "|-prepare|p2a: Woobat|Fly",
+            "|move|p1a: Patrat|Tackle|p2a: Woobat|[miss]",
+            "|-miss|p1a: Patrat|p2a: Woobat",
+            "|",
+            "|upkeep",
+            "|turn|2"
+          ]
+        },
+        {
+          "args": [
+            "move 1"
+          ],
+          "before": {
+            "p1": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 34,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {
+                "twoturnmove": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                },
+                "fly": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                }
+              },
+              "weather": ""
+            }
+          },
+          "after": {
+            "p1": {
+              "species": 504,
+              "hp": 57,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 33,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 527,
+              "hp": 92,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeLog": [
+            "|",
+            "|t:|1796358847",
+            "|move|p2a: Woobat|Fly|p1a: Patrat|[from] lockedmove",
+            "|split|p1",
+            "|-damage|p1a: Patrat|57/120",
+            "|-damage|p1a: Patrat|57/120",
+            "|move|p1a: Patrat|Tackle|p2a: Woobat",
+            "|split|p2",
+            "|-damage|p2a: Woobat|92/131",
+            "|-damage|p2a: Woobat|92/131",
+            "|",
+            "|upkeep",
+            "|turn|3"
+          ]
+        }
+      ],
+      "frames": [
+        {
+          "stage": "opponent-hidden-miss",
+          "actualSuccessfulR6Draw": true,
+          "observedDraw": {
+            "side": "p2",
+            "graphic": 527,
+            "back": false,
+            "x": 0,
+            "y": 0,
+            "size": 0.9831254236417346,
+            "tick": 105.19800000026821,
+            "grounded": true,
+            "alpha": 1,
+            "ctm": [
+              1,
+              0,
+              0,
+              1,
+              249.60000610351562,
+              294
+            ],
+            "success": true,
+            "pose": null,
+            "delta": {
+              "changedPixels": 4207,
+              "bounds": [
+                176,
+                222,
+                318,
+                290
+              ],
+              "margins": {
+                "left": 176,
+                "top": 222,
+                "right": 72,
+                "bottom": 200
+              },
+              "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+            }
+          },
+          "play": {
+            "move": 33,
+            "side": "p1",
+            "options": {
+              "miss": true,
+              "cryIds": {
+                "p1": 504,
+                "p2": 527
+              },
+              "context": {
+                "item": "",
+                "types": [
+                  "Normal"
+                ],
+                "screens": false,
+                "hitIndex": 0,
+                "weather": "",
+                "events": [
+                  {
+                    "line": "|-miss|p1a: Patrat|p2a: Woobat",
+                    "kind": "-miss",
+                    "actor": "p1a: Patrat",
+                    "args": [
+                      "p2a: Woobat"
+                    ],
+                    "side": "p1"
+                  },
+                  {
+                    "line": "|",
+                    "kind": "",
+                    "args": [],
+                    "side": "p2"
+                  },
+                  {
+                    "line": "|upkeep",
+                    "kind": "upkeep",
+                    "args": [],
+                    "side": "p2"
+                  }
+                ],
+                "chargeMove": false,
+                "preparing": false,
+                "combo": false
+              },
+              "hiddenSides": [
+                "p2"
+              ],
+              "targetSide": "p2",
+              "hold": false
+            },
+            "optionKeys": [
+              "miss",
+              "cryIds",
+              "context",
+              "hiddenSides",
+              "targetSide",
+              "hold"
+            ],
+            "contextKeys": [
+              "item",
+              "types",
+              "screens",
+              "hitIndex",
+              "weather",
+              "events",
+              "chargeMove",
+              "preparing",
+              "combo"
+            ],
+            "uiAtPlay": {
+              "p1": {
+                "idleClock": 261.2400000000001,
+                "idleUpdated": 26191.80000000447,
+                "attack": 26204.70000000298,
+                "attacking": true,
+                "moveHeld": false
+              },
+              "p2": {
+                "idleClock": 102.7260000000894,
+                "idleUpdated": 26191.5,
+                "attack": 23553,
+                "attacking": false,
+                "moveHeld": false,
+                "hidden": true
+              }
+            },
+            "nativeAtPlay": {
+              "p1": {
+                "species": 504,
+                "hp": 120,
+                "maxhp": 120,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "tackle",
+                    "pp": 34,
+                    "maxpp": 35
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              },
+              "p2": {
+                "species": 527,
+                "hp": 131,
+                "maxhp": 131,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "fly",
+                    "pp": 14,
+                    "maxpp": 15
+                  }
+                ],
+                "volatiles": {
+                  "twoturnmove": {
+                    "duration": 1,
+                    "hp": null,
+                    "hitCount": null
+                  },
+                  "fly": {
+                    "duration": 1,
+                    "hp": null,
+                    "hitCount": null
+                  }
+                },
+                "weather": ""
+              }
+            }
+          },
+          "frame": null,
+          "width": 390,
+          "height": 490,
+          "completedOriginalArena": true,
+          "visible": true,
+          "ui": {
+            "p1": {
+              "idleClock": 261.2400000000001,
+              "idleUpdated": 26255.60000000149,
+              "attack": 26204.70000000298,
+              "attacking": true,
+              "moveHeld": false
+            },
+            "p2": {
+              "idleClock": 105.19800000026821,
+              "idleUpdated": 26232.70000000298,
+              "attack": 23553,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": true
+            }
+          },
+          "owners": {
+            "layoutSupported": true,
+            "available": true,
+            "roles": {
+              "p1": {
+                "graphic": 504,
+                "altered": false,
+                "bankReady": true
+              },
+              "p2": {
+                "graphic": 527,
+                "altered": true,
+                "bankReady": true
+              }
+            },
+            "nativeSpecies": {
+              "p1": 504,
+              "p2": 527
+            }
+          },
+          "nativeNow": {
+            "p1": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 34,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {
+                "twoturnmove": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                },
+                "fly": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                }
+              },
+              "weather": ""
+            }
+          },
+          "nativeStateTiming": "GEN5 turn has already resolved before playback; this is NOT historical per-event volatile state",
+          "active": {
+            "moveId": 33,
+            "side": "p1",
+            "targetSide": "p2",
+            "miss": true,
+            "hiddenSides": [
+              "p2"
+            ],
+            "profile": {
+              "species": 504,
+              "id": 33,
+              "name": "Azione",
+              "frames": 96,
+              "impact": 44,
+              "kind": "attack",
+              "phase": 0,
+              "key": "patrat-33"
+            },
+            "preview": false,
+            "clockPresent": false
+          },
+          "rawPoses": {
+            "p2": {
+              "x": 0,
+              "y": 0,
+              "scale": 1,
+              "alpha": 1,
+              "speciesPose": null
+            },
+            "p1": {
+              "x": -1.2690974583687022,
+              "y": 0.9663679170173493,
+              "rotation": 0,
+              "scale": 1,
+              "scaleX": 1.0161002045299887,
+              "scaleY": 0.9597494886750282,
+              "alpha": 1,
+              "groundY": 0.9663679170173493,
+              "pauseAnimation": true,
+              "speciesPose": {
+                "species": 504,
+                "t": 0.031062500001862642,
+                "dir": 1,
+                "miss": true,
+                "wind": 0.05417702630914804,
+                "hit": 0,
+                "lean": 0,
+                "crouch": 0.0402505113249718,
+                "reach": -0.003845749873844553,
+                "lift": 0,
+                "head": 0.003250621578548882,
+                "arms": -0.011918945788012569,
+                "feet": 0,
+                "tail": -0.01625310789274441,
+                "jaw": 0,
+                "glare": 0,
+                "aura": 0,
+                "phase": 0,
+                "kind": "attack"
+              }
+            }
+          },
+          "draws": [
+            {
+              "side": "p2",
+              "graphic": 527,
+              "back": false,
+              "x": 0,
+              "y": 0,
+              "size": 0.9831254236417346,
+              "tick": 105.19800000026821,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1,
+                0,
+                0,
+                1,
+                249.60000610351562,
+                294
+              ],
+              "success": true,
+              "pose": null,
+              "delta": {
+                "changedPixels": 4207,
+                "bounds": [
+                  176,
+                  222,
+                  318,
+                  290
+                ],
+                "margins": {
+                  "left": 176,
+                  "top": 222,
+                  "right": 72,
+                  "bottom": 200
+                },
+                "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+              }
+            },
+            {
+              "side": "p1",
+              "graphic": 504,
+              "back": true,
+              "x": 0,
+              "y": 0,
+              "size": 1.4678490013780103,
+              "tick": 261.2400000000001,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1.0161001682281494,
+                0,
+                0,
+                0.9597494602203369,
+                120.4050521850586,
+                392.37689208984375
+              ],
+              "success": true,
+              "pose": {
+                "species": 504,
+                "t": 0.03118750000372529,
+                "dir": 1,
+                "miss": true,
+                "wind": 0.054591099362371005,
+                "hit": 0,
+                "lean": 0,
+                "crouch": 0.040407066960909906,
+                "reach": -0.0038750571628920864,
+                "lift": 0,
+                "head": 0.00327546596174226,
+                "arms": -0.012010041859721621,
+                "feet": 0,
+                "tail": -0.016377329808711302,
+                "jaw": 0,
+                "glare": 0,
+                "aura": 0,
+                "phase": 0,
+                "kind": "attack"
+              }
+            }
+          ],
+          "ground": {
+            "p1": {
+              "x": 120.9,
+              "y": 392,
+              "height": 117.42792011024083,
+              "world": [
+                3.8675969147499742,
+                0.020000000000000018,
+                -0.5993191812411771
+              ]
+            },
+            "p2": {
+              "x": 249.6,
+              "y": 294,
+              "height": 78.65003389133878,
+              "world": [
+                5.242592676990021,
+                0.020000000000000018,
+                -3.0551179772015864
+              ]
+            }
+          },
+          "combatants": {
+            "p1": {
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "visual": {
+            "move": 33,
+            "attacker": "p1",
+            "species": 504,
+            "profile": "patrat-33",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1
+            },
+            "background": {}
+          }
+        },
+        {
+          "stage": "idle-hidden",
+          "actualSuccessfulR6Draw": false,
+          "actorDrawCount": 0,
+          "reason": "Original Game.combatant returned before R6 while UI.hidden and MFX inactive",
+          "width": 390,
+          "height": 490,
+          "completedOriginalArena": true,
+          "visible": true,
+          "ui": {
+            "p1": {
+              "idleClock": 263.68799999982133,
+              "idleUpdated": 27934.10000000149,
+              "attack": 26204.70000000298,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "idleClock": 207.28200000017878,
+              "idleUpdated": 27934.10000000149,
+              "attack": 23553,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "owners": {
+            "layoutSupported": true,
+            "available": true,
+            "roles": {
+              "p1": {
+                "graphic": 504,
+                "altered": false,
+                "bankReady": true
+              },
+              "p2": {
+                "graphic": 527,
+                "altered": true,
+                "bankReady": true
+              }
+            },
+            "nativeSpecies": {
+              "p1": 504,
+              "p2": 527
+            }
+          },
+          "nativeNow": {
+            "p1": {
+              "species": 504,
+              "hp": 120,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 34,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 527,
+              "hp": 131,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {
+                "twoturnmove": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                },
+                "fly": {
+                  "duration": 1,
+                  "hp": null,
+                  "hitCount": null
+                }
+              },
+              "weather": ""
+            }
+          },
+          "nativeStateTiming": "GEN5 turn has already resolved before playback; this is NOT historical per-event volatile state",
+          "active": null,
+          "rawPoses": {
+            "p2": {
+              "x": 0,
+              "y": 0,
+              "rotation": 0,
+              "scale": 1,
+              "scaleX": 1,
+              "scaleY": 1,
+              "alpha": 1,
+              "pauseAnimation": false,
+              "speciesPose": null
+            },
+            "p1": {
+              "x": 0,
+              "y": 0,
+              "rotation": 0,
+              "scale": 1,
+              "scaleX": 1,
+              "scaleY": 1,
+              "alpha": 1,
+              "pauseAnimation": false,
+              "speciesPose": null
+            }
+          },
+          "draws": [
+            {
+              "side": "p1",
+              "graphic": 504,
+              "back": true,
+              "x": 0,
+              "y": 0,
+              "size": 1.4678490013780103,
+              "tick": 263.68799999982133,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1,
+                0,
+                0,
+                1,
+                120.9000015258789,
+                392
+              ],
+              "success": true,
+              "pose": null
+            }
+          ],
+          "ground": {
+            "p1": {
+              "x": 120.9,
+              "y": 392,
+              "height": 117.42792011024083,
+              "world": [
+                3.8675969147499742,
+                0.020000000000000018,
+                -0.5993191812411771
+              ]
+            },
+            "p2": {
+              "x": 249.6,
+              "y": 294,
+              "height": 78.65003389133878,
+              "world": [
+                5.242592676990021,
+                0.020000000000000018,
+                -3.0551179772015864
+              ]
+            }
+          },
+          "combatants": {
+            "p1": {
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "visual": {
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "eye": [
+                27443,
+                27443,
+                70861
+              ],
+              "target": [
+                0,
+                10650,
+                0
+              ]
+            },
+            "background": {
+              "id": null,
+              "visible": false,
+              "x": 0,
+              "y": 0,
+              "tint": 0,
+              "color": 0,
+              "worldTint": 0,
+              "worldColor": 0,
+              "hideSky": false,
+              "hideGround": false
+            }
+          }
+        },
+        {
+          "stage": "release-start",
+          "actualSuccessfulR6Draw": true,
+          "observedDraw": {
+            "side": "p2",
+            "graphic": 527,
+            "back": false,
+            "x": 0,
+            "y": 0,
+            "size": 0.9831254236417346,
+            "tick": 249.60600000008932,
+            "grounded": true,
+            "alpha": 1,
+            "ctm": [
+              0.9999986410660813,
+              -0.0016485951566840797,
+              0.0016485951566840797,
+              0.9999986410660813,
+              249.60000610351562,
+              293.9715881347656
+            ],
+            "success": true,
+            "pose": {
+              "species": 527,
+              "t": 0.018552631578947366,
+              "dir": -1,
+              "miss": false,
+              "wind": 0.01847016181882851,
+              "hit": 0.01847016181882851,
+              "head": -0.0018470161818828512,
+              "arms": 0.010674354445442534,
+              "tail": 0,
+              "feet": 0,
+              "ears": 0,
+              "breath": 0,
+              "cheeks": 0,
+              "hip": 0,
+              "jaw": 0,
+              "sniff": 0,
+              "glare": 0,
+              "coil": 0,
+              "lean": 0.0016623145636945659,
+              "crouch": 0,
+              "reach": 0,
+              "lift": 0.00036581296282435857,
+              "graphic": 527
+            },
+            "delta": {
+              "changedPixels": 4703,
+              "bounds": [
+                181,
+                215,
+                318,
+                294
+              ],
+              "margins": {
+                "left": 181,
+                "top": 215,
+                "right": 72,
+                "bottom": 196
+              },
+              "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+            }
+          },
+          "play": {
+            "move": 19,
+            "side": "p2",
+            "options": {
+              "miss": false,
+              "cryIds": {
+                "p1": 504,
+                "p2": 527
+              },
+              "context": {
+                "item": "",
+                "types": [
+                  "Psychic",
+                  "Flying"
+                ],
+                "screens": false,
+                "hitIndex": 0,
+                "weather": "",
+                "events": [
+                  {
+                    "line": "|-damage|p1a: Patrat|57/120",
+                    "kind": "-damage",
+                    "actor": "p1a: Patrat",
+                    "args": [
+                      "57/120"
+                    ],
+                    "side": "p1"
+                  }
+                ],
+                "chargeMove": true,
+                "preparing": false,
+                "combo": false
+              },
+              "hiddenSides": [
+                "p2"
+              ],
+              "targetSide": "p1",
+              "hold": false
+            },
+            "optionKeys": [
+              "miss",
+              "cryIds",
+              "context",
+              "hiddenSides",
+              "targetSide",
+              "hold"
+            ],
+            "contextKeys": [
+              "item",
+              "types",
+              "screens",
+              "hitIndex",
+              "weather",
+              "events",
+              "chargeMove",
+              "preparing",
+              "combo"
+            ],
+            "uiAtPlay": {
+              "p1": {
+                "idleClock": 306.0179999998215,
+                "idleUpdated": 28639.60000000149,
+                "attack": 26204.70000000298,
+                "attacking": false,
+                "moveHeld": false,
+                "hidden": false,
+                "substitute": false,
+                "minimized": false
+              },
+              "p2": {
+                "idleClock": 249.60600000008932,
+                "idleUpdated": 28639.5,
+                "attack": 28649.80000000447,
+                "attacking": true,
+                "moveHeld": false,
+                "hidden": true,
+                "substitute": false,
+                "minimized": false
+              }
+            },
+            "nativeAtPlay": {
+              "p1": {
+                "species": 504,
+                "hp": 57,
+                "maxhp": 120,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "tackle",
+                    "pp": 33,
+                    "maxpp": 35
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              },
+              "p2": {
+                "species": 527,
+                "hp": 92,
+                "maxhp": 131,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "fly",
+                    "pp": 14,
+                    "maxpp": 15
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              }
+            }
+          },
+          "frame": 2.8199999999999994,
+          "width": 390,
+          "height": 490,
+          "completedOriginalArena": true,
+          "visible": true,
+          "ui": {
+            "p1": {
+              "idleClock": 311.62199999973205,
+              "idleUpdated": 28733,
+              "attack": 26204.70000000298,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "idleClock": 249.60600000008932,
+              "idleUpdated": 28697.80000000447,
+              "attack": 28649.80000000447,
+              "attacking": true,
+              "moveHeld": false,
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "owners": {
+            "layoutSupported": true,
+            "available": true,
+            "roles": {
+              "p1": {
+                "graphic": 504,
+                "altered": false,
+                "bankReady": true
+              },
+              "p2": {
+                "graphic": 527,
+                "altered": true,
+                "bankReady": true
+              }
+            },
+            "nativeSpecies": {
+              "p1": 504,
+              "p2": 527
+            }
+          },
+          "nativeNow": {
+            "p1": {
+              "species": 504,
+              "hp": 57,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 33,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 527,
+              "hp": 92,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeStateTiming": "GEN5 turn has already resolved before playback; this is NOT historical per-event volatile state",
+          "active": {
+            "moveId": 19,
+            "side": "p2",
+            "targetSide": "p1",
+            "miss": false,
+            "hiddenSides": [
+              "p2"
+            ],
+            "profile": {
+              "species": 527,
+              "id": 19,
+              "name": "Volo",
+              "kind": "flyDive",
+              "chapter": true,
+              "training": true,
+              "nativeEffects": true,
+              "key": "training-527-19",
+              "frames": 152,
+              "impact": 73,
+              "attachment": "hand",
+              "target": "foe",
+              "damage": true,
+              "color": "#cde9ef",
+              "preparing": false,
+              "phase": 1
+            },
+            "preview": false,
+            "clockPresent": false
+          },
+          "rawPoses": {
+            "p2": {
+              "x": 0,
+              "y": -0.07285250484404288,
+              "rotation": -0.0016485959034617777,
+              "scale": 1,
+              "scaleX": 1,
+              "scaleY": 1,
+              "alpha": 1,
+              "groundY": 0,
+              "pauseAnimation": true,
+              "speciesPose": {
+                "species": 527,
+                "t": 0.018473684212290925,
+                "dir": -1,
+                "miss": false,
+                "wind": 0.01831773226068642,
+                "hit": 0.01831773226068642,
+                "head": -0.0018317732260686422,
+                "arms": 0.010546401768132348,
+                "tail": 0,
+                "feet": 0,
+                "ears": 0,
+                "breath": 0,
+                "cheeks": 0,
+                "hip": 0,
+                "jaw": 0,
+                "sniff": 0,
+                "glare": 0,
+                "coil": 0,
+                "lean": 0.0016485959034617777,
+                "crouch": 0,
+                "reach": 0,
+                "lift": 0.0003612519344674511,
+                "graphic": 527
+              }
+            },
+            "p1": {
+              "x": 0,
+              "y": 0,
+              "scale": 1,
+              "alpha": 1,
+              "speciesPose": null
+            }
+          },
+          "draws": [
+            {
+              "side": "p2",
+              "graphic": 527,
+              "back": false,
+              "x": 0,
+              "y": 0,
+              "size": 0.9831254236417346,
+              "tick": 249.60600000008932,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                0.9999986410660813,
+                -0.0016485951566840797,
+                0.0016485951566840797,
+                0.9999986410660813,
+                249.60000610351562,
+                293.9715881347656
+              ],
+              "success": true,
+              "pose": {
+                "species": 527,
+                "t": 0.018552631578947366,
+                "dir": -1,
+                "miss": false,
+                "wind": 0.01847016181882851,
+                "hit": 0.01847016181882851,
+                "head": -0.0018470161818828512,
+                "arms": 0.010674354445442534,
+                "tail": 0,
+                "feet": 0,
+                "ears": 0,
+                "breath": 0,
+                "cheeks": 0,
+                "hip": 0,
+                "jaw": 0,
+                "sniff": 0,
+                "glare": 0,
+                "coil": 0,
+                "lean": 0.0016623145636945659,
+                "crouch": 0,
+                "reach": 0,
+                "lift": 0.00036581296282435857,
+                "graphic": 527
+              },
+              "delta": {
+                "changedPixels": 4703,
+                "bounds": [
+                  181,
+                  215,
+                  318,
+                  294
+                ],
+                "margins": {
+                  "left": 181,
+                  "top": 215,
+                  "right": 72,
+                  "bottom": 196
+                },
+                "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+              }
+            },
+            {
+              "side": "p1",
+              "graphic": 504,
+              "back": true,
+              "x": 0,
+              "y": 0,
+              "size": 1.4678490013780103,
+              "tick": 311.62199999973205,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                1,
+                0,
+                0,
+                1,
+                120.9000015258789,
+                392
+              ],
+              "success": true,
+              "pose": null
+            }
+          ],
+          "ground": {
+            "p1": {
+              "x": 120.9,
+              "y": 392,
+              "height": 117.42792011024083,
+              "world": [
+                3.8675969147499742,
+                0.020000000000000018,
+                -0.5993191812411771
+              ]
+            },
+            "p2": {
+              "x": 249.6,
+              "y": 294,
+              "height": 78.65003389133878,
+              "world": [
+                5.242592676990021,
+                0.020000000000000018,
+                -3.0551179772015864
+              ]
+            }
+          },
+          "combatants": {
+            "p1": {
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "visual": {
+            "move": 19,
+            "attacker": "p2",
+            "species": 527,
+            "profile": "training-527-19",
+            "camera": {
+              "x": 0,
+              "y": 0,
+              "zoom": 1,
+              "eye": [
+                27443,
+                27443,
+                70861
+              ],
+              "target": [
+                0,
+                10650,
+                0
+              ]
+            },
+            "background": {
+              "id": null,
+              "visible": false,
+              "x": 0,
+              "y": 0,
+              "tint": 0,
+              "color": 0,
+              "worldTint": 0,
+              "worldColor": 0,
+              "hideSky": false,
+              "hideGround": false
+            }
+          }
+        },
+        {
+          "stage": "release-return",
+          "actualSuccessfulR6Draw": true,
+          "observedDraw": {
+            "side": "p2",
+            "graphic": 527,
+            "back": false,
+            "x": 0,
+            "y": 0,
+            "size": 0.9858358614394317,
+            "tick": 249.60600000008932,
+            "grounded": true,
+            "alpha": 1,
+            "ctm": [
+              0.9602722017757302,
+              -0.027414217219226697,
+              0.027414217219226697,
+              0.9602722017757302,
+              251.41599405968373,
+              290.8175789779525
+            ],
+            "success": true,
+            "pose": {
+              "species": 527,
+              "t": 0.902447368422229,
+              "dir": -1,
+              "miss": false,
+              "wind": 0.3166909467021195,
+              "hit": 0.3166909467021195,
+              "head": -0.03166909467021195,
+              "arms": -0.025541488212816127,
+              "tail": 0,
+              "feet": 0,
+              "ears": 0,
+              "breath": 0,
+              "cheeks": 0,
+              "hip": 0,
+              "jaw": 0,
+              "sniff": 0,
+              "glare": 0,
+              "coil": 0,
+              "lean": 0.028502185203190755,
+              "crouch": 0,
+              "reach": 0.0055426178243913075,
+              "lift": 0.03248505087050902,
+              "graphic": 527
+            },
+            "delta": {
+              "changedPixels": 4370,
+              "bounds": [
+                184,
+                216,
+                317,
+                291
+              ],
+              "margins": {
+                "left": 184,
+                "top": 216,
+                "right": 73,
+                "bottom": 199
+              },
+              "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+            }
+          },
+          "play": {
+            "move": 19,
+            "side": "p2",
+            "options": {
+              "miss": false,
+              "cryIds": {
+                "p1": 504,
+                "p2": 527
+              },
+              "context": {
+                "item": "",
+                "types": [
+                  "Psychic",
+                  "Flying"
+                ],
+                "screens": false,
+                "hitIndex": 0,
+                "weather": "",
+                "events": [
+                  {
+                    "line": "|-damage|p1a: Patrat|57/120",
+                    "kind": "-damage",
+                    "actor": "p1a: Patrat",
+                    "args": [
+                      "57/120"
+                    ],
+                    "side": "p1"
+                  }
+                ],
+                "chargeMove": true,
+                "preparing": false,
+                "combo": false
+              },
+              "hiddenSides": [
+                "p2"
+              ],
+              "targetSide": "p1",
+              "hold": false
+            },
+            "optionKeys": [
+              "miss",
+              "cryIds",
+              "context",
+              "hiddenSides",
+              "targetSide",
+              "hold"
+            ],
+            "contextKeys": [
+              "item",
+              "types",
+              "screens",
+              "hitIndex",
+              "weather",
+              "events",
+              "chargeMove",
+              "preparing",
+              "combo"
+            ],
+            "uiAtPlay": {
+              "p1": {
+                "idleClock": 306.0179999998215,
+                "idleUpdated": 28639.60000000149,
+                "attack": 26204.70000000298,
+                "attacking": false,
+                "moveHeld": false,
+                "hidden": false,
+                "substitute": false,
+                "minimized": false
+              },
+              "p2": {
+                "idleClock": 249.60600000008932,
+                "idleUpdated": 28639.5,
+                "attack": 28649.80000000447,
+                "attacking": true,
+                "moveHeld": false,
+                "hidden": true,
+                "substitute": false,
+                "minimized": false
+              }
+            },
+            "nativeAtPlay": {
+              "p1": {
+                "species": 504,
+                "hp": 57,
+                "maxhp": 120,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "tackle",
+                    "pp": 33,
+                    "maxpp": 35
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              },
+              "p2": {
+                "species": 527,
+                "hp": 92,
+                "maxhp": 131,
+                "level": 54,
+                "status": "",
+                "stages": {
+                  "atk": 0,
+                  "def": 0,
+                  "spa": 0,
+                  "spd": 0,
+                  "spe": 0,
+                  "accuracy": 0,
+                  "evasion": 0
+                },
+                "moves": [
+                  {
+                    "id": "fly",
+                    "pp": 14,
+                    "maxpp": 15
+                  }
+                ],
+                "volatiles": {},
+                "weather": ""
+              }
+            }
+          },
+          "frame": 137.1720000001788,
+          "width": 390,
+          "height": 490,
+          "completedOriginalArena": true,
+          "visible": true,
+          "ui": {
+            "p1": {
+              "idleClock": 412.62000000000023,
+              "idleUpdated": 30962.10000000149,
+              "attack": 26204.70000000298,
+              "attacking": false,
+              "moveHeld": false,
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "idleClock": 249.60600000008932,
+              "idleUpdated": 30937,
+              "attack": 28649.80000000447,
+              "attacking": true,
+              "moveHeld": false,
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "owners": {
+            "layoutSupported": true,
+            "available": true,
+            "roles": {
+              "p1": {
+                "graphic": 504,
+                "altered": false,
+                "bankReady": true
+              },
+              "p2": {
+                "graphic": 527,
+                "altered": true,
+                "bankReady": true
+              }
+            },
+            "nativeSpecies": {
+              "p1": 504,
+              "p2": 527
+            }
+          },
+          "nativeNow": {
+            "p1": {
+              "species": 504,
+              "hp": 57,
+              "maxhp": 120,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "tackle",
+                  "pp": 33,
+                  "maxpp": 35
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            },
+            "p2": {
+              "species": 527,
+              "hp": 92,
+              "maxhp": 131,
+              "level": 54,
+              "status": "",
+              "stages": {
+                "atk": 0,
+                "def": 0,
+                "spa": 0,
+                "spd": 0,
+                "spe": 0,
+                "accuracy": 0,
+                "evasion": 0
+              },
+              "moves": [
+                {
+                  "id": "fly",
+                  "pp": 14,
+                  "maxpp": 15
+                }
+              ],
+              "volatiles": {},
+              "weather": ""
+            }
+          },
+          "nativeStateTiming": "GEN5 turn has already resolved before playback; this is NOT historical per-event volatile state",
+          "active": {
+            "moveId": 19,
+            "side": "p2",
+            "targetSide": "p1",
+            "miss": false,
+            "hiddenSides": [
+              "p2"
+            ],
+            "profile": {
+              "species": 527,
+              "id": 19,
+              "name": "Volo",
+              "kind": "flyDive",
+              "chapter": true,
+              "training": true,
+              "nativeEffects": true,
+              "key": "training-527-19",
+              "frames": 152,
+              "impact": 73,
+              "attachment": "hand",
+              "target": "foe",
+              "damage": true,
+              "color": "#cde9ef",
+              "preparing": false,
+              "phase": 1
+            },
+            "preview": false,
+            "clockPresent": false
+          },
+          "rawPoses": {
+            "p2": {
+              "x": -1.8452671054650502,
+              "y": -5.160034008449077,
+              "rotation": -0.028540629612256712,
+              "scale": 1.0027569603353934,
+              "scaleX": 1,
+              "scaleY": 1,
+              "alpha": 1,
+              "groundY": 1.4050984952259125,
+              "pauseAnimation": true,
+              "speciesPose": {
+                "species": 527,
+                "t": 0.9023684210526316,
+                "dir": -1,
+                "miss": false,
+                "wind": 0.31711810680285235,
+                "hit": 0.31711810680285235,
+                "head": -0.03171181068028524,
+                "arms": -0.024752457403724806,
+                "tail": 0,
+                "feet": 0,
+                "ears": 0,
+                "breath": 0,
+                "cheeks": 0,
+                "hip": 0,
+                "jaw": 0,
+                "sniff": 0,
+                "glare": 0,
+                "coil": 0,
+                "lean": 0.028540629612256712,
+                "crouch": 0,
+                "reach": 0.005591718501409244,
+                "lift": 0.03255436202317017,
+                "graphic": 527
+              }
+            },
+            "p1": {
+              "x": 0,
+              "y": 0,
+              "scale": 1,
+              "alpha": 1,
+              "speciesPose": null
+            }
+          },
+          "draws": [
+            {
+              "side": "p2",
+              "graphic": 527,
+              "back": false,
+              "x": 0,
+              "y": 0,
+              "size": 0.9858358614394317,
+              "tick": 249.60600000008932,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                0.9602722017757302,
+                -0.027414217219226697,
+                0.027414217219226697,
+                0.9602722017757302,
+                251.41599405968373,
+                290.8175789779525
+              ],
+              "success": true,
+              "pose": {
+                "species": 527,
+                "t": 0.902447368422229,
+                "dir": -1,
+                "miss": false,
+                "wind": 0.3166909467021195,
+                "hit": 0.3166909467021195,
+                "head": -0.03166909467021195,
+                "arms": -0.025541488212816127,
+                "tail": 0,
+                "feet": 0,
+                "ears": 0,
+                "breath": 0,
+                "cheeks": 0,
+                "hip": 0,
+                "jaw": 0,
+                "sniff": 0,
+                "glare": 0,
+                "coil": 0,
+                "lean": 0.028502185203190755,
+                "crouch": 0,
+                "reach": 0.0055426178243913075,
+                "lift": 0.03248505087050902,
+                "graphic": 527
+              },
+              "delta": {
+                "changedPixels": 4370,
+                "bounds": [
+                  184,
+                  216,
+                  317,
+                  291
+                ],
+                "margins": {
+                  "left": 184,
+                  "top": 216,
+                  "right": 73,
+                  "bottom": 199
+                },
+                "pixelSource": "Immediate before/after the single ORIGINAL R6.draw on the actual Arena context; no substitute draw"
+              }
+            },
+            {
+              "side": "p1",
+              "graphic": 504,
+              "back": true,
+              "x": 0,
+              "y": 0,
+              "size": 1.4678490013780103,
+              "tick": 412.62000000000023,
+              "grounded": true,
+              "alpha": 1,
+              "ctm": [
+                0.9606634378433228,
+                0,
+                0,
+                0.9606634378433228,
+                128.46996157127523,
+                386.8958548307419
+              ],
+              "success": true,
+              "pose": null
+            }
+          ],
+          "ground": {
+            "p1": {
+              "x": 120.9,
+              "y": 392,
+              "height": 117.42792011024083,
+              "world": [
+                3.8675969147499742,
+                0.020000000000000018,
+                -0.5993191812411771
+              ]
+            },
+            "p2": {
+              "x": 249.6,
+              "y": 294,
+              "height": 78.65003389133878,
+              "world": [
+                5.242592676990021,
+                0.020000000000000018,
+                -3.0551179772015864
+              ]
+            }
+          },
+          "combatants": {
+            "p1": {
+              "hidden": false,
+              "substitute": false,
+              "minimized": false
+            },
+            "p2": {
+              "hidden": true,
+              "substitute": false,
+              "minimized": false
+            }
+          },
+          "visual": {
+            "move": 19,
+            "attacker": "p2",
+            "species": 527,
+            "profile": "training-527-19",
+            "camera": {
+              "x": 11.936187744140625,
+              "y": 1.73931884765625,
+              "zoom": 0.9606634521484375,
+              "eye": [
+                24183.625,
+                24755,
+                79812.25
+              ],
+              "target": [
+                -3259.375,
+                7962,
+                8951.25
+              ]
+            },
+            "background": {
+              "id": null,
+              "visible": false,
+              "x": 0,
+              "y": 0,
+              "tint": 0,
+              "color": 0,
+              "worldTint": 0,
+              "worldColor": 0,
+              "hideSky": false,
+              "hideGround": false
+            }
+          }
+        }
+      ],
+      "seed": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "input": "Original LOTTA/move-slot DOM clicks; native GEN5 turn/seed, no supplied outcomes"
+    }
+  ],
+  "historicalC31ProofDigests": [
+    {
+      "bytes": 184230,
+      "sha256": "e9525a212f31416b59ceef927a0c6e7584d1a316d88503278356a72e610d50e5"
+    },
+    {
+      "bytes": 426142,
+      "sha256": "90adc9308b7f1f4689e613c92de74380f78544834b3909b580ec8ed5f31a7b0c"
+    },
+    {
+      "bytes": 594260,
+      "sha256": "e7313441cd3ec87fa084585d7499514d33d227fe059ea9939e1d33a440f0b05e"
+    }
+  ],
+  "referenceBeforeMFXSHA256": "af7b7b3f063a564750f691fa62e7fb9587df39e398db84ab98cd49670d7e008c",
+  "referencePrivateAfterMFXSHA256": "d6aa013f95b0cc103a22244289ea19f6f9e9eccebd50b8e0407a7bf732e13d42",
+  "beforeComparator": {
+    "policy": "COMPARATOR_ONLY_ARCHIVED_ACTUAL_FUNCTIONS_NOT_PRODUCTION_NOT_ADMISSION_NOT_INVERSE_PROJECTION",
+    "functions": {
+      "frame": "function frame(){return active?(active.preview?active.previewFrame:active.presentationClock?active.presentationClock.value:((window.GameSpeed?.now()??performance.now())-active.start)*.06*active.speed):0}",
+      "nativeFrame": "function nativeFrame(){const x=active,f=frame();if(!x?.profile?.nativeEffects&&!nativeSnivyProfile064(x?.profile))return f;const q=x.sequence,a=q.nativeAnchor||0,i=q.customImpact,resolved=a>0&&f<=i?f/i*a:a+(f-i)/Math.max(1,q.frames-i)*(q.nativeFrames-a);return x.profile.species===495&&[489,202,115,148,378,241,164].includes(x.profile.id)&&nativeSnivyROMProfile064(x.profile)?Math.max(0,resolved):resolved;}",
+      "nativeSnivyProfile064": "function nativeSnivyProfile064(p){return p?.species===495&&p.id===33&&p.key==='snivy-33'&&p.frames===84&&p.impact===38&&p.nativeSnivy33064===true;}",
+      "nativeSnivyCutProfile064": "function nativeSnivyCutProfile064(p){return p?.species===495&&p.id===15&&p.key==='chapter-495-15'&&p.chapter===true&&p.nativeEffects===true&&p.kind==='leafBlade'&&p.frames===110&&p.impact===52&&p.attachment==='leaf'&&p.target==='foe'&&p.damage===true&&p.training===undefined&&p.graphic===undefined;}",
+      "nativeSnivyROMProfile064": "function nativeSnivyROMProfile064(p){\n  if(p?.species===495&&p.id===73){const fields=[[\"species\",495],[\"id\",73],[\"name\",\"Parassiseme\"],[\"kind\",\"seed\"],[\"frames\",124],[\"impact\",70],[\"attachment\",\"leaf\"],[\"target\",\"foe\"],[\"damage\",false],[\"nativeEffects\",true],[\"key\",\"snivy-73\"],[\"color\",\"#a4dd68\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===241){const fields=[[\"species\",495],[\"id\",241],[\"name\",\"Giornodisole\"],[\"kind\",\"sunCall\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-241\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"self\"],[\"damage\",false],[\"color\",\"#ffad6a\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===164){const fields=[[\"species\",495],[\"id\",164],[\"name\",\"Sostituto\"],[\"kind\",\"shellGuard\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-164\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"self\"],[\"damage\",false],[\"color\",\"#e5edf4\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===269){const fields=[[\"species\",495],[\"id\",269],[\"name\",\"Provocazione\"],[\"kind\",\"roar\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-269\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"foe\"],[\"damage\",false],[\"color\",\"#b3a1d5\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===536){const fields=[[\"species\",495],[\"id\",536],[\"name\",\"Vorticerba\"],[\"kind\",\"leafVortex\"],[\"frames\",146],[\"impact\",78],[\"attachment\",\"leaf\"],[\"target\",\"foe\"],[\"damage\",true],[\"nativeEffects\",true],[\"key\",\"snivy-536\"],[\"color\",\"#a4dd68\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===332){const fields=[[\"species\",495],[\"id\",332],[\"name\",\"Aeroassalto\"],[\"kind\",\"airCut\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-332\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"foe\"],[\"damage\",true],[\"color\",\"#cde9ef\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===259){const fields=[[\"species\",495],[\"id\",259],[\"name\",\"Attaccalite\"],[\"kind\",\"roar\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-259\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"foe\"],[\"damage\",false],[\"color\",\"#b3a1d5\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===378){const fields=[[\"species\",495],[\"id\",378],[\"name\",\"Strizzata\"],[\"kind\",\"squeeze\"],[\"frames\",144],[\"impact\",72],[\"attachment\",\"hand\"],[\"target\",\"foe\"],[\"damage\",true],[\"nativeEffects\",true],[\"key\",\"snivy-378\"],[\"color\",\"#ffedba\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===437){const fields=[[\"species\",495],[\"id\",437],[\"name\",\"Verdebufera\"],[\"kind\",\"leafStorm\"],[\"frames\",166],[\"impact\",91],[\"attachment\",\"leaf\"],[\"target\",\"foe\"],[\"damage\",true],[\"nativeEffects\",true],[\"key\",\"snivy-437\"],[\"color\",\"#a4dd68\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===447){const fields=[[\"species\",495],[\"id\",447],[\"name\",\"Laccioerboso\"],[\"kind\",\"vineWhip\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-447\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"leaf\"],[\"target\",\"foe\"],[\"damage\",true],[\"color\",\"#abdb75\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===148){const fields=[[\"species\",495],[\"id\",148],[\"name\",\"Flash\"],[\"kind\",\"electricWave\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-148\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"foe\"],[\"damage\",false],[\"color\",\"#e5edf4\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===380){const fields=[[\"species\",495],[\"id\",380],[\"name\",\"Gastroacido\"],[\"kind\",\"acid\"],[\"frames\",125],[\"impact\",66],[\"attachment\",\"mouth\"],[\"target\",\"foe\"],[\"damage\",false],[\"nativeEffects\",true],[\"key\",\"snivy-380\"],[\"color\",\"#ffedba\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===113){const fields=[[\"species\",495],[\"id\",113],[\"name\",\"Schermoluce\"],[\"kind\",\"shellGuard\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-113\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"self\"],[\"damage\",false],[\"color\",\"#f5b5e6\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===219){const fields=[[\"species\",495],[\"id\",219],[\"name\",\"Salvaguardia\"],[\"kind\",\"shellGuard\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-219\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"self\"],[\"damage\",false],[\"color\",\"#e5edf4\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===115){const fields=[[\"species\",495],[\"id\",115],[\"name\",\"Riflesso\"],[\"kind\",\"shellGuard\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-495-115\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"self\"],[\"damage\",false],[\"color\",\"#f5b5e6\"]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===72){const fields=[[\"species\",495],[\"id\",72],[\"name\",\"Megassorbim.\"],[\"kind\",\"drain\"],[\"frames\",130],[\"impact\",68],[\"attachment\",\"leaf\"],[\"target\",\"foe\"],[\"damage\",true],[\"nativeEffects\",true],[\"key\",\"snivy-72\"],[\"color\",\"#a4dd68\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===202){const fields=[[\"species\",495],[\"id\",202],[\"name\",\"Gigassorbim.\"],[\"kind\",\"drainStrong\"],[\"frames\",150],[\"impact\",77],[\"attachment\",\"leaf\"],[\"target\",\"foe\"],[\"damage\",true],[\"nativeEffects\",true],[\"key\",\"snivy-202\"],[\"color\",\"#a4dd68\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===74){const fields=[[\"species\",495],[\"id\",74],[\"name\",\"Crescita\"],[\"kind\",\"grow\"],[\"frames\",108],[\"impact\",49],[\"attachment\",\"leaf\"],[\"target\",\"self\"],[\"damage\",false],[\"nativeEffects\",true],[\"key\",\"snivy-74\"],[\"color\",\"#a4dd68\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species===495&&p.id===489){const fields=[[\"species\",495],[\"id\",489],[\"name\",\"Arrotola\"],[\"kind\",\"coil\"],[\"frames\",126],[\"impact\",62],[\"attachment\",\"leaf\"],[\"target\",\"self\"],[\"damage\",false],[\"nativeEffects\",true],[\"key\",\"snivy-489\"],[\"color\",\"#a4dd68\"],[\"phase\",0]];return Object.keys(p).length===fields.length&&fields.every(([key,value])=>p[key]===value);}\n  if(p?.species!==495||p.nativeEffects!==true||p.target!=='foe'||p.damage!==true||p.graphic!==undefined)return false;\n  if(p.id===348)return Object.keys(p).sort().join(',')==='attachment,color,damage,frames,id,impact,key,kind,name,nativeEffects,phase,species,target'&&p.key==='snivy-348'&&p.name==='Fendifoglia'&&p.kind==='leafBlade'&&p.frames===108&&p.impact===51&&p.attachment==='leaf'&&p.color==='#a4dd68'&&p.phase===0;\n  if(p.id===21)return Object.keys(p).sort().join(',')==='attachment,color,damage,frames,id,impact,key,kind,name,nativeEffects,phase,species,target'&&p.key==='snivy-21'&&p.name==='Schianto'&&p.kind==='tailSlam'&&p.frames===112&&p.impact===54&&p.attachment==='leaf'&&p.color==='#ffedba'&&p.phase===0;\n  if(p.id===165)return Object.keys(p).sort().join(',')==='attachment,color,damage,frames,id,impact,key,kind,name,nativeEffects,phase,species,target'&&p.key==='snivy-165'&&p.name==='Scontro'&&p.kind==='struggle'&&p.frames===126&&p.impact===59&&p.attachment==='hand'&&p.color==='#e4d3bf'&&p.phase===0;\n  return [216,263,218].includes(p.id)&&Object.keys(p).sort().join(',')==='attachment,chapter,color,damage,frames,id,impact,key,kind,name,nativeEffects,species,target,training'&&p.chapter===true&&p.training===true&&p.key==='training-495-'+p.id&&p.name===({216:'Ritorno',263:'Facciata',218:'Frustrazione'}[p.id])&&p.kind==='bodyRam'&&p.frames===126&&p.impact===60&&p.attachment==='mouth'&&p.color==='#e5edf4';\n }",
+      "nativeSnivyRootProfile064": "function nativeSnivyRootProfile064(p){return nativeSnivyProfile064(p)||nativeSnivyCutProfile064(p)||nativeSnivyROMProfile064(p)||!!p&&nativeSnivyHomeOwned064.has(p);}",
+      "nativeSnivyVisual064": "function nativeSnivyVisual064(profile){const acquired=nativeSnivyHomeOwned064.get(profile);if(acquired&&(!nativeSnivyROMProfile064(profile)||JSON.stringify(profile)!==acquired.profileJSON))throw Error('Acquired native Snivy root profile changed');if(nativeSnivyROMProfile064(profile)){checkNativeSnivyHomeSource064(profile);if(!acquired)nativeSnivyHomeOwned064.set(profile,Object.freeze({profileJSON:JSON.stringify(profile)}));}const v=window.NativeVisual;if(!v||!['sprite','camera','background','hud','duration'].every(k=>typeof v[k]==='function')||typeof v.supported?.has!=='function')throw Error('Native Snivy'+(profile?.id||33)+' visual source unavailable');return v;}",
+      "nativeSnivySprite064": "function nativeSnivySprite064(side){const x=active;if(!nativeSnivyRootProfile064(x?.profile)||!['p1','p2'].includes(side)||!Array.isArray(x.sequence.visual))throw Error('Native Snivy root active record unavailable');const v=nativeSnivyVisual064(x.profile);return v.sprite(x.miss&&side===x.targetSide?[]:x.sequence.visual,nativeFrame(),side,x.side,x.targetSide,!x.hiddenSides?.includes(side));}",
+      "reaction": "function reaction(side,id=active?.cryIds?.[side]){return active?.profile&&side===active.targetSide&&side!==active.side&&!active.hiddenSides?.includes(side)?window.BattleReactions?.sample(active.profile,frame(),side,id,active.miss):null;}",
+      "rawPose": "function rawPose(side,cycleSource){if(nativeSnivyRootProfile064(active?.profile))return SpeciesMoves.pose(active.profile,frame(),side,active.side,active.miss,BattleGround.layout(arena.width,arena.height),nativeSnivySprite064(side));const r=reaction(side);if(r){if(cycleSource)cycleSource.pose=r;return BattleReactions.pose(r,BattleGround.layout(arena.width,arena.height),side);}if(active?.profile&&side!==active.side)return{x:0,y:0,scale:1,alpha:1};if(active?.profile)return SpeciesMoves.pose(active.profile,frame(),side,active.side,active.miss,BattleGround.layout(arena.width,arena.height));if(window.NativeVisual)return window.NativeVisual.sprite(active?.sequence.visual||[],frame(),side,active?.side,active?.targetSide,!active?.hiddenSides?.includes(side));if(!active)return{x:0,y:0,alpha:1,scale:1};let f=frame(),x=0,y=0,scale=1;for(let e of active.sequence.events){if(!e.pose||f<e.start||f>e.end)continue;let a=e.args,target=a[0]===14?active.side:active.targetSide;if(side!==target||active.miss&&target===active.targetSide)continue;let p=(f-e.start)/(e.end-e.start),wave=Math.sin(p*Math.PI);if(e.op===18){x+=wave*(active.side==='p1'?1:-1)*clamp(Math.abs(a[2])/4096*14,4,40)}else if(e.op===21){x+=Math.sin(p*Math.PI*2*Math.max(1,a[4]))*clamp(Math.abs(a[2])/4096*8,2,14)}else if(e.op===19){y-=wave*16;scale+=wave*.05}else{y-=wave*5}}return{x,y,alpha:1,scale}}"
+    },
+    "hashesUTF8": {
+      "frame": "9edc27f971e57a5e363a5b05a765836e7e95d19355946b0b4563efa4d69f1ce2",
+      "nativeFrame": "5e023a161728226d5c04aef50416c3745f36b3822ef8fdde258a14aedd0b86e9",
+      "nativeSnivyProfile064": "de59dbbc673f4c24e17eb4d754fb78e79ade0ba439fb1cda121896507358bc13",
+      "nativeSnivyCutProfile064": "9cffe083e21239e26d312f52e86a136c7ab1aac842fd923e7c276af45b6811ed",
+      "nativeSnivyROMProfile064": "7d8a7648bfa2f102f093f9c945ae5dd1caab5e135e1a6c76ed1ead9ec968ce68",
+      "nativeSnivyRootProfile064": "7db55c2d088b236820a19852a61817d842a86015ec8948a716c486084f4f4390",
+      "nativeSnivyVisual064": "a5eaec7a97320b37177f1f03c69e3bfd9f8f21cae8483446a7de0503cc7fc0a2",
+      "nativeSnivySprite064": "5e6a745e3534c57cea44a24bb06cdecd43c80d2b808c14f85f7f9a505a55e9df",
+      "reaction": "f8e5f98cf10d0ffdccd9949c5cd9ac1286676131845d771d7bc44a90e3479195",
+      "rawPose": "12794d7da487512d7037a049304e0af9fc9cc48c23395303cbfcd44fa9cd1da7"
+    }
+  },
+  "policyControls": "Original native507variant1 targetrestore and464variant0 save/hide/restore compiled unchanged, low-level rawPose/NV function boundary only; not foreign programme/profile admission or actual Game507/464 scene",
+  "hitExceptions": [
+    16,
+    239,
+    87,
+    89
+  ],
+  "notLiveVolatileHistory": true,
+  "newActualSessions": 0,
+  "actualGameGreenRequiresStandardCandidate": true
+}

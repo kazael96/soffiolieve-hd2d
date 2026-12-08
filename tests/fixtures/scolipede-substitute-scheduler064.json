@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "beforeLF": {
+    "bytes": 14058,
+    "sha256": "79b331b93a539abf2d737436a1273a608a2102811f662759ae8562be8bfcdbbc"
+  },
+  "currentLF": {
+    "bytes": 15430,
+    "sha256": "fba33b7e8f45fe148c026ef14971a2b8ddcae8b7e6a10fc362a07743b5d5ca46"
+  },
+  "operation": {
+    "before": "module.exports=substituteResourceUnitStages064;",
+    "after": "function scolipedeSubstituteFourUnitStages064(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const catalog=require('../tests/fixtures/scolipede-substitute064/catalog.json'),name=f=>f.split(/[\\\\/]/).at(-1),names=catalog.cases.map(q=>name(q.wrapper));if(names.length!==4||new Set(names).size!==4||new Set(catalog.cases.map(q=>q.key)).size!==4)throw Error('Invalid Scolipede substitute catalog');\n const selected=new Map();for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous Scolipede substitute basename');selected.set(name(f),f);}if(!selected.size)return substituteResourceUnitStages064(files,options);if(selected.size!==4)throw Error('Incomplete Scolipede substitute catalog');\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?substituteResourceUnitStages064(rest,options):[];return [...previous,...catalog.cases.map(q=>[q.owner,exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected.get(name(q.wrapper))]])];\n}\nmodule.exports=scolipedeSubstituteFourUnitStages064;"
+  },
+  "comparisonOnly": true
+}

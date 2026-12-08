@@ -1,0 +1,1162 @@
+{
+  "schema": 1,
+  "scope": "496_LOCAL_SOURCE_RASTER_ATTACKS_AND_ORIGINAL_BATTLE_REACTIONS_NOT_ACTUAL_COMMAND_OR_CHOREOGRAPHY_ACCEPTANCE",
+  "profiles": [
+    {
+      "species": 496,
+      "id": 15,
+      "name": "Taglio",
+      "kind": "leafBlade",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-15",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "leaf",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 21,
+      "name": "Schianto",
+      "kind": "tailSlam",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-21",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 22,
+      "name": "Frustata",
+      "kind": "vineWhip",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-22",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "leaf",
+      "target": "foe",
+      "damage": true,
+      "color": "#abdb75"
+    },
+    {
+      "species": 496,
+      "id": 33,
+      "name": "Azione",
+      "kind": "bodyRam",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-33",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 35,
+      "name": "Avvolgibotta",
+      "kind": "squeeze",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-35",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 43,
+      "name": "Fulmisguardo",
+      "kind": "meanLook",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-43",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": false,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 72,
+      "name": "Megassorbim.",
+      "kind": "drain",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-72",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#abdb75"
+    },
+    {
+      "species": 496,
+      "id": 73,
+      "name": "Parassiseme",
+      "kind": "seed",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-73",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "leaf",
+      "target": "foe",
+      "damage": false,
+      "color": "#abdb75"
+    },
+    {
+      "species": 496,
+      "id": 74,
+      "name": "Crescita",
+      "kind": "grow",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-74",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "self",
+      "damage": false,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 113,
+      "name": "Schermoluce",
+      "kind": "shellGuard",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-113",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "self",
+      "damage": false,
+      "color": "#f5b5e6"
+    },
+    {
+      "species": 496,
+      "id": 115,
+      "name": "Riflesso",
+      "kind": "shellGuard",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-115",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "self",
+      "damage": false,
+      "color": "#f5b5e6"
+    },
+    {
+      "species": 496,
+      "id": 148,
+      "name": "Flash",
+      "kind": "electricWave",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-148",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": false,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 164,
+      "name": "Sostituto",
+      "kind": "shellGuard",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-164",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "self",
+      "damage": false,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 165,
+      "name": "Scontro",
+      "kind": "struggle",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-165",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 202,
+      "name": "Gigassorbim.",
+      "kind": "drain",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-202",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#abdb75"
+    },
+    {
+      "species": 496,
+      "id": 216,
+      "name": "Ritorno",
+      "kind": "bodyRam",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-216",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 218,
+      "name": "Frustrazione",
+      "kind": "bodyRam",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-218",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 219,
+      "name": "Salvaguardia",
+      "kind": "shellGuard",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-219",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "self",
+      "damage": false,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 241,
+      "name": "Giornodisole",
+      "kind": "sunCall",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-241",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "self",
+      "damage": false,
+      "color": "#ffad6a"
+    },
+    {
+      "species": 496,
+      "id": 259,
+      "name": "Attaccalite",
+      "kind": "roar",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-259",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": false,
+      "color": "#b3a1d5"
+    },
+    {
+      "species": 496,
+      "id": 263,
+      "name": "Facciata",
+      "kind": "bodyRam",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-263",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 269,
+      "name": "Provocazione",
+      "kind": "roar",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-269",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": false,
+      "color": "#b3a1d5"
+    },
+    {
+      "species": 496,
+      "id": 332,
+      "name": "Aeroassalto",
+      "kind": "airCut",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-332",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#cde9ef"
+    },
+    {
+      "species": 496,
+      "id": 348,
+      "name": "Fendifoglia",
+      "kind": "leafBlade",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-348",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "leaf",
+      "target": "foe",
+      "damage": true,
+      "color": "#abdb75"
+    },
+    {
+      "species": 496,
+      "id": 378,
+      "name": "Strizzata",
+      "kind": "squeeze",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-378",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#e5edf4"
+    },
+    {
+      "species": 496,
+      "id": 380,
+      "name": "Gastroacido",
+      "kind": "sludgeJet",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-380",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": false,
+      "color": "#b98bd5"
+    },
+    {
+      "species": 496,
+      "id": 437,
+      "name": "Verdebufera",
+      "kind": "leafStorm",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-437",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "leaf",
+      "target": "foe",
+      "damage": true,
+      "color": "#abdb75"
+    },
+    {
+      "species": 496,
+      "id": 447,
+      "name": "Laccioerboso",
+      "kind": "vineWhip",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-447",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "leaf",
+      "target": "foe",
+      "damage": true,
+      "color": "#abdb75"
+    },
+    {
+      "species": 496,
+      "id": 489,
+      "name": "Arrotola",
+      "kind": "coil",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-489",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "self",
+      "damage": false,
+      "color": "#b98bd5"
+    },
+    {
+      "species": 496,
+      "id": 536,
+      "name": "Vorticerba",
+      "kind": "leafVortex",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-496-536",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "leaf",
+      "target": "foe",
+      "damage": true,
+      "color": "#abdb75"
+    }
+  ],
+  "keys": [
+    0,
+    6,
+    23,
+    38,
+    57,
+    76,
+    103,
+    126
+  ],
+  "views": {
+    "front": {
+      "jsonRelative": "assets/animated/496-front.json",
+      "pngRelative": "assets/animated/496-front.png",
+      "jsonRAW": {
+        "bytes": 10411,
+        "sha256": "8101a927b8afa1accb24458923e9de8086877e0ff2694377c1b1e5f27c87ca49"
+      },
+      "pngRAW": {
+        "bytes": 1538,
+        "sha256": "081bb17183d40979fc9bdf5020b384418bb6f9926295ce14e8d668d07e2c6467"
+      },
+      "rows": [
+        [
+          6,
+          -2,
+          -24,
+          32
+        ],
+        [
+          3,
+          -7,
+          -27,
+          288
+        ],
+        [
+          9,
+          4,
+          -10,
+          544
+        ],
+        [
+          8,
+          4,
+          -10,
+          800
+        ],
+        [
+          0,
+          -1,
+          -41,
+          1056
+        ],
+        [
+          1,
+          -3,
+          -14,
+          1312
+        ],
+        [
+          2,
+          -3,
+          -14,
+          1568
+        ],
+        [
+          4,
+          16,
+          -15,
+          1824
+        ],
+        [
+          7,
+          -1,
+          -10,
+          2080
+        ],
+        [
+          5,
+          -9,
+          -25,
+          2336
+        ]
+      ],
+      "links": [
+        {
+          "tracks": [
+            1,
+            2
+          ],
+          "point": [
+            0,
+            -13
+          ],
+          "originalRGBA": {
+            "1": [
+              255,
+              246,
+              189,
+              255
+            ],
+            "2": [
+              255,
+              246,
+              189,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            0,
+            1
+          ],
+          "point": [
+            0,
+            -41
+          ],
+          "originalRGBA": {
+            "0": [
+              197,
+              189,
+              98,
+              255
+            ],
+            "1": [
+              197,
+              189,
+              98,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            4,
+            2
+          ],
+          "point": [
+            17,
+            -14
+          ],
+          "originalRGBA": {
+            "4": [
+              32,
+              148,
+              57,
+              255
+            ],
+            "2": [
+              16,
+              82,
+              41,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            5,
+            1
+          ],
+          "point": [
+            -10,
+            -23
+          ],
+          "originalRGBA": {
+            "5": [
+              16,
+              82,
+              41,
+              255
+            ],
+            "1": [
+              139,
+              123,
+              49,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            6,
+            1
+          ],
+          "point": [
+            -3,
+            -22
+          ],
+          "originalRGBA": {
+            "6": [
+              16,
+              82,
+              41,
+              255
+            ],
+            "1": [
+              32,
+              148,
+              57,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            8,
+            9
+          ],
+          "point": [
+            4,
+            -4
+          ],
+          "originalRGBA": {
+            "8": [
+              255,
+              246,
+              189,
+              255
+            ],
+            "9": [
+              255,
+              246,
+              189,
+              255
+            ]
+          }
+        }
+      ],
+      "sameRestMatrixGroups": [
+        [
+          1,
+          3
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "fixedToes": [
+        {
+          "track": 7,
+          "point": [
+            -2,
+            -2
+          ]
+        },
+        {
+          "track": 9,
+          "point": [
+            4,
+            -1
+          ]
+        }
+      ]
+    },
+    "back": {
+      "jsonRelative": "assets/animated/496-back.json",
+      "pngRelative": "assets/animated/496-back.png",
+      "jsonRAW": {
+        "bytes": 11253,
+        "sha256": "e671c60abfc039a3c079ac9c2f783dff1e21d8a44e14d72a3cb5214166b5ba9c"
+      },
+      "pngRAW": {
+        "bytes": 1628,
+        "sha256": "a64cb4c650258d3af4f76f6b42f241b37e78f34a9297b4e4fdf24ecfe317fa86"
+      },
+      "rows": [
+        [
+          5,
+          -14,
+          -14,
+          32
+        ],
+        [
+          4,
+          9,
+          -29,
+          288
+        ],
+        [
+          9,
+          0,
+          -11,
+          544
+        ],
+        [
+          10,
+          0,
+          -11,
+          800
+        ],
+        [
+          2,
+          0,
+          -13,
+          1056
+        ],
+        [
+          6,
+          8,
+          -26,
+          1312
+        ],
+        [
+          0,
+          1,
+          -40,
+          1568
+        ],
+        [
+          1,
+          0,
+          -13,
+          1824
+        ],
+        [
+          7,
+          -7,
+          -11,
+          2080
+        ],
+        [
+          8,
+          -7,
+          -11,
+          2336
+        ],
+        [
+          3,
+          1,
+          -29,
+          2592
+        ]
+      ],
+      "links": [
+        {
+          "tracks": [
+            1,
+            2
+          ],
+          "point": [
+            -1,
+            -12
+          ],
+          "originalRGBA": {
+            "1": [
+              16,
+              82,
+              41,
+              255
+            ],
+            "2": [
+              32,
+              148,
+              57,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            0,
+            1
+          ],
+          "point": [
+            0,
+            -42
+          ],
+          "originalRGBA": {
+            "0": [
+              16,
+              82,
+              41,
+              255
+            ],
+            "1": [
+              16,
+              82,
+              41,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            5,
+            2
+          ],
+          "point": [
+            -15,
+            -13
+          ],
+          "originalRGBA": {
+            "5": [
+              16,
+              82,
+              41,
+              255
+            ],
+            "2": [
+              16,
+              82,
+              41,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            6,
+            1
+          ],
+          "point": [
+            9,
+            -23
+          ],
+          "originalRGBA": {
+            "6": [
+              8,
+              16,
+              16,
+              255
+            ],
+            "1": [
+              255,
+              246,
+              189,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            7,
+            8
+          ],
+          "point": [
+            -8,
+            -5
+          ],
+          "originalRGBA": {
+            "7": [
+              197,
+              189,
+              98,
+              255
+            ],
+            "8": [
+              197,
+              189,
+              98,
+              255
+            ]
+          }
+        },
+        {
+          "tracks": [
+            9,
+            10
+          ],
+          "point": [
+            -2,
+            -5
+          ],
+          "originalRGBA": {
+            "9": [
+              197,
+              189,
+              98,
+              255
+            ],
+            "10": [
+              255,
+              246,
+              189,
+              255
+            ]
+          }
+        }
+      ],
+      "sameRestMatrixGroups": [
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "fixedToes": [
+        {
+          "track": 8,
+          "point": [
+            -8,
+            -2
+          ]
+        },
+        {
+          "track": 10,
+          "point": [
+            0,
+            -1
+          ]
+        }
+      ]
+    }
+  },
+  "reactions": [
+    {
+      "species": 495,
+      "id": 15,
+      "context": {},
+      "kind": "impact",
+      "duration": 32,
+      "nativeMove": {
+        "category": 1,
+        "target": 0
+      }
+    },
+    {
+      "species": 498,
+      "id": 52,
+      "context": {},
+      "kind": "fire",
+      "duration": 32,
+      "nativeMove": {
+        "category": 2,
+        "target": 0
+      }
+    },
+    {
+      "species": 501,
+      "id": 55,
+      "context": {},
+      "kind": "water",
+      "duration": 32,
+      "nativeMove": {
+        "category": 2,
+        "target": 0
+      }
+    },
+    {
+      "species": 504,
+      "id": 44,
+      "context": {},
+      "kind": "bite",
+      "duration": 32,
+      "nativeMove": {
+        "category": 1,
+        "target": 0
+      }
+    },
+    {
+      "species": 495,
+      "id": 35,
+      "context": {},
+      "kind": "constricted",
+      "duration": 54,
+      "nativeMove": {
+        "category": 1,
+        "target": 0
+      }
+    },
+    {
+      "species": 495,
+      "id": 43,
+      "context": {},
+      "kind": "intimidated",
+      "duration": 38,
+      "nativeMove": {
+        "category": 0,
+        "target": 5
+      }
+    },
+    {
+      "species": 495,
+      "id": 148,
+      "context": {},
+      "kind": "distracted",
+      "duration": 38,
+      "nativeMove": {
+        "category": 0,
+        "target": 0
+      }
+    },
+    {
+      "species": 495,
+      "id": 73,
+      "context": {},
+      "kind": "alert",
+      "duration": 38,
+      "nativeMove": {
+        "category": 0,
+        "target": 0
+      }
+    },
+    {
+      "species": 495,
+      "id": 22,
+      "context": {},
+      "kind": "whip",
+      "duration": 32,
+      "nativeMove": {
+        "category": 1,
+        "target": 0
+      }
+    },
+    {
+      "species": 501,
+      "id": 59,
+      "context": {},
+      "kind": "ice",
+      "duration": 32,
+      "nativeMove": {
+        "category": 2,
+        "target": 5
+      }
+    },
+    {
+      "species": 562,
+      "id": 466,
+      "context": {},
+      "kind": "spectral",
+      "duration": 32,
+      "nativeMove": {
+        "category": 2,
+        "target": 0
+      }
+    },
+    {
+      "species": 499,
+      "id": 523,
+      "context": {},
+      "kind": "ground",
+      "duration": 32,
+      "nativeMove": {
+        "category": 1,
+        "target": 4
+      }
+    },
+    {
+      "species": 504,
+      "id": 117,
+      "context": {
+        "phase": 1
+      },
+      "kind": "release",
+      "duration": 32,
+      "reason": "Future qualified native Bide release admission required; old target7 filtering is the concrete RED, never the final expected null",
+      "nativeMove": {
+        "category": 1,
+        "target": 7
+      }
+    }
+  ],
+  "reactionFractions": [
+    0,
+    0.05,
+    0.18,
+    0.3,
+    0.45,
+    0.6,
+    0.82,
+    1
+  ],
+  "reachableReactionKinds": 13,
+  "fallback165NotTeachable": true,
+  "futureQualifiedBideReactionFixRequired": true
+}

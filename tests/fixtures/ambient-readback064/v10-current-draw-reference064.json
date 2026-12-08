@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "scope": "QA-only exact V10 current draw birth recognition, preserving the original ROI formula/guards/lifetime/native504506/32steps2340RGBA and unknown/wrapped FULL fallback. Actual current R6 executes unmodified in both A/B. No production ROI optimization or Game/art/FPS approval.",
+  "source9ParentMetadata": {
+    "file": "source9-current-draw-reference064.json",
+    "canonicalLFSHA256": "1c5ed845d60cdea50b53dcc109d28d2237d611606a02cf3cbbba2a1e042f98de"
+  },
+  "historicalDerivedHelper": {
+    "file": "ambientHelper-roi-source9-current-r6-064.js",
+    "canonicalLFSHA256": "b7a117d149dc021c754594537ccd35f0886483f00b8ed68b96461ae871225ba6",
+    "canonicalLFBytes": 9067
+  },
+  "currentRenderer": {
+    "file": "pokemon-anim.js",
+    "canonicalLFSHA256": "b6b534eaa6572705dab5db8793778bc86b9e1a1fcbb8d22ed4c2e14a35f2a1cb",
+    "canonicalLFBytes": 1047010,
+    "rawProvenance": {
+      "bytes": 1047177,
+      "sha256": "78b4e55016d895098aa7cd97463abd53a27c324ad14bd982ebf28548b90d9c46"
+    }
+  },
+  "currentDraw": {
+    "text": "function draw(c,id,back,x,y,size,tick,grounded=false,speciesPose){let nativePartDraw=null;const key=id+'-'+(back?'back':'front');nativeCycleDraws536.delete(c);nativeCycleDraws544546.delete(c);drawing.add(key);try{const s=load(key);if(!s.ready)return false;const policy=zebstrika523TickPolicy064(id,back,tick,speciesPose)||nativeMaterialAliasTick543568(id,back,tick,speciesPose)||nativeVariantSixTickPolicy064(id,back,tick,speciesPose)||nativeTickPolicy544546(id,back,tick,speciesPose)||nativeTickPolicy536(id,back,tick,speciesPose);nativePartDraw=nativePartBegin546(c,id,back,tick,speciesPose,policy,s)||petilil548Begin064(c,id,back,tick,speciesPose,policy,s)||nativeVariantSixBegin064(c,id,back,tick,speciesPose,policy,s)||materialAlias543568Begin064(c,id,back,tick,speciesPose,policy,s)||zebstrika523Begin064(c,id,back,tick,speciesPose,policy,s)||pond536Begin064(c,id,back,tick,speciesPose,policy,s);let receipt=null,pilotReceipt=null,b=grounded?s.groundBounds:s.bounds,scale=80*size/Math.max(1,b[3]-b[1]);c.save();try{c.imageSmoothingEnabled=false;c.translate(x,y);c.scale(scale,scale);c.translate(-(b[0]+b[2])/2,-b[3]);if(speciesPose?.nativeLocal541064!==undefined||speciesPose?.nativeLocalBotta1064!==undefined){const material=root.MinccinoMoves?.nativeTail541?.local;if(typeof material?.draw!=='function'||material.draw(c,id,back,speciesPose)!==true)throw Error('Acquired Local541 renderer unavailable');}else{const trace=renderParts(c,s.data,s.image,policy.tick,policy.pure?null:speciesPose,back,policy.pure,nativePartDraw);if(policy.pilot)pilotReceipt=Object.freeze({policy:'owned544546-original-combatant-idle-NANR-STAGEA',incomingTick:tick,resolvedTick:policy.tick,id,back,side:policy.side,sourcePoseKind:policy.sourcePoseKind,generation:policy.q.generation,authoredFrame:policy.q.clock.value,profileSpecies:policy.q.profile.species,moveId:policy.q.profile.id,parts:trace,...(nativePartDraw?{partContext:(nativePartDraw.zebstrika523?zebstrika523Receipt064(nativePartDraw):nativePartDraw.nativeVariantSix?nativeVariantSixReceipt064(nativePartDraw):nativePartDraw.materialAlias543568?materialAlias543568Receipt064(nativePartDraw):nativePartDraw.id===548?petilil548Receipt064(nativePartDraw):nativePartReceipt546(nativePartDraw))}:{})});else if(policy.pure)receipt=Object.freeze({policy:'owned536-original-combatant-idle-NANR',incomingTick:tick,resolvedTick:policy.tick,id,back,side:policy.side,sourcePoseKind:policy.sourcePoseKind,generation:policy.q.generation,authoredFrame:policy.q.clock.value,profileSpecies:policy.q.profile.species,moveId:policy.q.profile.id,parts:trace,...(nativePartDraw?.pondFur536?{policy:'owned536-original-combatant-idle-NANR-WITH-LOCAL-J',partContext:pond536Receipt064(nativePartDraw)}:{})});}}finally{c.restore();}pruneLayers();if(receipt){if(nativePartDraw?.pondFur536)pond536Commit064(nativePartDraw);nativeCycleDraws536.set(c,receipt);}if(pilotReceipt){if(nativePartDraw){if(nativePartDraw.zebstrika523)zebstrika523Commit064(nativePartDraw);else if(nativePartDraw.materialAlias543568)materialAlias543568Commit064(nativePartDraw);else if(nativePartDraw.nativeVariantSix)nativeVariantSixCommit064(nativePartDraw);else if(nativePartDraw.id===548)petilil548Commit064(nativePartDraw);else nativePartCurrent546(nativePartDraw);}nativeCycleDraws544546.set(c,pilotReceipt);}return true;}finally{if(nativePartDraw?.pondFur536)pond536End064(nativePartDraw);else if(nativePartDraw?.zebstrika523)zebstrika523End064(nativePartDraw);else if(nativePartDraw?.materialAlias543568)materialAlias543568End064(nativePartDraw);else if(nativePartDraw?.nativeVariantSix)nativeVariantSixEnd064(nativePartDraw);else if(nativePartDraw?.id===548)petilil548End064(nativePartDraw);else nativePartEnd546(nativePartDraw);drawing.delete(key);}}",
+    "UTF8Bytes": 3752,
+    "SHA256": "12ace152d70d83d7de75104bd384917f1356f3071f9bbf7425e6a8cdae737954"
+  },
+  "derivedHelper": {
+    "file": "ambientHelper-roi-v10-current-r6-064.js",
+    "canonicalLFSHA256": "166f826d7619913b6f9011bcd551e1911deb4b1352b4756c87c53210d81cf488",
+    "canonicalLFBytes": 12896
+  },
+  "historicalFormula": {
+    "file": "ambientHelper-roi064.js",
+    "canonicalLFSHA256": "fb9d8e842a5f391ded6d80cdb6b03a6739ec35883b9430dc06f14a0a862849b4",
+    "boundsFunctionRawSHA256": "abd587dd8ef732572a676187204f394a83f6d471fd1eb66ef821bb29d2cbb103"
+  },
+  "changes": [
+    "Add only exact current V10 draw literal",
+    "Add only exact birth matcher alternative; all original ROI/guards/lifetime code retained"
+  ],
+  "noRuntimeOrFormulaChange": true
+}
