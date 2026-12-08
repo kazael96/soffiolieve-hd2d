@@ -270,6 +270,10 @@ jobs:
       - name: Install pinned native Canvas for CPU fixtures
         run: npm install --no-save --ignore-scripts --package-lock=false @napi-rs/canvas@0.1.100
       - name: Run the original paired native541 stage and RSS guard
+        # Bound glibc allocation arenas; preserve the real RSS guard and all34 callbacks.
+        # This Linux-only experiment does not change V8, GC, sources or test argv.
+        env:
+          MALLOC_ARENA_MAX: '2'
         run: node scripts/test-native-tail541-unit064.cjs _site test-results/native541-linux
       - uses: actions/upload-artifact@v4
         if: always()
