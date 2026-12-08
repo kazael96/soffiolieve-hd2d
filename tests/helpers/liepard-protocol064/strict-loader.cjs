@@ -22,7 +22,11 @@ function read(file){
 }
 function text(file){return read(file).text;}
 function validate(file){const r=read(file);records.push({kind:'whole-source-validated-not-compiled',file:r.file,logical:r.logical,rawSHA256:r.rawSHA256,canonicalLFSHA256:r.canonicalLFSHA256,exact:true});return r;}
-function run(c,file){const r=read(file),compiled=Buffer.from(r.text,'utf8');assert(compiled.equals(r.raw));records.push({kind:'whole-raw-program-compiled',engine:'vm.runInContext',file:r.file,logical:r.logical,rawSHA256:r.rawSHA256,canonicalLFSHA256:r.canonicalLFSHA256,actualCompiledUTF8SHA256:sha(compiled),compiledTextRoundTripExact:true});return vm.runInContext(r.text,c,{filename:r.file});}
+function run(c,file,scalarBoundary=undefined){const r=read(file);
+ // Optional scalar-only out-record supplied by the existing Tail diagnostic;
+ // no source, VM, compiled object or callback is retained. Default path is unchanged.
+ if(scalarBoundary)try{const m=process.memoryUsage();scalarBoundary.afterRead={elapsedMs:performance.now(),rss:m.rss,heapTotal:m.heapTotal,heapUsed:m.heapUsed,external:m.external,arrayBuffers:m.arrayBuffers,maxRSSKiB:process.resourceUsage().maxRSS};}catch(error){scalarBoundary.error=String(error?.message||error).slice(0,256);}
+ const compiled=Buffer.from(r.text,'utf8');assert(compiled.equals(r.raw));records.push({kind:'whole-raw-program-compiled',engine:'vm.runInContext',file:r.file,logical:r.logical,rawSHA256:r.rawSHA256,canonicalLFSHA256:r.canonicalLFSHA256,actualCompiledUTF8SHA256:sha(compiled),compiledTextRoundTripExact:true});return vm.runInContext(r.text,c,{filename:r.file});}
 function extract(file,start,end,{includeEnd=false,includeEOL=false,label='source-fragment',bound=null}={}){
  const r=validate(file),a=r.text.indexOf(start);assert(a>=0&&r.text.indexOf(start,a+1)===-1,'Unique exact fragment start required: '+label);const found=r.text.indexOf(end,a+start.length);assert(found>a,'Exact fragment end required: '+label);
  const limit=bound?r.text.indexOf(bound,a+start.length):r.text.length;assert(limit>found&&(!bound||r.text.indexOf(bound,limit+bound.length)===-1),'Unique reviewed fragment scope required: '+label);const repeated=r.text.indexOf(end,found+end.length);assert(repeated<0||repeated>=limit,'Ambiguous fragment end in reviewed scope: '+label);

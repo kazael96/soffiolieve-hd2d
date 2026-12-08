@@ -13,3 +13,6 @@ tests/fixtures/native572-original064/assets/animated/* -text
 
 # Preserve this actual pre-SOURCE9 R6 reference byte-for-byte, never a projection.
 tests/fixtures/source9-native-loop064/original-r6-before.js -text
+
+# Preserve the immutable original Palpitoad R6 program used by strict RAW oracles.
+tests/fixtures/native536-original-r6064.js -text
