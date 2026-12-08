@@ -142,3 +142,11 @@ Il registro corrente contiene 430 file e 55 processi unitari: con builder e 40 c
 # Estensione Tepig · 3 dicembre2026
 
 Il registro attuale comprende432 file e98 CLI:57 processi unitari, un builder,40 runtime. I due nuovi proprietari Tepig eseguono17 controlli di presentazione/audio/proiezione/lineage e un confronto separato di7294 disegni R6. Tutte le55 assegnazioni precedenti rimangono identiche; vedere DEVELOPMENT-RULES. Il PASS96 di C26 resta storico: la nuova candidata richiede la propria esecuzione completa e i replay del codice servito.
+
+## Diagnostica della memoria locale572 nella coppia originale
+
+La CI125 conserva tutti34 callback riusciti, ma il proprietario Linux raggiunge573940KiB contro409600: resta FAIL. Due diagnostici separati confermano47KiB di layer residui della fixture manuale e un picco di101MiB nelle696 sole letture con validazione; nessuno dei due dimostra la causa del picco Linux.
+
+Il helper `scalar-lifetime-diagnostic.cjs` osserva i18 callback locali senza cambiare i34 corpi originali, il comando accoppiato, le asserzioni, i cataloghi o il runtime. Registra soltanto valori scalari iniziali/finali/massimi per23 fasi: clone, GC già esistenti, caricamento e compilazione originale, decode degli atlanti, chiusura e fixture audio. Non conserva VM, immagini, buffer o risultati; non aggiunge cache, GC, yield o tentativi. I massimi di fasi diverse non sono campioni simultanei e non vanno sottratti.
+
+La prova Windows con il proprietario canonico passa34/34 in151219ms, RSS338156KiB, con18 righe diagnostiche e zero errori di campionamento;769 input sono ricontrollati e i processi risultano chiusi. Rapporto locale: `outputs/ci064green/local18-scalar-original-pair-root-v1/actual/root-report.json`. È una qualifica della diagnostica, non una correzione della memoria Linux né un miglioramento prestazionale del gioco. Restano invariati180s, heap/RSS400MiB, CPU2, log8MiB, zero skip e zero retry automatici. Il registro corrente466file/91unitari/132CLI non cambia.

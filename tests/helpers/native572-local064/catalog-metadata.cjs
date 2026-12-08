@@ -1,6 +1,7 @@
 'use strict';
 // Metadata-only UNIT provider. No Session/Dex replacement and no shared host VM.
 const assert=require('node:assert/strict'),vm=require('node:vm'),L=require('../liepard-protocol064/strict-loader.cjs');
+const Lifetime=require('./scalar-lifetime-diagnostic.cjs');
 let pristine=null;
 function container(value,where){
  if(value===null)return 'null';
@@ -47,11 +48,13 @@ function derive(){
 function catalog(){if(pristine===null)pristine=derive();return pristine;}
 const allowed=key=>key==='moves'||key==='species';
 function fresh(){
+ Lifetime.capture('catalog.beforeFresh');try{
  const source=catalog(),copy=structuredClone(source);exact(source,copy);
  return new Proxy(copy,{
   get(target,key,receiver){assert(allowed(key),'Metadata UNIT does not provide GEN5.'+String(key));return Reflect.get(target,key,receiver);},
   set(target,key,value,receiver){assert(allowed(key),'Unexpected GEN5 metadata key');return Reflect.set(target,key,value,receiver);},
   defineProperty(target,key,descriptor){assert(allowed(key),'Unexpected GEN5 metadata key');return Reflect.defineProperty(target,key,descriptor);}
  });
+ }finally{Lifetime.capture('catalog.afterFresh');}
 }
 module.exports=Object.freeze({fresh,assertExact(value){exact(catalog(),value);}});

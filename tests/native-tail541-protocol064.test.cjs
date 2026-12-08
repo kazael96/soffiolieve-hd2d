@@ -112,3 +112,8 @@ test('local manual UNIT metadata retains complete authentic records and isolated
  assert.throws(()=>Object.defineProperty(b,'fakeDex',{value:{}}),/Unexpected GEN5/);
  Catalog.assertExact(b);
 });
+
+// Scalar-only diagnostics for the exact18 local callbacks; original34 bodies remain RAW.
+const localScalarLifetime064=require('./helpers/native572-local064/scalar-lifetime-diagnostic.cjs');
+test.beforeEach(t=>localScalarLifetime064.beginCallback(t.name));
+test.afterEach(t=>localScalarLifetime064.endCallback(t.name));
