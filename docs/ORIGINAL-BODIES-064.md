@@ -1,3 +1,11 @@
+## Clock ordinari: primo turno e regressione isolata · 9 dicembre2026
+
+Sono integrati sette clock autentici:510/168,228,252;561/168;568/168;573/168,514. Non vengono armati body incompleti o cambiati i gesti. La prova circoscritta di questo lotto comprende20 turni DOM nativi,14 nuovi ruoli e sei controlli,60 ACK originali0/60/126 e140 PNG esaminati a scala ridotta. Restano sovrapposizioni durante i contatti e contesti con strumenti/cambi/KO o fallimento successivo.
+
+Il nuovo test nativo viene eseguito da solo dopo i92 proprietari precedenti; i35 BP restano byte-identici. Una finestra di sei banchi conserva14 decodifiche native uniche e otto eviction, senza cambiare32 nel gioco. Tutte le asserzioni restano, senza GC esplicito nel nuovo test. I precedenti sforamenti400MiB e il FAIL della co-locazione diagnostica restano conservati. I file/proprietari completi corretti passano separatamente:43 callback di sorgente,21 registro e13 metadata. Attesi2622 Node/467 file/93 proprietari/134 CLI/96 Python; la suite completa corrente non è ancora attestata. Le242 operazioni di confronto conservano tutte le232 precedenti; BP68 eUI13. Provenienza:`outputs/ci064green/ordinary-clock-seven-canonical-qualification-root-v1/qualified-closure.json`.
+
+La rimozione C31 è completata con32319 ricostruzioni verificate, archivio C27+delta e verifica di32311 riferimenti C27 e50 master condivisi. Restano C04 base obbligatoria,C27 ultima verificata eC34 candidata storica. Le28 specie e la forma699 non risultano interamente accettate; nove lacune artistiche, motion/ascolto e la correzione di contatto privata V6 restano fuori da questa chiusura.
+
 ## Avvio e diagnostica dei test Windows · 9 dicembre2026
 
 Il READY del supervisore certifica esplicitamente trasporto, nascite dichiarate e scheduler; compilazione nativa e ascendenza Toolhelp effettiva restano obbligatorie nella prima richiesta, prima di INIT/bootstrap e del lavoro reale. Restano10s per READY e per richiesta inclusa la coda,180s per fase,8MiB di log,400MiB dove previsti,CPU2 e nessun retry. I due stamp di avvio sono limitati e non rinnovano il tempo. I processi di supervisione inizialmente inerti restano legati agli handle originali; nessun GONE viene inventato quando manca la prova kernel.

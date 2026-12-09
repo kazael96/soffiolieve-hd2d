@@ -163,3 +163,18 @@ function nativeRigIndependentOwner133064(files,options={}){
 }
 Object.defineProperty(nativeRigIndependentOwner133064,'beforeNativeRig064',{value:battlePresentationBoundedUnitStages064});
 module.exports=nativeRigIndependentOwner133064;
+
+// Only the new seven-clock file receives another owner. Remove it BEFORE the
+// historical92-owner scheduler so every prior stage/argv remains byte-exact.
+function ordinaryClockSevenUnitStages064(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ const name='ordinary-clock-seven064.test.cjs',selected=files.filter(f=>f.split(/[\\/]/).at(-1)===name);
+ if(!selected.length)return nativeRigIndependentOwner133064(files,options);
+ if(selected.length!==1)throw Error('Ambiguous ordinary clock seven basename');
+ const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const previousFiles=files.filter(f=>f!==selected[0]),previous=previousFiles.length?nativeRigIndependentOwner133064(previousFiles,options):[];
+ return [...previous,['unit-ordinary-clock-seven064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected[0]]]];
+}
+Object.defineProperty(ordinaryClockSevenUnitStages064,'beforeOrdinaryClockSeven064',{value:nativeRigIndependentOwner133064});
+Object.defineProperty(ordinaryClockSevenUnitStages064,'beforeNativeRig064',{value:nativeRigIndependentOwner133064.beforeNativeRig064});
+module.exports=ordinaryClockSevenUnitStages064;

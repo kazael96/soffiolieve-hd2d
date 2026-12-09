@@ -218,8 +218,8 @@
         "sha256": "b7ab9f9709d80459f4ac4f4d139f61f9e23c9bfddf7ab81706ef6b0fc33603d6"
       },
       "currentLF": {
-        "bytes": 821296,
-        "sha256": "0714c6f47a08ceb2a5dfdafa6fa77a95a7b67ca07c97d9c386db775171ba4c5a"
+        "bytes": 828622,
+        "sha256": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e"
       },
       "inverseLF": [
         {
@@ -467,6 +467,46 @@
         {
           "before": "{\"profile\":{\"species\":587,\"id\":84,\"name\":\"Tuonoshock\",\"kind\":\"electricWave\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-587-84\",\"frames\":126,\"impact\":60,\"attachment\":\"mouth\",\"target\":\"foe\",\"damage\":true,\"color\":\"#ffec86\"},\"catalogKey\":\"587:84:privateNativeVariantSix\",\"context\":{},\"incomingOnly\":false,\"nativeMap\":0,\"protectedBodyKeys\":[0,18,34,48,60,78,100,126]}",
           "after": "{\"profile\":{\"species\":587,\"id\":84,\"name\":\"Tuonoshock\",\"kind\":\"electricWave\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-587-84\",\"frames\":126,\"impact\":60,\"attachment\":\"mouth\",\"target\":\"foe\",\"damage\":true,\"color\":\"#ffec86\"},\"catalogKey\":\"587:84:privateNativeVariantSix\",\"context\":{},\"incomingOnly\":false,\"nativeMap\":0,\"protectedBodyKeys\":[0,18,34,48,60,78,100,126]},{\"profile\":{\"species\":580,\"id\":165,\"name\":\"Scontro\",\"kind\":\"struggle\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-580-165\",\"frames\":126,\"impact\":60,\"attachment\":\"mouth\",\"target\":\"foe\",\"damage\":true,\"color\":\"#e5edf4\"},\"catalogKey\":\"580:165:existingSourcePresentationClock\",\"context\":{},\"incomingOnly\":false,\"nativeMap\":0,\"protectedBodyKeys\":[]}"
+        },
+        {
+          "before": " const privateCombinedSourceDefinitions064=Object.freeze([...dig53291DefinitionData064,...materialAliasAllDefinitions543568,...cinccinoNewDefinitions064,...cinccinoRestDefinitions064,...cinccinoTwoSpecialPilotDefinitions573064,...wheelLeafDefinitions064.filter(d=>d.armed),...zebstrika523Definitions064,...nextTrioDefinitions064.filter(d=>d.armed||d.profile.species===523&&d.profile.id===37||d.profile.species===568&&d.profile.id===153),...nativeVariantSixDefinitions064,...nativeWingRestDefinitions064.filter(d=>d.armed),...nativeBirdEightDefinitions064,...nativeSixNonWindFourDefinitions064,...dwebble557RepertoireDefinitions064,...variant552587Definitions064]);",
+          "after": "\n // PRIVATE seven first-turn ordinary clock admissions only. No native body\n // supplier, renderer lease, unarmed artwork candidate or Session is replaced.\n const ordinaryClockDefinitions064=authoredFreeze064([{\"profile\":{\"species\":510,\"id\":168,\"name\":\"Furto\",\"kind\":\"thief\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-510-168\",\"frames\":126,\"impact\":60,\"attachment\":\"hand\",\"target\":\"foe\",\"damage\":true,\"color\":\"#b3a1d5\"},\"catalogKey\":\"510:168:ordinaryFirstTurnClockOnly\",\"context\":{\"phase\":0},\"incomingOnly\":false,\"nativeMap\":2,\"protectedBodyKeys\":[0,21.42,42.84,63,85.68,108.36,126],\"clockOnly\":true,\"bodySupplierActivation\":false},{\"profile\":{\"species\":510,\"id\":228,\"name\":\"Inseguimento\",\"kind\":\"ambush\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-510-228\",\"frames\":126,\"impact\":60,\"attachment\":\"mouth\",\"target\":\"foe\",\"damage\":true,\"color\":\"#b3a1d5\"},\"catalogKey\":\"510:228:ordinaryFirstTurnClockOnly\",\"context\":{\"phase\":0},\"incomingOnly\":false,\"nativeMap\":2,\"protectedBodyKeys\":[0,26.459999999999997,54.18,71.82,90.72,113.4,126],\"clockOnly\":true,\"bodySupplierActivation\":false},{\"profile\":{\"species\":510,\"id\":252,\"name\":\"Bruciapelo\",\"kind\":\"counterPalm\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-510-252\",\"frames\":126,\"impact\":60,\"attachment\":\"hand\",\"target\":\"foe\",\"damage\":true,\"color\":\"#e5edf4\"},\"catalogKey\":\"510:252:ordinaryFirstTurnClockOnly\",\"context\":{\"phase\":0},\"incomingOnly\":false,\"nativeMap\":2,\"protectedBodyKeys\":[0,16.38,36.54,59.22,76.86,105.83999999999999,126],\"clockOnly\":true,\"bodySupplierActivation\":false},{\"profile\":{\"species\":561,\"id\":168,\"name\":\"Furto\",\"kind\":\"thief\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-561-168\",\"frames\":126,\"impact\":60,\"attachment\":\"hand\",\"target\":\"foe\",\"damage\":true,\"color\":\"#b3a1d5\"},\"catalogKey\":\"561:168:ordinaryFirstTurnClockOnly\",\"context\":{\"phase\":0},\"incomingOnly\":false,\"nativeMap\":0,\"protectedBodyKeys\":[],\"clockOnly\":true,\"bodySupplierActivation\":false},{\"profile\":{\"species\":568,\"id\":168,\"name\":\"Furto\",\"kind\":\"thief\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-568-168\",\"frames\":126,\"impact\":60,\"attachment\":\"hand\",\"target\":\"foe\",\"damage\":true,\"color\":\"#b3a1d5\"},\"catalogKey\":\"568:168:ordinaryFirstTurnClockOnly\",\"context\":{\"phase\":0},\"incomingOnly\":false,\"nativeMap\":1,\"protectedBodyKeys\":[],\"clockOnly\":true,\"bodySupplierActivation\":false},{\"profile\":{\"species\":573,\"id\":168,\"name\":\"Furto\",\"kind\":\"thief\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-573-168\",\"frames\":126,\"impact\":60,\"attachment\":\"hand\",\"target\":\"foe\",\"damage\":true,\"color\":\"#b3a1d5\"},\"catalogKey\":\"573:168:ordinaryFirstTurnClockOnly\",\"context\":{\"phase\":0},\"incomingOnly\":false,\"nativeMap\":0,\"protectedBodyKeys\":[],\"clockOnly\":true,\"bodySupplierActivation\":false},{\"profile\":{\"species\":573,\"id\":514,\"name\":\"Nemesi\",\"kind\":\"retaliate\",\"chapter\":true,\"training\":true,\"nativeEffects\":true,\"key\":\"training-573-514\",\"frames\":126,\"impact\":60,\"attachment\":\"mouth\",\"target\":\"foe\",\"damage\":true,\"color\":\"#e5edf4\"},\"catalogKey\":\"573:514:ordinaryFirstTurnClockOnly\",\"context\":{\"phase\":0},\"incomingOnly\":false,\"nativeMap\":0,\"protectedBodyKeys\":[],\"clockOnly\":true,\"bodySupplierActivation\":false}]);\n const ordinaryClockMaps064=Object.freeze({510:2,561:0,568:1,573:0});\n const ordinaryClockNativeAPI064=(()=>{\n  const gen5=root.GEN5,descriptor=Object.getOwnPropertyDescriptor(gen5||{},'Session'),ctor=descriptor?.value,prototype=ctor?.prototype;\n  if(typeof ctor!=='function'||typeof prototype?.act!=='function'||typeof prototype?.snapshot!=='function'||typeof prototype?.active!=='function'||!Array.isArray(gen5.moves))return null;\n  return Object.freeze({gen5,ctor,prototype,act:prototype.act,snapshot:prototype.snapshot,active:prototype.active,moves:gen5.moves,find:gen5.moves.find});\n })();\n function ordinaryClockProfile064(p){return p&&ordinaryClockDefinitions064.find(d=>Object.keys(p).length===Object.keys(d.profile).length&&Object.entries(d.profile).every(([k,v])=>Object.hasOwn(p,k)&&p[k]===v))||null;}\n function ordinaryClockNativeCurrent064(p,source,held){\n  const h=ordinaryClockNativeAPI064,s=typeof session==='undefined'?null:session,c=source?.context,side=source?.side,other=side==='p1'?'p2':'p1';\n  if(!h||root.GEN5!==h.gen5||Object.getOwnPropertyDescriptor(h.gen5,'Session')?.value!==h.ctor||h.ctor.prototype!==h.prototype||h.prototype.act!==h.act||h.prototype.snapshot!==h.snapshot||h.prototype.active!==h.active||h.gen5.moves!==h.moves||h.moves.find!==h.find||Object.getPrototypeOf(s||{})!==h.prototype||s?.act!==h.act||s.snapshot!==h.snapshot||s.active!==h.active||s.double||s.multi||s.battle?.ended||s.battle?.turn!==2)return false;\n  if(!['p1','p2'].includes(side)||source.targetSide!==other||source.variant!==0||source.miss!==false||source.effect||source.hiddenSides?.length||!c||c.phase!==0||c.item!==''||c.chargeMove!==false||c.preparing||c.storing||c.nativeWaitGroups||c.hitCount!==undefined||c.hitIndex!==0||!Array.isArray(c.events))return false;\n  const actor=s.active(side),target=s.active(other),native=h.find.call(h.moves,m=>m.id===p.id);\n  if(held&&(s!==held.owner||s.battle!==held.battle||actor!==held.actor||target!==held.target))return false;\n  if(!actor||!target||actor.species?.num!==p.species||actor.item!==''||target.item!==''||actor.hp<=0||target.hp<=0||source.cryIds?.[side]!==actor.species.num||source.cryIds?.[other]!==target.species.num||!actor.moveSlots.some(slot=>slot.id===native?.key)||typeof native?.en!=='string')return false;\n  const log=s.battle.log,start=log.lastIndexOf('|turn|1'),end=log.lastIndexOf('|turn|2');if(start<0||end<=start)return false;const rows=log.slice(start+1,end);\n  if(rows.some(line=>/^\\|(switch|drag|faint|-item|-enditem)\\|/.test(line))||['p1','p2'].some(role=>s.battle[role].pokemon.some(mon=>mon.fainted)))return false;\n  const executed=rows.filter(line=>{const parts=line.split('|');return parts[1]==='move'&&parts[2]?.startsWith(side+'a:')&&parts[3]===native.en;});\n  const nativeFollowing=log.slice(start+1,end+1);\n  if(executed.length!==1||!c.events.length||c.events.some(e=>typeof e?.line!=='string'||!nativeFollowing.includes(e.line)||['-fail','-miss','-immune','faint','switch','drag','-item','-enditem'].includes(e.kind))||!c.events.some(e=>e.kind==='-damage'&&e.actor?.startsWith(other+'a:')))return false;\n  return true;\n }\n function ordinaryClockDefinition064(p,source){const d=ordinaryClockProfile064(p);return d&&ordinaryClockNativeCurrent064(p,source)?d:null;}\n\n const privateCombinedSourceDefinitions064=Object.freeze([...dig53291DefinitionData064,...materialAliasAllDefinitions543568,...cinccinoNewDefinitions064,...cinccinoRestDefinitions064,...cinccinoTwoSpecialPilotDefinitions573064,...wheelLeafDefinitions064.filter(d=>d.armed),...zebstrika523Definitions064,...nextTrioDefinitions064.filter(d=>d.armed||d.profile.species===523&&d.profile.id===37||d.profile.species===568&&d.profile.id===153),...nativeVariantSixDefinitions064,...nativeWingRestDefinitions064.filter(d=>d.armed),...nativeBirdEightDefinitions064,...nativeSixNonWindFourDefinitions064,...dwebble557RepertoireDefinitions064,...variant552587Definitions064,...ordinaryClockDefinitions064]);"
+        },
+        {
+          "before": " function bodySixScope064(p,source){",
+          "after": " function bodySixScope064(p,source){\n  if(ordinaryClockProfile064(p))return true;"
+        },
+        {
+          "before": " function bodySixDefinition064(p,source){",
+          "after": " function bodySixDefinition064(p,source){\n  if(ordinaryClockProfile064(p))return ordinaryClockDefinition064(p,source);"
+        },
+        {
+          "before": "  if(profile!==undefined&&profile!==q.profile)throw Error('Foreign six-body selected profile');",
+          "after": "  if(profile!==undefined&&profile!==q.profile)throw Error('Foreign six-body selected profile');\n  if(ordinaryClockProfile064(q.profile)&&!ordinaryClockNativeCurrent064(q.profile,q.source,q.ordinaryClockNativeSource))throw Error('Ordinary first-turn native clock source changed');"
+        },
+        {
+          "before": "pilotNativeActor=(nativeLoopPilotProfile544546(q.profile)||",
+          "after": "pilotNativeActor=(!!ordinaryClockDefinition064(q.profile,q.source)||nativeLoopPilotProfile544546(q.profile)||"
+        },
+        {
+          "before": "nativeVariantSixMaps064[id]):undefined)",
+          "after": "nativeVariantSixMaps064[id]??ordinaryClockMaps064[id]):undefined)"
+        },
+        {
+          "before": "Object.hasOwn(nativeVariantSixMaps064,id)))",
+          "after": "Object.hasOwn(nativeVariantSixMaps064,id)||!!ordinaryClockDefinition064(q.profile,q.source)&&Object.hasOwn(ordinaryClockMaps064,id)))"
+        },
+        {
+          "before": " function bodySixLandmarks064(p){",
+          "after": " function bodySixLandmarks064(p){\n  const ordinary064=ordinaryClockProfile064(p);"
+        },
+        {
+          "before": "  if(pondFurOrdinaryDefinition064(p))for(const row of pondFurOrdinaryKeys064[p.species][p.id])keys.push(row[0]);",
+          "after": "  if(ordinary064)keys.push(...ordinary064.protectedBodyKeys);\n  if(pondFurOrdinaryDefinition064(p))for(const row of pondFurOrdinaryKeys064[p.species][p.id])keys.push(row[0]);"
+        },
+        {
+          "before": "q={finalGambit550699515Source",
+          "after": "q={ordinaryClockNativeSource:ordinaryClockProfile064(profile)?Object.freeze({owner:session,battle:session.battle,actor:session.active(source.side),target:session.active(source.targetSide)}):null,finalGambit550699515Source"
         }
       ]
     },
@@ -1152,7 +1192,7 @@
       "parentCanonicalLFSHA256": "f4e3fbd89dbede23874c7040ecacad0eda1c293c1fb9416ad71e3d4d6088f92e",
       "sourceLFHashes": {
         "species-moves.js": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e",
-        "battle-presentation.js": "0714c6f47a08ceb2a5dfdafa6fa77a95a7b67ca07c97d9c386db775171ba4c5a",
+        "battle-presentation.js": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e",
         "move-fx.js": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215",
         "finale-moves.js": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa",
         "battle-ground.js": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080",
@@ -1307,7 +1347,7 @@
   },
   "actualSourceContract": {
     "relative": "tests/fixtures/liepard-protocol064/source-contract.json",
-    "canonicalLFSHA256": "ff8be9cc85a4be3b87af9544221095fa91dfbe9abd13ba75337f943398976e24",
+    "canonicalLFSHA256": "df49fddbab52bd1945c08ef1035338d9e8a27269ca0441a439a2094c7e6f29d5",
     "revision": "coherent-v4-closed541-m3-tail-tynamo33-native-foe-dreamyard-floor-cut-target-under-actors-native572-local-material-defaults-native536-four-scoped-snivy33-native-playback-critical33-22-35-cut15-native-root-cut15-protected-native-clock-owned-startup-factories-cumulative-snivy30-visible-body-after-substitute-tepig52-317-five-program-four-rocktomb317-native-clock-body-eighteen-original-body-native-clock-native-background-pixel-coverage-native-roster-stable-idle-framing-observed-native-rock-particle-scale-starter-middle-native-body-receivers-bide-release-six-original-body-store-clock-source-only-consolidated-original-parts-clock18-hidden-training537-source-only-clock25-source-data-prepared-source9-controlled-native-loop-two-and553-foot-private-v10-exact-source7-proposed-private-core95-comparison-prepared-private-core127-comparison-prepared-private-core129-comparison-prepared-native-contexts130-scoped-ui-selfko-immune-dig-uproar-bide-slam-contact"
   },
   "ambientMigration": {
@@ -2003,5 +2043,117 @@
     ],
     "newComparisonRegions": 3,
     "scope": "Exact native165 presentation-clock descriptors580,550 and graphic699 only; no R6 lease/body/GEN5/audio/event changes. Historical projections remain comparison-only and are never compiled."
+  },
+  "privateOrdinaryClockSevenAdmission": {
+    "status": "PRIVATE_UNQUALIFIED_CURRENT_SOURCE_PLAN_ADMISSION_ONLY",
+    "parentLineageCanonicalLFSHA256": "ddfe118deb428e852a481f1c498590be12a123a9dbcb1a3ee3295cba80d96817",
+    "parentTotalRegions": 232,
+    "parentPrograms": {
+      "species-moves.js": {
+        "inverseCount": 47,
+        "inverseCanonicalJSONSHA256": "c908954ce8f353060ca0f7b1ddab61e101c929dc2de8b5d52a7866429571c47e",
+        "currentLF": {
+          "bytes": 667958,
+          "sha256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
+        }
+      },
+      "battle-presentation.js": {
+        "inverseCount": 58,
+        "inverseCanonicalJSONSHA256": "18de20ed829835463b77d2110b9511926d7682cdb16e1948c60d33c8b59d30c7",
+        "currentLF": {
+          "bytes": 821296,
+          "sha256": "0714c6f47a08ceb2a5dfdafa6fa77a95a7b67ca07c97d9c386db775171ba4c5a"
+        }
+      },
+      "move-fx.js": {
+        "inverseCount": 70,
+        "inverseCanonicalJSONSHA256": "016731f5b3b65dc41c90af27b1690e086614d29b7ffc00aea87a65f0af184665",
+        "currentLF": {
+          "bytes": 228623,
+          "sha256": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215"
+        }
+      },
+      "finale-moves.js": {
+        "inverseCount": 1,
+        "inverseCanonicalJSONSHA256": "cde5e793e8125d4c114318b4ba7b675a8bd17ec0dd4e08903c93281997accf19",
+        "currentLF": {
+          "bytes": 7539,
+          "sha256": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa"
+        }
+      },
+      "battle-ground.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "9784bdcae0e2faa0b7d0acf3af1d0f37bd8296461fccd2e6de83df219259322b",
+        "currentLF": {
+          "bytes": 146749,
+          "sha256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+        }
+      },
+      "battle-reactions.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "4d585db3e7050cbc8fe3e387027c4aa60faf0de1c7cee2a928048fbbe0daa7a0",
+        "currentLF": {
+          "bytes": 4717,
+          "sha256": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba"
+        }
+      },
+      "training-moves.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "cb714f27ee69422ee2198df99bbf9f5e66bf241549b979e2e4d1c21e33b8f02d",
+        "currentLF": {
+          "bytes": 44845,
+          "sha256": "fb3fec22dd8a331fb194ba60f26ec68edee3c6235689e005416863df08e8f212"
+        }
+      },
+      "pokemon-anim.js": {
+        "inverseCount": 36,
+        "inverseCanonicalJSONSHA256": "623c178147153e9ea14d009d6649847c35f514adf6800612d01ab9b8682719ec",
+        "currentLF": {
+          "bytes": 1107780,
+          "sha256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
+        }
+      },
+      "opelucid-moves.js": {
+        "inverseCount": 1,
+        "inverseCanonicalJSONSHA256": "0fa1b78eb365af46be128d7d5cc4fe27b761aec1e965f8f6531408e4c78c33f3",
+        "currentLF": {
+          "bytes": 7706,
+          "sha256": "cb3eeaeaf8b4a8e3b2b86b2399b27c6034b70d6ae79fd237e6bf78adc8fb9d51"
+        }
+      },
+      "game.js": {
+        "inverseCount": 6,
+        "inverseCanonicalJSONSHA256": "7ed04289483075f8ea857c73e99127cc3fb5c4c066335fb45c20e3251df241b6",
+        "currentLF": {
+          "bytes": 27457,
+          "sha256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
+        }
+      },
+      "double-battles.js": {
+        "inverseCount": 5,
+        "inverseCanonicalJSONSHA256": "b39b6bb303f610589b4863cb4980a3b8bbd03391d2e10ae60d8707d75982112d",
+        "currentLF": {
+          "bytes": 20902,
+          "sha256": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9"
+        }
+      },
+      "double-rules.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "56a2113256a527e77fb8f6f6456b6916f45959238b9ceb1dc6c831c2acc523f0",
+        "currentLF": {
+          "bytes": 6659,
+          "sha256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+        }
+      }
+    },
+    "changedPrograms": [
+      "battle-presentation.js"
+    ],
+    "newComparisonRegions": 10,
+    "parentUIInverseCount": 13,
+    "parentUIInverseCanonicalJSONSHA256": "998a94d4151de6b8f69a113fb179af28775ac7e6d81d885940472208ad4b6963",
+    "candidateRAWSHA256": "9879583cf2bcf3af01980c2aa9159ced4cff05ea4b547be1c02838497dc6d300",
+    "candidateCompiledLFSHA256": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e",
+    "scope": "Seven first-turn native positive ordinary clock admissions only. Historical232/BP58/UI13 comparison prefixes remain exact; no inverse text is executed; DOM/art/audio/release remain separate."
   }
 }

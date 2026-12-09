@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "scope": "New complete genuine native clock callback only; every original92 owner and all35 BP callbacks preserved. Comparison strings are never compiled.",
+  "beforeLF": {
+    "bytes": 17825,
+    "sha256": "6394d9374b014070f512f117002aa38167ace02655399d666120aa58b67f8f0d"
+  },
+  "currentLF": {
+    "bytes": 19286,
+    "sha256": "1168ee3500eb07bda57c44d99cc8586bece35a999c24146879646807d74f3e7e"
+  },
+  "operation": {
+    "before": "",
+    "after": "\n// Only the new seven-clock file receives another owner. Remove it BEFORE the\n// historical92-owner scheduler so every prior stage/argv remains byte-exact.\nfunction ordinaryClockSevenUnitStages064(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const name='ordinary-clock-seven064.test.cjs',selected=files.filter(f=>f.split(/[\\\\/]/).at(-1)===name);\n if(!selected.length)return nativeRigIndependentOwner133064(files,options);\n if(selected.length!==1)throw Error('Ambiguous ordinary clock seven basename');\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const previousFiles=files.filter(f=>f!==selected[0]),previous=previousFiles.length?nativeRigIndependentOwner133064(previousFiles,options):[];\n return [...previous,['unit-ordinary-clock-seven064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected[0]]]];\n}\nObject.defineProperty(ordinaryClockSevenUnitStages064,'beforeOrdinaryClockSeven064',{value:nativeRigIndependentOwner133064});\nObject.defineProperty(ordinaryClockSevenUnitStages064,'beforeNativeRig064',{value:nativeRigIndependentOwner133064.beforeNativeRig064});\nmodule.exports=ordinaryClockSevenUnitStages064;\n"
+  },
+  "oldBP": {
+    "file": "battle-presentation064.test.cjs",
+    "rawBytes": 154074,
+    "rawSHA256": "400040182c7cc759aa075386273f8f48343b479f2cbc37e2b92d04dbad152ac2",
+    "canonicalLFBytes": 153766,
+    "canonicalLFSHA256": "bb28cfdc8e42a903ec13fce9823c0958de304ce5160c9284281cdd516afc67a1",
+    "callbacks": 35
+  },
+  "newTest": {
+    "file": "ordinary-clock-seven064.test.cjs",
+    "canonicalLFBytes": 16765,
+    "canonicalLFSHA256": "8146ccf092366b1f32b19929f84331e04ad188f3d5852df0c57d9a4c8cb28db7",
+    "callbacks": 1
+  },
+  "oldFiles": 466,
+  "files": 467,
+  "oldOwners": 92,
+  "unitOwners": 93,
+  "oldCLI": 133,
+  "CLI": 134,
+  "Node": 2622,
+  "Python": 96,
+  "owner": "unit-ordinary-clock-seven064",
+  "originalNative541PairedCallbacks": 34
+}

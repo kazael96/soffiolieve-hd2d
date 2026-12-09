@@ -2,7 +2,7 @@
 // Current text executes; historical projections are comparison guards only.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
 const fixtures=path.resolve(__dirname,'../fixtures'),LF=s=>s.replace(/\r\n/g,'\n'),sha=s=>crypto.createHash('sha256').update(s).digest('hex');
-const raw=fs.readFileSync(path.join(fixtures,'native-rocktomb-four-lineage064.json'));assert.equal(sha(LF(raw.toString('utf8'))),'ddfe118deb428e852a481f1c498590be12a123a9dbcb1a3ee3295cba80d96817','NATIVE536_FOUR_ROCKTOMB_FIXTURE_CHANGED');const F=JSON.parse(raw),has=n=>Object.hasOwn(F.programs,n);
+const raw=fs.readFileSync(path.join(fixtures,'native-rocktomb-four-lineage064.json'));assert.equal(sha(LF(raw.toString('utf8'))),'bc83b3d4f7c5c7aaa6c275d57ef0edb1d0b9fd828e7ce98543aaa3bd449bf621','NATIVE536_FOUR_ROCKTOMB_FIXTURE_CHANGED');const F=JSON.parse(raw),has=n=>Object.hasOwn(F.programs,n);
 function sizeHash(s,q){assert.equal(Buffer.byteLength(s),q.bytes,'NATIVE536_FOUR_ROCKTOMB_BYTES');assert.equal(sha(s),q.sha256,'NATIVE536_FOUR_ROCKTOMB_SHA');}
 function historical(role){const q=F.history[role],s=LF(fs.readFileSync(path.join(fixtures,q.file),'utf8').replace(/^\uFEFF/,''));assert.equal(sha(s),q.canonicalLFSHA256,'NATIVE536_FOUR_ROCKTOMB_HISTORY_CHANGED');return JSON.parse(s);}
 function whole(name,text){assert(has(name),'NATIVE536_FOUR_ROCKTOMB_UNLISTED');const q=F.programs[name];let s=LF(text);sizeHash(s,q.currentLF);for(const op of q.inverseLF.slice().reverse()){assert.equal(s.split(op.after).length,2,'NATIVE536_FOUR_ROCKTOMB_HUNK_CHANGED');s=s.replace(op.after,op.before);}sizeHash(s,q.beforeLF);return s;}
