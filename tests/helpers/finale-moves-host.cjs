@@ -1,5 +1,5 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
-function setup({withoutFinale=false,withoutLiepard=false,withoutMinccino=false,withoutEmboar=false,sourceRoot=path.resolve(__dirname,'../../src')}={}){
+function setup({withoutFinale=false,withoutLiepard=false,withoutMinccino=false,withoutEmboar=false,withBattleGround=false,sourceRoot=path.resolve(__dirname,'../../src')}={}){
  const site=process.env.SOFFIOLIEVE_TEST_SITE||path.resolve(__dirname,'../../_site'),c={};c.window=c;vm.createContext(c);
  const read=file=>fs.readFileSync(fs.existsSync(path.join(sourceRoot,file))?path.join(sourceRoot,file):path.join(site,file),'utf8');
  for(const file of ['assets/battle-data.js','battle-sim.js','training-data.js','league-data.js','finale-data.js','pokemon-visuals.js','training.js'])vm.runInContext(read(file),c,{filename:file});
@@ -15,6 +15,8 @@ function setup({withoutFinale=false,withoutLiepard=false,withoutMinccino=false,w
   const geometry=require('../fixtures/emboar-native-geometry064.json');
   for(const view of ['front','back'])c.ROM_SPRITE_ANIM.cache['500-'+view]={ready:true,data:JSON.parse(read('assets/animated/500-'+view+'.json')),groundBounds:geometry.views[view].groundBounds.slice()};
  }
+ // Only explicit geometry callers install the actual renderer host before Species. Library callers stay host-free.
+ if(withBattleGround)vm.runInContext(read('battle-ground.js'),c,{filename:'battle-ground.js'});
  for(const name of ['purrloin-moves','demo-moves','chapter-moves','route3-moves','species-moves','tepig-moves','oshawott-moves','patrat-moves','lillipup-moves','opelucid-moves','league-moves',...(!withoutFinale?['finale-moves']:[]),'training-moves',...(hasLiepard?['liepard-moves']:[]),...(hasMinccino?['minccino-moves']:[]),...(hasEmboar?['emboar-moves']:[]),'battle-reactions'])vm.runInContext(read(name+'.js'),c,{filename:name+'.js'});
  return c;
 }
