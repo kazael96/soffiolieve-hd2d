@@ -178,3 +178,17 @@ function ordinaryClockSevenUnitStages064(files,options={}){
 Object.defineProperty(ordinaryClockSevenUnitStages064,'beforeOrdinaryClockSeven064',{value:nativeRigIndependentOwner133064});
 Object.defineProperty(ordinaryClockSevenUnitStages064,'beforeNativeRig064',{value:nativeRigIndependentOwner133064.beforeNativeRig064});
 module.exports=ordinaryClockSevenUnitStages064;
+
+// Test levels stay independent: geometry/resources owner94, actual Game fault owner95.
+function native165DirectAlphaUnitStages064(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ const names=['native165-direct-alpha064.test.cjs','native165-owned-fault064.test.cjs'],selected=names.map(name=>files.filter(f=>f.split(/[\\/]/).at(-1)===name));
+ if(selected.some(rows=>rows.length>1))throw Error('Ambiguous native165 direct-alpha/owned-fault basename');
+ if(!selected.some(rows=>rows.length))return ordinaryClockSevenUnitStages064(files,options);
+ const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const chosen=selected.flat(),rest=files.filter(f=>!chosen.includes(f)),prior=rest.length?ordinaryClockSevenUnitStages064(rest,options):[];
+ const rows=selected.flatMap((files,i)=>files.map(file=>[i?'unit-native165-owned-fault064':'unit-native165-direct-alpha064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',file]]));
+ return [...prior,...rows];
+}
+Object.defineProperty(native165DirectAlphaUnitStages064,'beforeNative165DirectAlpha064',{value:ordinaryClockSevenUnitStages064});
+module.exports=native165DirectAlphaUnitStages064;

@@ -1,0 +1,630 @@
+{
+  "schema": 1,
+  "scope": "IMMUTABLE_ACTUAL_NATIVE_UI_NUMERIC_RECEIPT_REFERENCE_NOT_EXECUTABLE_SOURCE_OR_INDEPENDENT_PIXEL_ORACLE",
+  "sourceReport": {
+    "relative": "outputs/ci064green/struggle-native165-direct-bank-alpha-proposal-agent-v6/dom-pilot/actual-portrait-r1/browser/portrait.json",
+    "bytes": 3392666,
+    "sha256": "10f72d0c9030d399a3a0186f460815b5ba39db8bf77e4188dab61c861c4af024"
+  },
+  "privateV2Equivalence": "Original private three-callback qualification proves V2/V6 endpoint equality. Permanent callback compiles actual current source only.",
+  "arena": [
+    390,
+    490
+  ],
+  "receipts": [
+    {
+      "graphic": 550,
+      "side": "p1",
+      "frame": 60,
+      "lambda": 0.381127676617877,
+      "receipt": {
+        "criterion": "FIRST_ORIGINAL_OPAQUE_TEXEL_CENTRE_ENGAGEMENT",
+        "source": {
+          "graphic": 550,
+          "view": "back",
+          "map": 0,
+          "track": 0,
+          "CEL": 0,
+          "OAM": 1,
+          "image": 1,
+          "atlasRect": [
+            74,
+            15,
+            13,
+            5
+          ],
+          "atlasTexel": [
+            86,
+            15
+          ]
+        },
+        "target": {
+          "graphic": 531,
+          "view": "front",
+          "map": 0,
+          "track": 6,
+          "CEL": 7,
+          "OAM": 2,
+          "image": 21,
+          "atlasRect": [
+            328,
+            128,
+            8,
+            2
+          ]
+        },
+        "endpoint": 0.381127676617877,
+        "positiveArea": 5.615450328186853,
+        "attackerTexelQuad": [
+          [
+            223.8611913751303,
+            283.35718954885283
+          ],
+          [
+            227.302153480379,
+            283.02583865083693
+          ],
+          [
+            227.6174923527511,
+            286.30052152220276
+          ],
+          [
+            224.17653024750243,
+            286.63187242021866
+          ]
+        ],
+        "targetOpaqueQuad": [
+          [
+            225.73934186394067,
+            282.5468840946915
+          ],
+          [
+            241.01016307101864,
+            282.5468840946915
+          ],
+          [
+            241.01016307101864,
+            286.364589396461
+          ],
+          [
+            225.73934186394067,
+            286.364589396461
+          ]
+        ],
+        "intersection": [
+          [
+            225.73934186394067,
+            286.364589396461
+          ],
+          [
+            225.73934186394067,
+            283.17633116330796
+          ],
+          [
+            227.302153480379,
+            283.02583865083693
+          ],
+          [
+            227.6174923527511,
+            286.30052152220276
+          ],
+          [
+            226.9521700952698,
+            286.364589396461
+          ]
+        ],
+        "searchPairs": 203030,
+        "scope": "POSITIVE_ALPHA_SOURCE_CONTACT_NOT_BEAK_LANDMARK_OR_WHOLE_ART_APPROVAL"
+      }
+    },
+    {
+      "graphic": 550,
+      "side": "p2",
+      "frame": 60,
+      "lambda": 0.18735279450790343,
+      "receipt": {
+        "criterion": "FIRST_ORIGINAL_OPAQUE_TEXEL_CENTRE_ENGAGEMENT",
+        "source": {
+          "graphic": 550,
+          "view": "front",
+          "map": 0,
+          "track": 4,
+          "CEL": 4,
+          "OAM": 0,
+          "image": 6,
+          "atlasRect": [
+            395,
+            12,
+            10,
+            1
+          ],
+          "atlasTexel": [
+            395,
+            12
+          ]
+        },
+        "target": {
+          "graphic": 531,
+          "view": "back",
+          "map": 0,
+          "track": 1,
+          "CEL": 1,
+          "OAM": 1,
+          "image": 2,
+          "atlasRect": [
+            128,
+            11,
+            2,
+            2
+          ]
+        },
+        "endpoint": 0.18735279450790343,
+        "positiveArea": 3.983469995277119,
+        "attackerTexelQuad": [
+          [
+            166.0860701195928,
+            265.1463660686047
+          ],
+          [
+            168.96609860577257,
+            265.42370130102455
+          ],
+          [
+            168.70216517452488,
+            268.1645568130201
+          ],
+          [
+            165.8221366883451,
+            267.8872215806002
+          ]
+        ],
+        "targetOpaqueQuad": [
+          [
+            161.58235294117648,
+            264.1411764705882
+          ],
+          [
+            167.39411764705883,
+            264.1411764705882
+          ],
+          [
+            167.39411764705883,
+            269.9529411764706
+          ],
+          [
+            161.58235294117648,
+            269.9529411764706
+          ]
+        ],
+        "intersection": [
+          [
+            166.0860701195928,
+            265.1463660686047
+          ],
+          [
+            167.39411764705883,
+            265.2723258175401
+          ],
+          [
+            167.39411764705883,
+            268.0385970640847
+          ],
+          [
+            165.8221366883451,
+            267.8872215806002
+          ]
+        ],
+        "searchPairs": 208460,
+        "scope": "POSITIVE_ALPHA_SOURCE_CONTACT_NOT_BEAK_LANDMARK_OR_WHOLE_ART_APPROVAL"
+      }
+    },
+    {
+      "graphic": 580,
+      "side": "p1",
+      "frame": 60,
+      "lambda": 0.47585395411668124,
+      "receipt": {
+        "criterion": "FIRST_ORIGINAL_OPAQUE_TEXEL_CENTRE_ENGAGEMENT",
+        "source": {
+          "graphic": 580,
+          "view": "back",
+          "map": 0,
+          "track": 0,
+          "CEL": 0,
+          "OAM": 2,
+          "image": 2,
+          "atlasRect": [
+            128,
+            10,
+            6,
+            3
+          ],
+          "atlasTexel": [
+            133,
+            10
+          ]
+        },
+        "target": {
+          "graphic": 531,
+          "view": "front",
+          "map": 0,
+          "track": 5,
+          "CEL": 6,
+          "OAM": 2,
+          "image": 17,
+          "atlasRect": [
+            70,
+            129,
+            5,
+            1
+          ]
+        },
+        "endpoint": 0.47585395411668124,
+        "positiveArea": 2.9629865050083026,
+        "attackerTexelQuad": [
+          [
+            210.59303007848106,
+            254.1707750813332
+          ],
+          [
+            213.78152937117864,
+            253.74743153451132
+          ],
+          [
+            214.1617165370138,
+            256.6108896371766
+          ],
+          [
+            210.97321724431623,
+            257.0342331839985
+          ]
+        ],
+        "targetOpaqueQuad": [
+          [
+            212.37737330774743,
+            253.9140943314203
+          ],
+          [
+            221.92163656217116,
+            253.9140943314203
+          ],
+          [
+            221.92163656217116,
+            255.82294698230507
+          ],
+          [
+            212.37737330774743,
+            255.82294698230507
+          ]
+        ],
+        "intersection": [
+          [
+            212.37737330774743,
+            255.82294698230507
+          ],
+          [
+            212.37737330774743,
+            253.93386419565252
+          ],
+          [
+            212.52627412032473,
+            253.9140943314203
+          ],
+          [
+            213.80365753025595,
+            253.9140943314203
+          ],
+          [
+            214.05709978550016,
+            255.82294698230507
+          ]
+        ],
+        "searchPairs": 133510,
+        "scope": "POSITIVE_ALPHA_SOURCE_CONTACT_NOT_BEAK_LANDMARK_OR_WHOLE_ART_APPROVAL"
+      }
+    },
+    {
+      "graphic": 580,
+      "side": "p2",
+      "frame": 60,
+      "lambda": 0.31498191913918383,
+      "receipt": {
+        "criterion": "FIRST_ORIGINAL_OPAQUE_TEXEL_CENTRE_ENGAGEMENT",
+        "source": {
+          "graphic": 580,
+          "view": "front",
+          "map": 0,
+          "track": 6,
+          "CEL": 6,
+          "OAM": 0,
+          "image": 12,
+          "atlasRect": [
+            257,
+            72,
+            13,
+            2
+          ],
+          "atlasTexel": [
+            257,
+            72
+          ]
+        },
+        "target": {
+          "graphic": 531,
+          "view": "back",
+          "map": 0,
+          "track": 1,
+          "CEL": 1,
+          "OAM": 1,
+          "image": 2,
+          "atlasRect": [
+            128,
+            16,
+            7,
+            2
+          ]
+        },
+        "endpoint": 0.31498191913918383,
+        "positiveArea": 3.9153434061590815,
+        "attackerTexelQuad": [
+          [
+            180.63444274722877,
+            280.96674061793135
+          ],
+          [
+            183.56164722623438,
+            281.35539152001974
+          ],
+          [
+            183.21261607630063,
+            283.98419165893256
+          ],
+          [
+            180.28541159729502,
+            283.5955407568442
+          ]
+        ],
+        "targetOpaqueQuad": [
+          [
+            161.58235294117648,
+            278.67058823529413
+          ],
+          [
+            181.92352941176472,
+            278.67058823529413
+          ],
+          [
+            181.92352941176472,
+            284.4823529411765
+          ],
+          [
+            161.58235294117648,
+            284.4823529411765
+          ]
+        ],
+        "intersection": [
+          [
+            180.63444274722877,
+            280.96674061793135
+          ],
+          [
+            181.92352941176472,
+            281.13789528055753
+          ],
+          [
+            181.92352941176472,
+            283.8130369963064
+          ],
+          [
+            180.28541159729502,
+            283.5955407568442
+          ]
+        ],
+        "searchPairs": 147980,
+        "scope": "POSITIVE_ALPHA_SOURCE_CONTACT_NOT_BEAK_LANDMARK_OR_WHOLE_ART_APPROVAL"
+      }
+    },
+    {
+      "graphic": 699,
+      "side": "p1",
+      "frame": 60,
+      "lambda": 0.39956026025344543,
+      "receipt": {
+        "criterion": "FIRST_ORIGINAL_OPAQUE_TEXEL_CENTRE_ENGAGEMENT",
+        "source": {
+          "graphic": 699,
+          "view": "back",
+          "map": 0,
+          "track": 0,
+          "CEL": 0,
+          "OAM": 1,
+          "image": 1,
+          "atlasRect": [
+            78,
+            14,
+            11,
+            4
+          ],
+          "atlasTexel": [
+            88,
+            15
+          ]
+        },
+        "target": {
+          "graphic": 531,
+          "view": "front",
+          "map": 0,
+          "track": 6,
+          "CEL": 7,
+          "OAM": 2,
+          "image": 21,
+          "atlasRect": [
+            329,
+            130,
+            7,
+            2
+          ]
+        },
+        "endpoint": 0.39956026025344543,
+        "positiveArea": 3.1125429215971963,
+        "attackerTexelQuad": [
+          [
+            226.39789864264765,
+            288.6536200201927
+          ],
+          [
+            229.80944552563471,
+            288.3251016905149
+          ],
+          [
+            230.1220887092039,
+            291.5717907852708
+          ],
+          [
+            226.7105418262168,
+            291.9003091149487
+          ]
+        ],
+        "targetOpaqueQuad": [
+          [
+            228.25999367592576,
+            286.5773891046698
+          ],
+          [
+            241.24956274275357,
+            286.5773891046698
+          ],
+          [
+            241.24956274275357,
+            290.2886945523349
+          ],
+          [
+            228.25999367592576,
+            290.2886945523349
+          ]
+        ],
+        "intersection": [
+          [
+            228.25999367592576,
+            290.2886945523349
+          ],
+          [
+            228.25999367592576,
+            288.4743077108457
+          ],
+          [
+            229.80944552563471,
+            288.3251016905149
+          ],
+          [
+            229.99853167020726,
+            290.2886945523349
+          ]
+        ],
+        "searchPairs": 199238,
+        "scope": "POSITIVE_ALPHA_SOURCE_CONTACT_NOT_BEAK_LANDMARK_OR_WHOLE_ART_APPROVAL"
+      }
+    },
+    {
+      "graphic": 699,
+      "side": "p2",
+      "frame": 60,
+      "lambda": 0.14841464497039675,
+      "receipt": {
+        "criterion": "FIRST_ORIGINAL_OPAQUE_TEXEL_CENTRE_ENGAGEMENT",
+        "source": {
+          "graphic": 699,
+          "view": "front",
+          "map": 0,
+          "track": 1,
+          "CEL": 1,
+          "OAM": 0,
+          "image": 3,
+          "atlasRect": [
+            200,
+            9,
+            18,
+            2
+          ],
+          "atlasTexel": [
+            200,
+            10
+          ]
+        },
+        "target": {
+          "graphic": 531,
+          "view": "back",
+          "map": 0,
+          "track": 1,
+          "CEL": 1,
+          "OAM": 1,
+          "image": 2,
+          "atlasRect": [
+            128,
+            16,
+            7,
+            2
+          ]
+        },
+        "endpoint": 0.14841464497039675,
+        "positiveArea": 4.5320184910233365,
+        "attackerTexelQuad": [
+          [
+            180.52832260730742,
+            280.12788324659
+          ],
+          [
+            183.60025635327239,
+            280.42369818852677
+          ],
+          [
+            183.31873621622208,
+            283.3471854319747
+          ],
+          [
+            180.2468024702571,
+            283.0513704900379
+          ]
+        ],
+        "targetOpaqueQuad": [
+          [
+            161.58235294117648,
+            278.67058823529413
+          ],
+          [
+            181.92352941176472,
+            278.67058823529413
+          ],
+          [
+            181.92352941176472,
+            284.4823529411765
+          ],
+          [
+            161.58235294117648,
+            284.4823529411765
+          ]
+        ],
+        "intersection": [
+          [
+            180.52832260730742,
+            280.12788324659
+          ],
+          [
+            181.92352941176472,
+            280.26223608554443
+          ],
+          [
+            181.92352941176472,
+            283.21283259302027
+          ],
+          [
+            180.2468024702571,
+            283.0513704900379
+          ]
+        ],
+        "searchPairs": 192500,
+        "scope": "POSITIVE_ALPHA_SOURCE_CONTACT_NOT_BEAK_LANDMARK_OR_WHOLE_ART_APPROVAL"
+      }
+    }
+  ]
+}

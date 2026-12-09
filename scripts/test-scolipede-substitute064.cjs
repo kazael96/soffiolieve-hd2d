@@ -64,6 +64,6 @@ async function run(options){const caseId='545-164',side=options.side,speed=1,mod
  finally{cleanup=await closeOwned(browser,browserServer);if(context)await context.close().catch(()=>{});if(server)await new Promise(r=>server.close(r));save('cleanup.json',cleanup);for(const q of pins.values())verify(q);}
  assert.equal(cleanup.result,'PASS','Owned browser cleanup');if(primary)throw primary;return result;
 }
-module.exports={run};
+module.exports={run,program064,buildPacket064};
 if(require.main===module){const options={};const names={'repo':'repo','candidate':'candidate','out':'out','side':'side','browser':'browser','playwright':'playwright','private-source-manifest':'privateSourceManifest'};for(const arg of process.argv.slice(2)){const i=arg.indexOf('=');assert(i>2&&arg.startsWith('--'));const key=arg.slice(2,i);assert(Object.hasOwn(names,key),'Unknown argument '+key);assert(!Object.hasOwn(options,names[key]),'Duplicate argument '+key);options[names[key]]=arg.slice(i+1);}assert(options.candidate&&options.out&&['p1','p2'].includes(options.side));run(options).then(()=>console.log('PASS portable545164 positive '+options.side),error=>{console.error(error);process.exitCode=1;});}
 

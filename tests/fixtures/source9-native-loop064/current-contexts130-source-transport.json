@@ -4,7 +4,7 @@
     "bytes": 229500,
     "sha256": "45959707699b8cad530642f6e1eb39c75f16fadc108ffc6b9cfcc1cc8012fd3d"
   },
-  "lineageCanonicalLFSHA256": "bc83b3d4f7c5c7aaa6c275d57ef0edb1d0b9fd828e7ce98543aaa3bd449bf621",
+  "lineageCanonicalLFSHA256": "c711ff2ab2cbe9e821c7f8bff6bdf42c5e9dd141fe2567d68c12f2225a95fa7b",
   "programs": [
     {
       "before": {
@@ -27,12 +27,12 @@
         "kind": "PROGRAM_CANONICAL_LF",
         "programKey": "source:species-moves.js",
         "canonicalLF": {
-          "bytes": 667958,
-          "sha256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
+          "bytes": 694873,
+          "sha256": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52"
         },
         "rawProvenance": {
-          "bytes": 669575,
-          "sha256": "9083fb273f62be50a6f460d092226a3f98a52284abb0f23617d782fe9d7e64ad"
+          "bytes": 696490,
+          "sha256": "8c3a8f4aba8e136c5aa2fdb106298762e682f9314e2adf7b1d3aa57b0f1d7e2f"
         }
       },
       "occurrences": 4
@@ -58,12 +58,12 @@
         "kind": "PROGRAM_CANONICAL_LF",
         "programKey": "source:battle-presentation.js",
         "canonicalLF": {
-          "bytes": 828622,
-          "sha256": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e"
+          "bytes": 837763,
+          "sha256": "c45efb87c980abc3d0884ff490bcbfda7fff5218f48e3ace63985898a7a98ae5"
         },
         "rawProvenance": {
-          "bytes": 828625,
-          "sha256": "9879583cf2bcf3af01980c2aa9159ced4cff05ea4b547be1c02838497dc6d300"
+          "bytes": 837766,
+          "sha256": "8e78b7db89466375e1c0be38b4ca6ec7d8e6282ccc44bb8d539abec3509b86d1"
         }
       },
       "occurrences": 4
@@ -89,12 +89,12 @@
         "kind": "PROGRAM_CANONICAL_LF",
         "programKey": "source:move-fx.js",
         "canonicalLF": {
-          "bytes": 228623,
-          "sha256": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215"
+          "bytes": 230409,
+          "sha256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
         },
         "rawProvenance": {
-          "bytes": 228732,
-          "sha256": "62641a3f13193432ed8fbd8aff823dd8e9a57811a3856bb1ebc87d37b4d18de8"
+          "bytes": 230518,
+          "sha256": "cc5a0fb14111f5bb7d412decbf1462a2f602ba85dba583eaa590f4c8536ec6be"
         }
       },
       "occurrences": 4

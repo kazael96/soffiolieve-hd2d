@@ -8,8 +8,8 @@
         "sha256": "415dca95c8cb7ee883a209dc1207576dd727dba84d24a5f17f147b293e420db6"
       },
       "currentLF": {
-        "bytes": 667958,
-        "sha256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
+        "bytes": 694873,
+        "sha256": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52"
       },
       "inverseLF": [
         {
@@ -209,6 +209,10 @@
           "before": ",key:'snivy-'+id,...(id===33?{nativeSnivy33064:true}:{})})])));\n function select(species,id,context={}){const extra=root.ChapterMoves?.select(species,id,context)||root.DemoMoves?.select(species,id,context);if(extra)return extra;return +species===509?root.PurrloinMoves?.profiles[id]||null:+species===506?root.LillipupMoves?.profiles[id]||null:+species===504?root.PatratMoves?.select(id,context)||null:+species===501?root.OshawottMoves?.profiles[id]||null:+species===498?root.TepigMoves?.profiles[id]||null:+species===495?profiles[id]||null:null;}\n",
           "after": ",key:'snivy-'+id,...(id===33?{nativeSnivy33064:true}:{})})])));\n function select(species,id,context={}){const extra=root.ChapterMoves?.select(species,id,context)||root.DemoMoves?.select(species,id,context);if(extra){if(+species===532&&+id===91&&[0,1].includes(context.phase)&&context.preparing===(context.phase===0)&&context.chargeMove===true)return{...extra,phase:context.phase,preparing:context.preparing,target:context.phase===0?'self':'foe'};return extra;}return +species===509?root.PurrloinMoves?.profiles[id]||null:+species===506?root.LillipupMoves?.profiles[id]||null:+species===504?root.PatratMoves?.select(id,context)||null:+species===501?root.OshawottMoves?.profiles[id]||null:+species===498?root.TepigMoves?.profiles[id]||null:+species===495?profiles[id]||null:null;}\n",
           "scope": "Native contexts130 exact comparison-only source admission; original historical strings never execute"
+        },
+        {
+          "before": "===original.pose,beforeRestored:S.beforeArenaFrame===original.before,afterRestored:S.afterArenaFrame===original.after,beforeResizeRestored:S.beforeArenaResize===original.beforeResize};}});\n})(typeof window!=='undefined'?window:globalThis);\n",
+          "after": "===original.pose,beforeRestored:S.beforeArenaFrame===original.before,afterRestored:S.afterArenaFrame===original.after,beforeResizeRestored:S.beforeArenaResize===original.beforeResize};}});\n})(typeof window!=='undefined'?window:globalThis);\n\n/* PRIVATE native165 positive-alpha contact: actual already prepared original R6 image alpha only.\n * No R6/Tynamo lease extension, new artwork or hot-frame resource readback. */\n(function(root){\n 'use strict';const S=root.SpeciesMoves;if(!S)throw Error('Native165 source API unavailable');\n const prior={prepare:S.prepare,pose:S.pose,before:S.beforeArenaFrame},records=new WeakMap(),allowed=new Set([531,550,580,699].flatMap(id=>[id+'-front',id+'-back'])),metadataCache=new Map(),pending=new Map(),imageWitness=new WeakMap();let metadataBytes=0,readbackSurface=null;\n // PRIVATE observer only: bounded scalar records, no action/actor/bank retention.\n const observed={sequence:0,serial:0,traces:[],events:[],totals:{},cache:{catalogHits:0,catalogMisses:0,catalogPending:0,hits:0,misses:0,pendingHits:0,peakPending:0},allocation:{canonicalJSONStringUTF16Bytes:0,canonicalJSONStringCount:0,hashInputUTF8Bytes:0,hashInputCount:0,originalLoadedJSONCanonicalUTF8Bytes:0},beforeCalls:0,layoutRecompiles:0,readback:{calls:0,RGBABytesAllocated:0,resetFinally:0,failures:0,invalidations:0}};\n const tick=()=>{try{return root.performance.now();}catch{return Date.now();}};\n function traceStart(p,options){const other=options.side==='p1'?'p2':'p1';if(!profile(p)||!options.native165ContactOwner064||options.cryIds?.[other]!==531)return null;const t={id:++observed.serial,startMs:tick(),generation:root.MoveFX?.generation,graphic:p.graphic??p.species,side:options.side,status:'PREPARING',compileCount:0};observed.traces.push(t);if(observed.traces.length>32)observed.traces.shift();return t;}\n function spanStart(kind,t,details={}){return{kind,traceId:t?.id??null,startMs:tick(),details};}\n function spanEnd(s,error,extra={}){if(!s)return;const endMs=tick(),durationMs=endMs-s.startMs,key=s.kind,total=observed.totals[key]||(observed.totals[key]={count:0,durationMs:0,maxMs:0,failures:0});total.count++;total.durationMs+=durationMs;total.maxMs=Math.max(total.maxMs,durationMs);if(error)total.failures++;observed.events.push({sequence:++observed.sequence,kind:key,traceId:s.traceId,startMs:s.startMs,endMs,durationMs,status:error?'ERROR':'OK',...s.details,...extra,...(error?{error:String(error).slice(0,240)}:{})});if(observed.events.length>256)observed.events.shift();}\n function measured(kind,t,details,task){const s=spanStart(kind,t,details);let error;try{return task();}catch(e){error=e;throw e;}finally{spanEnd(s,error);}}\n async function waited(kind,t,details,task){const s=spanStart(kind,t,details);let error;try{return await task();}catch(e){error=e;throw e;}finally{spanEnd(s,error);}}\n function jsonAllocated(wire){observed.allocation.canonicalJSONStringUTF16Bytes+=wire.length*2;observed.allocation.canonicalJSONStringCount++;}\n Object.defineProperty(root,'__native165AlphaContactTelemetry064',{configurable:true,value:Object.freeze({read(){return JSON.parse(JSON.stringify({version:6,alphaProvider:'ACTUAL_PREPARED_R6_IMAGE_BINARY_ALPHA_NO_NEW_JSON_FETCH',scope:'PRIVATE_OBSERVER_NO_SEMANTICS_OR_QUALITY_APPROVAL',nowMs:tick(),timeOriginMs:root.performance?.timeOrigin??null,...observed,resident:{keys:[...metadataCache.keys()],indexBytes:0,memberBytes:metadataBytes,accountedBytes:metadataBytes,pendingKeys:[...pending.keys()],temporaryCanvas:readbackSurface?{width:readbackSurface.width,height:readbackSurface.height}:null,members:[...metadataCache].map(([key,q])=>({key,width:q.value.width,height:q.value.height,counts:q.value.counts,alphaRowsSHA256:q.actualAlphaRowsSHA256,bytes:q.bytes}))},limits:{traces:32,events:256,metadataKeys:8,metadataBytes:4194304},allocationMeaning:'Cumulative existing canonical JSON string UTF16 storage and actual existing SHA input UTF8 buffers; not JS heap, parser-object heap or a network-byte measurement.'}));}})});\n // Finite original sidecar provenance pins; no index/member request at runtime.\n const originalAlphaCatalog064=Object.freeze({indexSHA256:'032f32995bf3ab3d4477f3af4aca88b90fd04b61aa973679b8e04a9a32a9b0f9',inventorySHA256:'5f0269fb8c59b663a929c367f44c2f8a14b26bccea693b1d7219f3b2d3fcf5c6'}),sourcePins=Object.freeze({\"531-front\":{\"width\":512,\"height\":384,\"positive\":4159,\"partialAlpha\":0,\"runCount\":505,\"alphaRowsSHA256\":\"a6bfc56e8e881e2257c8ec8f86200a3b9adf9b8db549d9ac85961327ff67a37e\",\"structuralSHA256\":\"46f93b05cd40671beb3e10f0a91a5a670acfebca7e431060313c1b10198aa96f\",\"sidecarSHA256\":\"8160b5a7932ddae9e044fe8a0fbe7eecda6642ee667c0ed6e735e145d95af1f6\"},\"531-back\":{\"width\":512,\"height\":192,\"positive\":3460,\"partialAlpha\":0,\"runCount\":355,\"alphaRowsSHA256\":\"0eca99197c5cddcb659acd6c9f56677cdc088b094c66a1e1ccc15d77c0c7be72\",\"structuralSHA256\":\"faf1b8a8c0d58eb39884702caa1679aa12f8a3dbf793129a62815711d7d54c12\",\"sidecarSHA256\":\"ac60f67c9581e827672d4e282fa2e849302d44436477605c3762d4a269f35de8\"},\"550-front\":{\"width\":512,\"height\":128,\"positive\":1489,\"partialAlpha\":0,\"runCount\":145,\"alphaRowsSHA256\":\"c27ec026ddc4d2123e4809250853c229e7d624508c0ba4742b482feb6de2b7f4\",\"structuralSHA256\":\"6c58f6d489fb91561729606e43e2e275c7e27e8fb5574e1baeb0f32f24e44873\",\"sidecarSHA256\":\"6a32e97b231dfb0558f7fa965fcf4a0ee6b9c697c0cfdc78cd5f826fce756774\"},\"550-back\":{\"width\":512,\"height\":128,\"positive\":1285,\"partialAlpha\":0,\"runCount\":144,\"alphaRowsSHA256\":\"f8c3b4af55d9128c7ba983bab234b265b01430e3abbae6469242d1fff5624c06\",\"structuralSHA256\":\"30cd9ff8726577088bd9417c995e44d54065126767f9d7d519aa41dd54ecef7c\",\"sidecarSHA256\":\"8ba3dd76042303e1cf871589b6eb1cf7821e95a88b309f3b0fba1cdf71bb7861\"},\"580-front\":{\"width\":512,\"height\":256,\"positive\":1870,\"partialAlpha\":0,\"runCount\":264,\"alphaRowsSHA256\":\"82c161082ce84d10b7eabd8b6b40d70e8407acc27973748bd85b84143c5635b0\",\"structuralSHA256\":\"d1d41972051da1aabf021fa49f2014f46eaa6c8ea5e2113b5055cfb280fd2d76\",\"sidecarSHA256\":\"645aa6471a389b6a0fc7c8b8bbd2e6011ee2940e914b6b12fff5cb34a72a4f8b\"},\"580-back\":{\"width\":512,\"height\":384,\"positive\":2424,\"partialAlpha\":0,\"runCount\":359,\"alphaRowsSHA256\":\"0a2fc8dcc310750279fc22fd4d55109a83e2fa2ea1c8607f6f6199aadb43c4c0\",\"structuralSHA256\":\"ad92c0a3d9f99f7e4fcb2627865b5a879dba40d7436d2c359c0146836e2b6be4\",\"sidecarSHA256\":\"7e94be0e4b69c0c4e2c953a9b20d42da8a84aba67a6585a0be598a95a085662b\"},\"699-front\":{\"width\":512,\"height\":128,\"positive\":1375,\"partialAlpha\":0,\"runCount\":132,\"alphaRowsSHA256\":\"3ce20f6f052c45065eefe636ebbe3dbaa1b121938f1cd017092e5a33eca24ab0\",\"structuralSHA256\":\"9dd411ad47259f936dffe7484f8685d41ead7ab5ae671ecd47688087a7cf54ea\",\"sidecarSHA256\":\"3ea565c94a1ae99f550bf0a99a7baf74df97dd95670990096a6d6d300d6c2488\"},\"699-back\":{\"width\":512,\"height\":192,\"positive\":1261,\"partialAlpha\":0,\"runCount\":141,\"alphaRowsSHA256\":\"10c676f0cf84e647b19a116cca947a97696a6e30137ecbd93e44b1caff6242b2\",\"structuralSHA256\":\"0e6ceb158d3d161a076a9620abe230eb30d060250aae30ab6fc7605bbb3eed3c\",\"sidecarSHA256\":\"99797b9833e4ce56012cfa56d7951bb51cac0ba11961d77d594104d3fde2c47a\"}});\n const need=(v,label)=>{if(!v)throw Error('Native165 alpha contact '+label);},finite=Number.isFinite;\n const T=(x,y)=>[1,0,0,1,x,y],K=(x,y)=>[x,0,0,y,0,0],Q=a=>[Math.cos(a),Math.sin(a),-Math.sin(a),Math.cos(a),0,0];\n const mm=(a,b)=>[a[0]*b[0]+a[2]*b[1],a[1]*b[0]+a[3]*b[1],a[0]*b[2]+a[2]*b[3],a[1]*b[2]+a[3]*b[3],a[0]*b[4]+a[2]*b[5]+a[4],a[1]*b[4]+a[3]*b[5]+a[5]],point=(m,p)=>[m[0]*p[0]+m[2]*p[1]+m[4],m[1]*p[0]+m[3]*p[1]+m[5]],cross=(a,b)=>a[0]*b[1]-a[1]*b[0],sub=(a,b)=>[a[0]-b[0],a[1]-b[1]];\n const frame=f=>mm(mm(T(f[5],f[6]),Q(f[2]*Math.PI*2/65536)),K(f[3]/4096,f[4]/4096));\n const area=p=>p.reduce((n,q,i)=>n+cross(q,p[(i+1)%p.length]),0)/2;\n async function hash(text,label,t){const timing=spanStart('hash',t,{label});let error;try{if(label==='bankStructure')jsonAllocated(text);need(root.crypto?.subtle&&root.TextEncoder,'SHA256 preparation unavailable');const input=new root.TextEncoder().encode(text);observed.allocation.hashInputUTF8Bytes+=input.byteLength;observed.allocation.hashInputCount++;if(label==='index'||label==='member')observed.allocation.originalLoadedJSONCanonicalUTF8Bytes+=input.byteLength;const bytes=await root.crypto.subtle.digest('SHA-256',input);return Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,'0')).join('');}catch(e){error=e;throw e;}finally{spanEnd(timing,error);}}\n function alphaSourceCurrent(R,key,bank,data,image,pin){need(R===root.ROM_SPRITE_ANIM&&R.cache[key]===bank&&bank.ready&&!bank.pending&&bank.data===data&&bank.image===image&&!image.closed&&(image.naturalWidth||image.width)===pin.width&&(image.naturalHeight||image.height)===pin.height,'original prepared alpha image changed');}\n function readBankAlpha(key,image,pin,t){\n  const timing=spanStart('imageReadback',t,{key,width:pin.width,height:pin.height});let error;const canvas=readbackSurface||(readbackSurface=root.document.createElement('canvas'));\n  try{\n   canvas.width=pin.width;canvas.height=pin.height;const c=canvas.getContext('2d',{willReadFrequently:true});need(c,'temporary alpha context unavailable');c.imageSmoothingEnabled=false;c.clearRect(0,0,pin.width,pin.height);c.drawImage(image,0,0);const rgba=c.getImageData(0,0,pin.width,pin.height).data,alphaRows=[];let positive=0,partialAlpha=0;\n   observed.readback.calls++;observed.readback.RGBABytesAllocated+=rgba.byteLength;\n   for(let y=0;y<pin.height;y++){let start=-1;for(let x=0;x<=pin.width;x++){const alpha=x<pin.width?rgba[(y*pin.width+x)*4+3]:0;if(alpha){positive++;if(alpha<255)partialAlpha++;if(start<0)start=x;}else if(start>=0){alphaRows.push([start,y,x-start]);start=-1;}}}\n   need(partialAlpha===0&&positive===pin.positive&&alphaRows.length===pin.runCount,'original binary image alpha/counts changed');\n   return{key,width:pin.width,height:pin.height,alphaRule:'alpha > 0; partial intensities counted, not encoded',counts:{positive,partialAlpha,runCount:alphaRows.length},alphaRows,source:{ownerPartJSON:{structuralSHA256:pin.structuralSHA256}}};\n  }catch(e){error=e;observed.readback.failures++;throw e;}finally{canvas.width=canvas.height=1;observed.readback.resetFinally++;spanEnd(timing,error);}\n }\n function computeBankMetadata(key,t,R,bank,data,image,pin,witness){\n  return Promise.resolve().then(async()=>{\n   alphaSourceCurrent(R,key,bank,data,image,pin);const value=readBankAlpha(key,image,pin,t),wire=JSON.stringify(value.alphaRows);jsonAllocated(wire);need(wire.length*2<=2097152,'computed alpha row string budget');const actualAlphaRowsSHA256=await hash(wire,'computedAlphaRows',t);need(actualAlphaRowsSHA256===pin.alphaRowsSHA256,'original alpha rows pin');alphaSourceCurrent(R,key,bank,data,image,pin);need(imageWitness.get(image)===witness,'alpha image witness changed');\n   const bytes=JSON.stringify(value).length*2+value.alphaRows.length*64;need(metadataCache.size<8&&metadataBytes+bytes<=4194304,'eight-key4MiB metadata budget');const q={value,bytes,witness,actualAlphaRowsSHA256};metadataCache.set(key,q);metadataBytes+=bytes;return q;\n  }).catch(error=>{if(imageWitness.get(image)===witness)imageWitness.delete(image);throw error;});\n }\n async function metadata(key,t,r){\n  current(r);need(allowed.has(key),'foreign atlas key');const pin=sourcePins[key],R=r.R,bank=R.cache[key],data=bank?.data,image=bank?.image;need(pin&&bank&&data&&image,'prepared native alpha bank unavailable');alphaSourceCurrent(R,key,bank,data,image,pin);\n  const cached=metadataCache.get(key);if(cached&&imageWitness.get(image)===cached.witness){observed.cache.hits++;metadataCache.delete(key);metadataCache.set(key,cached);return cached;}\n  if(cached){metadataCache.delete(key);metadataBytes-=cached.bytes;observed.readback.invalidations++;}\n  const held=pending.get(key);if(held){observed.cache.pendingHits++;if(imageWitness.get(image)===held.witness)return held.promise;await held.promise.catch(()=>{});current(r);return metadata(key,t,r);}\n  observed.cache.misses++;need(pending.size<8,'pending metadata budget');const witness=Object.freeze({key});imageWitness.set(image,witness);let task;task=computeBankMetadata(key,t,R,bank,data,image,pin,witness).finally(()=>{if(pending.get(key)?.promise===task)pending.delete(key);});pending.set(key,{promise:task,witness});observed.cache.peakPending=Math.max(observed.cache.peakPending,pending.size);return task;\n }\n function profile(p){return p?.id===165&&[550,580].includes(p.species)&&[550,580,699].includes(p.graphic??p.species)&&p.kind==='struggle'&&p.frames===126&&p.impact===60&&p.key==='training-'+p.species+'-165'&&p.training===true&&p.chapter===true&&p.nativeEffects===true&&p.target==='foe'&&p.damage===true&&(p.graphic===undefined||p.species===550&&p.graphic===699);}\n function capture(p,options){const M=root.MoveFX,R=root.ROM_SPRITE_ANIM,owner=typeof session==='undefined'?null:session,side=options.side,other=side==='p1'?'p2':'p1',acquired=options.native165ContactOwner064,reader=root.BattlePresentationOwners?.read;if(!profile(p)||!acquired||acquired.profile!==p||acquired.owner!==owner||acquired.battle!==owner?.battle||acquired.generation!==M?.generation||acquired.reader!==reader||acquired.side!==side||acquired.support548||!['p1','p2'].includes(side)||options.cryIds?.[side]!==(p.graphic??p.species)||options.cryIds?.[other]!==531||!owner?.battle||owner.double||owner.multi||owner.battle.gameType!=='singles'||typeof reader!=='function')return null;const view=reader();if(!view?.layoutSupported||!view.available)return null;const actors={},graphics={};for(const role of['p1','p2']){const actor=owner.battle[role]?.active?.[0],id=options.cryIds[role],v=view.roles?.[role];if(!actor||!v||v.altered||String(v.graphic)!==String(id)||view.nativeSpecies?.[role]!==actor.species.num||root.PokemonVisuals.speciesId(id)!==actor.species.num)return null;actors[role]=actor;graphics[role]=id;}if(actors[side].species.num!==p.species||['p1','p2'].some(role=>acquired.actors[role]!==actors[role]||String(acquired.graphics[role])!==String(graphics[role])))return null;return{p,acquired,owner,battle:owner.battle,side,other,reader,generation:M.generation,actors,graphics,R,M};}\n function current(r){need(r.M===root.MoveFX&&r.R===root.ROM_SPRITE_ANIM&&r.generation===r.M.generation&&(typeof session==='undefined'?null:session)===r.owner&&r.owner.battle===r.battle&&root.BattlePresentationOwners?.read===r.reader,'preparation/action owner changed');for(const role of['p1','p2'])need(r.battle[role]?.active?.[0]===r.actors[role]&&root.PokemonVisuals.speciesId(r.graphics[role])===r.actors[role].species.num,'native actor changed');}\n function hooks(){return[S.sample,S.part,root.ROM_SPRITE_ANIM?.parts,root.ROM_SPRITE_ANIM?.frame,root.BattleGround?.layout,root.BattleReactions?.sample,root.BattleReactions?.pose,root.PatratMoves?.applyStance];}\n function banksCurrent(r){current(r);need(hooks().every((fn,i)=>fn===r.hooks[i]),'source hook changed');for(const role of['p1','p2']){const b=r.banks[role],now=r.R.cache[b.key];need(now===b.bank&&now?.ready&&!now.pending&&now.data===b.data&&now.image===b.image&&b.ground.every((v,i)=>now.groundBounds[i]===v),'prepared native bank changed');}}\n function partMatrix(part,back,a){let m=mm(frame(part.pf),T(part.r[1],part.r[2])),c=S.part(part.r[0],back,a);if(c)m=mm(mm(mm(mm(mm(m,T(c.x||0,c.y||0)),T(c.pivotX||0,c.pivotY||0)),Q(c.rotation||0)),K(c.scaleX??1,c.scaleY??1)),T(-(c.pivotX||0),-(c.pivotY||0)));return mm(m,frame(part.f));}\n function atlasPoint(part,data,x,y){const im=data.images[part.o[4]],o=part.o,u=(x-im[0])/im[2],v=(y-im[1])/im[3];return[o[0]+(o[5]?1-u:u)*o[2],o[1]+(o[6]?1-v:v)*o[3]];}\n function rectangles(rows,im){const result=[],last=new Map();for(const[x,y,n]of rows){if(y<im[1]||y>=im[1]+im[3])continue;const left=Math.max(x,im[0]),right=Math.min(x+n,im[0]+im[2]);if(right<=left)continue;const key=left+':'+right,old=last.get(key);if(old&&old.y+old.h===y)old.h++;else{const q={x:left,y,w:right-left,h:1};result.push(q);last.set(key,q);}}return result;}\n function geometry(bank,a,height,body,centres){const g=bank.ground,pixel=height*(body.scale??1)/(g[3]-g[1]),norm=mm(Q(body.rotation||0),mm(K(pixel*(body.scaleX??1),pixel*(body.scaleY??1)),T(-(g[0]+g[2])/2,-g[3]))),parts=bank.R.parts(bank.data,finite(a?.nativeTick)?a.nativeTick:0,a?.nativeParentMap,a?.nativeCells),quads=[],points=[];need(parts.length<=512,'native part budget');let lookup=0;\n  for(const part of parts){const im=bank.data.images[part.o[4]],matrix=mm(norm,partMatrix(part,bank.back,a));need(im?.length>=4,'source atlas rectangle');lookup+=bank.meta.value.alphaRows.length;need(lookup<=1048576,'alpha lookup work budget');for(const rect of rectangles(bank.meta.value.alphaRows,im)){const quad=[[rect.x,rect.y],[rect.x+rect.w,rect.y],[rect.x+rect.w,rect.y+rect.h],[rect.x,rect.y+rect.h]].map(v=>point(matrix,atlasPoint(part,bank.data,v[0],v[1])));need(quad.flat().every(finite)&&Math.abs(area(quad))>0,'finite opaque rectangle');const source={graphic:bank.graphic,view:bank.back?'back':'front',map:part.pf[0],track:part.r[0],CEL:part.f[0],OAM:bank.data.cells[part.f[0]].indexOf(part.o),image:part.o[4],atlasRect:[rect.x,rect.y,rect.w,rect.h]},index=quads.length;quads.push({quad,source,matrix,part});need(quads.length<=1024,'opaque rectangle budget');if(centres)for(let y=rect.y;y<rect.y+rect.h;y++)for(let x=rect.x;x<rect.x+rect.w;x++){points.push({p:point(matrix,atlasPoint(part,bank.data,x+.5,y+.5)),rect:index,x,y});need(points.length<=4096,'opaque texel centre budget');}}}\n  need(quads.length,'empty original opaque body');return{quads,points};\n }\n function pointInterval(base,velocity,target){const sign=Math.sign(area(target));need(sign!==0,'target positive area');let lo=0,hi=1;for(let i=0;i<target.length;i++){const p=target[i],edge=sub(target[(i+1)%target.length],p),constant=sign*cross(edge,sub(base,p)),slope=sign*cross(edge,velocity);if(Math.abs(slope)<1e-14){if(constant<0)return null;continue;}const at=-constant/slope;if(slope>0)lo=Math.max(lo,at);else hi=Math.min(hi,at);if(lo>hi)return null;}return hi>=0&&lo<=1?{lo:Math.max(0,lo),hi:Math.min(1,hi)}:null;}\n function clip(subject,target){let out=subject,sign=Math.sign(area(target));for(let i=0;i<target.length&&out.length;i++){const start=target[i],edge=sub(target[(i+1)%target.length],start),distance=p=>sign*cross(edge,sub(p,start)),input=out;out=[];let previous=input.at(-1),dp=distance(previous);for(const q of input){const dq=distance(q),a=dp>=0,b=dq>=0;if(a!==b){const u=dp/(dp-dq);out.push([previous[0]+(q[0]-previous[0])*u,previous[1]+(q[1]-previous[1])*u]);}if(b)out.push(q);previous=q;dp=dq;}}return out;}\n function compile(r,layout,reason='UNSPECIFIED'){const timing=spanStart('compile',r.trace,{reason,width:layout?.p1?.w,height:layout?.p1?.h});if(r.trace)r.trace.compileCount++;let error;try{banksCurrent(r);const from=layout?.[r.side],to=layout?.[r.other],unit=Math.min(from?.w/1000,from?.h/650);need([unit,from?.x,from?.y,from?.height,to?.x,to?.y,to?.height].every(finite)&&unit>0&&from.height>0&&to.height>0,'source layout unavailable');const a=S.sample(r.p,60,r.side,false),targetPose=root.BattleReactions.sample(r.p,60,r.other,r.graphics[r.other],false),targetBody=root.BattleReactions.pose(targetPose,layout,r.other);need(targetPose&&targetBody?.alpha===1&&targetBody.scale>0&&a.species===r.p.species&&a.reach>0,'source impact poses unavailable');const target=root.PatratMoves?.applyStance(r.other,targetBody,false)||targetBody,actor={rotation:(a.roll||0)+a.lean*a.dir,scale:1,scaleX:1+a.crouch*.4,scaleY:1-a.crouch},A=measured('attackerGeometry',r.trace,{},()=>geometry(r.banks[r.side],a,from.height,actor,true)),B=measured('targetGeometry',r.trace,{},()=>geometry(r.banks[r.other],targetPose,to.height,target,false)),D=[to.x-from.x,to.y-from.y],lift=-from.height*a.lift,depth=to.height/from.height-1,targets=B.quads.map(q=>q.quad.map(p=>[to.x+(target.x||0)*unit+p[0],to.y+(target.y||0)*unit+p[1]]));let first=null,work=0;const searchTiming=spanStart('pairSearch',r.trace,{attackerTexelCentres:A.points.length,attackerAlphaRectangles:A.quads.length,targetAlphaRectangles:B.quads.length});let searchError;try{\n  // First SOURCE texel-centre entry gives positive opaque-area engagement,\n  // rather than the zero-area edge contact of an enclosing rectangle/hull.\n  for(const centre of A.points){const local=centre.p,base=[from.x+local[0],from.y+lift+local[1]],velocity=[D[0]+depth*local[0],D[1]+depth*local[1]];for(let j=0;j<targets.length;j++){need(++work<=2097152,'contact search work budget');const range=pointInterval(base,velocity,targets[j]);if(!range||range.hi<=range.lo||range.lo<=0||range.lo>=1||first&&range.lo>=first.u)continue;const own=A.quads[centre.rect],texel=[[centre.x,centre.y],[centre.x+1,centre.y],[centre.x+1,centre.y+1],[centre.x,centre.y+1]].map(p=>point(own.matrix,atlasPoint(own.part,r.banks[r.side].data,p[0],p[1]))),quad=texel.map(p=>[from.x+D[0]*range.lo+(1+depth*range.lo)*p[0],from.y+lift+D[1]*range.lo+(1+depth*range.lo)*p[1]]),polygon=clip(quad,targets[j]),positiveArea=polygon.length>=3?Math.abs(area(polygon)):0;if(!(positiveArea>0))continue;first={u:range.lo,source:{...own.source,atlasTexel:[centre.x,centre.y]},target:B.quads[j].source,attackerTexelQuad:quad,targetOpaqueQuad:targets[j],intersection:polygon,positiveArea};}}\n  }catch(e){searchError=e;throw e;}finally{spanEnd(searchTiming,searchError,{searchPairs:work,endpoint:first?.u??null});}\n  need(first&&first.u>0&&first.u<1,'no genuine source opaque contact before foe anchor');r.layout=layout;r.sourceReach60=a.reach;r.endpoint=first.u;r.receipt=Object.freeze({criterion:'FIRST_ORIGINAL_OPAQUE_TEXEL_CENTRE_ENGAGEMENT',source:first.source,target:first.target,endpoint:first.u,positiveArea:first.positiveArea,attackerTexelQuad:first.attackerTexelQuad,targetOpaqueQuad:first.targetOpaqueQuad,intersection:first.intersection,searchPairs:work,scope:'POSITIVE_ALPHA_SOURCE_CONTACT_NOT_BEAK_LANDMARK_OR_WHOLE_ART_APPROVAL'});r.error=null;\n }catch(e){error=e;throw e;}finally{spanEnd(timing,error,{endpoint:r.endpoint??null});}}\n async function prepare(p,options={}){const trace=traceStart(p,options),timing=trace&&spanStart('prepare',trace),priorTiming=trace&&spanStart('priorPrepare',trace);let error,previous;try{try{previous=await prior.prepare?.call(this,p,options);}catch(e){spanEnd(priorTiming,e);throw e;}spanEnd(priorTiming);const r=capture(p,options);if(!r){if(trace)trace.status='BYPASSED';return previous;}r.trace=trace;const failureCap=options.native165ContactFailureCap064,descriptor=Object.getOwnPropertyDescriptor(r.M,'failNative165Contact064');need(Object.isFrozen(failureCap)&&failureCap?.api===r.M&&failureCap?.fail===descriptor?.value&&descriptor?.writable===false&&descriptor?.configurable===false,'original immutable owned failure capability unavailable');Object.defineProperty(r,'failureCap',{value:failureCap});need(root.document?.createElement&&r.R?.prepare,'original prepared image API unavailable');r.hooks=hooks();await waited('R.prepare',trace,{},()=>r.R.prepare(['p1','p2'].map(role=>({id:r.graphics[role],back:role==='p1'})),{gate:false}));current(r);r.banks={};for(const role of['p1','p2']){const key=r.graphics[role]+'-'+(role==='p1'?'back':'front'),meta=await waited('metadataWait',trace,{key},()=>metadata(key,trace,r));current(r);const bank=r.R.cache[key],v=meta.value;need(bank?.ready&&!bank.pending&&bank.data&&bank.image&&!bank.image.closed&&(bank.image.naturalWidth||bank.image.width)===v.width&&(bank.image.naturalHeight||bank.image.height)===v.height,'prepared PNG bank unavailable');need(imageWitness.get(bank.image)===meta.witness,'alpha image changed after preparation');const d=bank.data;need(await hash(JSON.stringify({cells:d.cells,images:d.images,maps:d.maps,animations:d.animations,parent:d.parent}),'bankStructure',trace)===v.source.ownerPartJSON.structuralSHA256,'original part JSON pin');current(r);r.banks[role]={key,graphic:r.graphics[role],bank,data:bank.data,image:bank.image,ground:bank.groundBounds.slice(),back:role==='p1',R:r.R,meta};}const arena=root.document?.getElementById('arena')||root.arena;need(arena&&finite(arena.width)&&finite(arena.height),'actual arena unavailable');compile(r,root.BattleGround.layout(arena.width,arena.height),'PREPARE');const token=Object.freeze({});Object.defineProperty(r,'token',{value:token});records.set(token,r);if(trace)trace.status='PREPARED';return{...(previous||{}),native165ContactPreparation064:token};}catch(e){error=e;if(trace)trace.status='ERROR';throw e;}finally{if(trace){trace.endMs=tick();trace.durationMs=trace.endMs-trace.startMs;}spanEnd(timing,error);}}\n function rejectOwned165(r,x,error){if(!r||r.M!==root.MoveFX||r.failureCap?.api!==r.M||r.failureCap?.fail!==r.M.failNative165Contact064||r.p!==x?.profile||r.acquired!==x?.authoredOwner064||r.token!==x?.native165ContactPreparation064)return false;const api=r.M,fail=r.failureCap.fail;return fail.call(api,x,r.generation,r.token,error)===true&&api.active!==x;}\n function before(W,H){const result=prior.before?.apply(this,arguments);if(result===false)return false;const x=root.MoveFX?.active,r=x&&records.get(x.native165ContactPreparation064);if(!r)return result;observed.beforeCalls++;if(r.trace&&r.trace.actionFirstObservedMs===undefined)r.trace.actionFirstObservedMs=tick();try{banksCurrent(r);const layout=root.BattleGround.layout(W,H);if(layout!==r.layout){observed.layoutRecompiles++;compile(r,layout,'LAYOUT_CHANGE');}}catch(error){r.error=error;if(rejectOwned165(r,x,error))return false;}return result;}\n function pose(p,f,side,attacker,miss,layout){const out=prior.pose.apply(this,arguments);if(!profile(p)||side!==attacker||miss||f<=0||f>=p.frames)return out;const M=root.MoveFX,x=M?.active,q=x?.authoredOwner064;if(!x||x.moveId!==165||x.cryIds?.[side==='p1'?'p2':'p1']!==531||x.profile!==p||x.side!==side||x.targetSide!==(side==='p1'?'p2':'p1')||x.miss||x.preview||x.presentationHold||x.hiddenSides?.length||!q||!x.presentationClock||x.presentationClock.value!==f)return out;const record=x.presentationRecord,state=x.presentationClock.snapshot();if(!record||record.action!==x||state.pending!==record.token||record.token.frame!==f||state.paused||state.cancelled)return out;const r=records.get(x.native165ContactPreparation064);need(r&&r.p===p&&r.acquired===q&&r.owner===q.owner&&r.generation===q.generation&&q.reader===r.reader,'private preparation token/owner unavailable');need(layout===r.layout,'prepared layout changed before draw');try{if(r.error)throw r.error;banksCurrent(r);for(const role of['p1','p2'])need(q.actors[role]===r.actors[role]&&q.graphics[role]===r.graphics[role]&&q.banks[role].bank===r.banks[role].bank,'actual acquired bank changed');const a=out.speciesPose,reach=a.reach/r.sourceReach60*r.endpoint,from=layout[side],to=layout[r.other],unit=Math.min(from.w/1000,from.h/650),xWorld=(to.x-from.x)*reach/unit,groundY=(to.y-from.y)*reach/unit;need([reach,xWorld,groundY].every(finite)&&reach>=0&&reach<1,'finite original reach projection');return{...out,x:xWorld,y:groundY+(out.y-out.groundY),groundX:xWorld,groundY,scale:1+(to.height/from.height-1)*reach,native165AlphaContact064:r.receipt};}catch(error){if(rejectOwned165(r,x,error))return out;throw error;}}\n S.prepare=prepare;S.pose=pose;S.beforeArenaFrame=before;\n})(typeof window!=='undefined'?window:globalThis);\n"
         }
       ]
     },
@@ -218,8 +222,8 @@
         "sha256": "b7ab9f9709d80459f4ac4f4d139f61f9e23c9bfddf7ab81706ef6b0fc33603d6"
       },
       "currentLF": {
-        "bytes": 828622,
-        "sha256": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e"
+        "bytes": 837763,
+        "sha256": "c45efb87c980abc3d0884ff490bcbfda7fff5218f48e3ace63985898a7a98ae5"
       },
       "inverseLF": [
         {
@@ -507,6 +511,22 @@
         {
           "before": "q={finalGambit550699515Source",
           "after": "q={ordinaryClockNativeSource:ordinaryClockProfile064(profile)?Object.freeze({owner:session,battle:session.battle,actor:session.active(source.side),target:session.active(source.targetSide)}):null,finalGambit550699515Source"
+        },
+        {
+          "before": " function ordinaryClockNativeCurrent064(p,source,held){",
+          "after": " // Optional capability for the finite stolen-item branch only. Never acquired late.\n const ordinaryClockHeldItemAPI064=(()=>{try{const dex=ordinaryClockNativeAPI064?.gen5.dex,items=dex?.items,get=items?.get;return dex&&items&&typeof get==='function'?Object.freeze({dex,items,get}):null;}catch{return null;}})();\n function ordinaryClockHeldItemCurrent064(p,source,held){try{\n  const h=ordinaryClockNativeAPI064,i=ordinaryClockHeldItemAPI064,s=typeof session==='undefined'?null:session,c=source?.context,side=source?.side,other=side==='p1'?'p2':'p1';\n  if(!h||!i||p?.id!==168||![510,561,568,573].includes(p.species)||root.GEN5!==h.gen5||Object.getOwnPropertyDescriptor(h.gen5,'Session')?.value!==h.ctor||h.ctor.prototype!==h.prototype||h.prototype.act!==h.act||h.prototype.snapshot!==h.snapshot||h.prototype.active!==h.active||h.gen5.moves!==h.moves||h.moves.find!==h.find||h.gen5.dex!==i.dex||i.dex.items!==i.items||i.items.get!==i.get||Object.getPrototypeOf(s||{})!==h.prototype||s?.act!==h.act||s.snapshot!==h.snapshot||s.active!==h.active||s.double||s.multi||s.battle?.ended||s.battle?.turn!==2)return false;\n  if(!['p1','p2'].includes(side)||source.targetSide!==other||source.variant!==1||source.miss!==false||source.effect||source.hiddenSides?.length||!c||c.phase!==1||c.item!==''||c.chargeMove!==false||c.preparing||c.storing||c.nativeWaitGroups||c.hitCount!==undefined||c.hitIndex!==0||!Array.isArray(c.events))return false;\n  const actor=s.active(side),target=s.active(other),native=h.find.call(h.moves,m=>m.id===168),log=s.battle.log;\n  if(!actor||!target||actor.species?.num!==p.species||typeof actor.item!=='string'||!actor.item||target.item!==''||actor.hp<=0||target.hp<=0||source.cryIds?.[side]!==actor.species.num||source.cryIds?.[other]!==target.species.num||native?.key!=='thief'||native.en!=='Thief')return false;\n  const slot=actor.moveSlots.find(slot=>slot.id===native.key);if(!slot||slot.pp!==slot.maxpp-1)return false;\n  if(held&&(s!==held.owner||s.battle!==held.battle||actor!==held.actor||target!==held.target||log!==held.log||authoredJSON064(log)!==held.logJSON||authoredJSON064(c)!==held.contextJSON))return false;\n  const start=log.lastIndexOf('|turn|1'),end=log.lastIndexOf('|turn|2');if(start<0||end<=start)return false;const rows=log.slice(start+1,end);\n  if(rows.some(line=>/^\\|(switch|drag|faint)\\|/.test(line))||['p1','p2'].some(role=>s.battle[role].pokemon.some(mon=>mon.fainted)))return false;\n  const executed=rows.map((line,index)=>({line,index,parts:line.split('|')})).filter(q=>q.parts[1]==='move'&&q.parts[2]?.startsWith(side+'a:')&&q.parts[3]===native.en);if(executed.length!==1)return false;\n  const action=executed[0],actorField=action.parts[2],targetField=action.parts[4];if(!targetField?.startsWith(other+'a:'))return false;\n  const following=[];for(let index=action.index+1;index<rows.length;index++){let line=rows[index];if(line.startsWith('|split|')){line=rows[++index];index++;}if(!line)continue;if(/^\\|(move|cant|turn)\\|/.test(line))break;following.push(line);}\n  if(!c.events.length||authoredJSON064(c.events.map(e=>e?.line))!==authoredJSON064(following))return false;\n  if(c.events.some(e=>{if(typeof e?.line!=='string')return true;const parts=e.line.split('|');return e.kind!==parts[1]||e.actor!==parts[2]||!Array.isArray(e.args)||authoredJSON064(e.args)!==authoredJSON064(parts.slice(3))||['-fail','-miss','-immune','-notarget','faint','switch','drag'].includes(e.kind);})||!c.events.some(e=>e.kind==='-damage'&&e.actor===targetField))return false;\n  const allItems=rows.filter(line=>/^\\|-(item|enditem)\\|/.test(line));if(allItems.length!==2)return false;const removed=allItems[0].split('|'),received=allItems[1].split('|');\n  function pair(parts,kind,who,opposite){const args=parts.slice(4),from='[from] move: Thief',of='[of] '+opposite;return parts[1]===kind&&parts[2]===who&&args.filter(a=>a===from).length===1&&args.filter(a=>a===of).length===1&&args.filter(a=>a==='[silent]').length<2&&args.every(a=>a===from||a===of||kind==='-enditem'&&a==='[silent]');}\n  if(!pair(removed,'-enditem',targetField,actorField)||!pair(received,'-item',actorField,targetField)||removed[3]!==received[3]||following.indexOf(allItems[0])<0||following.indexOf(allItems[1])!==following.indexOf(allItems[0])+1)return false;\n  const item=i.get.call(i.items,received[3]);if(!item?.exists||typeof item.id!=='string'||!item.id||item.name!==received[3]||item.id!==actor.item)return false;\n  return true;\n }catch{return false;}}\n function ordinaryClockSource064(p,source){const s=session,q={owner:s,battle:s.battle,actor:s.active(source.side),target:s.active(source.targetSide)};if(p.id===168&&source.variant===1&&source.context?.phase===1){q.log=s.battle.log;q.logJSON=authoredJSON064(q.log);q.contextJSON=authoredJSON064(source.context);}return Object.freeze(q);}\n\n function ordinaryClockNativeCurrent064(p,source,held){\n  if(p?.id===168&&[510,561,568,573].includes(p.species)&&source?.variant===1&&source.context?.phase===1)return ordinaryClockHeldItemCurrent064(p,source,held);"
+        },
+        {
+          "before": "ordinaryClockNativeSource:ordinaryClockProfile064(profile)?Object.freeze({owner:session,battle:session.battle,actor:session.active(source.side),target:session.active(source.targetSide)}):null",
+          "after": "ordinaryClockNativeSource:ordinaryClockProfile064(profile)?ordinaryClockSource064(profile,source):null"
+        },
+        {
+          "before": " function ordinaryClockNativeCurrent064(p,source,held){",
+          "after": " // Only the two executed rounds after the original ally KO; no generic later-turn admission.\n function ordinaryClockRetaliateCurrent064(p,source,held){try{\n  const h=ordinaryClockNativeAPI064,s=typeof session==='undefined'?null:session,c=source?.context,side=source?.side,other=side==='p1'?'p2':'p1';\n  if(!h||p?.species!==573||p.id!==514||root.GEN5!==h.gen5||Object.getOwnPropertyDescriptor(h.gen5,'Session')?.value!==h.ctor||h.ctor.prototype!==h.prototype||h.prototype.act!==h.act||h.prototype.snapshot!==h.snapshot||h.prototype.active!==h.active||h.gen5.moves!==h.moves||h.moves.find!==h.find||Object.getPrototypeOf(s||{})!==h.prototype||s?.act!==h.act||s.snapshot!==h.snapshot||s.active!==h.active||s.double||s.multi||s.battle?.ended||![3,4].includes(s.battle?.turn))return false;\n  if(!['p1','p2'].includes(side)||source.targetSide!==other||source.variant!==0||source.miss!==false||source.effect||source.hiddenSides?.length||!c||c.phase!==0||c.item!==''||c.chargeMove!==false||c.preparing||c.storing||c.nativeWaitGroups||c.hitCount!==undefined||c.hitIndex!==0||!Array.isArray(c.events))return false;\n  const actor=s.active(side),target=s.active(other),native=h.find.call(h.moves,m=>m.id===514),log=s.battle.log,round=s.battle.turn-1;\n  if(!actor||!target||actor.species?.num!==573||actor.item!==''||target.item!==''||actor.hp<=0||target.hp<=0||source.cryIds?.[side]!==573||source.cryIds?.[other]!==target.species.num||native?.key!=='retaliate'||native.en!=='Retaliate')return false;\n  const slot=actor.moveSlots.find(q=>q.id===native.key);if(!slot||slot.pp!==slot.maxpp-(round-1)||actor.activeMoveActions!==round-1)return false;\n  if(held&&(s!==held.owner||s.battle!==held.battle||actor!==held.actor||target!==held.target||log!==held.log||authoredJSON064(log)!==held.logJSON||authoredJSON064(c)!==held.contextJSON))return false;\n  const at=[1,2,3,4].map(n=>log.lastIndexOf('|turn|'+n));if(at[0]<0||at[1]<=at[0]||at[round]<=at[round-1])return false;\n  const first=log.slice(at[0]+1,at[1]),party=s.battle[side].pokemon,fallen=party.filter(mon=>mon!==actor&&mon.fainted&&mon.hp===0),foeParty=s.battle[other].pokemon;\n  if(fallen.length!==1||foeParty.some(mon=>mon.fainted)||party.some(mon=>mon!==fallen[0]&&mon.fainted))return false;\n  const faintField=side+'a: '+fallen[0].name,actorField=side+'a: '+actor.name,targetField=other+'a: '+target.name,faints=first.filter(line=>line.startsWith('|faint|'));\n  if(faints.length!==1||faints[0]!=='|faint|'+faintField)return false;\n  const faintAt=first.indexOf(faints[0]),replacement=first.findIndex((line,index)=>index>faintAt&&line.startsWith('|switch|'+actorField+'|'));if(replacement<0)return false;\n  const failed=line=>/^\\|(switch|drag|faint|-item|-enditem|-fail|-miss|-immune|-notarget)\\|/.test(line),boost='|debug|Boosted for a faint last turn';\n  function execution(n){const rows=log.slice(at[n-1]+1,at[n]);if(rows.some(failed))return null;const actions=rows.map((line,index)=>({parts:line.split('|'),index})).filter(q=>q.parts[1]==='move'&&q.parts[2]===actorField&&q.parts[3]===native.en);if(actions.length!==1||actions[0].parts[4]!==targetField)return null;const following=[];for(let i=actions[0].index+1;i<rows.length;i++){let line=rows[i];if(line.startsWith('|split|')){line=rows[++i];i++;}if(!line)continue;if(/^\\|(move|cant|turn)\\|/.test(line))break;following.push(line);}if(!following.some(line=>line.startsWith('|-damage|'+targetField+'|')))return null;return following;}\n  const current=execution(round),previous=round===3?execution(2):null;if(!current||round===2&&current.filter(line=>line===boost).length!==1||round===3&&(!previous||previous.filter(line=>line===boost).length!==1||current.includes(boost)))return false;\n  if(!c.events.length||authoredJSON064(c.events.map(e=>e?.line))!==authoredJSON064(current))return false;\n  if(c.events.some(e=>{if(typeof e?.line!=='string')return true;const q=e.line.split('|');return e.kind!==q[1]||e.actor!==q[2]||!Array.isArray(e.args)||authoredJSON064(e.args)!==authoredJSON064(q.slice(3));}))return false;\n  return true;\n }catch{return false;}}\n\n function ordinaryClockNativeCurrent064(p,source,held){\n  if(p?.species===573&&p.id===514&&[3,4].includes(typeof session==='undefined'?null:session?.battle?.turn))return ordinaryClockRetaliateCurrent064(p,source,held);"
+        },
+        {
+          "before": "if(p.id===168&&source.variant===1&&source.context?.phase===1){q.log=",
+          "after": "if(p.id===168&&source.variant===1&&source.context?.phase===1||p.species===573&&p.id===514&&[3,4].includes(s.battle.turn)){q.log="
         }
       ]
     },
@@ -516,8 +536,8 @@
         "sha256": "8aea473c5ca0fe9a2b5a8e0427ad602372ce646afbd03f3ef2ca54a779a8db64"
       },
       "currentLF": {
-        "bytes": 228623,
-        "sha256": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215"
+        "bytes": 230409,
+        "sha256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
       },
       "inverseLF": [
         {
@@ -822,6 +842,26 @@
           "before": " const materialNativeSession5683=window.GEN5?.Session,materialNativePrototype5683=materialNativeSession5683?.prototype,materialNativeMethods5683=Object.freeze(Object.fromEntries(['active','act','snapshot'].map(k=>[k,materialNativePrototype5683?.[k]])));",
           "after": " const materialNativeSession5683=window.GEN5&&Object.hasOwn(window.GEN5,'Session')?window.GEN5.Session:undefined,materialNativePrototype5683=materialNativeSession5683?.prototype,materialNativeMethods5683=Object.freeze(Object.fromEntries(['active','act','snapshot'].map(k=>[k,materialNativePrototype5683?.[k]])));",
           "scope": "Absent/inherited native Session has no capture capability; genuine own constructor remains eagerly captured"
+        },
+        {
+          "before": "  try{window.SpeciesMoves?.cancelLayoutPreparation?.(action,ownerGeneration,reason);}catch(error){if(action)action.nativeScratchCleanupError064=error;}\n",
+          "after": "  try{window.SpeciesMoves?.cancelLayoutPreparation?.(action,ownerGeneration,reason);}catch(error){if(action)action.nativeScratchCleanupError064=error;}\n }\n function failNative165Contact064(action,ownerGeneration,preparationToken,error){\n  const p=action?.profile,other=action?.side==='p1'?'p2':'p1';\n  if(this!==native165FailureAPI064||window.MoveFX!==native165FailureAPI064||native165FailureAPI064.failNative165Contact064!==failNative165Contact064||action!==active||ownerGeneration!==generation||action?.authoredOwner064?.generation!==ownerGeneration||!preparationToken||!Object.isFrozen(preparationToken)||action.native165ContactPreparation064!==preparationToken||p?.id!==165||![550,580].includes(p.species)||![550,580,699].includes(p.graphic??p.species)||p.kind!=='struggle'||p.frames!==126||p.impact!==60||action.cryIds?.[other]!==531||action.cryIds?.[action.side]!==(p.graphic??p.species)||action.targetSide!==other||action.preview||action.presentationHold||action.miss||action.hiddenSides?.length||!action.presentationClock||typeof action.presentationReject!=='function')return false;\n  failPresentation(action,error);return active!==action;\n"
+        },
+        {
+          "before": "  const retained=slapContinuation064(moveId,side,options)||tailContinuation541(moveId,side,options);cancelAction064(retained);const token=generation,retainedWait=retained?.preparationHold064!==undefined?slapPreparation064():null;let tailWait=null,tynamoAcquisition=null,nativeSubstitute573=null,dig53291Preparation=null;const waitOwned=task=>waitTail541(waitSlapPreparation064(task,retainedWait,token),tailWait);try{const move=options.effect||data?.moves[moveId];if(!move){if(active===retained&&retained)cancel();return;}const choice=window.BattleContext?.choose(move,options.context||{});if(choice&&options.variant===undefined)options.variant=choice.variant;\n",
+          "after": "  const retained=slapContinuation064(moveId,side,options)||tailContinuation541(moveId,side,options);cancelAction064(retained);const token=generation,retainedWait=retained?.preparationHold064!==undefined?slapPreparation064():null;let tailWait=null,tynamoAcquisition=null,nativeSubstitute573=null,dig53291Preparation=null,native165ContactPreparation064=null;const waitOwned=task=>waitTail541(waitSlapPreparation064(task,retainedWait,token),tailWait);try{const move=options.effect||data?.moves[moveId];if(!move){if(active===retained&&retained)cancel();return;}const choice=window.BattleContext?.choose(move,options.context||{});if(choice&&options.variant===undefined)options.variant=choice.variant;\n"
+        },
+        {
+          "before": "  let loadedRate;do{loadedRate=window.GameSpeed?.rate||1;try{await waitOwned(Promise.all([preload(moveId,options.effect),options.effect?window.NativeCapture?.preload(options.ball):null,options.effect?window.AudioEngine?.preloadEvents(sequence.audio,audioCryIds(options.cryIds)):substituteActualAudioResource064(nativeSubstitute573,window.AudioEngine?.preloadMove(moveId,audioCryIds(options.cryIds),options.variant||0,speed*loadedRate,side)),profile?Promise.resolve(window.SpeciesMoves?.prepare?.(profile,{cryIds:options.cryIds,side,...(scratchAcquisition?{nativeScratchLease064:scratchAcquisition}: {}),...(tynamoAcquisition?{nativeTynamoLease064:tynamoAcquisition}: {})})).then(value=>{checkTail541(profile,{ready:false});if(value?.nativeTynamoFallback)tynamoAcquisition=null;return value;}):null,ownedTailProfile064(profile)?ownedTailProvider064(profile).prepare(profile):null]));}catch(error){if(ownedTailProfile064(profile))throw error;if(token!==generation)return;throw error;}checkTail541(profile,{cold:true});if(token!==generation)return;checkSlapAcquisition064(acquisition,side,acquisitionTarget,options.cryIds);checkNativeScratchAcquisition064(scratchAcquisition,side,acquisitionTarget,options.cryIds);}while(loadedRate!==(window.GameSpeed?.rate||1));\n",
+          "after": "  let loadedRate;do{loadedRate=window.GameSpeed?.rate||1;try{await waitOwned(Promise.all([preload(moveId,options.effect),options.effect?window.NativeCapture?.preload(options.ball):null,options.effect?window.AudioEngine?.preloadEvents(sequence.audio,audioCryIds(options.cryIds)):substituteActualAudioResource064(nativeSubstitute573,window.AudioEngine?.preloadMove(moveId,audioCryIds(options.cryIds),options.variant||0,speed*loadedRate,side)),profile?Promise.resolve(window.SpeciesMoves?.prepare?.(profile,{cryIds:options.cryIds,side,...(authoredAcquisition&&!options.miss&&!options.effect&&!options.hiddenSides?.length?{native165ContactOwner064:authoredAcquisition}:{}),...(authoredAcquisition&&profile?.id===165&&[550,580].includes(profile.species)&&options.cryIds?.[side==='p1'?'p2':'p1']===531?{native165ContactFailureCap064:native165FailureCap064}:{}),...(scratchAcquisition?{nativeScratchLease064:scratchAcquisition}: {}),...(tynamoAcquisition?{nativeTynamoLease064:tynamoAcquisition}: {})})).then(value=>{checkTail541(profile,{ready:false});native165ContactPreparation064=value?.native165ContactPreparation064??null;if(value?.nativeTynamoFallback)tynamoAcquisition=null;return value;}):null,ownedTailProfile064(profile)?ownedTailProvider064(profile).prepare(profile):null]));}catch(error){if(ownedTailProfile064(profile))throw error;if(token!==generation)return;throw error;}checkTail541(profile,{cold:true});if(token!==generation)return;checkSlapAcquisition064(acquisition,side,acquisitionTarget,options.cryIds);checkNativeScratchAcquisition064(scratchAcquisition,side,acquisitionTarget,options.cryIds);}while(loadedRate!==(window.GameSpeed?.rate||1));\n"
+        },
+        {
+          "before": "  dig53291BeginBind064(dig53291Context);return new Promise((resolve,reject)=>{const x=active={profile,...(authoredAcquisition?{authoredOwner064:authoredAcquisition}:{}),nativeTynamoLease064:tynamoAcquisition,nativeTailReject541:ownedTailProfile064(profile)?reject:null,nativeScratchLease064:scratchAcquisition,nativeScratchGeneration064:token,cryIds:options.cryIds,moveId,side,targetSide:profile?.target==='self'?side:options.targetSide||(side==='p1'?'p2':'p1'),miss:!!options.miss,hiddenSides:options.hiddenSides||[],sequence,speed,start:(window.GameSpeed?.now()??performance.now()),resolve,nativeSlapController064:!!(presentationPlan&&profile?.minccinoNativeSlap064==='private-native-tail-SPA163/v1'),...(profile?.minccinoNativeSlap064==='private-native-tail-SPA163/v1'?{nativeSlapReject064:reject}:{}),nativeSlapOwner064:profile?.minccinoNativeSlap064==='private-native-tail-SPA163/v1'?slapOwner064(side,options.targetSide||(side==='p1'?'p2':'p1'),options.cryIds):null,resolvedHit5683,nativeSubstitute573,nativeSlapContext064:moveId===3?{hitIndex:options.context?.hitIndex,hitCount:options.context?.hitCount}:null};try{if(nativeSubstitute573&&presentationPlan)cinccinoSubstitute573Bind064(nativeSubstitute573,x);if(resolvedHit5683)materialResolvedHitBind5683(resolvedHit5683,x);if(tynamoAcquisition)window.SpeciesMoves.tynamo33NativeFoe064.bind(x,tynamoAcquisition);if(ownedTailProfile064(profile)){try{ownedTailProvider064(profile).bind(profile,x);}catch(error){if(failLocalTailActivation541(x,presentationAudio,error))return;if(active===x)active=null;presentationAudio?.cancel();reject(error);return;}}if(x.nativeSlapController064&&!x.nativeSlapOwner064){presentationAudio?.cancel();failSlapAssets064(x,Error('Native Double Slap initial native owner is unavailable'));return;}if(presentationPlan){x.presentationClock=window.BattlePresentation.create({...presentationPlan,now:presentationNow(x)});x.presentationAudio=presentationAudio;x.presentationHold=!!options.hold;x.presentationReject=reject;if(uproar550253Context)uproar550253Bind064(uproar550253Context,x);if(uproar699253Context)uproar699253Bind064(uproar699253Context,x);if(finalGambit550699515Context)finalGambit550699515Bind064(finalGambit550699515Context,x);if(explosion568153Context)explosion568153Bind064(explosion568153Context,x);if(futureSight248Context)futureSight248Bind064(futureSight248Context,x);if(authoredAcquisition&&!options.hold&&Object.values(authoredAcquisition.graphics).some(id=>id===536)){x.nativeCycle536=nativeCycleFactory536()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&((profile.species===544&&profile.id===334)||(profile.species===546&&profile.id===75)||(profile.species===548&&[72,345,15,71,73,74,78,79,148,164,165,202,216,218,219,235,241,263,270,312,412,437,447,494,495].includes(profile.id)))){x.nativeCycle544546=nativeCycleFactory544546()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&batPairProfile064(profile)){x.nativeCycle544546=nativeCycleFactory544546()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&profile.species===527&&profile.id===93){x.nativeCycle544546=nativeCycleFactory544546()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&profile.species===528&&profile.id===93){x.nativeCycle544546=nativeCycleFactory544546()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&nativeVariantSixMoves064[profile.species]?.includes(profile.id)){x.nativeVariantSix064=nativeVariantSixFactory064()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&(((profile.species===544&&[38,40,92,97,103,111,182,188,205,216,218,228,241,249,263,342,360,431,450,474,522,537].includes(profile.id))||(profile.species===546&&[71,72,73,74,76,77,78,148,178,202,204,216,218,219,241,263,269,283,412,447,538].includes(profile.id))||(profile.species===543&&[205,450,38,40,92,97,103,111,182,188,216,218,228,241,249,263,342,360,431,474,522,537].includes(profile.id))||(profile.species===568&&[3,188,1,36,92,124,133,139,216,218,240,241,263,390,441,491,499,153].includes(profile.id)))||(profile.species===545&&(scolipedeSubstitute545Exact064(profile)||[224,342,15,38,40,92,97,103,111,182,188,205,216,218,228,241,249,263,317,334,360,404,431,450,474,522,523,537].includes(profile.id)))||(profile.species===550&&profile.id===515&&!!finalGambit550699515Context)||(profile.species===550&&[44,401].includes(profile.id)&&(profile.graphic===undefined||profile.graphic===699))||(profile.species===550&&profile.id===15&&profile.graphic===undefined||redFinSubstitute550Exact064(profile)||blueFinSubstitute699Exact064(profile))||(profile.species===550&&profile.graphic===undefined&&[29,33,36,38,55,57,175,184,216,218,240,242,253,258,263,269,453,487,498,503].includes(profile.id))||(profile.species===550&&profile.id===503&&profile.graphic===699)||(profile.species===550&&profile.graphic===699&&[15,29,33,36,38,55,57,175,184,216,218,240,242,253,258,263,269,453,487,498].includes(profile.id))||(profile.species===561&&([16,60].includes(profile.id)||sigilyphSubstitute561Exact064(profile)))||(profile.species===561&&profile.id===430&&profile.graphic===undefined)||(profile.species===561&&profile.graphic===undefined&&[86,94,95,113,115,148,149,216,218,219,240,247,263,314,322,332,356,357,366,403,451,485].includes(profile.id))||(profile.species===574&&[3,60,1,86,93,94,113,115,148,164,165,168,185,204,216,218,219,240,247,248,259,260,263,269,313,317,321,373,374,377,447,451,473,477,478].includes(profile.id))||(profile.species===573&&[47,86,1,304,45,87,113,129,204,216,218,219,240,241,263,321,358,447,497,526,3,164].includes(profile.id))||(profile.species===547&&[178,538,16,71,72,73,74,75,76,77,78,113,148,164,165,168,202,204,216,218,219,241,247,263,269,270,283,366,374,412,447,542].includes(profile.id)))){x.nativeMaterialAlias543568=nativeMaterialAliasFactory543568()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&profile.species===523&&[23,268,37,39,86,87,97,98,113,148,209,216,218,228,240,249,263,351,435,451,488,528].includes(profile.id)){x.nativeZebstrika523=zebstrika523Factory064()(x,value=>failPresentation(x,value));}dig53291Commit064(dig53291Context,x);return;}window.AudioEngine?.beginMove(sequence.audio,{moveId,frames:sequence.frames,variant:options.variant||0,side,targetSide:x.targetSide,speed:speed*(window.GameSpeed?.rate||1),cryIds:audioCryIds(options.cryIds),miss:options.miss});if(nativeSubstitute573)bindNativeSubstituteFallback064(nativeSubstitute573,x,token);x.timer=(window.GameSpeed?.schedule||setTimeout)(()=>{if(active===x){if(nativeSubstitute573){try{completeNativeSubstituteFallback064(nativeSubstitute573,x,token);}catch(error){if(failNativeSubstituteFallback064(nativeSubstitute573,x,error,reject))return;throw error;}}if(options.hold){x.preview=true;x.previewFrame=sequence.frames;x.nativeSlapCompletedHold064=completedSlapHold064(x)}else active=null;window.AudioEngine?.cancelMove();window.GameSpeed?.flush();resolve()}},sequence.frames/speed*1000/60+30)}catch(error){if(failNativeSubstituteFallback064(nativeSubstitute573,x,error,reject))return;if(failLocalTailActivation541(x,presentationAudio,error))return;if(x.authoredOwner064){x.nativeCycle536?.release();x.nativeCycle544546?.release();x.nativeZebstrika523?.release();x.nativeVariantSix064?.release();x.nativeMaterialAlias543568?.release();if(active===x)active=null;for(const release of[()=>x.presentationClock?.cancel(),()=>presentationAudio?.cancel(),()=>window.GameSpeed?.flush()])try{release();}catch{}cinccinoSubstitute573End064(x.nativeSubstitute573);reject(error);return;}if(!x.nativeTynamoLease064)throw error;if(active===x)active=null;const cleanupErrors=[];for(const release of[()=>x.presentationClock?.cancel(),()=>presentationAudio?.cancel(),()=>window.SpeciesMoves.tynamo33NativeFoe064.cancel(null,token,'ACTIVATION_FAILED'),()=>window.GameSpeed?.flush()]){try{release();}catch(cause){cleanupErrors.push(String(cause));}}if(cleanupErrors.length)try{error.nativeTynamoCleanupErrors=cleanupErrors;}catch{}reject(error);}});\n",
+          "after": "  dig53291BeginBind064(dig53291Context);return new Promise((resolve,reject)=>{const x=active={profile,...(authoredAcquisition?{authoredOwner064:authoredAcquisition}:{}),nativeTynamoLease064:tynamoAcquisition,native165ContactPreparation064,nativeTailReject541:ownedTailProfile064(profile)?reject:null,nativeScratchLease064:scratchAcquisition,nativeScratchGeneration064:token,cryIds:options.cryIds,moveId,side,targetSide:profile?.target==='self'?side:options.targetSide||(side==='p1'?'p2':'p1'),miss:!!options.miss,hiddenSides:options.hiddenSides||[],sequence,speed,start:(window.GameSpeed?.now()??performance.now()),resolve,nativeSlapController064:!!(presentationPlan&&profile?.minccinoNativeSlap064==='private-native-tail-SPA163/v1'),...(profile?.minccinoNativeSlap064==='private-native-tail-SPA163/v1'?{nativeSlapReject064:reject}:{}),nativeSlapOwner064:profile?.minccinoNativeSlap064==='private-native-tail-SPA163/v1'?slapOwner064(side,options.targetSide||(side==='p1'?'p2':'p1'),options.cryIds):null,resolvedHit5683,nativeSubstitute573,nativeSlapContext064:moveId===3?{hitIndex:options.context?.hitIndex,hitCount:options.context?.hitCount}:null};try{if(nativeSubstitute573&&presentationPlan)cinccinoSubstitute573Bind064(nativeSubstitute573,x);if(resolvedHit5683)materialResolvedHitBind5683(resolvedHit5683,x);if(tynamoAcquisition)window.SpeciesMoves.tynamo33NativeFoe064.bind(x,tynamoAcquisition);if(ownedTailProfile064(profile)){try{ownedTailProvider064(profile).bind(profile,x);}catch(error){if(failLocalTailActivation541(x,presentationAudio,error))return;if(active===x)active=null;presentationAudio?.cancel();reject(error);return;}}if(x.nativeSlapController064&&!x.nativeSlapOwner064){presentationAudio?.cancel();failSlapAssets064(x,Error('Native Double Slap initial native owner is unavailable'));return;}if(presentationPlan){x.presentationClock=window.BattlePresentation.create({...presentationPlan,now:presentationNow(x)});x.presentationAudio=presentationAudio;x.presentationHold=!!options.hold;x.presentationReject=reject;if(uproar550253Context)uproar550253Bind064(uproar550253Context,x);if(uproar699253Context)uproar699253Bind064(uproar699253Context,x);if(finalGambit550699515Context)finalGambit550699515Bind064(finalGambit550699515Context,x);if(explosion568153Context)explosion568153Bind064(explosion568153Context,x);if(futureSight248Context)futureSight248Bind064(futureSight248Context,x);if(authoredAcquisition&&!options.hold&&Object.values(authoredAcquisition.graphics).some(id=>id===536)){x.nativeCycle536=nativeCycleFactory536()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&((profile.species===544&&profile.id===334)||(profile.species===546&&profile.id===75)||(profile.species===548&&[72,345,15,71,73,74,78,79,148,164,165,202,216,218,219,235,241,263,270,312,412,437,447,494,495].includes(profile.id)))){x.nativeCycle544546=nativeCycleFactory544546()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&batPairProfile064(profile)){x.nativeCycle544546=nativeCycleFactory544546()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&profile.species===527&&profile.id===93){x.nativeCycle544546=nativeCycleFactory544546()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&profile.species===528&&profile.id===93){x.nativeCycle544546=nativeCycleFactory544546()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&nativeVariantSixMoves064[profile.species]?.includes(profile.id)){x.nativeVariantSix064=nativeVariantSixFactory064()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&(((profile.species===544&&[38,40,92,97,103,111,182,188,205,216,218,228,241,249,263,342,360,431,450,474,522,537].includes(profile.id))||(profile.species===546&&[71,72,73,74,76,77,78,148,178,202,204,216,218,219,241,263,269,283,412,447,538].includes(profile.id))||(profile.species===543&&[205,450,38,40,92,97,103,111,182,188,216,218,228,241,249,263,342,360,431,474,522,537].includes(profile.id))||(profile.species===568&&[3,188,1,36,92,124,133,139,216,218,240,241,263,390,441,491,499,153].includes(profile.id)))||(profile.species===545&&(scolipedeSubstitute545Exact064(profile)||[224,342,15,38,40,92,97,103,111,182,188,205,216,218,228,241,249,263,317,334,360,404,431,450,474,522,523,537].includes(profile.id)))||(profile.species===550&&profile.id===515&&!!finalGambit550699515Context)||(profile.species===550&&[44,401].includes(profile.id)&&(profile.graphic===undefined||profile.graphic===699))||(profile.species===550&&profile.id===15&&profile.graphic===undefined||redFinSubstitute550Exact064(profile)||blueFinSubstitute699Exact064(profile))||(profile.species===550&&profile.graphic===undefined&&[29,33,36,38,55,57,175,184,216,218,240,242,253,258,263,269,453,487,498,503].includes(profile.id))||(profile.species===550&&profile.id===503&&profile.graphic===699)||(profile.species===550&&profile.graphic===699&&[15,29,33,36,38,55,57,175,184,216,218,240,242,253,258,263,269,453,487,498].includes(profile.id))||(profile.species===561&&([16,60].includes(profile.id)||sigilyphSubstitute561Exact064(profile)))||(profile.species===561&&profile.id===430&&profile.graphic===undefined)||(profile.species===561&&profile.graphic===undefined&&[86,94,95,113,115,148,149,216,218,219,240,247,263,314,322,332,356,357,366,403,451,485].includes(profile.id))||(profile.species===574&&[3,60,1,86,93,94,113,115,148,164,165,168,185,204,216,218,219,240,247,248,259,260,263,269,313,317,321,373,374,377,447,451,473,477,478].includes(profile.id))||(profile.species===573&&[47,86,1,304,45,87,113,129,204,216,218,219,240,241,263,321,358,447,497,526,3,164].includes(profile.id))||(profile.species===547&&[178,538,16,71,72,73,74,75,76,77,78,113,148,164,165,168,202,204,216,218,219,241,247,263,269,270,283,366,374,412,447,542].includes(profile.id)))){x.nativeMaterialAlias543568=nativeMaterialAliasFactory543568()(x,value=>failPresentation(x,value));}if(authoredAcquisition&&!options.hold&&profile.species===523&&[23,268,37,39,86,87,97,98,113,148,209,216,218,228,240,249,263,351,435,451,488,528].includes(profile.id)){x.nativeZebstrika523=zebstrika523Factory064()(x,value=>failPresentation(x,value));}dig53291Commit064(dig53291Context,x);return;}window.AudioEngine?.beginMove(sequence.audio,{moveId,frames:sequence.frames,variant:options.variant||0,side,targetSide:x.targetSide,speed:speed*(window.GameSpeed?.rate||1),cryIds:audioCryIds(options.cryIds),miss:options.miss});if(nativeSubstitute573)bindNativeSubstituteFallback064(nativeSubstitute573,x,token);x.timer=(window.GameSpeed?.schedule||setTimeout)(()=>{if(active===x){if(nativeSubstitute573){try{completeNativeSubstituteFallback064(nativeSubstitute573,x,token);}catch(error){if(failNativeSubstituteFallback064(nativeSubstitute573,x,error,reject))return;throw error;}}if(options.hold){x.preview=true;x.previewFrame=sequence.frames;x.nativeSlapCompletedHold064=completedSlapHold064(x)}else active=null;window.AudioEngine?.cancelMove();window.GameSpeed?.flush();resolve()}},sequence.frames/speed*1000/60+30)}catch(error){if(failNativeSubstituteFallback064(nativeSubstitute573,x,error,reject))return;if(failLocalTailActivation541(x,presentationAudio,error))return;if(x.authoredOwner064){x.nativeCycle536?.release();x.nativeCycle544546?.release();x.nativeZebstrika523?.release();x.nativeVariantSix064?.release();x.nativeMaterialAlias543568?.release();if(active===x)active=null;for(const release of[()=>x.presentationClock?.cancel(),()=>presentationAudio?.cancel(),()=>window.GameSpeed?.flush()])try{release();}catch{}cinccinoSubstitute573End064(x.nativeSubstitute573);reject(error);return;}if(!x.nativeTynamoLease064)throw error;if(active===x)active=null;const cleanupErrors=[];for(const release of[()=>x.presentationClock?.cancel(),()=>presentationAudio?.cancel(),()=>window.SpeciesMoves.tynamo33NativeFoe064.cancel(null,token,'ACTIVATION_FAILED'),()=>window.GameSpeed?.flush()]){try{release();}catch(cause){cleanupErrors.push(String(cause));}}if(cleanupErrors.length)try{error.nativeTynamoCleanupErrors=cleanupErrors;}catch{}reject(error);}});\n"
+        },
+        {
+          "before": " window.MoveFX={nativeDigGround53291,nativeDigGroundReceipt53291,nativeRigidGround54440,nativeSubstituteCurrent573:cinccinoSubstitute573Current064,nativeResolvedHitCurrent5683:materialResolvedHitCurrent5683,drawAuthoredLeafVortex064,bindNativeSnivyTick064,failNativeBotta1064,failNativeTail541064,nativeTynamoRawPose064,failNativeTynamo064,nativeTynamoTargetSource064,nativeTynamoFrame064,nativeTynamoDrawDescriptor064,assertNativeScratchOwner064,failLayoutPreparation,beforeArenaFrame,visualReadinessStatus064(){return{pending:!!slapAssetRecovery064,error:slapAssetError064,gateKey:slapAssetRecovery064?.key||null,recovery:slapAssetRecovery064?{attempts:slapAssetRecovery064.service.attempts,phase:slapAssetRecovery064.phase,attempt:slapAssetRecovery064.attempt}:null};},presentationEligibility,beginArenaFrame,presentedArenaFrame,pauseArenaFrame,markArenaActor,presentationState(){const x=active;return x?.presentationClock?{clock:x.presentationClock.snapshot(),paused:!!x.presentationPaused,completing:!!x.presentationCompleting,audio:x.presentationAudio.status?.()}:null;},play,speciesPose(side,id){guardTail541();guardColdSlap064();const x=active,r=reaction(side,id),p=r||(x?.profile&&x.side===side&&anatomicalId(id)===x.profile.species?SpeciesMoves.sample(x.profile,frame(),side,x.miss):window.PatratMoves?.idlePose(side,id)||null);try{const cycled=x?.nativeCycle536?x.nativeCycle536.pose(p,side,id):p;const held=x?.nativeCycle544546?x.nativeCycle544546.pose(cycled,side,id):cycled;const material=x?.nativeMaterialAlias543568?x.nativeMaterialAlias543568.pose(held,side,id):held;const variant=x?.nativeVariantSix064?x.nativeVariantSix064.pose(material,side,id):material;return x?.nativeZebstrika523?x.nativeZebstrika523.pose(variant,side,id):variant;}catch(value){failPresentation(x,value);throw value;}},drawSpecies(c,w,h,layer){guardColdSlap064();if(active?.profile)SpeciesMoves.draw(c,w,h,active,frame(),layer)},capture(options={}){const effect=window.NativeCapture.compile(window.CAPTURE_DATA,data.spas,options);return play(effect.id,'p1',{...options,effect,context:{nativeWaitGroups:true},hold:!!options.caught})},draw,pose,cancel,preload,visualState,drawBackground,preview,idleTick(side){guardColdSlap064();return active?.preview?window.NativeVisual?.idleTick(active.sequence.visual,nativeSnivyRootProfile064(active.profile)?nativeFrame():frame(),side,active.side,active.targetSide):null},setPreviewFrame(f){if(active?.preview)active.previewFrame=clamp(+f,0,active.sequence.frames)},get speed(){return playbackSpeed},set speed(v){playbackSpeed=v===.5?.5:1},get active(){guardColdSlap064();return active},get generation(){return generation},get coverage(){return data?.coverage},timeline};\n",
+          "after": " window.MoveFX={nativeDigGround53291,nativeDigGroundReceipt53291,nativeRigidGround54440,nativeSubstituteCurrent573:cinccinoSubstitute573Current064,nativeResolvedHitCurrent5683:materialResolvedHitCurrent5683,drawAuthoredLeafVortex064,bindNativeSnivyTick064,failNativeBotta1064,failNativeTail541064,nativeTynamoRawPose064,failNativeTynamo064,nativeTynamoTargetSource064,nativeTynamoFrame064,nativeTynamoDrawDescriptor064,assertNativeScratchOwner064,failLayoutPreparation,failNative165Contact064,beforeArenaFrame,visualReadinessStatus064(){return{pending:!!slapAssetRecovery064,error:slapAssetError064,gateKey:slapAssetRecovery064?.key||null,recovery:slapAssetRecovery064?{attempts:slapAssetRecovery064.service.attempts,phase:slapAssetRecovery064.phase,attempt:slapAssetRecovery064.attempt}:null};},presentationEligibility,beginArenaFrame,presentedArenaFrame,pauseArenaFrame,markArenaActor,presentationState(){const x=active;return x?.presentationClock?{clock:x.presentationClock.snapshot(),paused:!!x.presentationPaused,completing:!!x.presentationCompleting,audio:x.presentationAudio.status?.()}:null;},play,speciesPose(side,id){guardTail541();guardColdSlap064();const x=active,r=reaction(side,id),p=r||(x?.profile&&x.side===side&&anatomicalId(id)===x.profile.species?SpeciesMoves.sample(x.profile,frame(),side,x.miss):window.PatratMoves?.idlePose(side,id)||null);try{const cycled=x?.nativeCycle536?x.nativeCycle536.pose(p,side,id):p;const held=x?.nativeCycle544546?x.nativeCycle544546.pose(cycled,side,id):cycled;const material=x?.nativeMaterialAlias543568?x.nativeMaterialAlias543568.pose(held,side,id):held;const variant=x?.nativeVariantSix064?x.nativeVariantSix064.pose(material,side,id):material;return x?.nativeZebstrika523?x.nativeZebstrika523.pose(variant,side,id):variant;}catch(value){failPresentation(x,value);throw value;}},drawSpecies(c,w,h,layer){guardColdSlap064();if(active?.profile)SpeciesMoves.draw(c,w,h,active,frame(),layer)},capture(options={}){const effect=window.NativeCapture.compile(window.CAPTURE_DATA,data.spas,options);return play(effect.id,'p1',{...options,effect,context:{nativeWaitGroups:true},hold:!!options.caught})},draw,pose,cancel,preload,visualState,drawBackground,preview,idleTick(side){guardColdSlap064();return active?.preview?window.NativeVisual?.idleTick(active.sequence.visual,nativeSnivyRootProfile064(active.profile)?nativeFrame():frame(),side,active.side,active.targetSide):null},setPreviewFrame(f){if(active?.preview)active.previewFrame=clamp(+f,0,active.sequence.frames)},get speed(){return playbackSpeed},set speed(v){playbackSpeed=v===.5?.5:1},get active(){guardColdSlap064();return active},get generation(){return generation},get coverage(){return data?.coverage},timeline};\n const native165FailureAPI064=window.MoveFX;Object.defineProperty(native165FailureAPI064,'failNative165Contact064',{value:failNative165Contact064,writable:false,configurable:false,enumerable:true});const native165FailureCap064=Object.freeze({api:native165FailureAPI064,fail:failNative165Contact064});\n"
         }
       ]
     },
@@ -1191,9 +1231,9 @@
     "rockTombFourLineage": {
       "parentCanonicalLFSHA256": "f4e3fbd89dbede23874c7040ecacad0eda1c293c1fb9416ad71e3d4d6088f92e",
       "sourceLFHashes": {
-        "species-moves.js": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e",
-        "battle-presentation.js": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e",
-        "move-fx.js": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215",
+        "species-moves.js": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52",
+        "battle-presentation.js": "c45efb87c980abc3d0884ff490bcbfda7fff5218f48e3ace63985898a7a98ae5",
+        "move-fx.js": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601",
         "finale-moves.js": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa",
         "battle-ground.js": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080",
         "battle-reactions.js": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba",
@@ -1347,7 +1387,7 @@
   },
   "actualSourceContract": {
     "relative": "tests/fixtures/liepard-protocol064/source-contract.json",
-    "canonicalLFSHA256": "df49fddbab52bd1945c08ef1035338d9e8a27269ca0441a439a2094c7e6f29d5",
+    "canonicalLFSHA256": "a1e1d936851bd23448252855e9c71539426353c91cae5790947291e5b9074b55",
     "revision": "coherent-v4-closed541-m3-tail-tynamo33-native-foe-dreamyard-floor-cut-target-under-actors-native572-local-material-defaults-native536-four-scoped-snivy33-native-playback-critical33-22-35-cut15-native-root-cut15-protected-native-clock-owned-startup-factories-cumulative-snivy30-visible-body-after-substitute-tepig52-317-five-program-four-rocktomb317-native-clock-body-eighteen-original-body-native-clock-native-background-pixel-coverage-native-roster-stable-idle-framing-observed-native-rock-particle-scale-starter-middle-native-body-receivers-bide-release-six-original-body-store-clock-source-only-consolidated-original-parts-clock18-hidden-training537-source-only-clock25-source-data-prepared-source9-controlled-native-loop-two-and553-foot-private-v10-exact-source7-proposed-private-core95-comparison-prepared-private-core127-comparison-prepared-private-core129-comparison-prepared-native-contexts130-scoped-ui-selfko-immune-dig-uproar-bide-slam-contact"
   },
   "ambientMigration": {
@@ -2155,5 +2195,385 @@
     "candidateRAWSHA256": "9879583cf2bcf3af01980c2aa9159ced4cff05ea4b547be1c02838497dc6d300",
     "candidateCompiledLFSHA256": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e",
     "scope": "Seven first-turn native positive ordinary clock admissions only. Historical232/BP58/UI13 comparison prefixes remain exact; no inverse text is executed; DOM/art/audio/release remain separate."
+  },
+  "privateDirectAlpha165Admission": {
+    "status": "STAGED_NOT_EXECUTED_NOT_ADOPTED",
+    "parentLineageCanonicalLFSHA256": "bc83b3d4f7c5c7aaa6c275d57ef0edb1d0b9fd828e7ce98543aaa3bd449bf621",
+    "parentTotalRegions": 242,
+    "newComparisonRegions": 6,
+    "changedPrograms": [
+      "species-moves.js",
+      "move-fx.js"
+    ],
+    "parentPrograms": {
+      "species-moves.js": {
+        "inverseCount": 47,
+        "inverseCanonicalJSONSHA256": "c908954ce8f353060ca0f7b1ddab61e101c929dc2de8b5d52a7866429571c47e",
+        "currentLF": {
+          "bytes": 667958,
+          "sha256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
+        }
+      },
+      "battle-presentation.js": {
+        "inverseCount": 68,
+        "inverseCanonicalJSONSHA256": "f6b363bf0470551620a586b48cfd13f5316edc377766d19d0ae6ec9604817b01",
+        "currentLF": {
+          "bytes": 828622,
+          "sha256": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e"
+        }
+      },
+      "move-fx.js": {
+        "inverseCount": 70,
+        "inverseCanonicalJSONSHA256": "016731f5b3b65dc41c90af27b1690e086614d29b7ffc00aea87a65f0af184665",
+        "currentLF": {
+          "bytes": 228623,
+          "sha256": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215"
+        }
+      },
+      "finale-moves.js": {
+        "inverseCount": 1,
+        "inverseCanonicalJSONSHA256": "cde5e793e8125d4c114318b4ba7b675a8bd17ec0dd4e08903c93281997accf19",
+        "currentLF": {
+          "bytes": 7539,
+          "sha256": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa"
+        }
+      },
+      "battle-ground.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "9784bdcae0e2faa0b7d0acf3af1d0f37bd8296461fccd2e6de83df219259322b",
+        "currentLF": {
+          "bytes": 146749,
+          "sha256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+        }
+      },
+      "battle-reactions.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "4d585db3e7050cbc8fe3e387027c4aa60faf0de1c7cee2a928048fbbe0daa7a0",
+        "currentLF": {
+          "bytes": 4717,
+          "sha256": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba"
+        }
+      },
+      "training-moves.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "cb714f27ee69422ee2198df99bbf9f5e66bf241549b979e2e4d1c21e33b8f02d",
+        "currentLF": {
+          "bytes": 44845,
+          "sha256": "fb3fec22dd8a331fb194ba60f26ec68edee3c6235689e005416863df08e8f212"
+        }
+      },
+      "pokemon-anim.js": {
+        "inverseCount": 36,
+        "inverseCanonicalJSONSHA256": "623c178147153e9ea14d009d6649847c35f514adf6800612d01ab9b8682719ec",
+        "currentLF": {
+          "bytes": 1107780,
+          "sha256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
+        }
+      },
+      "opelucid-moves.js": {
+        "inverseCount": 1,
+        "inverseCanonicalJSONSHA256": "0fa1b78eb365af46be128d7d5cc4fe27b761aec1e965f8f6531408e4c78c33f3",
+        "currentLF": {
+          "bytes": 7706,
+          "sha256": "cb3eeaeaf8b4a8e3b2b86b2399b27c6034b70d6ae79fd237e6bf78adc8fb9d51"
+        }
+      },
+      "game.js": {
+        "inverseCount": 6,
+        "inverseCanonicalJSONSHA256": "7ed04289483075f8ea857c73e99127cc3fb5c4c066335fb45c20e3251df241b6",
+        "currentLF": {
+          "bytes": 27457,
+          "sha256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
+        }
+      },
+      "double-battles.js": {
+        "inverseCount": 5,
+        "inverseCanonicalJSONSHA256": "b39b6bb303f610589b4863cb4980a3b8bbd03391d2e10ae60d8707d75982112d",
+        "currentLF": {
+          "bytes": 20902,
+          "sha256": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9"
+        }
+      },
+      "double-rules.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "56a2113256a527e77fb8f6f6456b6916f45959238b9ceb1dc6c831c2acc523f0",
+        "currentLF": {
+          "bytes": 6659,
+          "sha256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+        }
+      }
+    },
+    "runtime": {
+      "species-moves.js": {
+        "raw": {
+          "bytes": 696490,
+          "sha256": "8c3a8f4aba8e136c5aa2fdb106298762e682f9314e2adf7b1d3aa57b0f1d7e2f"
+        },
+        "LF": {
+          "bytes": 694873,
+          "sha256": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52"
+        }
+      },
+      "move-fx.js": {
+        "raw": {
+          "bytes": 230518,
+          "sha256": "cc5a0fb14111f5bb7d412decbf1462a2f602ba85dba583eaa590f4c8536ec6be"
+        },
+        "LF": {
+          "bytes": 230409,
+          "sha256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
+        }
+      }
+    },
+    "scope": "Only owned native165 graphics550/580/699 versus531, singles. Exact original image alpha, no fetch/art/bank/R6lease/GEN5 changes. Historical inverse strings are comparison-only; actual current source bytes alone execute."
+  },
+  "privateHeldThiefClockAdmission": {
+    "status": "PRIVATE_PREPARED_NATIVE_UNIT_PENDING_NO_DOM_ACCEPTANCE",
+    "parentLineageCanonicalLFSHA256": "8ca133e640e666185078fa2069c966fa3c2c06938b45b86ff0a104ac8365decb",
+    "parentTotalRegions": 248,
+    "parentPrograms": {
+      "species-moves.js": {
+        "inverseCount": 48,
+        "inverseCanonicalJSONSHA256": "9b66b069f83e06fba5845022d7eb2df9174967585f9c48db8589a97b09565639",
+        "currentLF": {
+          "bytes": 694873,
+          "sha256": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52"
+        }
+      },
+      "battle-presentation.js": {
+        "inverseCount": 68,
+        "inverseCanonicalJSONSHA256": "f6b363bf0470551620a586b48cfd13f5316edc377766d19d0ae6ec9604817b01",
+        "currentLF": {
+          "bytes": 828622,
+          "sha256": "c6ef0fb39045f9d3f0ab6b311cbc08489653493a54fca419cf427cac490b376e"
+        }
+      },
+      "move-fx.js": {
+        "inverseCount": 75,
+        "inverseCanonicalJSONSHA256": "fd60b124b6ae56447d8546bacf6b48144ce9de8dd454231f02cc1382be4ac37c",
+        "currentLF": {
+          "bytes": 230409,
+          "sha256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
+        }
+      },
+      "finale-moves.js": {
+        "inverseCount": 1,
+        "inverseCanonicalJSONSHA256": "cde5e793e8125d4c114318b4ba7b675a8bd17ec0dd4e08903c93281997accf19",
+        "currentLF": {
+          "bytes": 7539,
+          "sha256": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa"
+        }
+      },
+      "battle-ground.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "9784bdcae0e2faa0b7d0acf3af1d0f37bd8296461fccd2e6de83df219259322b",
+        "currentLF": {
+          "bytes": 146749,
+          "sha256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+        }
+      },
+      "battle-reactions.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "4d585db3e7050cbc8fe3e387027c4aa60faf0de1c7cee2a928048fbbe0daa7a0",
+        "currentLF": {
+          "bytes": 4717,
+          "sha256": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba"
+        }
+      },
+      "training-moves.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "cb714f27ee69422ee2198df99bbf9f5e66bf241549b979e2e4d1c21e33b8f02d",
+        "currentLF": {
+          "bytes": 44845,
+          "sha256": "fb3fec22dd8a331fb194ba60f26ec68edee3c6235689e005416863df08e8f212"
+        }
+      },
+      "pokemon-anim.js": {
+        "inverseCount": 36,
+        "inverseCanonicalJSONSHA256": "623c178147153e9ea14d009d6649847c35f514adf6800612d01ab9b8682719ec",
+        "currentLF": {
+          "bytes": 1107780,
+          "sha256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
+        }
+      },
+      "opelucid-moves.js": {
+        "inverseCount": 1,
+        "inverseCanonicalJSONSHA256": "0fa1b78eb365af46be128d7d5cc4fe27b761aec1e965f8f6531408e4c78c33f3",
+        "currentLF": {
+          "bytes": 7706,
+          "sha256": "cb3eeaeaf8b4a8e3b2b86b2399b27c6034b70d6ae79fd237e6bf78adc8fb9d51"
+        }
+      },
+      "game.js": {
+        "inverseCount": 6,
+        "inverseCanonicalJSONSHA256": "7ed04289483075f8ea857c73e99127cc3fb5c4c066335fb45c20e3251df241b6",
+        "currentLF": {
+          "bytes": 27457,
+          "sha256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
+        }
+      },
+      "double-battles.js": {
+        "inverseCount": 5,
+        "inverseCanonicalJSONSHA256": "b39b6bb303f610589b4863cb4980a3b8bbd03391d2e10ae60d8707d75982112d",
+        "currentLF": {
+          "bytes": 20902,
+          "sha256": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9"
+        }
+      },
+      "double-rules.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "56a2113256a527e77fb8f6f6456b6916f45959238b9ceb1dc6c831c2acc523f0",
+        "currentLF": {
+          "bytes": 6659,
+          "sha256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+        }
+      }
+    },
+    "changedPrograms": [
+      "battle-presentation.js"
+    ],
+    "newComparisonRegions": 2,
+    "parentUIInverseCount": 13,
+    "parentUIInverseCanonicalJSONSHA256": "998a94d4151de6b8f69a113fb179af28775ac7e6d81d885940472208ad4b6963",
+    "heldSpecies": [
+      510,
+      561,
+      568,
+      573
+    ],
+    "move": 168,
+    "phase": 1,
+    "variant": 1,
+    "normalGuardPreserved": true,
+    "profilesAndMapsUnchanged": true,
+    "candidateRAWSHA256": "acd29604f0551fa35f642be91e6916cbf3a3e7f09cc8f4e2698899e6e8e3ee61",
+    "candidateCompiledLFSHA256": "e40b61664955d7c6e6091256799da087bc214ec45cd22e3d57b8c2fa8a2e8b31",
+    "scope": "Only four authentic first-turn native stolen-item clocks appended after exact248 V6b comparison regions. No body/rig/mechanics/art or DOM acceptance transfer."
+  },
+  "privateCinccinoNativeRetaliateAdmission": {
+    "status": "PRIVATE_COMPOSED_NATIVE_AND_DOM_PENDING_NOT_ADOPTED",
+    "parentLineageCanonicalLFSHA256": "4436afa368cac9d3c385cc1bc0bc8d534e50339d123614c8f80881f9a69943ba",
+    "parentTotalRegions": 250,
+    "parentPrograms": {
+      "species-moves.js": {
+        "inverseCount": 48,
+        "inverseCanonicalJSONSHA256": "9b66b069f83e06fba5845022d7eb2df9174967585f9c48db8589a97b09565639",
+        "currentLF": {
+          "bytes": 694873,
+          "sha256": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52"
+        }
+      },
+      "battle-presentation.js": {
+        "inverseCount": 70,
+        "inverseCanonicalJSONSHA256": "5674cf1cbff04bb1547553b1ea3840dec63853a804917949d50f1dd39a97ec34",
+        "currentLF": {
+          "bytes": 833485,
+          "sha256": "e40b61664955d7c6e6091256799da087bc214ec45cd22e3d57b8c2fa8a2e8b31"
+        }
+      },
+      "move-fx.js": {
+        "inverseCount": 75,
+        "inverseCanonicalJSONSHA256": "fd60b124b6ae56447d8546bacf6b48144ce9de8dd454231f02cc1382be4ac37c",
+        "currentLF": {
+          "bytes": 230409,
+          "sha256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
+        }
+      },
+      "finale-moves.js": {
+        "inverseCount": 1,
+        "inverseCanonicalJSONSHA256": "cde5e793e8125d4c114318b4ba7b675a8bd17ec0dd4e08903c93281997accf19",
+        "currentLF": {
+          "bytes": 7539,
+          "sha256": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa"
+        }
+      },
+      "battle-ground.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "9784bdcae0e2faa0b7d0acf3af1d0f37bd8296461fccd2e6de83df219259322b",
+        "currentLF": {
+          "bytes": 146749,
+          "sha256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+        }
+      },
+      "battle-reactions.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "4d585db3e7050cbc8fe3e387027c4aa60faf0de1c7cee2a928048fbbe0daa7a0",
+        "currentLF": {
+          "bytes": 4717,
+          "sha256": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba"
+        }
+      },
+      "training-moves.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "cb714f27ee69422ee2198df99bbf9f5e66bf241549b979e2e4d1c21e33b8f02d",
+        "currentLF": {
+          "bytes": 44845,
+          "sha256": "fb3fec22dd8a331fb194ba60f26ec68edee3c6235689e005416863df08e8f212"
+        }
+      },
+      "pokemon-anim.js": {
+        "inverseCount": 36,
+        "inverseCanonicalJSONSHA256": "623c178147153e9ea14d009d6649847c35f514adf6800612d01ab9b8682719ec",
+        "currentLF": {
+          "bytes": 1107780,
+          "sha256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
+        }
+      },
+      "opelucid-moves.js": {
+        "inverseCount": 1,
+        "inverseCanonicalJSONSHA256": "0fa1b78eb365af46be128d7d5cc4fe27b761aec1e965f8f6531408e4c78c33f3",
+        "currentLF": {
+          "bytes": 7706,
+          "sha256": "cb3eeaeaf8b4a8e3b2b86b2399b27c6034b70d6ae79fd237e6bf78adc8fb9d51"
+        }
+      },
+      "game.js": {
+        "inverseCount": 6,
+        "inverseCanonicalJSONSHA256": "7ed04289483075f8ea857c73e99127cc3fb5c4c066335fb45c20e3251df241b6",
+        "currentLF": {
+          "bytes": 27457,
+          "sha256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
+        }
+      },
+      "double-battles.js": {
+        "inverseCount": 5,
+        "inverseCanonicalJSONSHA256": "b39b6bb303f610589b4863cb4980a3b8bbd03391d2e10ae60d8707d75982112d",
+        "currentLF": {
+          "bytes": 20902,
+          "sha256": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9"
+        }
+      },
+      "double-rules.js": {
+        "inverseCount": 2,
+        "inverseCanonicalJSONSHA256": "56a2113256a527e77fb8f6f6456b6916f45959238b9ceb1dc6c831c2acc523f0",
+        "currentLF": {
+          "bytes": 6659,
+          "sha256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+        }
+      }
+    },
+    "newComparisonRegions": 2,
+    "changedPrograms": [
+      "battle-presentation.js"
+    ],
+    "species": 573,
+    "move": 514,
+    "nativeRounds": [
+      2,
+      3
+    ],
+    "bodyAndEffectsUnchanged": true,
+    "parentUIInverseCount": 13,
+    "parentUIInverseCanonicalJSONSHA256": "998a94d4151de6b8f69a113fb179af28775ac7e6d81d885940472208ad4b6963",
+    "runtimeProof": {
+      "bytes": 837766,
+      "sha256": "8e78b7db89466375e1c0be38b4ca6ec7d8e6282ccc44bb8d539abec3509b86d1"
+    },
+    "sourceStaticProof": {
+      "bytes": 498,
+      "sha256": "8543ac0ed0a1829162b16a0e78cc783b7dc3668d5cf5a7532c0798ea12be5fc9"
+    },
+    "nativeExecution": "PENDING_ROOT_WHOLE32_UNIT",
+    "DOM": "PENDING"
   }
 }

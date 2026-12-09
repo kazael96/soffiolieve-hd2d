@@ -9,8 +9,8 @@
   },
   "expectedCore8": {
     "battle-presentation.js": {
-      "canonicalLFBytes": 820930,
-      "canonicalLFSHA256": "b603d077f57536275fd4d234b0acc934762c62db966cffb752183f069b5e520a"
+      "canonicalLFBytes": 837763,
+      "canonicalLFSHA256": "c45efb87c980abc3d0884ff490bcbfda7fff5218f48e3ace63985898a7a98ae5"
     },
     "double-battles.js": {
       "canonicalLFBytes": 20902,
@@ -25,16 +25,16 @@
       "canonicalLFSHA256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
     },
     "move-fx.js": {
-      "canonicalLFBytes": 228623,
-      "canonicalLFSHA256": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215"
+      "canonicalLFBytes": 230409,
+      "canonicalLFSHA256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
     },
     "pokemon-anim.js": {
       "canonicalLFBytes": 1107780,
       "canonicalLFSHA256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
     },
     "species-moves.js": {
-      "canonicalLFBytes": 667958,
-      "canonicalLFSHA256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
+      "canonicalLFBytes": 694873,
+      "canonicalLFSHA256": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52"
     },
     "battle-ui.js": {
       "canonicalLFBytes": 70984,
@@ -338,8 +338,8 @@
     },
     {
       "relative": "species-moves.js",
-      "canonicalLFBytes": 667958,
-      "canonicalLFSHA256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
+      "canonicalLFBytes": 694873,
+      "canonicalLFSHA256": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52"
     },
     {
       "relative": "tepig-moves.js",
@@ -418,13 +418,13 @@
     },
     {
       "relative": "battle-presentation.js",
-      "canonicalLFBytes": 820930,
-      "canonicalLFSHA256": "b603d077f57536275fd4d234b0acc934762c62db966cffb752183f069b5e520a"
+      "canonicalLFBytes": 837763,
+      "canonicalLFSHA256": "c45efb87c980abc3d0884ff490bcbfda7fff5218f48e3ace63985898a7a98ae5"
     },
     {
       "relative": "move-fx.js",
-      "canonicalLFBytes": 228623,
-      "canonicalLFSHA256": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215"
+      "canonicalLFBytes": 230409,
+      "canonicalLFSHA256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
     },
     {
       "relative": "pokemon-anim.js",

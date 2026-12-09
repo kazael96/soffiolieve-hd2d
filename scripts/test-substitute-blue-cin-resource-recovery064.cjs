@@ -64,5 +64,5 @@ async function run(options){const caseId=options.caseId||'550-164',side=options.
  finally{cleanup=await closeOwned(browser,browserServer);if(context)await context.close().catch(()=>{});if(server)await new Promise(r=>server.close(r));save('cleanup.json',cleanup);for(const q of pins.values())verify(q);}
  assert.equal(cleanup.result,'PASS','Owned browser cleanup');if(primary)throw primary;return result;
 }
-module.exports={run};
+module.exports={run,program064,buildPacket064};
 if(require.main===module){const options={};const names={'repo':'repo','candidate':'candidate','out':'out','side':'side','case-id':'caseId','fault':'fault','browser':'browser','playwright':'playwright','private-source-manifest':'privateSourceManifest'};for(const arg of process.argv.slice(2)){const i=arg.indexOf('=');assert(i>2&&arg.startsWith('--'),'Use --name=value');const key=arg.slice(2,i);assert(Object.hasOwn(names,key),'Unknown argument '+key);assert(!Object.hasOwn(options,names[key]),'Duplicate argument '+key);options[names[key]]=arg.slice(i+1);}assert(options.candidate&&options.out&&['p1','p2'].includes(options.side),'Required candidate/out/side');run(options).then(()=>console.log('PASS portable blue-cin '+options.side+' '+(options.fault||'default')),error=>{console.error(error);process.exitCode=1;});}

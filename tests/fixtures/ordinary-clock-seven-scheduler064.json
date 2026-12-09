@@ -23,8 +23,8 @@
   },
   "newTest": {
     "file": "ordinary-clock-seven064.test.cjs",
-    "canonicalLFBytes": 16765,
-    "canonicalLFSHA256": "8146ccf092366b1f32b19929f84331e04ad188f3d5852df0c57d9a4c8cb28db7",
+    "canonicalLFBytes": 32493,
+    "canonicalLFSHA256": "35e961ec3883e9e0d7c8320fd43e6ec3d1461957944e124c8704c4bac4703565",
     "callbacks": 1
   },
   "oldFiles": 466,
