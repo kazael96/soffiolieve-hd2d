@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "scope": "One whole original ordinary rig file becomes an independent ordinary owner; never split paired native541, alter old callback bodies, add memory limits or increase deadlines",
+  "beforeLF": {
+    "bytes": 16672,
+    "sha256": "8a93d58a13c7af9b4b382c9ac49c2b9db594ae4a21a06615de229f99d69ece33"
+  },
+  "currentLF": {
+    "bytes": 17825,
+    "sha256": "6394d9374b014070f512f117002aa38167ace02655399d666120aa58b67f8f0d"
+  },
+  "operation": {
+    "before": "",
+    "after": "\n// CPU-heavy original rig file is kept whole in a separate ordinary owner.\n// The original paired native541 owner and all its flags stay untouched.\nfunction nativeRigIndependentOwner133064(files,options={}){\n const before=battlePresentationBoundedUnitStages064(files,options),selected=files.filter(f=>f.split(/[\\\\/]/).at(-1)==='minccino-slap-rig064.test.cjs');\n if(!selected.length)return before;\n if(selected.length!==1)throw Error('Ambiguous native rig133 basename');\n const file=selected[0],owners=before.filter(q=>q[2].includes(file));\n if(owners.length!==1||!/^unit-\\d+-of-\\d+$/.test(owners[0][0]))throw Error('Native rig133 needs exactly one ordinary owner');\n const owner=owners[0],flags=owner[2].filter(a=>!a.endsWith('.test.cjs'));\n const after=before.flatMap(q=>{if(q!==owner)return[q];const args=q[2].filter(a=>a!==file);return args.some(a=>a.endsWith('.test.cjs'))?[[q[0],q[1],args]]:[];});\n return [...after,['unit-minccino-slap-rig064',owner[1],[...flags,file]]];\n}\nObject.defineProperty(nativeRigIndependentOwner133064,'beforeNativeRig064',{value:battlePresentationBoundedUnitStages064});\nmodule.exports=nativeRigIndependentOwner133064;\n"
+  },
+  "beforeRawSHA256": "8a93d58a13c7af9b4b382c9ac49c2b9db594ae4a21a06615de229f99d69ece33",
+  "currentRawSHA256": "6394d9374b014070f512f117002aa38167ace02655399d666120aa58b67f8f0d",
+  "files": 466,
+  "unitOwners": 92,
+  "CLI": 133,
+  "Node": 2614,
+  "Python": 96,
+  "owner": "unit-minccino-slap-rig064"
+}

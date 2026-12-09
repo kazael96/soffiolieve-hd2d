@@ -5,10 +5,11 @@ test('reviewed original-part bodies and untouched repertoire raster oracles 2',a
  assert(global.gc,'Dedicated bounded owner requires expose-gc');const raw=fs.readFileSync(path.join(__dirname,'fixtures/eighteen-body064/rgba-2.json'),'utf8');assert.equal(sha(raw.replace(/\r\n/g,'\n')),'226dd30679d8e24bfd8a13bf4ffb3f557a0dc4be6896315a745bb7d3c5db600b');const fixture=JSON.parse(raw);assert.equal(fixture.rows.length,322);const ownedOracle=require(path.join(__dirname,'helpers/eighteen-body197-reviewed-oracle.cjs')).load(2,fixture,raw);
  const c=require(path.join(repo,'tests/helpers/finale-moves-host.cjs')).setup({withoutEmboar:true,sourceRoot});c.document={createElement(tag){assert.equal(tag,'canvas');return C.createCanvas(1,1);}};c.RuntimeAssets={json:async rel=>read(path.join(site,rel)),image:async rel=>{const im=await C.loadImage(fs.readFileSync(path.join(site,rel)));Object.defineProperties(im,{naturalWidth:{get:()=>im.width},naturalHeight:{get:()=>im.height}});return im;}};
  vm.runInContext(require('./helpers/native-r6-source-comparator064.cjs').readActual(path.join(sourceRoot,'pokemon-anim.js')),c);const monster=fs.readFileSync(path.join(sourceRoot,'game.js'),'utf8').split(/\r?\n/).find(s=>s.startsWith('function monster('));assert(monster);c.battleImages={};c.performance={now:()=>0};c.Image=function(){throw Error('No silent static fallback');};vm.runInContext(monster,c);
+ const rasterCheckpoint064=require('./helpers/bounded-raster-checkpoint064.cjs')();
  const R=c.ROM_SPRITE_ANIM,original=R.draw;let drawn=0,total=0,targetFrames=0,neighbourFrames=0;R.draw=function(...a){const result=original.apply(this,a);assert.equal(result,true);drawn++;return result;};const seen=new Set();let activeRasterCanvas064=null;try{
  for(const row of fixture.rows){const key=[row.species,row.id,row.side].join('/');assert(!seen.has(key));seen.add(key);assert(fixture.species.includes(row.species));const back=row.side==='p1';await R.prepare([{id:row.species,back}],{gate:false});const profile=c.SpeciesMoves.select(row.species,row.id);assert.deepEqual(JSON.parse(JSON.stringify(profile)),row.profile);const canvas=C.createCanvas(192,160),ctx=canvas.getContext('2d'),hashes=[];activeRasterCanvas064=canvas;
   for(const expected of ownedOracle.frames(row)){const f=expected.frame,pose=c.SpeciesMoves.sample(profile,f,row.side,false);ctx.clearRect(0,0,192,160);const count=drawn;c.monster(ctx,row.name,96,148,1,back,f,row.species,{speciesPose:pose});assert.equal(drawn,count+1);const rgba=ctx.getImageData(0,0,192,160).data,bounds=Array.from(R.alphaBounds(rgba,192,160));assert.deepEqual(bounds,expected.bounds);assert(bounds[0]>0&&bounds[1]>0&&bounds[2]<192&&bounds[3]<160);const digest=sha(rgba);assert.equal(digest,expected.rgbaSHA256,'Reviewed current raster '+key+'/'+f);hashes.push(digest);total++;if(row.target)targetFrames++;else neighbourFrames++;if(total%32===0){await new Promise(setImmediate);assert(process.memoryUsage().rss<=419430400,'Original RSS400MiB');}}
-  if(row.target){assert.equal(row.frames.length,127);assert.equal(hashes[0],hashes.at(-1));assert(new Set(hashes).size>1,'Original static body defect must remain fixed');}else assert.equal(row.frames.length,16);canvas.width=canvas.height=1;activeRasterCanvas064=null;global.gc();await new Promise(setImmediate);assert(process.memoryUsage().rss<=419430400,'Original RSS400MiB');
+  if(row.target){assert.equal(row.frames.length,127);assert.equal(hashes[0],hashes.at(-1));assert(new Set(hashes).size>1,'Original static body defect must remain fixed');}else assert.equal(row.frames.length,16);canvas.width=canvas.height=1;activeRasterCanvas064=null;await rasterCheckpoint064();
  }
  assert.equal(total,6484);assert.equal(drawn,total);assert.equal(targetFrames,1524);assert.equal(neighbourFrames,4960);ownedOracle.finish();
  }finally{R.draw=original;for(const key of Object.keys(R.cache))delete R.cache[key];R.setCacheLimits({bankBytes:0,bankEntries:0,layerBytes:0,layerEntries:0});if(activeRasterCanvas064)activeRasterCanvas064.width=activeRasterCanvas064.height=1;activeRasterCanvas064=null;}
@@ -39,7 +40,8 @@ test('Dewott502 original MAP1 local raster consumes33 real attacks and13 native 
  const point=(m,p)=>[m[0]*p[0]+m[2]*p[1]+m[4],m[1]*p[0]+m[3]*p[1]+m[5]],nativePoint=(r,p)=>point(r.matrix,[p[0]-r.row[1],p[1]-r.row[2]]);
  const close=(a,b,message)=>{assert.equal(a.length,b.length);for(let n=0;n<a.length;n++){const valid=Math.abs(a[n]-b[n])<1e-4;if(!valid)assert(valid,message+' '+JSON.stringify({a,b}));}};
  const restMatrix=r=>{const m=r.matrix,x=r.row[1],y=r.row[2];return[m[0],m[1],m[2],m[3],m[4]-m[0]*x-m[2]*y,m[5]-m[1]*x-m[3]*y];};
- const yieldProfile=async()=>{paintCalls=[];global.gc();await new Promise(setImmediate);assert(process.memoryUsage().rss<=419430400,'Original RSS400MiB');};
+ const boundedCheckpoint064=require('./helpers/bounded-raster-checkpoint064.cjs')();
+ const yieldProfile=async()=>{paintCalls=[];await boundedCheckpoint064();};
  function draw(a,side,f=0){
   const view=side==='p1'?'back':'front',v=F.views[view],bank=banks[view];assert.equal(R.cache['502-'+view],bank);const native=Array.from(R.batches(bank.data,0,1));assert.equal(native.length,v.rows.length);
   ctx.clearRect(0,0,192,160);paintCalls=[];const count=originalCalls;c.monster(ctx,'Dewott',96,148,1,side==='p1',f,502,{speciesPose:a});assert.equal(originalCalls,count+1);rasterDraws++;
@@ -122,7 +124,8 @@ test('Watchog505 native MAP0 raster consumes38 exact real variants and13 legitim
  const point=(m,p)=>[m[0]*p[0]+m[2]*p[1]+m[4],m[1]*p[0]+m[3]*p[1]+m[5]],nativePoint=(r,p)=>point(r.matrix,[p[0]-r.row[1],p[1]-r.row[2]]);
  const close=(a,b,message)=>{assert.equal(a.length,b.length);for(let n=0;n<a.length;n++){const valid=Math.abs(a[n]-b[n])<1e-4;if(!valid)assert(valid,message+' '+JSON.stringify({a,b}));}};
  const restMatrix=r=>{const m=r.matrix,x=r.row[1],y=r.row[2];return[m[0],m[1],m[2],m[3],m[4]-m[0]*x-m[2]*y,m[5]-m[1]*x-m[3]*y];};
- const yieldProfile=async()=>{paintCalls=[];global.gc();await new Promise(setImmediate);assert(process.memoryUsage().rss<=419430400,'Original RSS400MiB');};
+ const boundedCheckpoint064=require('./helpers/bounded-raster-checkpoint064.cjs')();
+ const yieldProfile=async()=>{paintCalls=[];await boundedCheckpoint064();};
  function draw(a,side,f=0){
   const view=side==='p1'?'back':'front',v=F.views[view],bank=banks[view];assert.equal(R.cache['505-'+view],bank);const native=Array.from(R.batches(bank.data,0,0));assert.equal(native.length,v.rows.length);
   ctx.clearRect(0,0,192,160);paintCalls=[];const count=originalCalls;c.monster(ctx,'Watchog',96,148,1,side==='p1',f,505,{speciesPose:a});assert.equal(originalCalls,count+1);rasterDraws++;
@@ -239,7 +242,8 @@ test('Purrloin509 native MAP1 consumes32 catalog profiles plus genuine Snatchpha
  const point=(m,p)=>[m[0]*p[0]+m[2]*p[1]+m[4],m[1]*p[0]+m[3]*p[1]+m[5]],nativePoint=(r,p)=>point(r.matrix,[p[0]-r.row[1],p[1]-r.row[2]]);
  const close=(a,b,message)=>{assert.equal(a.length,b.length);for(let n=0;n<a.length;n++){const valid=Math.abs(a[n]-b[n])<1e-4;if(!valid)assert(valid,message+' '+JSON.stringify({a,b}));}};
  const restMatrix=r=>{const m=r.matrix,x=r.row[1],y=r.row[2];return[m[0],m[1],m[2],m[3],m[4]-m[0]*x-m[2]*y,m[5]-m[1]*x-m[3]*y];};
- const yieldProfile=async()=>{paintCalls=[];global.gc();await new Promise(setImmediate);assert(process.memoryUsage().rss<=419430400,'Original RSS400MiB');};
+ const boundedCheckpoint064=require('./helpers/bounded-raster-checkpoint064.cjs')();
+ const yieldProfile=async()=>{paintCalls=[];await boundedCheckpoint064();};
  function draw(a,side,f=0){
   const view=side==='p1'?'back':'front',v=F.views[view],bank=banks[view];assert.equal(R.cache['509-'+view],bank);const native=Array.from(R.batches(bank.data,0,1));assert.equal(native.length,v.rows.length);
   ctx.clearRect(0,0,192,160);paintCalls=[];const count=originalCalls;c.monster(ctx,'Purrloin',96,148,1,side==='p1',f,509,{speciesPose:a});assert.equal(originalCalls,count+1);rasterDraws++;
@@ -391,7 +395,8 @@ test('Pansage511 Pansear513 Panpour515 original material consumes96 exact profil
  const R=c.ROM_SPRITE_ANIM,work=canvas(192,160),ctx=work.getContext('2d'),material=canvas(192,160),mx=material.getContext('2d'),originalDraw=R.draw,originalPaint=ctx.drawImage,neutralByView=new Map(),moving=new Set();let drawn=0,paintCalls=[],total=0,jointChecks=0,attackDraws=0,reactionDraws=0,neutralReferences=0,profileViews=0,reactionViews=0,protected317Keys=0,optionalGraphicChecks=0,methodScopeRejections=0,profileDeclines=0;
  R.draw=function(...a){const ok=originalDraw.apply(this,a);assert.equal(ok,true,'Actual original R6 draw');drawn++;return ok;};ctx.drawImage=function(...a){const m=this.getTransform();paintCalls.push({bitmap:a[0],left:a[1],top:a[2],matrix:[m.a,m.b,m.c,m.d,m.e,m.f]});return originalPaint.apply(this,a);};
  const layouts={p1:{height:180,w:1000,h:650},p2:{height:150,w:1000,h:650}},keysFor=n=>[...new Set(F.fractions.map(t=>Math.round(t*n)))];
- const checkpoint=async()=>{paintCalls=[];global.gc();await new Promise(setImmediate);assert(process.memoryUsage().rss<=419430400,'Original RSS400MiB');};
+ const boundedCheckpoint064=require('./helpers/bounded-raster-checkpoint064.cjs')();
+ const checkpoint=async()=>{paintCalls=[];await boundedCheckpoint064();};
  const point=(m,p)=>[m[0]*p[0]+m[2]*p[1]+m[4],m[1]*p[0]+m[3]*p[1]+m[5]],restMatrix=r=>{const m=r.matrix,x=r.row[1],y=r.row[2];return[m[0],m[1],m[2],m[3],m[4]-m[0]*x-m[2]*y,m[5]-m[1]*x-m[3]*y];},nativePoint=(r,p)=>point(r.matrix,[p[0]-r.row[1],p[1]-r.row[2]]);
 function close(a,b,label){assert.equal(a.length,b.length);for(let i=0;i<a.length;i++){const valid=Math.abs(a[i]-b[i])<1e-4;if(!valid)assert(valid,label+' '+JSON.stringify({a,b}));}}
  function capture(t,v,side,pose,f){const bank=R.cache[t.species+'-'+(side==='p1'?'back':'front')];assert(bank?.ready);const batches=Array.from(R.batches(bank.data,0,0));ctx.clearRect(0,0,192,160);paintCalls=[];const count=drawn;c.monster(ctx,t.name,96,148,1,side==='p1',f,t.species,{speciesPose:pose});assert.equal(drawn,count+1);assert.equal(paintCalls.length,batches.length);assert.equal(batches.length,v.rows.length);const records=new Map();for(let i=0;i<batches.length;i++){const {r,pf,f:child}=batches[i][0];assert.equal(pf[0],0);assert.deepEqual(Array.from(pf.slice(2)),[0,4096,4096,0,0]);assert.deepEqual(Array.from(child.slice(2)),[0,4096,4096,0,0]);assert(!records.has(r[0]));records.set(r[0],{...paintCalls[i],row:Array.from(r)});}const rgba=ctx.getImageData(0,0,192,160).data,bounds=Array.from(R.alphaBounds(rgba,192,160)||[]);assert.equal(bounds.length,4);assert(bounds[0]>0&&bounds[1]>0&&bounds[2]<192&&bounds[3]<160,'Whole local body margins '+JSON.stringify({id:t.species,side,frame:f}));total++;return{rgba,hash:sha(rgba),bounds,records};}
@@ -524,7 +529,8 @@ function joints(result,neutral,sid,side){
 }
 
  const layouts={p1:{x:200,y:550,height:180,w:1000,h:650},p2:{x:750,y:420,height:150,w:1000,h:650}},neutrals={},markers={522:'blitzle522Body064',525:'boldore525Body064',527:'woobat527Body064'},moving=new Set(),openStatus=[],fixedStatus=[],kinds=new Set();let attackViews=0,reactionViews=0,flightViews=0,fullRockFrames=0;
- const yieldProfile=async()=>{paintCalls=[];global.gc();await new Promise(setImmediate);assert(process.memoryUsage().rss<=419430400,'Original RSS400MiB');};
+ const boundedCheckpoint064=require('./helpers/bounded-raster-checkpoint064.cjs')();
+ const yieldProfile=async()=>{paintCalls=[];await boundedCheckpoint064();};
  const worldRecord=(p,f,side)=>{const w=plain(c.SpeciesMoves.pose(p,f,side,side,false,layouts));assert(w&&w.speciesPose);w.speciesPose=strip(w.speciesPose);for(const[k,v]of Object.entries(w))if(typeof v==='number')assert(Number.isFinite(v),'Finite unchanged numeric world '+k);return w;};
  const checkProfile=p=>F.profiles.concat(F.protectedFlightContexts).some(e=>Object.keys(p).length===e.profileFields.length&&e.profileFields.every(k=>Object.hasOwn(p,k)&&p[k]===e.profile[k]));
  function checkAttackGuards(p,entry,side){

@@ -239,7 +239,18 @@ jobs:
           $qaBrowser = (node -p "require('playwright').chromium.executablePath()").Trim()
           if (!(Test-Path -LiteralPath $qaPython -PathType Leaf) -or !(Test-Path -LiteralPath $qaBrowser -PathType Leaf)) { throw 'Missing resolved owner executable' }
           python --version
-          & $qaBrowser --version
+          # Match the sandbox read/execute permissions required by downloaded Chrome.
+          # Scope the ACL to this runner's versioned browser folder only.
+          $qaBrowserRoot = Split-Path -Parent (Split-Path -Parent $qaBrowser)
+          $qaBrowserCache = Join-Path $env:LOCALAPPDATA 'ms-playwright'
+          if (!$qaBrowserRoot.StartsWith($qaBrowserCache + [IO.Path]::DirectorySeparatorChar, [StringComparison]::OrdinalIgnoreCase)) { throw 'Unexpected isolated browser root' }
+          icacls.exe $qaBrowserRoot /grant '*S-1-15-2-1:(OI)(CI)(RX)' /T
+          if ($LASTEXITCODE -ne 0) { throw 'Cannot prepare sandbox read/execute permissions' }
+          # Windows Chrome does not provide a console-only --version invocation.
+          # Read version metadata without launching an unowned browser.
+          $qaBrowserInfo = (Get-Item -LiteralPath $qaBrowser).VersionInfo
+          if ([string]::IsNullOrWhiteSpace($qaBrowserInfo.FileVersion)) { throw 'Missing isolated browser version metadata' }
+          Write-Output ('Isolated Chromium file version: ' + $qaBrowserInfo.FileVersion)
           "TAIL541_PYTHON=$qaPython" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
           "TAIL541_BROWSER=$qaBrowser" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
       - name: Check actual541 original commands in desktop at x1

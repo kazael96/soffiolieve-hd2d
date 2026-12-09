@@ -148,3 +148,18 @@ function battlePresentationBoundedUnitStages064(files,options={}){
  return [...pruned,['unit-battle-presentation064',owner[1],['--expose-gc','--max-old-space-size=400','--test',isolationFlag(options.nodeVersion),'--test-concurrency=1',file]]];
 }
 module.exports=battlePresentationBoundedUnitStages064;
+
+// CPU-heavy original rig file is kept whole in a separate ordinary owner.
+// The original paired native541 owner and all its flags stay untouched.
+function nativeRigIndependentOwner133064(files,options={}){
+ const before=battlePresentationBoundedUnitStages064(files,options),selected=files.filter(f=>f.split(/[\\/]/).at(-1)==='minccino-slap-rig064.test.cjs');
+ if(!selected.length)return before;
+ if(selected.length!==1)throw Error('Ambiguous native rig133 basename');
+ const file=selected[0],owners=before.filter(q=>q[2].includes(file));
+ if(owners.length!==1||!/^unit-\d+-of-\d+$/.test(owners[0][0]))throw Error('Native rig133 needs exactly one ordinary owner');
+ const owner=owners[0],flags=owner[2].filter(a=>!a.endsWith('.test.cjs'));
+ const after=before.flatMap(q=>{if(q!==owner)return[q];const args=q[2].filter(a=>a!==file);return args.some(a=>a.endsWith('.test.cjs'))?[[q[0],q[1],args]]:[];});
+ return [...after,['unit-minccino-slap-rig064',owner[1],[...flags,file]]];
+}
+Object.defineProperty(nativeRigIndependentOwner133064,'beforeNativeRig064',{value:battlePresentationBoundedUnitStages064});
+module.exports=nativeRigIndependentOwner133064;

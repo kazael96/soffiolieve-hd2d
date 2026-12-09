@@ -1,7 +1,7 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),F=require('../fixtures/windows-deep-workflow064.json');
 const repo=path.resolve(__dirname,'../..'),lf=s=>s.replace(/\r\n/g,'\n'),sha=s=>crypto.createHash('sha256').update(s).digest('hex');
-assert.equal(sha(lf(fs.readFileSync(path.join(__dirname,'../fixtures/windows-deep-workflow064.json'),'utf8'))),'c99906e5f39fe03db5672d832fa099274bab23167a8d801dd95ff398a90732c0','Exact current workflow/runtime provenance fixture');
+assert.equal(sha(lf(fs.readFileSync(path.join(__dirname,'../fixtures/windows-deep-workflow064.json'),'utf8'))),'908bb6a1f9c7fb034c5c36398bf19d6bbe2574a04f7f53b89b52c3e4d6788c3f','Exact current workflow/runtime provenance fixture');
 function job(text,name){const m=text.match(new RegExp('^  '+name+':\\n([\\s\\S]*?)(?=^  [A-Za-z_][\\w-]*:|$(?![\\s\\S]))','m'));assert(m,'Windows workflow missing job '+name);return m[1];}
 function shape(text,name){
  const producer=name==='qa.yml'?'regression':'build',source=job(text,producer),deep=job(text,'deep-windows');

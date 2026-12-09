@@ -17,6 +17,9 @@ function resourceFault(f){
  c.ROM_SPRITE_ANIM.prepare=function(keys,options){prepareCalls.push({keys:[...keys],options});return prepare.call(this,keys,options);};
  c.RuntimeAssets.json=async src=>{requests.push({type:'json',src,broken});if(broken)throw Error('G7 temporary resource unavailable');return bank.data;};
  c.RuntimeAssets.image=async src=>{requests.push({type:'image',src,broken});if(broken)throw Error('G7 temporary resource unavailable');return bank.image;};
+ // Keep the native-bank fault scoped to native assets. Original FX/background
+ // PNGs follow their verified real decoder, outside native request counters.
+ require('../bounded-effect-png-protocol064.cjs')(c,{loadProgram:file=>L.run(c,file)});
  function removeBank(){delete c.ROM_SPRITE_ANIM.cache[key];}
  function restoredArrival(){broken=false;c.ROM_SPRITE_ANIM.cache[key]=bank;}
  function emit(name){for(const fn of listeners.get(name)||[])fn();}
