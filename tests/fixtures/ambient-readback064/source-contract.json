@@ -5,11 +5,11 @@
   "programs": {
     "renderer": {
       "file": "pokemon-anim.js",
-      "canonicalLFSHA256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+      "canonicalLFSHA256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
     },
     "species": {
       "file": "species-moves.js",
-      "canonicalLFSHA256": "2e411d32fc885699392caf937952bc2d06e45d02c76545dfbc025b887b3691ca"
+      "canonicalLFSHA256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
     },
     "diorama": {
       "file": "battle-diorama.js",

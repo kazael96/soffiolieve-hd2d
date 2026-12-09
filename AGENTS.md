@@ -1,3 +1,23 @@
+## Comandi ordinari e contesti nativi 131
+
+La UI delega i comandi ordinari al metodo effettivo della sessione; i controlli stretti su Azzardo e Baraonda si applicano quando esiste il relativo contesto privato. Una regressione precedente riproduceva il blocco dei comandi ordinari. Passano ora 34 callback canonici: dieci su dispatch e cambio sessione, sei sulla catena dei sorgenti e diciotto su proiezioni, proprietari e unwind. I test delle immagini decodificano le PNG originali verificate e notificano il caricamento al vero RuntimeAssets, senza immagini fittizie riuscite.
+
+Restano 228 regioni principali di confronto; le 13 UI conservano tutte le 12 precedenti. I tre nuovi callback portano l'atteso a 2610 Node, con 466 file, 91 proprietari unitari, 132 fasi CLI e 96 Python invariati. Questi risultati mirati non attestano suite completa, playback, ascolto o specie intere: le 28 specie e Blue699 restano aperte. La nuova candidata e la relativa suite completa devono ancora essere prodotte. Per contenere lo spazio, C32 viene predisposta all'archiviazione ricostruibile prima di sostituirla; C27 resta l'ultima verificata, C31 il confronto necessario e C04 la base obbligatoria. Nessuna pubblicazione è attestata.
+
+Provenienza: `outputs/ci064green/native-contexts131-canonical-green-root-v1.json`. Le sezioni seguenti conservano i risultati e i limiti storici.
+
+## Contesti nativi 130 e regressioni mirate
+
+Il consolidamento comprende otto programmi, con 228 regioni principali e 12 UI di confronto; tutte le 173 regioni principali e le sei UI precedenti restano identiche nei rispettivi prefissi. I testi storici servono soltanto ai confronti, mai alla compilazione. Restano invariati simulatore GEN5, dati nativi e i 626 oracoli raster precedenti.
+
+La qualifica privata passa 119 callback nei sette file originali completi e due replay Chrome invisibili delle tre fasi reali di Pazienza532/117, sui due lati. Le 134 PNG dei replay sono RAW identiche alle sequenze già esaminate; le prove correnti hanno gli entry point direttamente nei pin. La gestualità nuova di Pazienza e il relativo adattatore delle parti condividono la stessa ricevuta privata dell'attaccante corrente: fuori dall'azione posseduta rimane il raster precedente. Il corpo di Gothita574/3 si avvicina al bersaglio secondo i colpi effettivi. Le altre correzioni consolidate conservano i propri contesti e limiti registrati, senza accettazione automatica di specie intere.
+
+Le fixture caricano realmente le texture originali degli effetti tramite RuntimeAssets.image. I contatori degli atlanti dei Pokémon restano distinti; il preloading esplicito nei test di clock caldo non certifica recupero da rete fredda. SOURCE9 conserva intatti i tre pacchetti RAW e tutti i 3.715 disegni di riferimento: il nuovo adattatore trasporta soltanto cinque tuple sorgente verso gli endpoint ammessi, con controlli negativi sui metadati.
+
+Il registro resta 466 file di test, 91 proprietari unitari, un builder e 40 runtime: 132 fasi CLI, 2607 callback Node e 96 test Python attesi. Sono da eseguire le verifiche canoniche, la nuova candidata consolidata e la suite completa della candidata esatta. C32 resta congelata sulla revisione precedente; i sorgenti sono ora successivi alla build. Tutte le 28 specie e la forma Blue699 restano aperte per i rispettivi contesti, lacune artistiche, comandi effettivi, playback normale/lento e ascolto. Il limite RSS Linux della coppia native541 resta un FAIL noto; non alzare budget o omettere il controllo. Nessuna pubblicazione è attestata.
+
+Provenienza locale: `outputs/ci064green/native-contexts130-qualified-targets-root-v1/closure.json` e `outputs/ci064green/native-contexts130-canonical-adoption-root-v1`. I risultati precedenti sotto rimangono storici.
+
 ## C32: suite conservata e correzioni QA mirate
 
 La candidata C32 `41dec8d24c4641a0` conserva il risultato completo R2: 132 fasi, 124 PASS e otto FAIL, con 96 Python e tutti i 40 runtime superati. Non dichiararla nuova suite completa riuscita. I successivi controlli delle sette correzioni alle fixture passano nei cinque file originali completi, 62 callback; restano immutati i 246 digest numerici originali e i 30.770 fotogrammi del controllo roccia. Le correzioni del supervisore e dello scheduler passano separatamente 31 callback, incluse quattro prove browser reali e i 3.715 disegni Source9. Le prove sono circoscritte e non trasferiscono accettazione a specie intere o pubblicazione.

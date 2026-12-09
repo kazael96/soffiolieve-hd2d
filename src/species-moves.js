@@ -5,7 +5,7 @@
  const profiles=Object.freeze(Object.fromEntries([
   [33,'Azione',84,38],[43,'Fulmisguardo',100,46],[22,'Frustata',108,51],[35,'Avvolgibotta',138,72]
  ].map(([id,name,frames,impact])=>[id,Object.freeze({species:495,id,name,frames,impact,key:'snivy-'+id,...(id===33?{nativeSnivy33064:true}:{})})])));
- function select(species,id,context={}){const extra=root.ChapterMoves?.select(species,id,context)||root.DemoMoves?.select(species,id,context);if(extra)return extra;return +species===509?root.PurrloinMoves?.profiles[id]||null:+species===506?root.LillipupMoves?.profiles[id]||null:+species===504?root.PatratMoves?.select(id,context)||null:+species===501?root.OshawottMoves?.profiles[id]||null:+species===498?root.TepigMoves?.profiles[id]||null:+species===495?profiles[id]||null:null;}
+ function select(species,id,context={}){const extra=root.ChapterMoves?.select(species,id,context)||root.DemoMoves?.select(species,id,context);if(extra){if(+species===532&&+id===91&&[0,1].includes(context.phase)&&context.preparing===(context.phase===0)&&context.chargeMove===true)return{...extra,phase:context.phase,preparing:context.preparing,target:context.phase===0?'self':'foe'};return extra;}return +species===509?root.PurrloinMoves?.profiles[id]||null:+species===506?root.LillipupMoves?.profiles[id]||null:+species===504?root.PatratMoves?.select(id,context)||null:+species===501?root.OshawottMoves?.profiles[id]||null:+species===498?root.TepigMoves?.profiles[id]||null:+species===495?profiles[id]||null:null;}
  // PRIVATE496 proposal: exact current30 training profiles only; original sampler retained.
  const servine496Profiles064=Object.freeze({"15":["Taglio","leafBlade","leaf","foe",true,"#e5edf4"],"21":["Schianto","tailSlam","mouth","foe",true,"#e5edf4"],"22":["Frustata","vineWhip","leaf","foe",true,"#abdb75"],"33":["Azione","bodyRam","mouth","foe",true,"#e5edf4"],"35":["Avvolgibotta","squeeze","mouth","foe",true,"#e5edf4"],"43":["Fulmisguardo","meanLook","mouth","foe",false,"#e5edf4"],"72":["Megassorbim.","drain","mouth","foe",true,"#abdb75"],"73":["Parassiseme","seed","leaf","foe",false,"#abdb75"],"74":["Crescita","grow","mouth","self",false,"#e5edf4"],"113":["Schermoluce","shellGuard","mouth","self",false,"#f5b5e6"],"115":["Riflesso","shellGuard","mouth","self",false,"#f5b5e6"],"148":["Flash","electricWave","mouth","foe",false,"#e5edf4"],"164":["Sostituto","shellGuard","mouth","self",false,"#e5edf4"],"165":["Scontro","struggle","mouth","foe",true,"#e5edf4"],"202":["Gigassorbim.","drain","mouth","foe",true,"#abdb75"],"216":["Ritorno","bodyRam","mouth","foe",true,"#e5edf4"],"218":["Frustrazione","bodyRam","mouth","foe",true,"#e5edf4"],"219":["Salvaguardia","shellGuard","mouth","self",false,"#e5edf4"],"241":["Giornodisole","sunCall","mouth","self",false,"#ffad6a"],"259":["Attaccalite","roar","mouth","foe",false,"#b3a1d5"],"263":["Facciata","bodyRam","mouth","foe",true,"#e5edf4"],"269":["Provocazione","roar","mouth","foe",false,"#b3a1d5"],"332":["Aeroassalto","airCut","mouth","foe",true,"#cde9ef"],"348":["Fendifoglia","leafBlade","leaf","foe",true,"#abdb75"],"378":["Strizzata","squeeze","mouth","foe",true,"#e5edf4"],"380":["Gastroacido","sludgeJet","mouth","foe",false,"#b98bd5"],"437":["Verdebufera","leafStorm","leaf","foe",true,"#abdb75"],"447":["Laccioerboso","vineWhip","leaf","foe",true,"#abdb75"],"489":["Arrotola","coil","mouth","self",false,"#b98bd5"],"536":["Vorticerba","leafVortex","leaf","foe",true,"#abdb75"]});
  const servine496Keys064=new Set(Object.keys(servine496Profiles064).map(id=>'training-496-'+id));
@@ -842,6 +842,7 @@
  function quarryExact064(a,b){return !!a&&!!b&&Object.keys(a).length===Object.keys(b).length&&Object.keys(b).every(k=>Object.hasOwn(a,k)&&a[k]===b[k]);}
  function quarryExpected064(p){
   const base=quarryProfiles064[p?.species]?.[p?.id];if(!base)return null;
+  if(p.species===532&&p.id===91&&Object.hasOwn(p,'phase'))return [0,1].includes(p.phase)&&p.preparing===(p.phase===0)?{...base,phase:p.phase,preparing:p.preparing,target:p.phase===0?'self':'foe'}:null;
   if(p.species!==532||p.id!==117)return base;
   if(!((p.phase===0&&(p.storing===false||p.storing===true))||(p.phase===1&&p.storing===false)))return null;
   return {...base,phase:p.phase,storing:p.storing,frames:p.phase===1?144:p.storing?96:192,impact:p.phase===1?67:p.storing?46:48,target:p.phase===1?'foe':'self'};
@@ -851,20 +852,33 @@
   const expected=quarryExpected064(p),provider=root.ChapterMoves;
   if(!expected||typeof provider?.select!=='function'||typeof provider?.sample!=='function')return false;
   const select=provider.select,context=p.species===532&&p.id===117?{phase:p.phase,storing:p.storing}:{},supplied=select.call(provider,p.species,p.id,context);
-  return provider===root.ChapterMoves&&select===provider.select&&quarryExact064(p,expected)&&quarryExact064(supplied,expected);
+  return provider===root.ChapterMoves&&select===provider.select&&quarryExact064(p,expected)&&quarryExact064(supplied,p.species===532&&p.id===91&&Object.hasOwn(p,'phase')?quarryProfiles064[532][91]:expected);
  }
+ const timburrBideCarrierKeys532117064={"prepare":[[0,0,0,0,0,0,0,0],[0.18,0,-0.16,0.03,0,0,0.1,0],[0.25,-0.045,-0.18,0.08,0,0,0.55,-0.2],[0.38,-0.1,-0.12,0.1,0,0,1,-0.3],[0.56,-0.1,-0.1,0.1,0,0,1,-0.3],[0.78,-0.07,-0.05,0.05,0,0,0.6,-0.1],[0.92,-0.025,0,0,0,0,0.2,0],[1,0,0,0,0,0,0,0]],"store":[[0,0,0,0,0,0,0,0],[0.18,0,0.06,-0.16,0,0,0.15,0],[0.38,-0.025,-0.07,0.1,0,0,0.45,0.2],[0.4791666666666667,0.02,0.03,-0.12,0,0,0.05,-0.1],[0.56,0,0.07,-0.16,0,0,0.1,0],[0.78,-0.025,-0.06,0.08,0,0,0.4,0.15],[0.92,0,0.02,-0.03,0,0,0.1,0],[1,0,0,0,0,0,0,0]],"release":[[0,0,0,0,0,0,0,0],[0.18,0.06,0.04,-0.12,0,0,0.35,-0.5],[0.38,0.09,0.07,-0.16,0,0,0.6,-0.75],[0.4652777777777778,-0.13,-0.1,0.12,0,0,0,1],[0.56,-0.11,-0.06,0.06,0,0,0.1,0.65],[0.78,0.035,0.03,-0.06,0,0,0.3,-0.25],[0.92,0.015,0,-0.02,0,0,0.1,0],[1,0,0,0,0,0,0,0]]};
+
+ function timburrBideCarrierGesture532117064(p,f){
+
+  const phase=p.phase===1&&!p.storing?'release':p.phase===0&&p.storing===true?'store':p.phase===0&&p.storing===false?'prepare':null,keys=timburrBideCarrierKeys532117064[phase];if(!keys||!Number.isFinite(f)||f<0||f>p.frames)throw Error('Bide532117 original phase/body frame invalid');
+
+  if(f===0||f===p.frames)return[0,0,0,0,0,0,0];const t=f/p.frames;let i=1;while(i<keys.length-1&&t>keys[i][0])i++;const l=keys[i-1],r=keys[i],u=clamp((t-l[0])/(r[0]-l[0])),v=u*u*(3-2*u);return l.slice(1).map((x,k)=>x+(r[k+1]-x)*v);
+
+ }
+
  function quarryKeys064(species,id,f,frames){
   const keys=quarryKeysByMove064[species]?.[id];if(!keys||!Number.isFinite(f)||f<0||f>frames)throw Error('Quarry510/524/532 frame/domain unavailable');
   if(f===0||f===frames)return[0,0,0,0,0,0,0];const t=f/frames;let i=1;while(i<keys.length-1&&t>keys[i][0])i++;
   const l=keys[i-1],r=keys[i],u=clamp((t-l[0])/(r[0]-l[0])),v=u*u*(3-2*u);return l.slice(1).map((x,k)=>x+(r[k+1]-x)*v);
  }
+ const dig53291BodyKeys064={"0":[[0,0,0,0,0,0,0,0],[12,-0.06,-0.08,0.12,0.02,-0.02,0,0],[20.16,-0.1,-0.12,-0.18,0.04,-0.04,0,0],[30,-0.07,-0.1,0.14,-0.02,0.02,0,0],[42.84,-0.12,-0.12,-0.2,0.04,-0.04,0,0],[54,-0.08,-0.08,0.12,0,0,0,0],[60,-0.1,-0.08,-0.16,0,0,0,0],[64.26,-0.1,-0.08,-0.16,0,0,0,0],[86.94,-0.08,-0.06,-0.1,0,0,0,0],[109.62,-0.04,-0.03,-0.04,0,0,0,0],[126,0,0,0,0,0,0,0]],"1":[[0,0,0,0,0,0,0,0],[20.16,0.06,0.05,-0.08,0,0,0,0],[42.84,0.08,0.08,-0.12,0,0,0,0],[60,-0.12,-0.1,0.16,0,0,0,0],[64.26,-0.12,-0.1,0.16,0,0,0,0],[86.94,-0.1,-0.08,0.14,0.025,-0.025,0,0],[100,0.04,0.05,-0.08,-0.02,0.02,0,0],[109.62,0.02,0.02,-0.03,0,0,0,0],[126,0,0,0,0,0,0,0]]};
+ function dig53291Profile064(p){return p?.species===532&&p.id===91&&[0,1].includes(p.phase)&&p.preparing===(p.phase===0)&&quarryProfile064(p);}
+ function dig53291Gesture064(p,f){const keys=dig53291BodyKeys064[p.phase];if(!keys||!Number.isFinite(f)||f<0||f>p.frames)throw Error('Dig53291 finite phase/body frame');let i=1;while(i<keys.length-1&&f>keys[i][0])i++;const a=keys[i-1],b=keys[i],u=clamp((f-a[0])/(b[0]-a[0])),v=u*u*(3-2*u);return a.slice(1).map((x,k)=>x+(b[k+1]-x)*v);}
  function quarrySample064(p,f,side,miss){
   if(!Number.isFinite(f))throw Error('Quarry510/524/532 non-finite raw gesture frame');
   if(!['p1','p2'].includes(side))throw Error('Quarry original role invalid');
   const provider=root.ChapterMoves,sample=provider.sample,select=provider.select,a=sample.call(provider,p,f,side,miss);
   if(provider!==root.ChapterMoves||sample!==provider.sample||select!==provider.select||!a||a.species!==p.species||a.graphic!==undefined&&a.graphic!==p.species||a.reaction!==undefined||a.fieldHM!==undefined||a.nativeTick!==undefined||a.nativeParentMap!==undefined||a.nativeCells!==undefined||a.nativeLocal541064!==undefined||a.nativeLocalBotta1064!==undefined||Object.hasOwn(a,'quarryBody064')||!['head','arms','tail','feet','dir','t','wind'].every(k=>Number.isFinite(a[k]))||![-1,1].includes(a.dir)||a.t<0||a.t>1)throw Error('Quarry original sampler/method scope invalid');
-  const gesture=Object.freeze(quarryKeys064(p.species,p.id,Math.max(0,Math.min(p.frames,f)),p.frames));a.nativeTick=0;a.nativeParentMap=p.species===510?2:0;a.quarryBody064=true;
-  quarryBrands064.set(a,{provider,sample,select,profile:p,profileTuple:{...p},gesture,pose:{...a},views:{}});return a;
+  const bideCarrier=p.species===532&&p.id===117&&root.MoveFX?.active?.profile===p&&root.MoveFX.active.side===side&&!!root.MoveFX.active.authoredOwner064&&root.BattlePresentation.authoredCurrent(root.MoveFX.active.authoredOwner064.plan,p)===true,bodyFrame=Math.max(0,Math.min(p.frames,f)),gesture=Object.freeze(dig53291Profile064(p)?dig53291Gesture064(p,bodyFrame):bideCarrier?timburrBideCarrierGesture532117064(p,bodyFrame):quarryKeys064(p.species,p.id,bodyFrame,p.frames));if(bideCarrier||dig53291Profile064(p)){a.reach=0;a.lift=0;a.lean=0;a.crouch=0;}a.nativeTick=0;a.nativeParentMap=p.species===510?2:0;a.quarryBody064=true;
+  quarryBrands064.set(a,{provider,sample,select,profile:p,profileTuple:{...p},gesture,bideCarrier,pose:{...a},views:{}});return a;
  }
  const quarryBRKinds064=new Set(['impact','fire','water','bite','constricted','intimidated','distracted','alert','whip','release','ice','spectral','ground']);
  const quarryBRNumbers064=['species','graphic','dir','t','wind','hit','lean','crouch','reach','lift','head','tail','arms','feet','coil','glare','ears','sniff','breath','cheeks','hip','jaw','recoil','rotation'];
@@ -895,6 +909,14 @@
    const i=e.legs.findIndex(g=>g.tracks.includes(track));return i>=0?quarryJoint064(row,e.base,body,e.legs[i].pivot,sign*q[2+i]):quarryJoint064(row,e.base,body,e.base,0);
   }
   if(a.species===524){const i=e.legs.findIndex(g=>g.tracks.includes(track));return i>=0?quarryJoint064(row,e.base,body,e.legs[i].pivot,sign*q[1+i]):quarryJoint064(row,e.base,body,e.base,0);}
+  if(record&&record.bideCarrier===true&&record.profile.species===532&&record.profile.id===117){
+
+   if(e.legs.some(g=>g.tracks.includes(track)))return{};
+
+   const P=e.head.includes(track)?e.headPivot:track===e.freeArm?e.armPivot:e.base,extra=e.head.includes(track)?sign*q[1]:track===e.freeArm?sign*q[2]:0,part=quarryJoint064(row,e.base,body,P,extra);part.x-=sign*q[6];part.y+=q[5];return part;
+
+  }
+
   // Timburr: beam, torso and gripping armB use EXACTLY ONE global carrier.
   // The other WHOLE original arm can release its grip and strike from its real shoulder.
   if(e.head.includes(track))return quarryJoint064(row,e.base,body,e.headPivot,sign*q[1]);
@@ -1433,10 +1455,55 @@ function wheelBodySource544064(body){
  }
  function scolipedeSubstituteWorld545064(p,out){if(!p||p.species!==545||p.id!==164||Reflect.ownKeys(p).length!==14||Object.keys(p).length!==14||!Object.entries({"species":545,"id":164,"name":"Sostituto","kind":"shellGuard","chapter":true,"training":true,"nativeEffects":true,"key":"training-545-164","frames":126,"impact":60,"attachment":"mouth","target":"self","damage":false,"color":"#e5edf4"}).every(([k,v])=>Object.hasOwn(p,k)&&p[k]===v)||!out?.speciesPose||out.speciesPose.species!==545||out.speciesPose.reaction===true)return out;return {...out,x:0,y:0,groundX:0,groundY:0,groundLift:0,scale:1,rotation:0,scaleX:1,scaleY:1};}
  function krokorok552SludgeBombStanding064(p,side,attacker,a){return(side==="p1"||side==="p2")&&side===attacker&&a?.species===552&&a.reaction!==true&&p?.species===552&&p.id===188&&Reflect.ownKeys(p).length===14&&Object.keys(p).length===14&&Object.entries({"species":552,"id":188,"name":"Fangobomba","kind":"sludgeJet","chapter":true,"training":true,"nativeEffects":true,"key":"training-552-188","frames":126,"impact":60,"attachment":"mouth","target":"foe","damage":true,"color":"#b98bd5"}).every(([k,v])=>Object.hasOwn(p,k)&&p[k]===v);}
+ // PRIVATE573/21 whole-composite prototype. Legacy MAP0/tick0 only; no new clock/admission.
+ // No separate tail or parts transform. The whole original raster pivots on its real opaque feet.
+ const cinccinoWholeSlam57321Profile064=Object.freeze({"species":573,"id":21,"name":"Schianto","kind":"tailSlam","chapter":true,"training":true,"nativeEffects":true,"key":"training-573-21","frames":126,"impact":60,"attachment":"mouth","target":"foe","damage":true,"color":"#e5edf4"});
+ // Authored whole-composite HIT: brace, push/bound, flank contact, landing, return bound.
+ const cinccinoWholeSlam57321Keys064=Object.freeze([[0,0,0,0,1,1],[12,-0.015,-0.07,0,1.02,0.97],[26,-0.045,-0.1,0,1.045,0.92],[38,-0.025,-0.12,0,1,1.025],[48,0.18,0.04,0.15,0.98,1.03],[56,0.54,0.12,0.04,1,1],[60,0.6,0.12,0,1.03,0.94],[68,0.6,0.04,0,1.04,0.9],[82,0.3,-0.075,0.14,0.98,1.025],[100,0.045,-0.03,0,1.025,0.94],[114,0,0,0,1,1],[126,0,0,0,1,1]].map(Object.freeze));
+ const cinccinoWholeSlam57321MissKeys064=Object.freeze([[0,0,0,0,1,1],[12,-0.015,-0.07,0,1.02,0.96],[26,-0.04,-0.11,0,1.04,0.91],[38,-0.015,-0.08,0,0.98,1.045],[48,0.12,0.05,0.15,0.98,1.025],[56,0.22,0.1,0.1,1.015,0.985],[60,0.2,-0.06,0.07,1.035,0.95],[68,0.18,-0.1,0,1.045,0.9],[82,0.07,-0.075,0.12,0.98,1.03],[100,-0.01,0.025,0,1.035,0.92],[114,0,0,0,1,1],[126,0,0,0,1,1]].map(Object.freeze));
+ const cinccinoWholeSlam57321Material064={"front":{"bounds":[-26,-56,31,0],"hull":[[-26,-16],[-20,-49],[-19,-51],[-16,-54],[-9,-55],[10,-56],[15,-56],[21,-54],[23,-53],[25,-51],[26,-49],[31,-15],[31,-11],[29,-7],[28,-6],[26,-5],[5,0],[1,0],[-12,-2],[-22,-6],[-25,-9],[-26,-11]]},"back":{"bounds":[-26,-55,25,0],"hull":[[-26,-14],[-22,-49],[-21,-51],[-20,-52],[15,-55],[17,-55],[19,-53],[20,-51],[21,-47],[25,-14],[25,-9],[24,-7],[22,-5],[5,0],[1,0],[-5,-1],[-21,-4],[-23,-5],[-24,-6],[-26,-10]]}};
+ function cinccinoWholeSlam57321World064(p,rawf,side,attacker,layout,out){
+  if(p?.species!==573||p.id!==21||side!==attacker||!['p1','p2'].includes(side)||Reflect.ownKeys(p).length!==14||Object.keys(p).length!==14||!Object.entries(cinccinoWholeSlam57321Profile064).every(([k,v])=>Object.hasOwn(p,k)&&p[k]===v))return out;
+  if(!Number.isFinite(rawf))throw Error('Whole-composite57321 finite original frame required');
+  const f=Math.max(0,Math.min(p.frames,rawf));if(f===0||f===p.frames)return out;
+  const from=layout?.[side],to=layout?.[side==='p1'?'p2':'p1'],unit=Math.min(from?.w/1000,from?.h/650),a=out?.speciesPose,view=side==='p1'?'back':'front',material=cinccinoWholeSlam57321Material064[view],bank=root.ROM_SPRITE_ANIM?.cache['573-'+view],b=bank?.groundBounds;
+  if(!a||a.species!==573||a.dir!==(side==='p1'?1:-1)||a.reaction===true||a.nativeTick!==undefined&&a.nativeTick!==0||a.nativeParentMap!==undefined&&a.nativeParentMap!==0||a.nativeCells!==undefined||!root.ChapterMoves?.rigs?.[573]||!bank?.ready||!Array.isArray(b)||b.length!==4||b.some((v,i)=>v!==material.bounds[i])||![unit,from?.x,from?.y,from?.height,to?.x,to?.y,to?.height].every(Number.isFinite)||unit<=0||from.height<=0||to.height<=0)throw Error('Whole-composite57321 actual legacy material/layout unavailable');
+  const ks=a.miss===true?cinccinoWholeSlam57321MissKeys064:cinccinoWholeSlam57321Keys064;let value;
+  for(let i=1;i<ks.length;i++)if(f<=ks[i][0]){const lo=ks[i-1],hi=ks[i];let u=(f-lo[0])/(hi[0]-lo[0]);u=u*u*(3-2*u);value=[lo[1]+(hi[1]-lo[1])*u,lo[2]+(hi[2]-lo[2])*u,(lo[3]??0)+((hi[3]??0)-(lo[3]??0))*u,(lo[4]??1)+((hi[4]??1)-(lo[4]??1))*u,(lo[5]??1)+((hi[5]??1)-(lo[5]??1))*u];break;}
+  if(!value)throw Error('Whole-composite57321 authored key unavailable');
+  const reach=value[0],theta=a.dir*value[1],liftFraction=value[2],scaleX=value[3],scaleY=value[4],scale=1+(to.height/from.height-1)*Math.max(0,reach),cx=(b[0]+b[2])/2,co=Math.cos(theta),si=Math.sin(theta),maxY=Math.max(...material.hull.map(v=>si*(v[0]-cx)*scaleX+co*(v[1]-b[3])*scaleY)),bodyCorrection=-from.height*scale*maxY/(b[3]-b[1]),x=(to.x-from.x)*reach/unit,groundY=(to.y-from.y)*reach/unit,liftWorld=from.height*scale*liftFraction/unit;
+  if(![theta,scale,scaleX,scaleY,liftWorld,bodyCorrection,x,groundY].every(Number.isFinite)||scale<=0||scaleX<=0||scaleY<=0||liftWorld<0)throw Error('Whole-composite57321 finite opaque support required');
+  // groundX is actual actor translation, never the moving opaque extremum.
+  // Native fixed-tick0 baseline support is preserved; no absolute idle-flat/NANR claim.
+  return{...out,x,y:groundY+bodyCorrection/unit-liftWorld,groundX:x,groundY,groundLift:liftWorld,scale,rotation:theta,scaleX,scaleY};
+ }
+
+
+ // Gothita574/3: actual native hit parity selects the original short whole limb.
+ // Measured arena baseline had arm183..198x316..331, target224..275x235..294.
+ // Approach on the original actor-support segment; never stretch the source limb.
+ const gothita5743ContactProfile064=Object.freeze({"species":574,"id":3,"name":"Doppiasberla","kind":"palmFlurry","chapter":true,"training":true,"nativeEffects":true,"key":"training-574-3","frames":126,"impact":60,"attachment":"hand","target":"foe","damage":true,"color":"#e5edf4"});
+ const gothita5743ContactKeys064=Object.freeze([[0,0],[18,-.035],[34,.26],[48,.84],[60,1],[78,.48],[102,0],[126,0]].map(Object.freeze));
+ function gothita5743ContactWorld064(p,f,side,attacker,miss,layout,out){
+  if(p?.species!==574||p.id!==3||side!==attacker||miss||Reflect.ownKeys(p).length!==14||!Object.entries(gothita5743ContactProfile064).every(([k,v])=>Object.hasOwn(p,k)&&p[k]===v))return out;
+  if(!Number.isFinite(f)||f<0||f>126)throw Error('Gothita5743 finite original action frame required');
+  if(f===0||f===126)return out;
+  const M=root.MoveFX,x=M?.active,h=x?.resolvedHit5683;
+  if(!x||x.profile!==p||x.side!==attacker||!x.authoredOwner064)return out;
+  if(typeof M.nativeResolvedHitCurrent5683!=='function'||M.nativeResolvedHitCurrent5683(h)!==true||h.actorSpecies!==574||h.side!==side||h.miss||!Number.isInteger(h.hitIndex)||!Number.isInteger(h.hitCount)||h.hitCount<1||h.hitCount>5||h.hitIndex<0||h.hitIndex>=h.hitCount)throw Error('Gothita5743 genuine original resolved native hit required');
+  const from=layout?.[side],to=layout?.[side==='p1'?'p2':'p1'],unit=Math.min(from?.w/1000,from?.h/650);
+  if(!out?.speciesPose||out.speciesPose.species!==574||![unit,from?.x,from?.y,from?.height,to?.x,to?.y,to?.height,out.x,out.y,out.groundY].every(Number.isFinite)||unit<=0||from.height<=0||to.height<=0)throw Error('Gothita5743 original actor support/layout required');
+  let step=null;for(let i=1;i<gothita5743ContactKeys064.length;i++){const lo=gothita5743ContactKeys064[i-1],hi=gothita5743ContactKeys064[i];if(f<=hi[0]){let u=(f-lo[0])/(hi[0]-lo[0]);u=u*u*(3-2*u);step=lo[1]+(hi[1]-lo[1])*u;break;}}
+  if(step===null)throw Error('Gothita5743 authored approach knot unavailable');
+  const reach=step*(h.hitIndex%2===0?.88:.96),dx=(to.x-from.x)*reach/unit,groundY=(to.y-from.y)*reach/unit;
+  return{...out,x:dx,y:groundY+(out.y-out.groundY),groundX:dx,groundY,scale:1+(to.height/from.height-1)*Math.max(0,reach)};
+ }
+
  function pose(p,f,side,attacker,miss,layout,nativeSprite){
   const a=sample(p,f,attacker,miss);
   const nativeCut=p.species===495&&p.id===15&&p.key==='chapter-495-15'&&p.chapter===true&&p.nativeEffects===true&&p.kind==='leafBlade'&&p.frames===110&&p.impact===52&&p.attachment==='leaf'&&p.target==='foe'&&p.damage===true&&p.training===undefined&&p.graphic===undefined;
   const nativeHome=nativeSnivyROMProfile064(p);
+  if(dig53291Profile064(p)){if(side!==attacker)return{x:0,y:0,scale:1,alpha:1};return{x:0,y:0,groundX:0,groundY:0,groundLift:0,scale:1,rotation:0,scaleX:1,scaleY:1,alpha:1,pauseAnimation:true,speciesPose:a};}
   if(p.species===495&&p.id===33&&p.nativeSnivy33064===true||nativeCut||nativeHome){
    const from=layout[attacker],s=Math.min(from.w/1000,from.h/650);
    // Without the ORIGINAL active native record this is explicitly a HOME
@@ -1452,7 +1519,7 @@ function wheelBodySource544064(body){
   const standingCast=whimsicott547GrowthStanding064(p)||petilil548MagicLeafStanding064(p)||petilil548GrowthStanding064(p)||trubbish568SludgeBombStanding064(p)||krokorok552SludgeBombStanding064(p,side,attacker,a),hop=scolipedeCutHop064(p,f),reach=hop?hop[0]*(miss?.63:1):standingCast?0:a.reach,lift=hop?hop[1]:standingCast?0:a.lift;
   const out={x:(to.x-from.x)*reach/s,y:((to.y-from.y)*reach-from.height*lift)/s,groundY:(to.y-from.y)*reach/s,scale:lerp(1,to.height/from.height,Math.max(0,reach)),alpha:1,rotation:hop?0:(a.roll||0)+a.lean*a.dir,scaleY:hop?1:1-a.crouch,scaleX:hop?1:1+a.crouch*.4,pauseAnimation:true,speciesPose:a,...(hop?{groundLift:from.height*lift/s}:{})};
   if(a.roll!==undefined){const b=root.ROM_SPRITE_ANIM?.cache[p.species+'-'+(attacker==='p1'?'back':'front')]?.groundBounds,aspect=b?(b[2]-b[0])/(b[3]-b[1]):.75,h=from.height*out.scale*out.scaleY,w=from.height*out.scale*out.scaleX*aspect,theta=a.roll;out.rotation=theta;out.x-=Math.sin(theta)*h*.5/s;out.y+=(Math.cos(theta)*h*.5-(Math.abs(Math.sin(theta))*w+Math.abs(Math.cos(theta))*h)*.5)/s;}
-  return batPairFlightPose064(p,f,side,attacker,miss,layout,wheelCottonBody064(p,f,side,attacker,layout,scolipede545RangedCastWorld064(p,f,side,attacker,layout,scolipedeSubstituteWorld545064(p,out))));
+  return gothita5743ContactWorld064(p,f,side,attacker,miss,layout,batPairFlightPose064(p,f,side,attacker,miss,layout,wheelCottonBody064(p,f,side,attacker,layout,scolipede545RangedCastWorld064(p,f,side,attacker,layout,cinccinoWholeSlam57321World064(p,f,side,attacker,layout,scolipedeSubstituteWorld545064(p,out))))));
  }
  const lastRockRows064={"551":{"front":{"2":[9,0],"7":[13,-6],"1":[3,0],"8":[2,2],"5":[-13,-12],"6":[-5,-17],"0":[1,-14],"3":[-9,-7],"4":[8,-13]},"back":{"8":[8,0],"4":[4,-1],"3":[-6,2],"7":[-6,2],"6":[-9,-5],"2":[-11,-5],"5":[-14,3],"1":[7,-19],"0":[15,-19]}},"554":{"front":{"4":[3,-8],"3":[-8,-13],"2":[10,-19],"0":[0,-16],"1":[-8,-20]},"back":{"2":[9,-20],"1":[0,-13],"0":[0,-13],"3":[-6,-12],"4":[9,-13],"5":[1,-6]}},"559":{"front":{"1":[2,-12],"0":[3,-21],"2":[1,-3],"3":[12,-8]},"back":{"3":[-9,-3],"1":[0,-15],"0":[0,-30],"2":[2,-3]}},"644":{"front":{"1":[-1,-58],"16":[-1,-58],"0":[-1,-58],"18":[-5,-49],"17":[-5,-49],"4":[-5,-49],"19":[5,-55],"5":[5,-55],"7":[11,-36],"9":[29,-3],"2":[1,-48],"3":[7,-27],"11":[7,-58],"10":[0,-57],"20":[5,-33],"6":[5,-33],"21":[-9,-7],"8":[-9,-7],"15":[21,-35],"14":[21,-35],"13":[21,-35],"12":[21,-35]},"back":{"15":[-24,-23],"14":[-24,-23],"13":[-24,-23],"11":[-24,-23],"18":[-1,-53],"9":[-1,-53],"19":[0,-53],"5":[0,-53],"20":[0,-53],"2":[0,-53],"22":[-1,-28],"4":[-1,-28],"21":[6,-2],"7":[6,-2],"17":[-1,-59],"16":[-1,-59],"0":[-1,-59],"12":[-5,-25],"1":[-5,-25],"6":[-8,-55],"10":[-8,-54],"8":[-21,-8],"23":[-8,-55],"3":[-8,-55]}}};
  // Compose a part-local pivot with a stable source-space parent transform.

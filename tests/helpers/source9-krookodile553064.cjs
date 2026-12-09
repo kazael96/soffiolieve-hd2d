@@ -21,7 +21,7 @@ async function run(){
  return b; // Always actual file bytes; canonical/comparison strings never execute.
 }
  function verify(q){return verifySource9Transport064(q,fs.readFileSync(resolve(q)),P.executionProgramsLF);}
- const P=JSON.parse(fs.readFileSync(path.join(fixtureRoot,'geometry553-packet.json'),'utf8')),F=JSON.parse(verify(P.fixture)),H=JSON.parse(verify(P.readMap));
+ const P=require('./source9-contexts130-transport.cjs').admit(JSON.parse(fs.readFileSync(path.join(fixtureRoot,'geometry553-packet.json'),'utf8')),'geometryPacket'),F=JSON.parse(verify(P.fixture)),H=require('./source9-contexts130-transport.cjs').admit(JSON.parse(verify(P.readMap)),'geometryReadMap');
  assert(['before','after'].includes(mode));assert(['record','regression'].includes(task));assert.equal(typeof global.gc,'function');assert.equal(+process.versions.node.split('.')[0],22);
  
  const C=require(process.env.SOFFIOLIEVE_CANVAS_MODULE||'@napi-rs/canvas'),rows=H.phases[mode],map=new Map(rows.map(q=>[q.relative,q.actualRead]));assert.equal(map.size,23);

@@ -11,7 +11,8 @@ module.exports=function installActualSubstituteUI064(context,source){
  assert(start>=0&&end>start,'Actual original Substitute dependency closure missing');
  assert.equal(source.indexOf(first,start+1),-1,'Ambiguous dependency start');
  assert.equal(source.indexOf(last,end+1),-1,'Ambiguous dependency end');
- const text=source.slice(start,end),previous=installed.get(context);
+ const originalCalls=['actUproarOriginalNative064'].map(name=>{const rows=source.split(/\r?\n/).filter(line=>line.startsWith('function '+name+'('));assert.equal(rows.length,1,'Exact actual current UI call dependency '+name);assert(rows[0].endsWith('}'),'Complete original one-line UI function '+name);return rows[0];});
+ const text=source.slice(start,end)+'\n'+originalCalls.join('\n')+'\n',previous=installed.get(context);
  if(previous!==undefined){assert.equal(text,previous,'Current UI dependencies changed in an already installed context');return false;}
  vm.runInContext(text,context,{filename:'battle-ui.js:actual-Substitute-lexical-dependencies064'});
  installed.set(context,text);return true;

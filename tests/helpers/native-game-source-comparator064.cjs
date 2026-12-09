@@ -3,7 +3,7 @@
 // with the immutable fixture tuple and MUST NEVER be a VM/compile input.
 const path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
 const OLD=Object.freeze({bytes:25725,sha256:'b3b3dec1943b016f7d23fcd7ce5de40059ed1ef870f13268677c3b2fad868786'});
-const CURRENT=Object.freeze({"bytes":27177,"sha256":"87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"});
+const CURRENT=Object.freeze({"bytes":27457,"sha256":"d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"});
 const sha=s=>crypto.createHash('sha256').update(s).digest('hex');
 function exact(text,q,label){assert.equal(Buffer.byteLength(text,'utf8'),q.bytes,label+' bytes');assert.equal(sha(text),q.sha256,label+' SHA256');}
 function comparison(actualText,expected=OLD){

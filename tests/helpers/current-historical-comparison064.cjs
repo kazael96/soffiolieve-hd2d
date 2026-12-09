@@ -3,7 +3,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto'),{isDeepStrictEqual}=require('node:util');
 const LF=s=>s.replace(/\r\n/g,'\n'),sha=s=>crypto.createHash('sha256').update(s).digest('hex'),fixtures=path.resolve(__dirname,'../fixtures');
 const raw=fs.readFileSync(path.join(fixtures,'native-rocktomb-four-lineage064.json'));
-assert.equal(sha(LF(raw.toString('utf8'))),'4dee8b56a6737d801ce0c6e98628a16d6173333f5277311eb9dea3b47dd441ca','CURRENT_HISTORICAL_LINEAGE_FIXTURE');
+assert.equal(sha(LF(raw.toString('utf8'))),'593547dca17269938523665f7a61d3bed83276ed9917303d1ebafc82777ea8dc','CURRENT_HISTORICAL_LINEAGE_FIXTURE');
 const F=JSON.parse(raw),q=F.privateCore127Admission.auxiliaryActualPrograms['battle-ui.js'];
 function sizeHash(s,p,label){assert.equal(Buffer.byteLength(s),p.bytes,label+'_BYTES');assert.equal(sha(s),p.sha256,label+'_SHA');}
 function uiForHistoricalComparison(text){let s=LF(text);sizeHash(s,q.currentLF,'CURRENT_UI_COMPARISON');for(const op of q.inverseLF.slice().reverse()){assert.equal(s.split(op.after).length,2,'CURRENT_UI_COMPARISON_UNIQUE_HUNK');s=s.replace(op.after,op.before);}sizeHash(s,q.beforeLF,'HISTORICAL_UI_COMPARISON');return s;}

@@ -51,6 +51,36 @@ function ui(h){const c=h.c,mutations=[],caption={hidden:false,textContent:'new-a
 function installTurn(h){vm.runInContext(extract('async function turn(', '\nfunction renderParty'),h.c,{filename:'battle-ui.js:actual-turn'});}
 function installEvents(h,events){const c=h.c;c.BATTLE_EVENTS={events:()=>events};c.nativeBattleMessage=()=>'';c.moveVisualMultihit=()=>false;c.moveVisualContext=()=>({hitIndex:0,hitCount:3});vm.runInContext(extract('async function playBattleEvents(',"\n$('animationSpeed')"),c,{filename:'battle-ui.js:actual-playBattleEvents'});}
 async function newPreview(h){await h.M.preview(3,'p1',0,{cryIds:{p1:572,p2:510},context:{hitIndex:0,hitCount:3}});assert(h.M.active?.preview);return h.M.active;}
+// Current UI dispatch must preserve ordinary native commands while the scoped
+// Uproar witness still refuses replacement of its captured original method.
+function nativeCommandHost(){
+ const c={};c.window=c;vm.createContext(c);
+ // Real complete GEN5 engine; these command-only assertions need no renderer,
+ // species presentation banks, synthetic audio, or recording-host Session.
+ for(const name of ['assets/battle-data.js','battle-sim.js'])vm.runInContext(fs.readFileSync(path.join(site,name),'utf8'),c,{filename:name});
+ c.visualBattleContext={};require('./helpers/current-substitute-ui-dependencies064.cjs')(c,uiSource);return c;
+}
+for(const bound of [false,true])test('ordinary current UI dispatch preserves native act, bound='+bound,()=>{
+ const c=nativeCommandHost(),team=()=>[{name:'Minccino',gender:'M',level:25,moves:[45]}],options={seed:[1,2,3,4]};
+ c.session=new c.GEN5.Session(team(),team(),options);const reference=new c.GEN5.Session(team(),team(),options);
+ if(bound)c.session.act=c.session.act.bind(c.session);
+ const command={opponentChoice:'move 1'},expected=reference.act('move 1',command);
+ const actual=c.actUproarOriginalNative064('move 1',command);
+ assert.deepEqual(JSON.parse(JSON.stringify(actual)),JSON.parse(JSON.stringify(expected)));
+ for(const side of ['p1','p2'])assert.deepEqual(JSON.parse(JSON.stringify(c.session.snapshot(side))),JSON.parse(JSON.stringify(reference.snapshot(side))));
+ assert.deepEqual(Array.from(c.session.battle.prng.getSeed()),Array.from(reference.battle.prng.getSeed()));
+ assert.equal(c.session.active('p1').moveSlots[0].pp,reference.active('p1').moveSlots[0].pp);
+});
+test('captured native Uproar round still rejects a rebound act before native mutation',()=>{
+ const c=nativeCommandHost();
+ c.session=new c.GEN5.Session([{name:'Basculin',gender:'M',level:50,moves:[253]}],[{name:'Minccino',gender:'M',level:50,moves:[45]}],{seed:[1,2,3,4]});
+ vm.runInContext('captureUproar550253Round064(visualBattleContext)',c);
+ assert.equal(vm.runInContext('uproar550253Rounds064.has(visualBattleContext)',c),true);
+ const before=vm.runInContext('uproar550253NativeState064(session)',c);
+ c.session.act=c.session.act.bind(c.session);
+ assert.throws(()=>c.actUproarOriginalNative064('move 1',{opponentChoice:'move 1'}),/original native command source changed/);
+ assert.equal(vm.runInContext('uproar550253NativeState064(session)',c),before);
+});
 for(const phase of ['success','error'])test('same Session turn '+phase+' preserves original UI and MoveFX cleanup',async()=>{
  const h=host(),u=ui(h);await newPreview(h);u.c.playBattleEvents=async()=>{if(phase==='error')throw Error('same-session deliberate failure');};u.c.showOpeningTrainerHint=async()=>{};u.c.GameSpeed.wait=async()=>{};installTurn(h);
  await u.c.turn(0);assert.equal(h.M.active,null);assert.equal(u.c.busy,false);assert.equal(u.caption.hidden,true);assert.equal(u.c.session.cursor,1);assert.equal(u.mutations.filter(v=>v[0]==='snapshot').length,1);assert.equal(u.mutations.filter(v=>v[0]==='sync').length,1);assert.equal(u.mutations.filter(v=>v[0]==='update').length,2);assert.equal(u.mutations.filter(v=>v[0]==='log'&&/deliberate failure/.test(v[2])).length,phase==='error'?1:0);

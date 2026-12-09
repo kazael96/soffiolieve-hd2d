@@ -31,11 +31,18 @@ function host(candidate=false,{beforeMinInstall}={}){
  const c=require(path.join(repo,'tests/helpers/finale-moves-host.cjs')).setup({sourceRoot:path.join(repo,'src'),withoutMinccino:true});
  const baseDocument=require(path.join(repo,'tests/helpers/pixel-canvas.cjs')).document2d();let serial=0;
  c.document={hidden:false,addEventListener(){},createElement(tag){if(tag!=='canvas')throw Error('Unexpected element');const canvas=baseDocument.createElement(),ctx=canvas.getContext('2d'),draw=ctx.drawImage;ctx.drawImage=function(im,...a){canvas.__texture=im.__texture;return draw.call(this,im,...a);};return canvas;}};
- c.Image=class{constructor(){this.complete=true;}set src(file){Object.assign(this,asset(file));this.naturalWidth=this.width;this.naturalHeight=this.height;}addEventListener(){}};
+ // Protocol Image transport: decode and verify the actual pinned PNG before
+ // dispatching load. Canvas remains a recorder; this is no browser/GPU proof.
+ c.Image=class{
+  constructor(){this.complete=false;this.naturalWidth=0;this.naturalHeight=0;this.listeners=new Map();}
+  addEventListener(type,fn,options={}){if(!this.listeners.has(type))this.listeners.set(type,new Map());this.listeners.get(type).set(fn,options?.once===true);}
+  removeEventListener(type,fn){this.listeners.get(type)?.delete(fn);}
+  set src(file){Object.assign(this,asset(file));this.naturalWidth=this.width;this.naturalHeight=this.height;this.complete=true;const event={type:'load',target:this};this.onload?.(event);for(const[fn,once]of this.listeners.get('load')||[]){if(once)this.listeners.get('load').delete(fn);fn.call(this,event);}}
+ };
  let now=0;c.performance={now:()=>now};c.GameSpeed={rate:1,now:()=>now,flush(){},cancel(){},schedule:()=>++serial};c.setTimeout=()=>++serial;c.clearTimeout=()=>{};
  c.BattleEnvironment={context:{id:'route1',terrain:'grass'}};c.visualState={p1:{},p2:{}};
  const load=file=>vm.runInContext(read(file),c,{filename:'src/'+file});
- for(const file of['assets/move-fx-data.js','assets/native-audio-bank.js','assets/visual-camera.js','native-visual.js','particle-spl.js','battle-presentation.js','battle-diorama.js','battle-ground.js'])load(file);
+ for(const file of['runtime-assets.js','assets/move-fx-data.js','assets/native-audio-bank.js','assets/visual-camera.js','native-visual.js','particle-spl.js','battle-presentation.js','battle-diorama.js','battle-ground.js'])load(file);
  const bg=read('battle-ground.js'),support=JSON.parse(bg.match(/const native602CompanionSupport=(.*);\n/)[1]),tail=JSON.parse(bg.match(/const nativeLongTailSupport=(.*);\n/)[1]);
  for(const id of[495,510,572])for(const view of['front','back']){const key=id+'-'+view,image=asset('assets/animated/'+key+'.png'),data=JSON.parse(read('assets/animated/'+key+'.json')),bounds=(id===495?support.species[id].views[view]:tail[key]).groundBounds.slice();c.ROM_SPRITE_ANIM.cache[key]={ready:true,data,image:{...image,naturalWidth:image.width,naturalHeight:image.height,complete:true},groundBounds:bounds,bounds:bounds.slice()};}
  const delegated=[],originalDemo=c.DemoMoves.draw;c.DemoMoves.draw=function(...a){delegated.push({species:a[3]?.profile?.species,id:a[3]?.profile?.id,frame:a[4],layer:a[5]});return originalDemo.apply(this,a);};
