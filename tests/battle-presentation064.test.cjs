@@ -787,3 +787,51 @@ test('clock25 extends seven original suppliers while historical317 ownership and
   console.log('CLOCK25_SCOPE '+JSON.stringify({actualSession539Only:true,nativeSessions:2,unitOwnerFragment:true,catalogue189:true,ordinary182:true,diagnostic165Rows:7,nativeContextRows:199,body25ContextRows:197,legacy317NativeContextRows:2,legacy317RoleMISSControls:legacy317Cases,roleMissRows:796,eligibleRoleMissCases:checked,old579Visited:oldChecked+oldDeclined,old577Eligible:oldChecked,oldTwoPreparing19Declines:oldDeclined,incoming13x7x2:incomingChecked,actualMFXActions:prepared,actual539PerHitMFXActions:6,nativeFixedTwoContexts:Object.fromEntries(['p1','p2'].map(s=>[s,firstSawk[s].context.hitCount])),sourceDerivedContextsNotGameScenes:true,usualHiddenChargeFlow:'FALLBACK_NOT_CLOCK_PASS',native528ClockQualified:false,unverifiedSpecies:true}));
  }finally{M.cancel();for(const k of Object.keys(R6.cache))delete R6.cache[k];R6.setCacheLimits({bankBytes:0,bankEntries:0,layerBytes:0,layerEntries:0});for(const a of surfaces)a.width=a.height=1;surfaces.clear();c.__fixtureHostCleanup?.();global.gc?.();await new Promise(r=>setImmediate(r));}
 });
+
+
+test('native Struggle source plans protect580 and both550 graphics with exact scope and real native banks',async()=>{
+ // Source-plan regression only. Native assets really decode; this callback is
+ // not an actual Session command, Game arena, PCM listening or new-art claim.
+ const repo=path.resolve(process.env.SOFFIOLIEVE_TEST_REPO||path.join(__dirname,'..')),sourceRoot=path.resolve(process.env.SOFFIOLIEVE_TEST_SOURCE||path.join(repo,'src')),C=require(process.env.SOFFIOLIEVE_CANVAS_MODULE||'@napi-rs/canvas');
+ const c=require(path.join(repo,'tests/helpers/finale-moves-host.cjs')).setup({withoutEmboar:true,sourceRoot}),surfaces=new Set(),reads=[];
+ const sourceFile=name=>{const selected=path.join(sourceRoot,name),ordinary=path.join(repo,'src',name);return fs.existsSync(selected)?selected:fs.existsSync(ordinary)?ordinary:path.join(site,name);};
+ c.document={hidden:false,addEventListener(){},createElement(tag){assert.equal(tag,'canvas');const canvas=C.createCanvas(1,1);surfaces.add(canvas);return canvas;}};
+ c.Image=require(path.join(repo,'tests/helpers/source9-native-image-events064.cjs')).create(C).Image;
+ c.RuntimeAssets={json:async rel=>{assert(/^assets\/animated\/(?:550|580|699)-(?:back|front)\.json$/.test(rel));return JSON.parse(fs.readFileSync(path.join(site,rel),'utf8'));},image:async rel=>{
+  assert(/^assets\/animated\/(?:550|580|699)-(?:back|front)\.png$/.test(rel));const bytes=fs.readFileSync(path.join(site,rel)),image=await C.loadImage(bytes);
+  // Native canvas lacks DOM aliases on some versions; aliases expose the
+  // decoded native dimensions and never override load/complete/src.
+  for(const [alias,native]of[['naturalWidth','width'],['naturalHeight','height']])if(!(alias in image))Object.defineProperty(image,alias,{get:()=>image[native]});
+  assert(image.width>0&&image.height>0);reads.push(rel);return image;
+ }};
+ for(const name of['assets/move-fx-data.js','assets/native-audio-bank.js','native-audio.js','native-visual.js','battle-presentation.js','move-fx.js','pokemon-anim.js','battle-context.js'])vm.runInContext(fs.readFileSync(sourceFile(name),'utf8'),c,{filename:sourceFile(name)});
+ const B=c.BattlePresentation,M=c.MoveFX,R6=c.ROM_SPRITE_ANIM,plain=x=>JSON.parse(JSON.stringify(x));let checked=0;
+ function action(graphic,side){
+  const context={phase:0},p=c.SpeciesMoves.select(graphic,165,context),cryIds={p1:graphic,p2:graphic},base=graphic===699?550:graphic,source={compiler:M.timeline,side,context,cryIds,audioCryIds:{p1:base,p2:base},variant:0,miss:false,targetSide:side==='p1'?'p2':'p1'},raw=M.timeline(c.ROM_MOVE_FX.moves[165],0,0,side,context),sequence=c.SpeciesMoves.timeline(raw,p);
+  assert.equal(p.species,base);assert.equal(p.id,165);assert.equal(p.frames,126);assert.equal(p.impact,60);assert.equal(raw.frames,132);assert.equal(p.graphic,graphic===699?699:undefined);
+  return{p,source,sequence,plan:B.authored(p,sequence,source)};
+ }
+ try{
+  for(const graphic of[550,699,580]){
+   await R6.prepare([{id:graphic,back:true},{id:graphic,back:false}],{gate:false});
+   for(const side of['p1','p2']){
+    const a=action(graphic,side);assert(a.plan,'Actual native165 lacks protected source plan graphic='+graphic+' side='+side);assert.equal(B.authoredCurrent(a.plan,a.p,true),true);assert.equal(a.plan.duration,126);assert.equal(a.plan.keys[0],0);assert(a.plan.keys.includes(60));assert.equal(a.plan.keys.at(-1),126);
+    for(const cue of a.sequence.audio)assert(a.plan.keys.includes(cue.start),'Original mapped audio cue is protected');
+    const clock=B.create({...a.plan,now:0}),seen=[];let at=0;
+    for(let n=0;!clock.snapshot().complete&&n<257;n++){
+     const token=clock.begin(at);assert.equal(clock.begin(at+1),token);assert.equal(clock.presented({...token},at+1),false);assert.equal(clock.presented(token,at+2,{drawable:false}),false);assert.equal(clock.begin(at+1000),token);const ack=clock.presented(token,at+1001,{drawable:true,visible:true});assert(ack);seen.push(ack.frame);at+=10000;
+    }
+    assert(clock.snapshot().complete);assert.deepEqual(plain(seen),plain(a.plan.keys));
+    const audio=B.authoredAudio(a.plan,a.sequence.audio,{moveId:165,frames:126,profileSpecies:a.p.species,profileKey:a.p.key,profileKind:a.p.kind,side,targetSide:a.source.targetSide,variant:0,nativeWaitGroups:false,cryIds:a.source.audioCryIds,requiredKeys:a.plan.keys,speed:1,playbackSpeed:1,miss:false},c.NATIVE_AUDIO_BANK),native=c.NATIVE_AUDIO_BANK.moves[165][0],original=side==='p2'?native.p2:native;
+    assert.deepEqual(plain(audio.plan),plain({frames:original.frames,voices:original.voices}));assert.equal(original.voices.length,4);
+    for(const p of[{...a.p,frames:127},{...a.p,foreign:true},{...a.p,graphic:graphic===699?550:699}])assert.equal(B.authored(p,a.sequence,a.source),null);
+    for(const extra of[{variant:1},{context:{phase:1}},{context:{nativeWaitGroups:true}},{hiddenSides:[side]},{effect:{}},{compiler:()=>({})},{cryIds:{p1:531,p2:531}}])assert.equal(B.authored(a.p,a.sequence,{...a.source,...extra}),null);
+    const bank=R6.cache[graphic+'-'+(side==='p1'?'back':'front')],image=bank.image;try{bank.image=null;assert.throws(()=>B.authoredCurrent(a.plan,a.p,true),/Six-body/);}finally{bank.image=image;}assert.equal(B.authoredCurrent(a.plan,a.p,true),true);
+    const bankKey=graphic+'-'+(side==='p1'?'back':'front');try{delete R6.cache[bankKey];assert.throws(()=>B.authoredCurrent(a.plan,a.p,true),/Six-body/);}finally{R6.cache[bankKey]=bank;}try{bank.pending=true;assert.throws(()=>B.authoredCurrent(a.plan,a.p,true),/Six-body/);}finally{bank.pending=false;}assert.equal(B.authoredCurrent(a.plan,a.p,true),true);
+    const fresh=action(graphic,side),parent=bank.data.parent[0].frames[0],map=parent[0];assert.equal(map,0);try{parent[0]=1;assert.throws(()=>B.authoredCurrent(fresh.plan,fresh.p,true),/Six-body original parent\/map unavailable/);}finally{parent[0]=map;}assert.equal(B.authoredCurrent(fresh.plan,fresh.p,true),true);
+    checked++;
+   }
+  }
+  assert.equal(checked,6);assert.equal(reads.length,6,'Actual original front/back PNG decoded once for each graphic');
+ }finally{M.cancel();for(const key of Object.keys(R6.cache))delete R6.cache[key];R6.setCacheLimits({bankBytes:0,bankEntries:0,layerBytes:0,layerEntries:0});for(const canvas of surfaces)canvas.width=canvas.height=1;c.__fixtureHostCleanup?.();}
+});

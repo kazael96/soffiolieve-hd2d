@@ -4,7 +4,7 @@
     "bytes": 229500,
     "sha256": "45959707699b8cad530642f6e1eb39c75f16fadc108ffc6b9cfcc1cc8012fd3d"
   },
-  "lineageCanonicalLFSHA256": "211fd0a3659b026cbbcd7760a880817503e5407647c874387aae6adf24e04367",
+  "lineageCanonicalLFSHA256": "ddfe118deb428e852a481f1c498590be12a123a9dbcb1a3ee3295cba80d96817",
   "programs": [
     {
       "before": {
@@ -58,12 +58,12 @@
         "kind": "PROGRAM_CANONICAL_LF",
         "programKey": "source:battle-presentation.js",
         "canonicalLF": {
-          "bytes": 820930,
-          "sha256": "b603d077f57536275fd4d234b0acc934762c62db966cffb752183f069b5e520a"
+          "bytes": 821296,
+          "sha256": "0714c6f47a08ceb2a5dfdafa6fa77a95a7b67ca07c97d9c386db775171ba4c5a"
         },
         "rawProvenance": {
-          "bytes": 820933,
-          "sha256": "991e46a67c8f246d1ea03827d5c28a8b2e526d6899556fe206c082704b4cb006"
+          "bytes": 821299,
+          "sha256": "7c6dc6267b300d21f3ac1542d228897c449f69e58d91a2bd24d59395ce867244"
         }
       },
       "occurrences": 4
