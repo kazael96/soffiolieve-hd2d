@@ -66,6 +66,12 @@ Provenienza: `outputs/ci064green/native-contexts131-canonical-green-root-v1.json
 
 # Regole permanenti di sviluppo
 
+## Consegne per specie e spazio locale · 9 dicembre 2026
+
+Completare una sola specie/forma per volta, iniziando da Petilil, e pubblicare un rilascio dedicato soltanto quando il repertorio e i controlli applicabili sono conclusi. Durante questa consegna correggere i difetti condivisi che la bloccano; accantonare gli esperimenti sulle altre specie. Applicare la skill personale `soffiolieve-release-per-pokemon`. L'utente ha richiesto anche un primo rilascio riepilogativo del consolidato verificato: dichiarare i limiti e non presentare le proposte private o le specie incomplete come finite.
+
+Ridurre al minimo lo spazio locale: preferire le build e i controlli remoti predisposti, riutilizzare gli asset necessari ed evitare copie integrali dell'app per ogni prova. Applicare H.8 a ogni nuova build. I trasporti generati obsoleti possono essere compressi e deduplicati dopo verifica della ricostruzione esatta; preservare sorgenti, ROM, risorse non ricostruibili, rapporti e prove fallite. Non eliminare input attivi o l'ultima build valida.
+
 ## Contesti nativi 130 e regressioni mirate
 
 Il consolidamento comprende otto programmi, con 228 regioni principali e 12 UI di confronto; tutte le 173 regioni principali e le sei UI precedenti restano identiche nei rispettivi prefissi. I testi storici servono soltanto ai confronti, mai alla compilazione. Restano invariati simulatore GEN5, dati nativi e i 626 oracoli raster precedenti.

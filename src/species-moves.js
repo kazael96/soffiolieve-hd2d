@@ -1969,7 +1969,7 @@ function wheelBodySource544064(body){
 /* PRIVATE native165 positive-alpha contact: actual already prepared original R6 image alpha only.
  * No R6/Tynamo lease extension, new artwork or hot-frame resource readback. */
 (function(root){
- 'use strict';const S=root.SpeciesMoves;if(!S)throw Error('Native165 source API unavailable');
+ 'use strict';const S=root.SpeciesMoves;if(!S)throw Error('Native165 source API unavailable');if(root.BattleGround==null)return;
  const prior={prepare:S.prepare,pose:S.pose,before:S.beforeArenaFrame},records=new WeakMap(),allowed=new Set([531,550,580,699].flatMap(id=>[id+'-front',id+'-back'])),metadataCache=new Map(),pending=new Map(),imageWitness=new WeakMap();let metadataBytes=0,readbackSurface=null;
  // PRIVATE observer only: bounded scalar records, no action/actor/bank retention.
  const observed={sequence:0,serial:0,traces:[],events:[],totals:{},cache:{catalogHits:0,catalogMisses:0,catalogPending:0,hits:0,misses:0,pendingHits:0,peakPending:0},allocation:{canonicalJSONStringUTF16Bytes:0,canonicalJSONStringCount:0,hashInputUTF8Bytes:0,hashInputCount:0,originalLoadedJSONCanonicalUTF8Bytes:0},beforeCalls:0,layoutRecompiles:0,readback:{calls:0,RGBABytesAllocated:0,resetFinally:0,failures:0,invalidations:0}};

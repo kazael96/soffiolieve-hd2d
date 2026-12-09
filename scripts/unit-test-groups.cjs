@@ -192,3 +192,17 @@ function native165DirectAlphaUnitStages064(files,options={}){
 }
 Object.defineProperty(native165DirectAlphaUnitStages064,'beforeNative165DirectAlpha064',{value:ordinaryClockSevenUnitStages064});
 module.exports=native165DirectAlphaUnitStages064;
+
+// Only the new native-request UI regression is appended after the complete95-owner map.
+// Remove it before historical assignment; no previous name/executable/argv/order changes.
+function battleUINativeRequestUnitStages064(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ const name='battle-ui-native-request064.test.cjs',selected=files.filter(f=>f.split(/[\\/]/).at(-1)===name);
+ if(!selected.length)return native165DirectAlphaUnitStages064(files,options);
+ if(selected.length!==1)throw Error('Ambiguous native-request UI regression basename');
+ const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const rest=files.filter(f=>f!==selected[0]),previous=rest.length?native165DirectAlphaUnitStages064(rest,options):[];
+ return [...previous,['unit-battle-ui-native-request064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected[0]]]];
+}
+Object.defineProperty(battleUINativeRequestUnitStages064,'beforeBattleUINativeRequest064',{value:native165DirectAlphaUnitStages064});
+module.exports=battleUINativeRequestUnitStages064;

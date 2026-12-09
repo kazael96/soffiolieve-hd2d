@@ -14,7 +14,7 @@
     "demo-moves.js": "ad481c28635e0844a883de044f0da5f85c3f2bf5f606851ab667ebab68ea16e3",
     "chapter-moves.js": "a138d50df7aec766843e64f8f3dfb58025d94cbedb921caaa767e93f92d1544a",
     "route3-moves.js": "89d9b01bfa5b18bb08ad9256374cdb79b4b60fa3eebdb65447eb09ff3f8d2111",
-    "species-moves.js": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52",
+    "species-moves.js": "4903351dbdaed0212a41455e0afc6580ff3177959b5fdd7e345991636c75585c",
     "tepig-moves.js": "c4256268124e8a5287e30b624a37217eae0161eef518bba05003bcc1e00edbc4",
     "oshawott-moves.js": "5ca68634c416af079328aecd1910bafa88d63269f17cfeb7b12bba593bbc8ad2",
     "patrat-moves.js": "6e3a77b8bb4156b89775e529f23dbbcfd25c9ec0d59e264b636730212450e4fe",
@@ -423,7 +423,7 @@
   "rockTombFourLineage": {
     "parentCanonicalLFSHA256": "f4e3fbd89dbede23874c7040ecacad0eda1c293c1fb9416ad71e3d4d6088f92e",
     "sourceLFHashes": {
-      "species-moves.js": "2cb7a2241940fde50a4995e988f36b640d0c168f6d1236f1ca50a77a8ae68d52",
+      "species-moves.js": "4903351dbdaed0212a41455e0afc6580ff3177959b5fdd7e345991636c75585c",
       "battle-presentation.js": "c45efb87c980abc3d0884ff490bcbfda7fff5218f48e3ace63985898a7a98ae5",
       "move-fx.js": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601",
       "finale-moves.js": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa",
