@@ -97,5 +97,25 @@
     }
   },
   "historicalJSCompiled": false,
-  "oldWorkflow98UsedForComparisonOnly": true
+  "oldWorkflow98UsedForComparisonOnly": true,
+  "ownedHelper35Admission": {
+    "scope": "Comparison-only YAML step-label metadata, current35 callbacks to preserved29 label; no runtime/inventory/commands/budgets change",
+    "workflow": "qa.yml",
+    "beforeLF": {
+      "bytes": 20350,
+      "sha256": "f1f02c91aade6dca5ee4055afccc4153bbb9f0717acfd708ddfa7c430de2ef1e"
+    },
+    "currentLF": {
+      "bytes": 20350,
+      "sha256": "5f8252c2e12e2087d9acc457b698af5d8686d0654683dcb58287fe96a7b0f8df"
+    },
+    "inverse": {
+      "before": "      - name: Check all29 owned-process and PowerShell regressions on Windows\n",
+      "after": "      - name: Check all35 owned-process and PowerShell regressions on Windows\n"
+    },
+    "oldCallbacks": 29,
+    "newCallbacks": 6,
+    "expectedCallbacks": 35,
+    "historicalTextCompiled": false
+  }
 }
