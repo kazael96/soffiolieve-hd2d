@@ -3,7 +3,25 @@
 // no Game, PCM, browser or physical-contact approval follows from these assertions.
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),Module=require('node:module'),assert=require('node:assert/strict'),crypto=require('node:crypto');
 const Lifetime=require('./scalar-lifetime-diagnostic.cjs');
-const Catalog=require('./catalog-metadata.cjs'),L=require('../liepard-protocol064/strict-loader.cjs'),C=require(process.env.SOFFIOLIEVE_CANVAS_MODULE||'@napi-rs/canvas');
+const Catalog=require('./catalog-metadata.cjs'),L=require('../liepard-protocol064/strict-loader.cjs');
+// Only the existing isolated541 metrics preload opts this bitmap UNIT in.
+let bitmap541Config=null;
+function bitmapMemory064(){const m=process.memoryUsage();return{rss:m.rss,heapTotal:m.heapTotal,heapUsed:m.heapUsed,external:m.external,arrayBuffers:m.arrayBuffers,maxRSSKiB:process.resourceUsage().maxRSS};}
+function loadBitmapBackend064(){
+ const request=process.env.SOFFIOLIEVE_CANVAS_MODULE||'@napi-rs/canvas',metricsFile=path.resolve(__dirname,'../native-tail541-metrics064.cjs');
+ if(!require.cache[metricsFile]?.loaded)return require(request);
+ const backendFile=require.resolve(request);assert.equal(require.cache[backendFile],undefined,'The isolated541 bitmap configuration must own the first Canvas import');
+ const key='DISABLE_SYSTEM_FONTS_LOAD',had=Object.hasOwn(process.env,key),previous=process.env[key];let backend;
+ bitmap541Config={mode:'ISOLATED541_BITMAP_NO_SYSTEM_FONT_DISCOVERY',firstImportOwned:true,backendFile,previousEnvironment:had?(previous?'set':'empty'):'absent',environmentRestored:false,textCalls:{fillText:0,strokeText:0,measureText:0},beforeImport:bitmapMemory064()};
+ try{process.env[key]='1';backend=require(request);}finally{if(had)process.env[key]=previous;else delete process.env[key];bitmap541Config.environmentRestored=Object.hasOwn(process.env,key)===had&&process.env[key]===previous;assert(bitmap541Config.environmentRestored,'Canvas import must restore the original font environment');}
+ bitmap541Config.afterImport=bitmapMemory064();
+ // One owned1x1 surface discovers the actual context prototype; no text is drawn.
+ const surface=backend.createCanvas(1,1),prototype=Object.getPrototypeOf(surface.getContext('2d'));
+ for(const name of ['fillText','strokeText','measureText']){const descriptor=Object.getOwnPropertyDescriptor(prototype,name);assert(descriptor&&typeof descriptor.value==='function','Actual Canvas text API required: '+name);const original=descriptor.value;Object.defineProperty(prototype,name,{...descriptor,value:function(...args){bitmap541Config.textCalls[name]++;return Reflect.apply(original,this,args);}});}
+ bitmap541Config.textGuardInstalled=true;return backend;
+}
+function bitmapBackendReport064(){return bitmap541Config?{...bitmap541Config,textCalls:{...bitmap541Config.textCalls},beforeImport:{...bitmap541Config.beforeImport},afterImport:{...bitmap541Config.afterImport}}:null;}
+const C=loadBitmapBackend064();
 assert.equal(path.resolve(L.target),path.join(path.resolve(L.repo),'src'),'Portable default tests require actual repo/src, not a proposal source override');
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 function pin(p){assert(p&&typeof p.path==='string'&&Number.isSafeInteger(p.bytes)&&/^[a-f0-9]{64}$/.test(p.sha256),'Unbound exact input');const b=fs.readFileSync(p.path);assert.equal(b.length,p.bytes,p.path);assert.equal(sha(b),p.sha256,p.path);return b;}
@@ -99,4 +117,4 @@ async function host({side='p1',move=541,withBotta=false,targetSpecies=572,target
  return{c,R,view,events,requests,transportCalls,transports,createOptions,start,sample,draw,expected,originalEndpoint,originalBody0,ready,complete,until,close,captureRetry(){assert(body.children[0]?.children[1]?.onclick,'Genuine owned notice callback required');return body.children[0].children[1].onclick;},setVisible(value){c.document.hidden=!value;for(const fn of [...(listeners.get('visibilitychange')||[])])fn();},setOnline(value){c.navigator.onLine=value;for(const fn of [...(listeners.get(value?'online':'offline')||[])])fn();},releaseManifest(){manifestGate?.resolve();manifestGate=null;},releaseFinish(){finishGate?.resolve();finishGate=null;},read(){const api=c.MinccinoMoves.nativeTail541.local;return{...(api?api.read():{}),available:!!api,noticePanels:body.children.length,observedNativePins:nativePins,observedNativeReleases:nativeReleases};}};
 }
 const pixels=c=>Buffer.from(c.getContext('2d').getImageData(0,0,128,128).data);
-module.exports={cfg,host,pixels,sha,pin,drain,canvas:C,source:L,verifyAfter(){for(const p of cfg.inputs)pin(p);assert(Buffer.from(JSON.stringify(cfg)).equals(configRaw),'Portable source bindings changed');}};
+module.exports={cfg,host,pixels,sha,pin,drain,canvas:C,source:L,bitmapBackendReport064,verifyAfter(){for(const p of cfg.inputs)pin(p);assert(Buffer.from(JSON.stringify(cfg)).equals(configRaw),'Portable source bindings changed');}};
