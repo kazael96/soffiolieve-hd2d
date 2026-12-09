@@ -58,7 +58,7 @@ function createOwnedSession({out,onLedger,onMetrics}){
  if(!path.isAbsolute(out)||fs.existsSync(ledgerPath)||fs.existsSync(ledgerPath+'.pending'))throw Error('Owned helper ledger must be fresh');
  const keys=(v,list)=>{if(!v||typeof v!=='object'||Array.isArray(v)||Object.keys(v).length!==list.length||Object.keys(v).some(k=>!list.includes(k)))throw Error('Owned helper message schema');};
  const integer=n=>Number.isInteger(n)&&n>0&&n<=2147483647,ticks=n=>typeof n==='string'&&/^\d{1,20}$/.test(n);
- const receipts=new Map(),queue=[],pending=new Set();let state='STARTING',serial=0,active=null,buffer=Buffer.alloc(0),startupBytes=0,startupStderr='',startupStderrBytes=0,owner,firstFailure,closing=false,closingFinal=false,closedReply=false;
+ const receipts=new Map(),queue=[],pending=new Set();let bootstrapPhases=[],state='STARTING',serial=0,active=null,buffer=Buffer.alloc(0),startupBytes=0,startupStderr='',startupStderrBytes=0,owner,firstFailure,closing=false,closingFinal=false,closedReply=false;
  let readyResolve,readyReject,exitResolve;
  const ready=new Promise((resolve,reject)=>{readyResolve=resolve;readyReject=reject;}),exited=new Promise(resolve=>{exitResolve=resolve;});
  // A rejection handler is attached before any child event; callers still receive it.
@@ -66,7 +66,7 @@ function createOwnedSession({out,onLedger,onMetrics}){
  const child=cp.spawn('powershell.exe',['-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',path.join(__dirname,'limit-owned-qa.ps1'),'-Mode','Birth','-OwnedPid',String(process.pid),'-Session','-SessionToken',token,'-LedgerPath',ledgerPath],{windowsHide:true,stdio:['pipe','pipe','pipe']});
  const {TextDecoder}=require('node:util'),decoder=new TextDecoder('utf-8',{fatal:true});
  const clipped=value=>{const bytes=Buffer.from(String(value??''));return{text:bytes.subarray(0,512).toString('utf8'),bytes:bytes.length,truncated:bytes.length>512};};
- const failure=(message,item)=>{const stdout=clipped(item?.wire||''),stderr=clipped(item?item.stderr:startupStderr);stdout.bytes=item?.bytes??startupBytes;stdout.truncated=stdout.bytes>512;stderr.bytes=item?.stderrBytes??startupStderrBytes;stderr.truncated=stderr.bytes>512;const detail={mode:item?.mode||'Ready',pid:item?.pid??child.pid??null,requestId:item?.id??0,code:'OWNED_SESSION_FAILED',killed:child.killed===true,signal:child.signalCode??null,stdout,stderr},error=Error(message+' [owned-helper '+JSON.stringify(detail)+']');error.ownedProcessDiagnostics=detail;return error;};
+ const failure=(message,item)=>{const stdout=clipped(item?.wire||''),stderr=clipped(item?item.stderr:startupStderr);stdout.bytes=item?.bytes??startupBytes;stdout.truncated=stdout.bytes>512;stderr.bytes=item?.stderrBytes??startupStderrBytes;stderr.truncated=stderr.bytes>512;const detail={mode:item?.mode||'Ready',pid:item?.pid??child.pid??null,requestId:item?.id??0,code:'OWNED_SESSION_FAILED',killed:child.killed===true,signal:child.signalCode??null,stdout,stderr,bootstrapPhases:bootstrapPhases.slice()},error=Error(message+' [owned-helper '+JSON.stringify(detail)+']');error.ownedProcessDiagnostics=detail;return error;};
  function row(value){
   const allowed=['pid','startTicks','depth','affinity','priority','stopped'];
   if(!value||typeof value!=='object'||Array.isArray(value)||Object.keys(value).some(k=>!allowed.includes(k))||!integer(value.pid)||!ticks(value.startTicks)||!Number.isInteger(value.depth)||value.depth<0||value.depth>2147483647)throw Error('Invalid persistent owned receipt');
@@ -111,10 +111,15 @@ function createOwnedSession({out,onLedger,onMetrics}){
  function frame(value){
   if(state==='STARTING'){
    if(performance.now()-sessionStarted>=requestMs)throw Error('Owned helper READY past deadline10s');
+   if(value.kind==='bootstrap'){
+    keys(value,['kind','token','pid','phase','elapsedMs']);const order=['ENTER','SCHEDULER'],index=order.indexOf(value.phase),prior=bootstrapPhases.at(-1);
+    if(value.token!==token||value.pid!==child.pid||index!==bootstrapPhases.length||!Number.isFinite(value.elapsedMs)||value.elapsedMs<0||value.elapsedMs>Number.MAX_SAFE_INTEGER||prior&&value.elapsedMs<prior.elapsedMs)throw Error('Invalid owned helper bootstrap phase');
+    bootstrapPhases.push({phase:value.phase,elapsedMs:value.elapsedMs,wallElapsedMs:performance.now()-sessionStarted});return;
+   }
    keys(value,['kind','token','pid','startTicks','parentPid','parentStartTicks','affinity','priority']);
    if(value.kind!=='ready'||value.token!==token||value.pid!==child.pid||!ticks(value.startTicks)||value.parentPid!==process.pid||!ticks(value.parentStartTicks)||typeof value.affinity!=='string'||!/^\d{1,19}$/.test(value.affinity)||value.priority!=='BelowNormal')throw Error('Invalid owned helper READY');
    const count=BigInt(value.affinity).toString(2).split('').filter(bit=>bit==='1').length;if(count!==Math.min(2,require('node:os').availableParallelism()))throw Error('Helper READY CPU count');
-   owner={pid:value.pid,startTicks:value.startTicks,parentPid:value.parentPid,parentStartTicks:value.parentStartTicks,affinity:value.affinity,priority:value.priority,readyWallElapsedMs:performance.now()-sessionStarted};
+   owner={pid:value.pid,startTicks:value.startTicks,parentPid:value.parentPid,parentStartTicks:value.parentStartTicks,affinity:value.affinity,priority:value.priority,readyWallElapsedMs:performance.now()-sessionStarted,readyScope:'ORIGINAL_CHILD_TRANSPORT_BIRTH_SCHEDULER_ONLY_NATIVE_ANCESTRY_DEFERRED_TO_REQUEST',bootstrapPhases:bootstrapPhases.slice()};
    recoverLedger();clearTimeout(startupTimer);state='READY';readyResolve(owner);pump();return;
   }
   if(!active||value.token!==token||value.id!==active.id)throw Error('Stale or unsolicited owned helper reply');

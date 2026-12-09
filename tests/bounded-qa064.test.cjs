@@ -1,5 +1,66 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),os=require('node:os'),cp=require('node:child_process'),{once}=require('node:events');
 const B=require('../scripts/run-bounded-qa.cjs');
+
+test('cold READY phases never extend10s and late READY fails without admitting a request',async t=>{
+ const unit=sessionUnit(t);const rejected=assert.rejects(unit.session.ready,/READY.*10s/);
+ unit.elapseWithoutTimers(6000);unit.frame({kind:'bootstrap',token:unit.token,pid:unit.helper.pid,phase:'ENTER',elapsedMs:0});
+ unit.elapseWithoutTimers(3000);unit.frame({kind:'bootstrap',token:unit.token,pid:unit.helper.pid,phase:'SCHEDULER',elapsedMs:3000});
+ unit.elapseWithoutTimers(1001);unit.ready();await rejected;
+ assert.equal(unit.queries.length,0);assert.equal(unit.helperKills,1);
+});
+
+test('bootstrap phases are bounded, ordered and do not weaken the original request deadline',async t=>{
+ const unit=sessionUnit(t);unit.elapseWithoutTimers(6000);
+ unit.frame({kind:'bootstrap',token:unit.token,pid:unit.helper.pid,phase:'ENTER',elapsedMs:0});
+ unit.elapseWithoutTimers(3000);unit.frame({kind:'bootstrap',token:unit.token,pid:unit.helper.pid,phase:'SCHEDULER',elapsedMs:3000});
+ unit.ready();const owner=await unit.session.ready;assert.equal(owner.readyWallElapsedMs,9000);
+ assert.match(owner.readyScope,/NATIVE_ANCESTRY_DEFERRED_TO_REQUEST/);assert.equal(owner.bootstrapPhases.length,2);
+ const promise=unit.session.request('Birth',222),rejected=assert.rejects(promise,/past deadline10s/);
+ unit.elapseWithoutTimers(10001);unit.frame({kind:'result',token:unit.token,id:1,value:{result:'PASS',pid:222,startTicks:'100',processes:[]}});
+ await rejected;assert.equal(unit.queries.length,1);assert.equal(unit.helperKills,1);
+});
+
+test('cold helper gates native compilation and fresh Toolhelp ancestry before each operation',()=>{
+ const text=fs.readFileSync(path.resolve(__dirname,'../scripts/limit-owned-qa.ps1'),'utf8').replace(/\r\n/g,'\n'),session=text.slice(text.indexOf("try {\n if ($SessionToken"));
+ const ready=session.indexOf("kind='ready'"),request=session.indexOf("$script:phaseClock=[Diagnostics.Stopwatch]::StartNew()"),interop=session.indexOf('Initialize-OwnedInterop'),snapshot=session.indexOf('$script:requestSnapshot = [OwnedQaProcessTree]::Snapshot()'),self=session.indexOf('$selfLink'),ancestry=session.indexOf('$checkedTicks = Assert-SessionAncestry'),operation=session.indexOf('$value = Invoke-OwnedOperation');
+ assert(ready>=0&&request>ready&&interop>request&&snapshot>interop&&self>snapshot&&ancestry>self&&operation>ancestry);
+ assert.equal(session.includes('$startupSnapshot'),false);
+});
+
+test('actual finite port failure hook retains null bootstrap evidence and original failures',t=>{
+ const vm=require('node:vm'),file=path.resolve(__dirname,'owned-stage-process-port064.test.cjs'),source=fs.readFileSync(file,'utf8'),first=source.indexOf('test.after(()=>{'),last=source.indexOf("\n\ntest('owned process:",first);
+ assert(first>=0&&last>first);const out=temp(t),logs=[];let originalError,hook,removed=0;
+ const raw=fs.readFileSync(path.resolve(__dirname,'fixtures/ci133-owned-helper-ready-timeout064.json'));assert.equal(require('node:crypto').createHash('sha256').update(raw).digest('hex'),'9a5cc65f6b0f51678098f9055e8de18b6cd9dc11fcbc191f25a3e2e4bd9ca534');const q=JSON.parse(raw);originalError=q.error;assert.equal(q.observed,null);assert.equal(q.originalSupervisorHandleClosed,false);assert.equal(q.result,'FAIL');
+ vm.runInNewContext(source.slice(first,last),{test:{after(fn){hook=fn;}},all:[q],passedCallbacks:0,suppliedOut:undefined,out,base:out,path,assert,Buffer,fs:{...fs,rmSync(){removed++;throw Error('Uncertain evidence must not be deleted');}},console:{log:s=>logs.push(s),error:s=>logs.push(s)}});
+ hook();const summary=JSON.parse(fs.readFileSync(path.join(out,'finite-portable-host-summary.json'),'utf8'));
+ assert.equal(summary.passedCallbacks,0);assert.equal(summary.allFiveGONE,false);assert.equal(summary.removeManagedTemp,false);assert.equal(summary.receipts[0].observed,null);assert.equal(summary.receipts[0].originalSupervisorHandleClosed,false);assert.equal(summary.receipts[0].result,'FAIL');assert.equal(summary.receipts[0].error,originalError);assert.equal(removed,0);assert(logs.some(s=>s.startsWith('OWNED_PORT_HOST_SUMMARY ')));
+});
+
+
+test('fresh native helper qualifies its first real target before any trusted Limit',{skip:process.platform!=='win32',timeout:30000},async t=>{
+ const fixture=await realWindowsFixture(t),owner=fixture.session.owner;
+ assert.match(owner.readyScope,/TRANSPORT_BIRTH_SCHEDULER_ONLY_NATIVE_ANCESTRY_DEFERRED_TO_REQUEST/);
+ assert.deepEqual(owner.bootstrapPhases.map(p=>p.phase),['ENTER','SCHEDULER']);assert(owner.readyWallElapsedMs<10000);
+ const root=await fixture.spawn();assert.equal(root.birth.pid,root.child.pid);assert.match(root.birth.startTicks,/^[0-9]+$/);
+ const limited=await fixture.session.request('Limit',root.child.pid,root.birth.startTicks),row=limited.processes.find(p=>p.pid===root.child.pid&&p.startTicks===root.birth.startTicks);
+ assert.equal(limited.result,'PASS');assert(row);assert.equal(row.priority,'BelowNormal');assert.equal(BigInt(row.affinity).toString(2).split('').filter(b=>b==='1').length,Math.min(2,os.availableParallelism()));
+ const proof=await fixture.cleanup();assert.equal(proof.shutdown.result,'CLOSED');assert(proof.processes.some(p=>p.pid===root.child.pid&&p.startTicks===root.birth.startTicks));assert.notEqual(root.child.exitCode,null);
+});
+
+
+test('native first-Birth failure never admits INIT or target and joins the retained inert supervisor',async t=>{
+ const vm=require('node:vm'),{EventEmitter}=require('node:events'),{PassThrough}=require('node:stream'),out=temp(t),sourceFile=path.resolve(__dirname,'../scripts/owned-stage-process-port064.cjs'),source=fs.readFileSync(sourceFile,'utf8'),commands=[],requests=[],primary=Error('DECLARED_UNIT_NATIVE_INTEROP_FAILURE');let spawns=0,helperClosed=false;
+ const child=new EventEmitter();Object.assign(child,{pid:222,exitCode:null,signalCode:null,stdin:new PassThrough(),stdout:new PassThrough(),stderr:new PassThrough(),kill(){this.exitCode=1;this.signalCode='SIGTERM';this.emit('close',1,'SIGTERM');}});
+ child.stdin.on('data',raw=>{commands.push(raw.toString());if(raw.toString()==='ABORT\n'&&child.exitCode===null){child.exitCode=1;child.emit('close',1,null);}});
+ const owner={pid:111,startTicks:'10101',affinity:'3',readyScope:'ORIGINAL_CHILD_TRANSPORT_BIRTH_SCHEDULER_ONLY_NATIVE_ANCESTRY_DEFERRED_TO_REQUEST'};
+ const session={ready:Promise.resolve(owner),failure:null,async request(mode){requests.push(mode);assert.equal(mode,'Birth');this.failure=primary;throw primary;},async beginCleanup(){},async settleForFallback(){return{processes:[]};},async close(){assert.notEqual(child.exitCode,null);helperClosed=true;return{result:'CLOSED',forced:true};}};
+ const declaredCP={...cp,spawn(exe,args,options){spawns++;assert.equal(spawns,1,'Only inert original Python supervisor may be created');assert(args[0].endsWith('owned-stage-supervisor064.py'));assert.equal(options.windowsHide,true);return child;}};
+ const copy={exports:{}},localRequire=name=>name==='node:child_process'?declaredCP:name==='./run-bounded-qa.cjs'?{createOwnedSession:()=>session,ownedProcess(){throw Error('No birth-qualified PID exists to stop');}}:require(name);
+ vm.runInNewContext(source,{module:copy,require:localRequire,__dirname:path.dirname(sourceFile),process:{platform:'win32'},Buffer,setTimeout,clearTimeout},{filename:sourceFile});
+ const result=await copy.exports.run('unit-native-bootstrap',process.execPath,['--max-old-space-size=400','--test'],{cwd:out,out,env:{},timeout:30000,maxBytes:8388608,ownedBudget:{scope:'OWNED_NODE_RSS',rssBytes:419430400,cpu:2,python:process.execPath}}),receipt=JSON.parse(fs.readFileSync(result.ownedProcess,'utf8'));
+ assert.equal(result.result,'FAIL');assert.match(result.error,/DECLARED_UNIT_NATIVE_INTEROP_FAILURE/);assert.equal(spawns,1);assert.deepEqual(requests,['Birth']);assert(commands.length>0&&commands.every(x=>x==='ABORT\n'));assert.equal(helperClosed,true);assert.equal(receipt.originalSupervisorHandleClosed,true);assert.equal(receipt.observed,null);assert.equal(receipt.kernelCleanup,null);assert.deepEqual(receipt.kernelBirths,[]);assert.deepEqual(receipt.knownBirths,[]);
+});
+
 function temp(t){const dir=fs.mkdtempSync(path.join(os.tmpdir(),'bounded-qa064-'));t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));return dir;}
 test('fresh output and exclusive lease preserve existing evidence and another owner',t=>{
  const dir=temp(t),out=path.join(dir,'evidence');fs.mkdirSync(out);fs.writeFileSync(path.join(out,'report.json'),'keep');assert.throws(()=>B.acquire({out,leaseRoot:dir}),/already exists/);assert.equal(fs.readFileSync(path.join(out,'report.json'),'utf8'),'keep');assert.equal(fs.existsSync(path.join(dir,'.bounded-qa-lease.json')),false);

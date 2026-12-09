@@ -110,9 +110,7 @@ try {
  if ($Mode -ne 'Inspect' -and $ExpectedStartTicks -eq '') { throw 'Mutations require the pinned owner start time' }
  # Enumerate ancestry, never process names. Every selected PID is pinned again
  # immediately before changing its scheduler or terminating it.
- Write-OwnedPhase 'INTEROP'
- Initialize-OwnedInterop
- Write-OwnedPhase 'NATIVE'
+ if (-not $Session) { Write-OwnedPhase 'INTEROP'; Initialize-OwnedInterop; Write-OwnedPhase 'NATIVE' }
  $all = if ($Session) { $script:requestSnapshot } else { [OwnedQaProcessTree]::Snapshot() }
  $pending = [Collections.Generic.Queue[object]]::new()
  $pending.Enqueue(@{pid=$OwnedPid;startTicks=$rootTicks;depth=0})
@@ -236,6 +234,8 @@ try {
  if ($SessionToken -notmatch '^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$' -or -not [IO.Path]::IsPathRooted($LedgerPath) -or [IO.File]::Exists($LedgerPath) -or [IO.File]::Exists($LedgerPath+'.pending')) { throw 'Invalid or nonfresh owned helper session binding' }
  [Console]::InputEncoding = [Text.UTF8Encoding]::new($false)
  [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
+ $bootstrapClock=[Diagnostics.Stopwatch]::StartNew()
+ Write-SessionFrame @{kind='bootstrap';token=$SessionToken;pid=$PID;phase='ENTER';elapsedMs=$bootstrapClock.Elapsed.TotalMilliseconds}
  $self = Get-Process -Id $PID
  $script:helperTicks = Get-StartTicks $self
  $script:parentTicks = Get-StartTicks (Get-Process -Id $OwnedPid -ErrorAction Stop)
@@ -246,10 +246,10 @@ try {
  $self.ProcessorAffinity=[IntPtr]$mask; $self.PriorityClass=[Diagnostics.ProcessPriorityClass]::BelowNormal; $self.Refresh()
  if ($self.ProcessorAffinity.ToInt64() -ne $mask -or $self.PriorityClass -ne [Diagnostics.ProcessPriorityClass]::BelowNormal) { throw 'Helper scheduler settings did not apply' }
  $script:sessionOwnerPid=$OwnedPid
- Initialize-OwnedInterop
- $startupSnapshot = [OwnedQaProcessTree]::Snapshot()
- $selfLink = @($startupSnapshot | Where-Object { [int]$_.ProcessId -eq $PID })
- if ($selfLink.Count -ne 1 -or [int]$selfLink[0].ParentProcessId -ne $OwnedPid) { throw 'Helper parent is not its original owner' }
+ Write-SessionFrame @{kind='bootstrap';token=$SessionToken;pid=$PID;phase='SCHEDULER';elapsedMs=$bootstrapClock.Elapsed.TotalMilliseconds}
+ # READY admits only this original child's transport, births and CPU scheduler.
+ # Native compilation/ancestry stays inside each original request's10s deadline,
+ # before any operation; the owner still withholds INIT/worker bootstrap.
  Save-OwnedLedger
  Write-SessionFrame @{kind='ready';token=$SessionToken;pid=$PID;startTicks=$script:helperTicks;parentPid=$script:sessionOwnerPid;parentStartTicks=$script:parentTicks;affinity=$mask.ToString();priority=$self.PriorityClass.ToString()}
  $lastId=0
@@ -267,7 +267,12 @@ try {
   if ($request.mode -cne 'Stop' -and $request.receipts.Count -ne 0) { throw 'Receipts accepted only for Stop' }
   foreach ($receipt in $request.receipts) { Assert-Keys $receipt @('pid','startTicks','depth'); Assert-Integer $receipt.pid 1 2147483647; Assert-Integer $receipt.depth 0 2147483647; if ($receipt.startTicks -isnot [string] -or $receipt.startTicks -notmatch '^\d+$') { throw 'Invalid receipt birth' } }
   $script:phaseClock=[Diagnostics.Stopwatch]::StartNew(); Write-OwnedPhase 'ENTER'
+  Write-OwnedPhase 'INTEROP'
+  Initialize-OwnedInterop
   $script:requestSnapshot = [OwnedQaProcessTree]::Snapshot() # New snapshot for EVERY operation, never cached between requests.
+  $selfLink = @($script:requestSnapshot | Where-Object { [int]$_.ProcessId -eq $PID })
+  if ($selfLink.Count -ne 1 -or [int]$selfLink[0].ParentProcessId -ne $script:sessionOwnerPid) { throw 'Helper parent is not its original owner' }
+  Write-OwnedPhase 'NATIVE'
   $checkedTicks = Assert-SessionAncestry ([int]$request.pid) $request.startTicks $request.receipts
   $receiptJSON = if ($request.receipts.Count -gt 0) { ConvertTo-Json -InputObject @($request.receipts) -Compress -Depth 6 } else { '' }
   if ($request.receipts.Count -eq 0 -and $checkedTicks -eq '') { $value = @{result='GONE';pid=[int]$request.pid;processes=@()} | ConvertTo-Json -Compress -Depth 6; Write-OwnedPhase 'DONE' }

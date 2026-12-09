@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "name": "port-pass",
+  "result": "FAIL",
+  "error": "Owned helper READY timeout10s [owned-helper {\"mode\":\"Ready\",\"pid\":7972,\"requestId\":0,\"code\":\"OWNED_SESSION_FAILED\",\"killed\":false,\"signal\":null,\"stdout\":{\"text\":\"\",\"bytes\":0,\"truncated\":false},\"stderr\":{\"text\":\"\",\"bytes\":0,\"truncated\":false}}]",
+  "platform": "win32",
+  "exe": "C:\\hostedtoolcache\\windows\\node\\22.23.5\\x64\\node.exe",
+  "argv": [
+    "--max-old-space-size=400",
+    "--test",
+    "--experimental-test-isolation=none",
+    "--test-concurrency=1",
+    "--test-name-pattern=^literal \"quoted\" / original target$",
+    "D:\\a\\soffiolieve-hd2d\\soffiolieve-hd2d\\tests\\fixtures\\owned-stage-process-port064\\target.test.cjs"
+  ],
+  "cwd": "D:\\a\\soffiolieve-hd2d\\soffiolieve-hd2d",
+  "budgets": {
+    "timeoutMs": 30000,
+    "heapMiB": "original argv unchanged",
+    "rssBytes": 419430400,
+    "cpu": 2,
+    "logBytes": 8388608,
+    "automaticRetry": false
+  },
+  "observed": null,
+  "supervisorExit": null,
+  "originalSupervisorHandleClosed": false,
+  "knownBirths": [],
+  "kernelBirths": [],
+  "kernelCleanup": null,
+  "kernelObservation": null,
+  "helperOwner": null,
+  "helperShutdown": {
+    "result": "CLOSED",
+    "forced": true
+  },
+  "helperError": null,
+  "originalStdoutTAPRequired": true,
+  "TAPCounters": {},
+  "combinedOutputBytes": 0,
+  "kernelMemoryCeiling": false,
+  "summedChromeRSS": false,
+  "durationMs": 10047.645899999996
+}

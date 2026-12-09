@@ -1,3 +1,11 @@
+## Avvio e diagnostica dei test Windows · 9 dicembre2026
+
+Il READY del supervisore certifica esplicitamente trasporto, nascite dichiarate e scheduler; compilazione nativa e ascendenza Toolhelp effettiva restano obbligatorie nella prima richiesta, prima di INIT/bootstrap e del lavoro reale. Restano10s per READY e per richiesta inclusa la coda,180s per fase,8MiB di log,400MiB dove previsti,CPU2 e nessun retry. I due stamp di avvio sono limitati e non rinnovano il tempo. I processi di supervisione inizialmente inerti restano legati agli handle originali; nessun GONE viene inventato quando manca la prova kernel.
+
+La diagnostica conserva observed:null e il FAIL iniziale, senza un secondo errore dell’after-hook. Passano i due file canonici completi:41 callback, compresi tutti i sei controlli nativi originali e cinque target effettivamente chiusi. Sei regressioni nuove portano l’atteso a2621 Node;466 file,92 proprietari,133 fasi CLI e96 Python restano invariati. Sono prove locali, non una conferma del tempo di avvio sulla macchina CI fredda: occorre la nuova suite completa, mantenendo il precedente133 con132 PASS e1 FAIL.
+
+Riferimenti locali: `outputs/ci064green/ci133-owned-helper-cold-ready-canonical-root-r1` e `ci133-owned-helper-canonical-adoption-root-v1`. Queste modifiche QA non cambiano il runtime del gioco e non completano la revisione delle specie. Le sezioni seguenti conservano gli ambiti precedenti.
+
 ## Clock di Scontro550/580/699 · 9 dicembre2026
 
 I descrittori originali165 di550 e della forma699 sono armati;580 riceve un descrittore del solo clock con chiavi corporee vuote. Non cambiano gesti, R6, effetti, audio o meccaniche GEN5. La catena conserva tutte le229 regioni precedenti e ne aggiunge tre:232 principali,58 BP e13 UI invariate. Un nuovo callback porta l’atteso a2615 Node;466 file,92 proprietari,133 fasi CLI e96 Python restano invariati.
