@@ -1,3 +1,4 @@
+(async function preparedWorldPoseRuntime064(){
 /* Every frame and outcome is numerical evidence; original sprite/battle QA is separate. */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const site=path.resolve(process.argv[2]||'_site'),root=path.resolve(__dirname,'..'),source=process.env.QA_SOURCE_ROOT&&path.resolve(process.env.QA_SOURCE_ROOT),c={console,Buffer,TextEncoder,TextDecoder,structuredClone};c.window=c;vm.createContext(c);
@@ -6,6 +7,7 @@ for(const f of ['assets/battle-data.js','battle-sim.js','training-data.js','opel
 for(const k of ['evolutions','progression','pokemonData','compatibility','machines'])Object.assign(c.TRAINING_DATA[k],c.OPELUCID_DATA[k]);c.TRAINING_DATA.levelCap=43;
 for(const f of ['purrloin-moves','demo-moves','chapter-moves','route3-moves','species-moves','tepig-moves','oshawott-moves','patrat-moves','lillipup-moves','opelucid-moves','training-moves','battle-reactions'])vm.runInContext(read(f+'.js'),c,{filename:f});
 const layout={p1:{x:250,y:520,height:180,w:1000,h:650},p2:{x:720,y:330,height:130,w:1000,h:650}},rows=[];let count=0;
+await require('./helpers/cinccino573-world-pose064.cjs')(c,{site,read:read});
 for(const [name,row]of Object.entries(c.TRAINING_DATA.progression)){
  const moves=Array.from(c.Training.moves(name));rows.push({name,species:row.id,graphic:c.PokemonVisuals.graphic({name,id:row.id,form:row.form}),moves});
  for(const id of moves){
@@ -25,3 +27,5 @@ assert.ok(c.Training.moves('Excadrill').includes(523));assert.ok(!c.Training.mov
 const report={count,species:rows.length,rows,proof:'Numerical every-frame/side/miss/recovery, not visual certification'};
 if(process.env.QA_REPORT){fs.mkdirSync(path.dirname(process.env.QA_REPORT),{recursive:true});fs.writeFileSync(process.env.QA_REPORT,JSON.stringify(report,null,2));}
 console.log(`PASS Boreduopoli051 choreography: ${count} pairs / ${rows.length} species and forms; every frame, both sides, misses, reactions and recovery.`);
+
+})().catch(error=>{console.error(error);process.exitCode=1;});

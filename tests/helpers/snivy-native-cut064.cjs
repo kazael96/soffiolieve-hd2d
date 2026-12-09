@@ -7,6 +7,7 @@ const repo=path.resolve(process.env.SOFFIOLIEVE_TEST_REPO||path.join(__dirname,'
 const ordinary=name=>{const p=path.join(repo,'src',name);return fs.existsSync(p)?p:path.join(site,name);},chosen=(root,name)=>fs.existsSync(path.join(root,name))?path.join(root,name):ordinary(name),plain=x=>JSON.parse(JSON.stringify(x));
 function fixture(root){
  let serial=0;const timers=new Set(),c={console,performance,GEN5:{species:[{en:'Snivy',id:495},{en:'Throh',id:538}]},battleImages:{},arena:{width:390,height:490},setTimeout(){const id=++serial;timers.add(id);return id;},clearTimeout(id){timers.delete(id);},Image:class{constructor(){this.complete=true;this.naturalWidth=this.naturalHeight=1;}set src(v){this.declaredURL=v;}}};c.window=c;vm.createContext(c);
+ require('./bounded-effect-png-protocol064.cjs')(c);
  for(const name of ['assets/move-fx-data.js','assets/visual-camera.js','assets/native-audio-bank.js','native-audio.js','native-visual.js','demo-moves.js','chapter-moves.js','species-moves.js','battle-presentation.js','battle-reactions.js','battle-diorama.js','battle-ground.js','move-fx.js','pokemon-anim.js'])vm.runInContext(fs.readFileSync(chosen(root,name),'utf8'),c,{filename:chosen(root,name)});
  c.BattleEnvironment={context:Object.freeze({id:'route1',label:'Percorso 1',terrain:'grass',variant:'grass'})};
  const text=fs.readFileSync(ordinary('game.js'),'utf8'),monster=text.split(/\r?\n/).filter(s=>s.startsWith('function monster('));assert.equal(monster.length,1);vm.runInContext(monster[0],c,{filename:'original-Game.monster.unit.js'});

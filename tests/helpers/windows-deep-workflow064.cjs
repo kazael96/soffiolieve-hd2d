@@ -20,5 +20,12 @@ function shape(text,name){
 }
 function inverse(text,name){const q=F.workflows[name];assert(q);text=lf(text);assert.equal(Buffer.byteLength(text),q.currentLF.bytes,'Current Windows workflow bytes');assert.equal(sha(text),q.currentLF.sha256,'Current Windows workflow SHA');shape(text,name);let a=text.split(/(?<=\n)/);for(const op of q.inverseOperations.slice().reverse()){const n=op.after.split(/(?<=\n)/).filter(Boolean).length;assert.equal(a.slice(op.afterLine,op.afterLine+n).join(''),op.after,'Exact YAML inverse region');a.splice(op.afterLine,n,...op.before.split(/(?<=\n)/).filter(Boolean));}const prior=a.join('');assert.equal(Buffer.byteLength(prior),q.priorLF.bytes);assert.equal(sha(prior),q.priorLF.sha256);return prior;}
 function negativeProof(text,name){for(const [a,b]of [['    needs: '+(name==='qa.yml'?'regression':'build')+'\n',''],['assert actual==want','assert actual is not None'],['        run: node scripts/test-deep.cjs','        if: always()\n        run: node scripts/test-deep.cjs']]){assert(text.includes(a));assert.throws(()=>shape(text.replace(a,b),name));}if(name==='pages.yml')assert.throws(()=>shape(text.replace('needs: [build, deep-windows]','needs: build'),name),/Deployment waits/);}
-function read(name){assert(['qa.yml','pages.yml'].includes(name));for(const[n,q]of Object.entries(F.runtimeCanonicalLF)){const text=lf(fs.readFileSync(path.join(repo,'src',n),'utf8'));assert.equal(Buffer.byteLength(text),q.bytes,'Actual current runtime bytes '+n);assert.equal(sha(text),q.sha256,'Actual current runtime SHA '+n);}const text=lf(fs.readFileSync(path.join(repo,'.github/workflows',name),'utf8'));negativeProof(text,name);return inverse(text,name);}
+function admitCurrentRuntime131(name,text,prior){
+ const lineage=require('./native-rocktomb-four-lineage064.cjs'),current=JSON.parse(fs.readFileSync(path.join(__dirname,'../fixtures/native-rocktomb-four-lineage064.json'),'utf8')),parent=current.privateNativeContexts130Admission.parent;
+ const admittedPrior=name==='battle-ui.js'?parent.auxiliaryUI.currentLF:parent.programs[name]?.currentLF;
+ assert.deepEqual(prior,admittedPrior,'Original workflow provenance remains the exact admitted parent '+name);
+ if(name==='battle-ui.js')require('./current-historical-comparison064.cjs').uiForHistoricalComparison(text);
+ else lineage.whole(name,text);
+}
+function read(name){assert(['qa.yml','pages.yml'].includes(name));for(const[n,q]of Object.entries(F.runtimeCanonicalLF)){const text=lf(fs.readFileSync(path.join(repo,'src',n),'utf8'));admitCurrentRuntime131(n,text,q);}const text=lf(fs.readFileSync(path.join(repo,'.github/workflows',name),'utf8'));negativeProof(text,name);return inverse(text,name);}
 module.exports={read,shape,inverse};

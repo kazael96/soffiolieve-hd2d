@@ -16,6 +16,7 @@ function host({deferredPrepare=false}={}){
  const game=read('game.js'),startMarker='function acquireTynamo33Render064(',endMarker='\nfunction drawArena(){',start=game.indexOf(startMarker),end=game.indexOf(endMarker,start);assert(start>=0&&end>start);assert.equal(game.indexOf(startMarker,start+startMarker.length),-1,'Unique actual acquisition start');assert.equal(game.indexOf(endMarker,end+endMarker.length),-1,'Unique actual owner/framing end');
  assert(start>=0&&end>start);vm.runInContext(game.slice(start,end),c,{filename:'game-acquisition-owner-framing.js'});
  vm.runInContext(read('battle-presentation.js'),c,{filename:'battle-presentation.js'});
+ require('./helpers/bounded-effect-png-protocol064.cjs')(c);
  vm.runInContext(read('move-fx.js'),c,{filename:'move-fx.js'});
  return{c,timers,events,transport,listeners,setNow:v=>now=v,setBlocked:v=>blocked=v,prepareReady:()=>resolvePrepare?.(transport),tailReady:()=>resolveTail?.()};
 }
@@ -176,6 +177,7 @@ function excadrillClockHost530(c,read530){
  c.GameSpeed={rate:1,now:()=>now,schedule(fn,ms){timers.set(++serial,{fn,ms});return serial;},cancel:id=>timers.delete(id),flush:()=>events.push('flush')};
  const transport={canPresent:()=>!blocked,acknowledge:(f,next)=>events.push(['ack',f,next]),pause:f=>events.push(['pause',f]),resume:f=>events.push(['resume',f]),cancel:()=>events.push('cancelAudio'),finish(){events.push('finish');return new Promise(resolve=>tailResolve=resolve);},status:()=>({declaredUNITTransport:true})};
  c.AudioEngine={cancelMove(){},preloadMove:async()=>{},beginMove:()=>events.push('legacyBegin'),preparePresentation:(audio,options)=>{events.push(['options',JSON.parse(JSON.stringify(options))]);return deferred?new Promise(resolve=>prepareResolve=resolve):Promise.resolve(transport);}};
+ require('./helpers/bounded-effect-png-protocol064.cjs')(c);
  for(const name of ['assets/native-audio-bank.js','assets/move-fx-data.js','native-audio.js','native-visual.js','battle-presentation.js','move-fx.js'])vm.runInContext(read530(name),c,{filename:name});
  const game=read530('game.js'),start=game.indexOf('function acquireTynamo33Render064('),end=game.indexOf('\nfunction drawArena(){',start);assert(start>=0&&end>start);assert.equal(game.indexOf('function acquireTynamo33Render064(',start+1),-1);vm.runInContext(game.slice(start,end),c,{filename:'actual-game-owner-reader530.js'});
  function configure(){c.session={battle:{gameType:'singles',p1:{active:[{species:{num:530}}]},p2:{active:[{species:{num:530}}]}},double:false,multi:false};c.visualState={p1:{},p2:{}};c.partner={id:530,name:'Excadrill'};c.enemy={id:530,name:'Excadrill'};}

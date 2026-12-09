@@ -225,7 +225,7 @@
  const materialResolvedHits5683=new WeakSet(),materialResolvedSlots5683=new WeakMap(),materialResolvedLifecycle5683=new WeakMap();
  const materialUIToString5683=Function.prototype.toString;
  const materialResolvedEventsText5683="function events(lines){let out=[];for(let i=0;i<lines.length;i++){let line=lines[i];if(line.startsWith('|split|')){line=lines[++i];i++}if(!line)continue;let p=line.split('|');out.push({line,kind:p[1],actor:p[2],args:p.slice(3),side:p[2]?.startsWith('p1')?'p1':'p2'})}return out}";
- const materialNativeSession5683=window.GEN5?.Session,materialNativePrototype5683=materialNativeSession5683?.prototype,materialNativeMethods5683=Object.freeze(Object.fromEntries(['active','act','snapshot'].map(k=>[k,materialNativePrototype5683?.[k]])));
+ const materialNativeSession5683=window.GEN5&&Object.hasOwn(window.GEN5,'Session')?window.GEN5.Session:undefined,materialNativePrototype5683=materialNativeSession5683?.prototype,materialNativeMethods5683=Object.freeze(Object.fromEntries(['active','act','snapshot'].map(k=>[k,materialNativePrototype5683?.[k]])));
  function materialNativeSessionCurrent5683(owner){return typeof materialNativeSession5683==='function'&&window.GEN5?.Session===materialNativeSession5683&&materialNativeSession5683.prototype===materialNativePrototype5683&&owner instanceof materialNativeSession5683&&Object.entries(materialNativeMethods5683).every(([k,fn])=>typeof fn==='function'&&materialNativePrototype5683[k]===fn&&owner[k]===fn);}
 
 

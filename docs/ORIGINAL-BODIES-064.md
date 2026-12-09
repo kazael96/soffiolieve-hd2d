@@ -1,3 +1,13 @@
+## Cattura Session132 e banco manuale · 9 dicembre2026
+
+MoveFX acquisisce subito il costruttore reale quando Session è una proprietà diretta di GEN5. I controlli su costruttore, prototipo, metodi e sessione restano vincolanti; un ambiente di soli metadati non legge API assenti e non acquisisce capacità quando il motore viene caricato in seguito. I due host manuali della coppia native541 usano cataloghi autentici moves/species, verificati e clonati per ambiente: nessuna Session/Dex sostitutiva, nuovo GC, cache di compilazione, divisione della coppia o aumento dei limiti.
+
+La qualifica privata passa51callback distinti:34originali native541 nello stesso processo, sei sulla catena dei sorgenti e undici sui controlli reali della UI. I dieci controlli precedenti restano identici e si aggiunge una regressione permanente sulle capacità. Su Windows la coppia misura109947ms e266436KiB, contro166796ms e340960KiB della candidata C33 con gli stessi34casi. Sono misure del banco di prova; Linux va ancora misurato e non attestano gli FPS del gioco.
+
+Il registro atteso diventa2611callback Node;466file,91proprietari unitari,132fasi CLI e96Python restano invariati. Le229regioni principali conservano tutte le228precedenti; le13UI restano identiche. Servono ancora i controlli canonici, una candidata indipendente coerente e la sua suite completa. Il rapporto C33/r1 resta FAIL65/132; il successivo lotto150callback e quattro runtime resta una prova mirata precedente a questa modifica. Tutte le28specie e Blue699 restano aperte; nessuna pubblicazione è attestata.
+
+Provenienza: `outputs/ci064green/native132-canonical-adoption-root-v1/private-closure.json` e `outputs/ci064green/c33-targeted-repair-closure-root-v1/closure.json`. Le sezioni seguenti conservano i risultati storici.
+
 ## Comandi ordinari e contesti nativi 131
 
 La UI delega i comandi ordinari al metodo effettivo della sessione; i controlli stretti su Azzardo e Baraonda si applicano quando esiste il relativo contesto privato. Una regressione precedente riproduceva il blocco dei comandi ordinari. Passano ora 34 callback canonici: dieci su dispatch e cambio sessione, sei sulla catena dei sorgenti e diciotto su proiezioni, proprietari e unwind. I test delle immagini decodificano le PNG originali verificate e notificano il caricamento al vero RuntimeAssets, senza immagini fittizie riuscite.

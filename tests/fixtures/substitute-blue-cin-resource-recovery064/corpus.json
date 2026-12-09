@@ -9,8 +9,8 @@
   },
   "expectedCore8": {
     "battle-presentation.js": {
-      "canonicalLFBytes": 770002,
-      "canonicalLFSHA256": "9909d7debcebba2f4b0c016f8815785eed6d25e26be40773915ff59a39e12dd3"
+      "canonicalLFBytes": 820930,
+      "canonicalLFSHA256": "b603d077f57536275fd4d234b0acc934762c62db966cffb752183f069b5e520a"
     },
     "double-battles.js": {
       "canonicalLFBytes": 20902,
@@ -21,32 +21,37 @@
       "canonicalLFSHA256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
     },
     "game.js": {
-      "canonicalLFBytes": 27177,
-      "canonicalLFSHA256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+      "canonicalLFBytes": 27457,
+      "canonicalLFSHA256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
     },
     "move-fx.js": {
-      "canonicalLFBytes": 150762,
-      "canonicalLFSHA256": "6b915a0402313abd675d237e0cf46fd4024ddb4d6db4e39d6ce0e9cee1bc4d9e"
+      "canonicalLFBytes": 228623,
+      "canonicalLFSHA256": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215"
     },
     "pokemon-anim.js": {
-      "canonicalLFBytes": 1103652,
-      "canonicalLFSHA256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+      "canonicalLFBytes": 1107780,
+      "canonicalLFSHA256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
     },
     "species-moves.js": {
-      "canonicalLFBytes": 656707,
-      "canonicalLFSHA256": "2e411d32fc885699392caf937952bc2d06e45d02c76545dfbc025b887b3691ca"
+      "canonicalLFBytes": 667958,
+      "canonicalLFSHA256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
     },
     "battle-ui.js": {
-      "canonicalLFBytes": 46102,
-      "canonicalLFSHA256": "e0fcfddee053f9ac4fb9747c6ccc18ed616e50decc51c0474ef1f7b5a255a9b4"
+      "canonicalLFBytes": 70984,
+      "canonicalLFSHA256": "156ecc8e04dec54864ea9bbb3848bd2cf5fb0794cc15e9f8b75c6cbf17ae04ca"
     }
   },
   "core8Provenance": {
-    "id": "CORE129_PROPOSED_UNQUALIFIED",
-    "sourceMiniSHA256": "f83285a29603439c84eb71042b2cd508974a42a2c1acd114df8fd7e3d19eb8f2",
-    "base127SHA256": "c80906b472848bc7b6f6ccf7f54a7a05fd12cd4c8f77109b5517250a6d582399",
-    "onlySpecies552188Delta": true,
-    "noSource127PASStransfer": true
+    "id": "CONTEXTS131_CURRENT_SOURCE_PENDING_QUALIFICATION",
+    "lineageCanonicalLFSHA256": "211fd0a3659b026cbbcd7760a880817503e5407647c874387aae6adf24e04367",
+    "previous": {
+      "id": "CORE129_PROPOSED_UNQUALIFIED",
+      "sourceMiniSHA256": "f83285a29603439c84eb71042b2cd508974a42a2c1acd114df8fd7e3d19eb8f2",
+      "base127SHA256": "c80906b472848bc7b6f6ccf7f54a7a05fd12cd4c8f77109b5517250a6d582399",
+      "onlySpecies552188Delta": true,
+      "noSource127PASStransfer": true
+    },
+    "noPriorPASStransfer": true
   },
   "audioContract": {
     "status": "ACTUAL_PRODUCTION_AUDIO_ASSERTFRAME_SOURCE_ONLY",
@@ -72,40 +77,40 @@
     }
   },
   "actualUI": {
-    "sourceLFBytes": 46102,
-    "sourceLFSHA256": "e0fcfddee053f9ac4fb9747c6ccc18ed616e50decc51c0474ef1f7b5a255a9b4",
+    "sourceLFBytes": 70984,
+    "sourceLFSHA256": "156ecc8e04dec54864ea9bbb3848bd2cf5fb0794cc15e9f8b75c6cbf17ae04ca",
     "functions": {
       "hit": {
-        "start": 38505,
-        "end": 39017,
+        "start": 62107,
+        "end": 62619,
         "UTF8Bytes": 512,
         "sha256": "87ec56943ca13013021d5f19469b51df25699a1900e83722f665b617c71d24f4",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "context": {
-        "start": 39018,
-        "end": 40772,
-        "UTF8Bytes": 1754,
-        "sha256": "28b99f38886615a3f34d3446041735de0338e6d1bef43611cf7d86e694bca0c0",
+        "start": 62620,
+        "end": 65654,
+        "UTF8Bytes": 3034,
+        "sha256": "41c5cef0903d5011edae3f6d7afdd0a31ae9b6d2cedce7a51fbdc63a00622c15",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "play": {
-        "start": 44581,
-        "end": 46055,
+        "start": 69463,
+        "end": 70937,
         "UTF8Bytes": 1474,
         "sha256": "4d898d2301d2540910acfc6a0b57afd9a6903751445389820bbef26cd86ca03e",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "events": {
-        "start": 15501,
-        "end": 24716,
-        "UTF8Bytes": 9216,
-        "sha256": "4c01a2a2024dc27d897086a8ff1e1d34865e5bb8987651cb0ea147245f95d02f",
+        "start": 15516,
+        "end": 24784,
+        "UTF8Bytes": 9269,
+        "sha256": "7e3441aae5be0eab70ce40d52f82c96a8ebd88682cc181b784feb8edddfb0a0e",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "multihit": {
-        "start": 38324,
-        "end": 38504,
+        "start": 61926,
+        "end": 62106,
         "UTF8Bytes": 180,
         "sha256": "bb3c12d4fa5420ce902a7e4728fdd28881714aab5157258f6066b78c667bd5da",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
@@ -119,18 +124,18 @@
       }
     },
     "captureVisualContext": {
-      "start": 37833,
-      "end": 38323,
-      "UTF8Bytes": 490,
-      "sha256": "7ef9a29eb3d1528fa08accd8172fe1c66d2e7c7d24be0f6c0fd3ea4255046f7a",
+      "start": 61232,
+      "end": 61925,
+      "UTF8Bytes": 693,
+      "sha256": "9eb13df6c33dd05ba00fafeac53c0ab2254f0e8ca9a15c033c32a1411ab85f8b",
       "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
     },
     "additions": {
       "turn": {
         "start": 8622,
-        "end": 10908,
-        "UTF8Bytes": 2287,
-        "sha256": "b47b8faf0f6bb25083cf671cb52f312875fec3507f20337c22257a3d53d23583",
+        "end": 10923,
+        "UTF8Bytes": 2302,
+        "sha256": "631be9f474f71c1b37aa804cf3111c400d7e9f11855d78e34a56fdd8d5334637",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "snapshotPartner": {
@@ -141,8 +146,8 @@
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "syncVisualVolatiles": {
-        "start": 40774,
-        "end": 41025,
+        "start": 65656,
+        "end": 65907,
         "UTF8Bytes": 251,
         "sha256": "4846dc12cdb7195ffd2153e77b463272ad2e7011dee5c5bade70be9883efe6af",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
@@ -176,17 +181,24 @@
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "renderParty": {
-        "start": 10909,
-        "end": 11399,
+        "start": 10924,
+        "end": 11414,
         "UTF8Bytes": 491,
         "sha256": "824988005be9f0f66366aefc8e883ee60b58ca0079c6acb7b651668993ef8db1",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "showOpeningTrainerHint": {
-        "start": 44156,
-        "end": 44579,
+        "start": 69038,
+        "end": 69461,
         "UTF8Bytes": 423,
         "sha256": "c69aca19114f206ab40806c0765cc4d9a05c3a8d12c91381a9cfda207bfbac33",
+        "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
+      },
+      "actUproarOriginalNative064": {
+        "start": 58915,
+        "end": 61231,
+        "UTF8Bytes": 2316,
+        "sha256": "b3c01686e8ac9a462307ba54d611a964d8ebbdfe9600c5364a24f7c61b9986cd",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       }
     },
@@ -261,8 +273,8 @@
     "terrain": "grass",
     "zone": 321
   },
-  "status": "PROPOSED_CORE129_BINDING_NOT_QUALIFIED",
-  "scope": "Same original finite case assertions; current actual Core127 programs/UI fragments; Source95 evidence does not transfer Core129 Species552188 metadata-only binding; prior qualifications not transferred.",
+  "status": "PRIVATE_CAPABILITY132_PENDING_REAL_REPLAY",
+  "scope": "Same original finite cases, budgets, assets and assertions; actual current source programs and complete UI function fragments. Metadata migration is not a replay PASS.",
   "controller": {
     "relative": "browser-controller.js",
     "bytes": 37624,
@@ -326,8 +338,8 @@
     },
     {
       "relative": "species-moves.js",
-      "canonicalLFBytes": 656707,
-      "canonicalLFSHA256": "2e411d32fc885699392caf937952bc2d06e45d02c76545dfbc025b887b3691ca"
+      "canonicalLFBytes": 667958,
+      "canonicalLFSHA256": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e"
     },
     {
       "relative": "tepig-moves.js",
@@ -406,18 +418,18 @@
     },
     {
       "relative": "battle-presentation.js",
-      "canonicalLFBytes": 770002,
-      "canonicalLFSHA256": "9909d7debcebba2f4b0c016f8815785eed6d25e26be40773915ff59a39e12dd3"
+      "canonicalLFBytes": 820930,
+      "canonicalLFSHA256": "b603d077f57536275fd4d234b0acc934762c62db966cffb752183f069b5e520a"
     },
     {
       "relative": "move-fx.js",
-      "canonicalLFBytes": 150762,
-      "canonicalLFSHA256": "6b915a0402313abd675d237e0cf46fd4024ddb4d6db4e39d6ce0e9cee1bc4d9e"
+      "canonicalLFBytes": 228623,
+      "canonicalLFSHA256": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215"
     },
     {
       "relative": "pokemon-anim.js",
-      "canonicalLFBytes": 1103652,
-      "canonicalLFSHA256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+      "canonicalLFBytes": 1107780,
+      "canonicalLFSHA256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
     },
     {
       "relative": "emboar-moves.js",
@@ -446,8 +458,8 @@
     },
     {
       "relative": "game.js",
-      "canonicalLFBytes": 27177,
-      "canonicalLFSHA256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+      "canonicalLFBytes": 27457,
+      "canonicalLFSHA256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
     },
     {
       "relative": "native-forms.js",
@@ -531,8 +543,8 @@
     },
     {
       "relative": "battle-ui.js",
-      "canonicalLFBytes": 46102,
-      "canonicalLFSHA256": "e0fcfddee053f9ac4fb9747c6ccc18ed616e50decc51c0474ef1f7b5a255a9b4"
+      "canonicalLFBytes": 70984,
+      "canonicalLFSHA256": "156ecc8e04dec54864ea9bbb3848bd2cf5fb0794cc15e9f8b75c6cbf17ae04ca"
     },
     {
       "relative": "game-speed.js",

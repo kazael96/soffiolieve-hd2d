@@ -32,6 +32,7 @@ test('MoveFX selects Oshawott only for its actual attacker and preserves prior s
  const window={},c={window,Image:class{constructor(){this.complete=true;this.naturalWidth=1;}},setTimeout,clearTimeout,performance};vm.createContext(c);for(const file of ['species-moves','tepig-moves','oshawott-moves'])vm.runInContext(fs.readFileSync(require.resolve('../src/'+file+'.js'),'utf8'),c);c.SpeciesMoves=window.SpeciesMoves;
  const sourceRoot=path.resolve(__dirname,'../src'),site=process.env.SOFFIOLIEVE_TEST_SITE||path.resolve(__dirname,'../_site');
  for(const name of ['assets/move-fx-data.js','assets/visual-camera.js','native-visual.js']){const source=path.join(sourceRoot,name),file=fs.existsSync(source)?source:path.join(site,name);vm.runInContext(fs.readFileSync(file,'utf8'),c,{filename:file});}
+ require('./helpers/bounded-effect-png-protocol064.cjs')(c);
  vm.runInContext(fs.readFileSync(require.resolve('../src/move-fx.js'),'utf8'),c);
  for(const id of [33,39,55])for(const side of ['p1','p2']){await window.MoveFX.preview(id,side,0,{cryIds:{p1:501,p2:501}});assert.equal(window.MoveFX.active.profile.key,'oshawott-'+id);assert.equal(window.MoveFX.speciesPose(side,501).species,501);assert.equal(window.MoveFX.speciesPose(side,498),null);}
  for(const [species,key]of [[495,'snivy-33'],[498,'tepig-33']]){await window.MoveFX.preview(33,'p1',0,{cryIds:{p1:species,p2:501}});assert.equal(window.MoveFX.active.profile.key,key);}window.MoveFX.cancel();

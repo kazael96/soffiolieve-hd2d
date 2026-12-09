@@ -36,6 +36,7 @@ test('MoveFX preview selects species profile only for the actual attacking Snivy
  const context={window,SpeciesMoves:S,Image:class{constructor(){this.complete=true;this.naturalWidth=1;}},setTimeout,clearTimeout,performance};vm.createContext(context);
  const sourceRoot=path.resolve(__dirname,'../src'),site=process.env.SOFFIOLIEVE_TEST_SITE||path.resolve(__dirname,'../_site');
  for(const name of ['assets/move-fx-data.js','assets/visual-camera.js','native-visual.js']){const source=path.join(sourceRoot,name),file=fs.existsSync(source)?source:path.join(site,name);vm.runInContext(fs.readFileSync(file,'utf8'),context,{filename:file});}
+ require('./helpers/bounded-effect-png-protocol064.cjs')(context);
  vm.runInContext(fs.readFileSync(require.resolve('../src/move-fx.js'),'utf8'),context);
  await window.MoveFX.preview(33,'p1',0,{cryIds:{p1:495,p2:572}});assert.equal(window.MoveFX.active.profile.key,'snivy-33');assert.equal(window.MoveFX.speciesPose('p2',495),null);assert.ok(window.MoveFX.speciesPose('p1',495));
  await window.MoveFX.preview(33,'p2',0,{cryIds:{p1:495,p2:572}});assert.equal(window.MoveFX.active.profile,null);window.MoveFX.cancel();

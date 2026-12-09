@@ -21,6 +21,7 @@ test('native495/33 playback uses actual short script controls, retimed native ef
  load(chosen('species-moves.js'));load(ordinary('battle-reactions.js'));
  load(ordinary('battle-diorama.js'));load(ordinary('battle-ground.js'));
  c.BattleEnvironment={context:Object.freeze({id:'route1',label:'Percorso 1',terrain:'grass',variant:'grass'})};
+ require('./bounded-effect-png-protocol064.cjs')(c);
  load(chosen('move-fx.js'));
  const M=c.MoveFX,S=c.SpeciesMoves,NV=c.NativeVisual,rom=c.ROM_MOVE_FX.moves[33],romBefore=JSON.stringify(rom),layout=c.BattleGround.layout(390,490);
  assert.equal(rom.variants[0].commands.length,18,'Actual original33 command count');

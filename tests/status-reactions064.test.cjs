@@ -24,6 +24,7 @@ test('actual MoveFX dispatcher preserves status gestures without introducing hit
  Object.assign(c,{console,performance,setTimeout,clearTimeout,Image:NativeImageInput,arena:{width:1000,height:650},BattleGround:{layout:()=>({p1:{x:250,y:500,height:180,w:1000,h:650},p2:{x:700,y:300,height:150,w:1000,h:650}})}});
  for(const rel of ['assets/move-fx-data.js','assets/visual-camera.js','native-audio.js','native-visual.js'])vm.runInContext(fs.readFileSync(asset(rel),'utf8'),c,{filename:rel});
 
+ require('./helpers/bounded-effect-png-protocol064.cjs')(c);
  vm.runInContext(fs.readFileSync(path.join(__dirname,'../src/move-fx.js'),'utf8'),c);
  for(const [id,attacker]of [[39,499],[86,505],[148,495],[446,524]])for(const side of ['p1','p2']){
   const target=side==='p1'?'p2':'p1',cryIds={[side]:attacker,[target]:506};await c.MoveFX.preview(id,side,0,{cryIds});await Promise.all(images.map(im=>im.pending));for(const im of images){assert.ifError(im.failure);assert(im.complete&&im.naturalWidth>0&&im.naturalHeight>0,'Actual native image ready after decode');}c.MoveFX.setPreviewFrame(c.MoveFX.active.profile.impact+12);const a=c.MoveFX.speciesPose(target,506),pose=c.MoveFX.pose(target);assert.equal(Math.abs(pose.x),0);if(id===446)assert.equal(a,null);else{assert.ok(a);assert.equal(a.recoil,0);assert.ok(['alert','distracted'].includes(a.kind));}await c.MoveFX.preview(id,side,0,{cryIds,miss:true});c.MoveFX.setPreviewFrame(c.MoveFX.active.profile.impact+12);assert.equal(c.MoveFX.speciesPose(target,506),null);

@@ -48,6 +48,7 @@ test('actual MoveFX resolves Tepig profiles for attacker only and preserves Sniv
  for(const file of ['species-moves','tepig-moves'])vm.runInContext(fs.readFileSync(require.resolve('../src/'+file+'.js'),'utf8'),context);context.SpeciesMoves=window.SpeciesMoves;
  const sourceRoot=path.resolve(__dirname,'../src'),site=process.env.SOFFIOLIEVE_TEST_SITE||path.resolve(__dirname,'../_site');
  for(const name of ['assets/move-fx-data.js','assets/visual-camera.js','native-visual.js']){const source=path.join(sourceRoot,name),file=fs.existsSync(source)?source:path.join(site,name);vm.runInContext(fs.readFileSync(file,'utf8'),context,{filename:file});}
+ require('./helpers/bounded-effect-png-protocol064.cjs')(context);
  vm.runInContext(fs.readFileSync(require.resolve('../src/move-fx.js'),'utf8'),context);
  for(const id of [33,39,52,316])for(const side of ['p1','p2']){await window.MoveFX.preview(id,side,0,{cryIds:{p1:498,p2:498}});assert.equal(window.MoveFX.active.profile.key,'tepig-'+id);assert.equal(window.MoveFX.speciesPose(side,498).species,498);assert.equal(window.MoveFX.speciesPose(side,495),null);}
  await window.MoveFX.preview(33,'p1',0,{cryIds:{p1:495,p2:498}});assert.equal(window.MoveFX.active.profile.key,'snivy-33');window.MoveFX.cancel();

@@ -35,7 +35,7 @@
     "liepard-moves.js": "07c57c2cb21eb740731ea37c88dcb63cff5bde34bcc2d2d70a911b917bebabfe",
     "battle-ground.js": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080",
     "game.js": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e",
-    "move-fx.js": "671a3e2cf5ded5180c318dd0f88677524de470c1b39d6ec52b7fbe666014ee42",
+    "move-fx.js": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215",
     "double-battles.js": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9",
     "runtime-assets.js": "e7130d01eb54b1f7b72ecb889db5c708778e32975b866e904373ce43291568c9",
     "world3d.js": "d1e3d8bf170a69de8b607701d12230e5ca7e223900aa14ebbf1ac1e8d756d102"
@@ -425,7 +425,7 @@
     "sourceLFHashes": {
       "species-moves.js": "7c73f988073d6211750b7452c92295583271e961f8cf822eb5308cc32f00e86e",
       "battle-presentation.js": "b603d077f57536275fd4d234b0acc934762c62db966cffb752183f069b5e520a",
-      "move-fx.js": "671a3e2cf5ded5180c318dd0f88677524de470c1b39d6ec52b7fbe666014ee42",
+      "move-fx.js": "8480e312ba9b8dc5dab341e6f5e62e76d486ce9ca9621434d2e2d558777db215",
       "finale-moves.js": "66e145c7e48ec21e9bc33face44aa80a84131ee245d147f48e060732eb05edfa",
       "battle-ground.js": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080",
       "battle-reactions.js": "2b40d8b4aa1268fb661c4c677f83ab1ab14542fbbca6abee088c04eb7f407cba",
