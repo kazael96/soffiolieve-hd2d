@@ -31,12 +31,13 @@ test('Snivy33 native HEAD advances relative to its actual Game/R6 foot anchor at
  const originalDraw=ctx.drawImage;
  const r6Source=require('./native-r6-source-comparator064.cjs').readActual(path.join(repo,'src/pokemon-anim.js'),{bytes:38207,sha256:'21659b383ccb922ce2ac87022a121788d09ce4a33551bd520763089b6709792f'});
  const gameSource=fs.readFileSync(path.join(repo,'src/game.js'),'utf8');
+ const originalSession=fs.readFileSync(path.join(repo,'src/battle-ui.js'),'utf8').match(/^let session=(null),labBattle=/m);assert(originalSession,'Actual original battle UI inactive Session initializer must exist');
  const selectedSource=fs.readFileSync(path.join(selected,'species-moves.js'),'utf8');
  // Immutable C24 source snapshot: the original33 sign is NOT an oracle for
  // impact; only untouched profiles/endpoints are compared against this source.
  const baselineSource=exact(path.join(repo,'tests/fixtures/species-moves-before-forward-lean064.js'),[57341,'149445824000e0bbd6f4dc17fe9207a10474c4cc2d00c5568c6c517b6ad6fc37']).toString('utf8');
  const selectedS=speciesRealm(selectedSource),baselineS=speciesRealm(baselineSource);
- const c={performance,console,Image:C.Image,GEN5:{species:[{en:'Snivy',id:495}]},battleImages:{},visualState:{p1:{},p2:{}},spriteEffectBuffers:{},arena:main};
+ const c={session:JSON.parse(originalSession[1]),performance,console,Image:C.Image,GEN5:{species:[{en:'Snivy',id:495}]},battleImages:{},visualState:{p1:{},p2:{}},spriteEffectBuffers:{},arena:main};
  c.window=c;c.document={createElement(tag){assert.equal(tag,'canvas');return canvas();}};
  c.PokemonVisuals={graphic(mon){assert.equal(mon.species.num,495);return 495;}};
  c.SpeciesMoves=selectedS;

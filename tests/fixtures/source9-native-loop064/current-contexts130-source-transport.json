@@ -160,6 +160,36 @@
         }
       },
       "occurrences": 3
+    },
+    {
+      "before": {
+        "root": "site",
+        "path": "battle-ground.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "site:battle-ground.js",
+        "canonicalLF": {
+          "bytes": 146749,
+          "sha256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+        },
+        "rawProvenance": {
+          "bytes": 146749,
+          "sha256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+        }
+      },
+      "after": {
+        "root": "site",
+        "path": "battle-ground.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "site:battle-ground.js",
+        "canonicalLF": {
+          "bytes": 147924,
+          "sha256": "7532c9e1c039d72170ffc9494006dd9d425e351a2b15001747caf66dbd148bd9"
+        },
+        "rawProvenance": {
+          "bytes": 147924,
+          "sha256": "7532c9e1c039d72170ffc9494006dd9d425e351a2b15001747caf66dbd148bd9"
+        }
+      }
     }
   ],
   "unchangedOriginalPacket": true,
@@ -174,7 +204,8 @@
         "source:battle-presentation.js": 4,
         "source:move-fx.js": 4,
         "source:pokemon-anim.js": 4,
-        "source:game.js": 3
+        "source:game.js": 3,
+        "site:battle-ground.js": 3
       }
     },
     "geometryPacket": {
@@ -186,7 +217,8 @@
         "source:battle-presentation.js": 0,
         "source:move-fx.js": 0,
         "source:pokemon-anim.js": 2,
-        "source:game.js": 2
+        "source:game.js": 2,
+        "site:battle-ground.js": 0
       }
     },
     "geometryReadMap": {
@@ -198,7 +230,8 @@
         "source:battle-presentation.js": 0,
         "source:move-fx.js": 0,
         "source:pokemon-anim.js": 0,
-        "source:game.js": 0
+        "source:game.js": 0,
+        "site:battle-ground.js": 0
       }
     }
   },
