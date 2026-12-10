@@ -1,3 +1,9 @@
+## Petilil: repertorio e contatti adattivi · 10 dicembre 2026
+
+La consegna per specie è descritta in [PETILIL-064.md](PETILIL-064.md):24 mosse disponibili nei due ruoli, Scontro diagnostico, contatti adattivi da alpha originale, mosse di supporto con proprietario nativo e handoff di Sostituto. I nuovi303 fotogrammi codificati delle cinque finestre di contatto sono stati letti indipendentemente; i fallimenti precedenti restano conservati. Il salto nativo di Taglio viene mantenuto: piede più sollevamento e ombra devono riferirsi allo stesso appoggio, senza imporre un falso gap nullo durante il salto.
+
+La candidata corrente contiene347 regioni principali e17 UI, mantenendo253+13 prefissi. CI e manifest pubblico restano i riferimenti per la distribuzione effettiva. Le altre specie conservano i limiti delle proprie prove; i paragrafi seguenti sono storici.
+
 ## Contatti alpha e contesti originali di Furto/Nemesi · 9 dicembre 2026
 
 Il consolidamento comprende la geometria alpha privata verificata di Scontro550/580/699 contro531, la chiusura dell'azione posseduta quando cambia una banca dopo l'inizio e i clock nativi dei contesti con strumenti/KO. Furto510/561/568/573 viene ammesso soltanto sul primo turno con trasferimento dello strumento realmente prodotto da GEN5; Nemesi573 distingue il potenziamento del secondo turno e la scadenza del terzo dopo un vero KO alleato. Restano invariati danni, PP, RNG, dati nativi, articolazioni precedenti e le13 regioni UI. Non vengono armati corpi incompleti.

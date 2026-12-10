@@ -206,3 +206,16 @@ function battleUINativeRequestUnitStages064(files,options={}){
 }
 Object.defineProperty(battleUINativeRequestUnitStages064,'beforeBattleUINativeRequest064',{value:native165DirectAlphaUnitStages064});
 module.exports=battleUINativeRequestUnitStages064;
+
+// Two measured Petilil files remain independent after every original96 owner.
+function petilil548UnitStages064(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ const names=['petilil548-support-owner064.test.cjs','petilil548-adaptive-contact064.test.cjs'],selected=names.map(name=>files.filter(f=>f.split(/[\\/]/).at(-1)===name));
+ if(selected.some(rows=>rows.length>1))throw Error('Ambiguous Petilil regression basename');
+ if(!selected.some(rows=>rows.length))return battleUINativeRequestUnitStages064(files,options);
+ const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const chosen=selected.flat(),rest=files.filter(f=>!chosen.includes(f)),previous=rest.length?battleUINativeRequestUnitStages064(rest,options):[];
+ return [...previous,...selected.flatMap((rows,i)=>rows.map(file=>[i?'unit-petilil548-adaptive-contact064':'unit-petilil548-support-owner064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',file]]))];
+}
+Object.defineProperty(petilil548UnitStages064,'beforePetilil548064',{value:battleUINativeRequestUnitStages064});
+module.exports=petilil548UnitStages064;

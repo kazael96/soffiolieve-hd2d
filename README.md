@@ -1,13 +1,17 @@
-# Soffiolieve HD-2D — 0.59
+# Soffiolieve HD-2D — 0.64
 
 Un progetto amatoriale di **Pokémon Nero** per browser, con ambienti HD-2D e
 risorse originali convertite dalla ROM fornita per lo sviluppo.
 
-I sorgenti **0.59** collegano il percorso fino alla Lega e al primo finale della storia, comprese la
+I sorgenti collegano il percorso fino alla Lega e al primo finale della storia, comprese la
 cattura di Reshiram e le lotte con N e Ghecis. Non comprende il postgame.
 I [criteri della revisione](docs/START-MENU-058.md) distinguono i controlli richiesti dalla
 distribuzione. Il [manifest pubblico](https://kazael96.github.io/soffiolieve-hd2d/build.json)
 indica la versione effettivamente servita da Pages.
+
+La0.64 consolida le correzioni delle animazioni e dei menu di battaglia.
+Il [repertorio di Petilil e i criteri di consegna](docs/PETILIL-064.md)
+distinguono le prove della specie dalla revisione ancora aperta degli altri Pokémon.
 
 Il percorso comprende Soffiolieve, Quattroventi, Levantopoli, Zefiropoli,
 Austropoli, Sciroccopoli, Libecciopoli, Ponentopoli, Mistralopoli e Boreduopoli,

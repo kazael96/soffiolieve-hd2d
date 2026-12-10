@@ -4,7 +4,7 @@ const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),cryp
 const sha=raw=>crypto.createHash('sha256').update(raw).digest('hex'),canonicalLF=raw=>Buffer.from(raw.toString('utf8').replace(/\r\n/g,'\n'),'utf8');
 const repo=process.env.SOFFIOLIEVE_TEST_REPO||path.resolve(__dirname,'../..'),site=process.env.SOFFIOLIEVE_TEST_SITE||path.join(repo,'_site'),fixture=path.resolve(__dirname,'../fixtures/ambient-readback064'),metadata=path.join(fixture,'source-contract.json'),metadataBytes=fs.readFileSync(metadata);
 const Four=require('./native536-four-source-lineage064.cjs');
-const metadataSHA256='803273e84c9ed794ffb2d6355b3b18126ee93ef65d64230f980fb8f729555851';
+const metadataSHA256='c31f356eb14e939662a8f875adbb2d6399351da671accedb48e70aeabee305d5';
 assert.equal(sha(canonicalLF(metadataBytes)),metadataSHA256,'Ambient source metadata canonicalLF integrity');
 const previousMetadata=path.join(fixture,'source-contract-full-before-native-foe064.json'),previousMetadataSHA256='4397a241a0c3586128e21de65623a14cd4930b7ccfed60b7bd6750295d2b2706',previousMetadataBytes=fs.readFileSync(previousMetadata);
 assert.equal(sha(canonicalLF(previousMetadataBytes)),previousMetadataSHA256,'Historical ambient source metadata canonicalLF integrity');

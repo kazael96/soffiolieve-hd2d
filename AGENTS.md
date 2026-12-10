@@ -1,3 +1,11 @@
+## Petilil: consegna per specie · 10 dicembre 2026
+
+Il repertorio corrente di Petilil comprende24 mosse disponibili nei due ruoli e Scontro come diagnostico dopo PP esauriti. Inventario, correzioni, prove e limiti sono in `docs/PETILIL-064.md`. I contatti frontali si adattano ai contorni originali preparati prima del playback; Taglio conserva la foglia e il salto nativi. Altruismo/Cortesia seguono il vero ordine degli eventi anche nelle lotte multiple e con KO nello stesso turno. Il menu condivide pannelli e pulsante Indietro della Borsa; Sostituto prepara il pupazzo prima dell'handoff e mantiene il cursore durante recupero/annullamento.
+
+La candidata mantiene tutti i253 prefissi principali e13 UI precedenti:347 regioni principali e17 UI, con le quattro della schermata bersagli separate. Il registro atteso è472 file,98 proprietari,139 fasi CLI,2631 Node e96 Python; i due nuovi proprietari vengono dopo i96 precedenti, conservandone gli argv. Dati RAW/oracoli e meccaniche restano originali. I risultati privati mirati non sostituiscono i controlli canonici, la suite completa e la verifica pubblica della candidata esatta.
+
+Applicare la skill `soffiolieve-release-per-pokemon`, H.8 e il lavoro senza controllo del PC. Riutilizzare asset e trasporti compressi; preservare prove negative e ambiti delle coorti. La consegna Petilil non chiude gli altri repertori. Le sezioni seguenti conservano lo stato storico delle verifiche precedenti.
+
 ## Menu nativo e API senza renderer · 9 dicembre 2026
 
 Il solo processo raster541 configura il primo import NAPI senza scansione dei font di sistema, non usati nei suoi percorsi bitmap. L'ambiente viene ripristinato subito dopo l'import; gli altri proprietari mantengono il comportamento precedente. Le tre API di testo restano inoltrate alle funzioni native e contate: usarne una rende il controllo fallito. Una calibrazione negativa separata prova i veri inoltri e l'exit1 dell'osservatore; gli originali34 passano su Windows con zero chiamate testo, RSS247256KiB entro409600 e limiti/GC/allocatore invariati. Non attribuire differenze RAM ai font senza un confronto misurato e non dichiarare qualificato Linux prima del suo run. Prove in `outputs/ci064green/ci991-required-monitor-agent-v1/font-discovery-bitmap541-private-v1`.

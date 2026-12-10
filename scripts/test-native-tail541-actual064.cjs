@@ -2,7 +2,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const Four=require('../tests/helpers/native536-four-source-lineage064.cjs');
-const FIXTURE_LF='19082c3bba7744127f57163216e699c4d96872175221a700a51b12f38c6f387b';
+const FIXTURE_LF='35f872c16f8e7c34fb2b0498d6749df0015c2aba3b1f920e6795eedbf7e99938';
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 function utf8(raw,label){const s=new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(raw);assert(Buffer.from(s).equals(raw),'Exact UTF8 roundtrip: '+label);return s;}
 const lf=s=>s.replace(/\r\n/g,'\n');

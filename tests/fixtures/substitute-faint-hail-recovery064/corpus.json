@@ -15,32 +15,32 @@
       "canonicalLFSHA256": "c45efb87c980abc3d0884ff490bcbfda7fff5218f48e3ace63985898a7a98ae5"
     },
     "double-battles.js": {
-      "canonicalLFBytes": 20902,
-      "canonicalLFSHA256": "e03f4a9f9b119f385839b38649b8651a2f9ec8c7e71381cc7282d9502f4a6da9"
+      "canonicalLFBytes": 23963,
+      "canonicalLFSHA256": "3046ad8fa9bfbe700ee3c0909220f6398d8fa862ee59716dd062f52c9a2a84c6"
     },
     "double-rules.js": {
-      "canonicalLFBytes": 6659,
-      "canonicalLFSHA256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+      "canonicalLFBytes": 7400,
+      "canonicalLFSHA256": "7336cd5bebfdb175b3976e426d6638e84ac2eb81530041d73e88ae075bc2fd58"
     },
     "game.js": {
-      "canonicalLFBytes": 27457,
-      "canonicalLFSHA256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
+      "canonicalLFBytes": 27835,
+      "canonicalLFSHA256": "4ff4dc16542ec651504b409ed9cc07ad45d7fe824b5982b1194a88fbe86bdf95"
     },
     "move-fx.js": {
-      "canonicalLFBytes": 230409,
-      "canonicalLFSHA256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
+      "canonicalLFBytes": 233913,
+      "canonicalLFSHA256": "7d0e29f426df012ab1a16ccae6cb60ec2d415e85759ac3aee696e12543340a59"
     },
     "pokemon-anim.js": {
-      "canonicalLFBytes": 1107780,
-      "canonicalLFSHA256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
+      "canonicalLFBytes": 1146196,
+      "canonicalLFSHA256": "2d903a38ca3164049e3ad1b3a7f90cff269a0cc819bb9e1bba242b74c1b6dc9c"
     },
     "species-moves.js": {
-      "canonicalLFBytes": 694907,
-      "canonicalLFSHA256": "4903351dbdaed0212a41455e0afc6580ff3177959b5fdd7e345991636c75585c"
+      "canonicalLFBytes": 694987,
+      "canonicalLFSHA256": "bfafc582969f67b94e1e7e12bf6916a41ece4fdc95b7fc983f2ab4e314a22173"
     },
     "battle-ui.js": {
-      "canonicalLFBytes": 70984,
-      "canonicalLFSHA256": "156ecc8e04dec54864ea9bbb3848bd2cf5fb0794cc15e9f8b75c6cbf17ae04ca"
+      "canonicalLFBytes": 72368,
+      "canonicalLFSHA256": "3e9b4446ee92a6e4af45f1f428aa97f4f8ae376be9ff2b01a6011b6dc18a0db1"
     }
   },
   "core8Provenance": {
@@ -113,8 +113,8 @@
     },
     {
       "relative": "species-moves.js",
-      "canonicalLFBytes": 694907,
-      "canonicalLFSHA256": "4903351dbdaed0212a41455e0afc6580ff3177959b5fdd7e345991636c75585c"
+      "canonicalLFBytes": 694987,
+      "canonicalLFSHA256": "bfafc582969f67b94e1e7e12bf6916a41ece4fdc95b7fc983f2ab4e314a22173"
     },
     {
       "relative": "tepig-moves.js",
@@ -198,13 +198,13 @@
     },
     {
       "relative": "move-fx.js",
-      "canonicalLFBytes": 230409,
-      "canonicalLFSHA256": "ff122388d17be96d1de002f2403294c9bb174c50147ee94e96d7b506ba245601"
+      "canonicalLFBytes": 233913,
+      "canonicalLFSHA256": "7d0e29f426df012ab1a16ccae6cb60ec2d415e85759ac3aee696e12543340a59"
     },
     {
       "relative": "pokemon-anim.js",
-      "canonicalLFBytes": 1107780,
-      "canonicalLFSHA256": "fe5bdf51dcd1ad555a72ea9f75589f3d2c3c4b1bef0605a8b60fa554931e0301"
+      "canonicalLFBytes": 1146196,
+      "canonicalLFSHA256": "2d903a38ca3164049e3ad1b3a7f90cff269a0cc819bb9e1bba242b74c1b6dc9c"
     },
     {
       "relative": "emboar-moves.js",
@@ -228,13 +228,13 @@
     },
     {
       "relative": "battle-ground.js",
-      "canonicalLFBytes": 146749,
-      "canonicalLFSHA256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+      "canonicalLFBytes": 147924,
+      "canonicalLFSHA256": "7532c9e1c039d72170ffc9494006dd9d425e351a2b15001747caf66dbd148bd9"
     },
     {
       "relative": "game.js",
-      "canonicalLFBytes": 27457,
-      "canonicalLFSHA256": "d4b0984df8bcfdf164c2380b0f04832a724115679d41a00c7502c34e1b76e14e"
+      "canonicalLFBytes": 27835,
+      "canonicalLFSHA256": "4ff4dc16542ec651504b409ed9cc07ad45d7fe824b5982b1194a88fbe86bdf95"
     },
     {
       "relative": "native-forms.js",
@@ -248,8 +248,8 @@
     },
     {
       "relative": "double-rules.js",
-      "canonicalLFBytes": 6659,
-      "canonicalLFSHA256": "d10d5ad1ed2a3ab6701619d89094865db2d12a057f15c5daeef2624eb77df824"
+      "canonicalLFBytes": 7400,
+      "canonicalLFSHA256": "7336cd5bebfdb175b3976e426d6638e84ac2eb81530041d73e88ae075bc2fd58"
     },
     {
       "relative": "assets/visual-camera.js",
@@ -318,8 +318,8 @@
     },
     {
       "relative": "battle-ui.js",
-      "canonicalLFBytes": 70984,
-      "canonicalLFSHA256": "156ecc8e04dec54864ea9bbb3848bd2cf5fb0794cc15e9f8b75c6cbf17ae04ca"
+      "canonicalLFBytes": 72368,
+      "canonicalLFSHA256": "3e9b4446ee92a6e4af45f1f428aa97f4f8ae376be9ff2b01a6011b6dc18a0db1"
     },
     {
       "relative": "game-speed.js",
@@ -1455,40 +1455,40 @@
     }
   },
   "actualUI": {
-    "sourceLFBytes": 70984,
-    "sourceLFSHA256": "156ecc8e04dec54864ea9bbb3848bd2cf5fb0794cc15e9f8b75c6cbf17ae04ca",
+    "sourceLFBytes": 72368,
+    "sourceLFSHA256": "3e9b4446ee92a6e4af45f1f428aa97f4f8ae376be9ff2b01a6011b6dc18a0db1",
     "functions": {
       "hit": {
-        "start": 62107,
-        "end": 62619,
+        "start": 63491,
+        "end": 64003,
         "UTF8Bytes": 512,
         "sha256": "87ec56943ca13013021d5f19469b51df25699a1900e83722f665b617c71d24f4",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "context": {
-        "start": 62620,
-        "end": 65654,
+        "start": 64004,
+        "end": 67038,
         "UTF8Bytes": 3034,
         "sha256": "41c5cef0903d5011edae3f6d7afdd0a31ae9b6d2cedce7a51fbdc63a00622c15",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "play": {
-        "start": 69463,
-        "end": 70937,
+        "start": 70847,
+        "end": 72321,
         "UTF8Bytes": 1474,
         "sha256": "4d898d2301d2540910acfc6a0b57afd9a6903751445389820bbef26cd86ca03e",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "events": {
         "start": 15516,
-        "end": 24784,
-        "UTF8Bytes": 9269,
-        "sha256": "7e3441aae5be0eab70ce40d52f82c96a8ebd88682cc181b784feb8edddfb0a0e",
+        "end": 26036,
+        "UTF8Bytes": 10521,
+        "sha256": "b19227e58ef0e5a846396d7f894605feceea633570ed6b1bce97184fc3a34cf8",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "multihit": {
-        "start": 61926,
-        "end": 62106,
+        "start": 63310,
+        "end": 63490,
         "UTF8Bytes": 180,
         "sha256": "bb3c12d4fa5420ce902a7e4728fdd28881714aab5157258f6066b78c667bd5da",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
@@ -1502,8 +1502,8 @@
       }
     },
     "captureVisualContext": {
-      "start": 61232,
-      "end": 61925,
+      "start": 62616,
+      "end": 63309,
       "UTF8Bytes": 693,
       "sha256": "9eb13df6c33dd05ba00fafeac53c0ab2254f0e8ca9a15c033c32a1411ab85f8b",
       "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
@@ -1524,8 +1524,8 @@
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "syncVisualVolatiles": {
-        "start": 65656,
-        "end": 65907,
+        "start": 67040,
+        "end": 67291,
         "UTF8Bytes": 251,
         "sha256": "4846dc12cdb7195ffd2153e77b463272ad2e7011dee5c5bade70be9883efe6af",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
@@ -1566,15 +1566,15 @@
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "showOpeningTrainerHint": {
-        "start": 69038,
-        "end": 69461,
+        "start": 70422,
+        "end": 70845,
         "UTF8Bytes": 423,
         "sha256": "c69aca19114f206ab40806c0765cc4d9a05c3a8d12c91381a9cfda207bfbac33",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
       },
       "actUproarOriginalNative064": {
-        "start": 58915,
-        "end": 61231,
+        "start": 60299,
+        "end": 62615,
         "UTF8Bytes": 2316,
         "sha256": "b3c01686e8ac9a462307ba54d611a964d8ebbdfe9600c5364a24f7c61b9986cd",
         "offsetUnit": "UTF16_CODE_UNITS_AFTER_CRLF_TO_LF_ONLY"
@@ -1736,6 +1736,11 @@
       "relative": "src/runtime-assets.js",
       "canonicalLFBytes": 9654,
       "canonicalLFSHA256": "e7130d01eb54b1f7b72ecb889db5c708778e32975b866e904373ce43291568c9"
+    },
+    "battle-ground.js": {
+      "relative": "src/battle-ground.js",
+      "canonicalLFBytes": 147924,
+      "canonicalLFSHA256": "7532c9e1c039d72170ffc9494006dd9d425e351a2b15001747caf66dbd148bd9"
     }
   },
   "controllers": {

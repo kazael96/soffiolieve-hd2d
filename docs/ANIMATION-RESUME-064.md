@@ -1,3 +1,7 @@
+## Consegna per specie: Petilil · 10 dicembre 2026
+
+Il punto corrente è [PETILIL-064.md](PETILIL-064.md), con repertorio24 mosse nei due ruoli, Scontro diagnostico, contatti e supporto nativi, recupero di Sostituto e controlli del menu. Il consolidamento contiene nove programmi aggiornati e i relativi contratti, preservando tutti i precedenti prefissi e oracoli. I risultati mirati, la suite completa e la pubblicazione restano informazioni distinte; consultare le verifiche della PR58 e il manifest pubblico. Le sezioni seguenti documentano gli ambiti storici, senza trasferire l'accettazione di Petilil agli altri Pokémon.
+
 ## Contatti alpha e contesti originali di Furto/Nemesi · 9 dicembre 2026
 
 Il consolidamento comprende la geometria alpha privata verificata di Scontro550/580/699 contro531, la chiusura dell'azione posseduta quando cambia una banca dopo l'inizio e i clock nativi dei contesti con strumenti/KO. Furto510/561/568/573 viene ammesso soltanto sul primo turno con trasferimento dello strumento realmente prodotto da GEN5; Nemesi573 distingue il potenziamento del secondo turno e la scadenza del terzo dopo un vero KO alleato. Restano invariati danni, PP, RNG, dati nativi, articolazioni precedenti e le13 regioni UI. Non vengono armati corpi incompleti.

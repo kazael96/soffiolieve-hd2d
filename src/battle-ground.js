@@ -92,18 +92,18 @@ function nativeFullSilhouetteFactor064(base,plan,priorFactor){
   const attempt=[owner,owner.battle,owner.double,owner.multi,Object.keys(actors||{}).join(','),...slotSpecs(owner).flatMap(([key,side,index])=>{const a=actors?.[key],n=owner.battle?.[side]?.active?.[index];return[n,n?.species?.num,n?.moveSlots?.map(m=>m.id).join(','),a?.nativeMon,a?.graphic,a?.slot,a?.supportSide,a?.supportIndex,a?.back,a?.visible,a?.hidden,a?.substitute,a?.minimized,a?.faint,a?.bank,a?.bank?.ready,a?.bank?.data,a?.bank?.image,...(a?.bank?.groundBounds||[])];})];
   if(!lastStatus.supported&&lastSlotAttempt?.length===attempt.length&&attempt.every((x,i)=>x===lastSlotAttempt[i])){stats.unsupportedCacheHits++;return lastStatus;}lastSlotAttempt=attempt;
   try{
-   if(!owner.double||!['doubles','multi'].includes(owner.battle?.gameType)||owner.battle.getAllActive().length!==4||Object.keys(actors||{}).length!==4)throw Error('UNSUPPORTED_SLOT_FORMAT');
-   const specs=slotSpecs(owner);if(!specs.some(([,s,i])=>owner.battle[s]?.active?.[i]?.species?.num===602))throw Error('UNSUPPORTED_SLOT_NO602');
+   if(!owner.double||!['doubles','multi'].includes(owner.battle?.gameType)||Object.keys(actors||{}).length!==4)throw Error('UNSUPPORTED_SLOT_FORMAT');
+   const specs=slotSpecs(owner),has602=specs.some(([,s,i])=>owner.battle[s]?.active?.[i]?.species?.num===602),support548=!has602&&typeof root.GEN5?.Session==='function'&&owner instanceof root.GEN5.Session&&specs.some(([,s,i])=>{const mon=owner.battle[s]?.active?.[i];return mon?.species?.num===548&&mon.moveSlots.some(m=>[270,495].includes(root.GEN5.dex.moves.get(m.id).num));});if(!has602&&!support548)throw Error('UNSUPPORTED_SLOT_NO602_OR548_SUPPORT');const activeCount548=owner.battle.getAllActive().length;if(activeCount548!==4&&(activeCount548<2||activeCount548>4||!support548||root.DoubleBattles?.readSupport548?.()?.session!==owner))throw Error('UNSUPPORTED_SLOT_FORMAT');
    const prepared={},union={p1:{moveIds:[]},p2:{moveIds:[]}},envelopes={};
-   for(const[key,side,index,group,position]of specs){const a=actors[key],native=owner.battle[side]?.active?.[index],view=group==='p1'?'back':'front';
-    if(!a||a.nativeMon!==native||native.getSlot()!==key||a.slot!==key||a.supportSide!==group||a.supportIndex!==position||a.back!==(group==='p1')||a.graphic!==nativeGraphic(native)||!a.visible||a.hidden||a.substitute||a.minimized||a.faint)throw Error('UNSUPPORTED_SLOT_ACTOR_STATE');
+   for(const[key,side,index,group,position]of specs){const a=actors[key],native=owner.battle[side]?.active?.[index],view=group==='p1'?'back':'front',nativeKO548=support548&&root.DoubleBattles?.readSupport548?.()?.ownsNativeKOAtEvent548?.(key,native,a?.bank)===true;
+    if(!a||a.nativeMon!==native||native.getSlot()!==key||a.slot!==key||a.supportSide!==group||a.supportIndex!==position||a.back!==(group==='p1')||a.graphic!==nativeGraphic(native)||a.substitute||a.minimized||(!nativeKO548&&(!a.visible||a.hidden||a.faint||support548&&(native.hp<=0||native.fainted))))throw Error('UNSUPPORTED_SLOT_ACTOR_STATE');
     if(!a.bank?.ready||a.bank!==R.cache[a.graphic+'-'+view]||!a.bank.data||!a.bank.image||a.bank.groundBounds?.length!==4||!a.bank.groundBounds.every(Number.isFinite)||a.bank.groundBounds[2]<=a.bank.groundBounds[0]||a.bank.groundBounds[3]<=a.bank.groundBounds[1])throw Error('UNPREPARED_SLOT_NATIVE_OWNER');
     const moveIds=native.moveSlots.map(m=>root.GEN5.dex.moves.get(m.id).num);if(!moveIds.length||!moveIds.every(Number.isInteger))throw Error('UNAVAILABLE_SLOT_MOVESET');
     prepared[key]={...a,nativeSpecies:native.species.num,groundBounds:a.bank.groundBounds.slice(),moveIds,nativeMovesSignature:native.moveSlots.map(m=>m.id).join(','),dataOwner:a.bank.data,imageOwner:a.bank.image};union[group].moveIds.push(...moveIds);envelopes[key]=envelope(a.bank,view,a.graphic);
    }
    for(const side of['p1','p2'])union[side].moveIds=[...new Set(union[side].moveIds)];
-   plan={format:'slots',owner,multi:!!owner.multi,actors:prepared,specs,cameras:cameraDomain(union,true),envelopes,cache:new WeakMap()};
-   lastStatus={supported:true,status:'PRIVATE_NATIVE602_SLOT_IDLE_CAMERA_FRAMING',actorSlots:specs.map(s=>s[0]),cameraStates:plan.cameras.states.length,evaluatedCameraTimes:plan.cameras.evaluated,scope:'Private native idle alpha plus conservative both-target-role camera envelope only; no authored pose/contact/dynamic-outcome proof.'};return lastStatus;
+   plan={format:'slots',owner,multi:!!owner.multi,...(support548?{slotKind:'548-support'}:{}),actors:prepared,specs,cameras:cameraDomain(union,true),envelopes,cache:new WeakMap()};
+   lastStatus={supported:true,status:support548?'NATIVE_548_SUPPORT_FOUR_SLOT_IDLE_CAMERA_FRAMING':'PRIVATE_NATIVE602_SLOT_IDLE_CAMERA_FRAMING',actorSlots:specs.map(s=>s[0]),cameraStates:plan.cameras.states.length,evaluatedCameraTimes:plan.cameras.evaluated,scope:'Private native idle alpha plus conservative both-target-role camera envelope only; no authored pose/contact/dynamic-outcome proof.'};return lastStatus;
   }catch(error){plan=null;lastStatus={supported:false,status:error.message};return lastStatus;}
  }
  function slotLayout(base){
@@ -116,9 +116,9 @@ function nativeFullSilhouetteFactor064(base,plan,priorFactor){
   // is normalized to the verified500 bank for the same view BEFORE common K.
   // This is shared layout policy, never an invisible adjustment in R.draw.
   const density={p1:[],p2:[]},slotPolicy={};
-  for(const[key,,,group,index]of plan.specs){const a=plan.actors[key],g=base[group][index],b=a.bank.groundBounds,ref=native500DensityReference[a.back?'back':'front'].groundBounds,pixelRatio=(b[3]-b[1])/(ref[3]-ref[1]);
+  for(const[key,,,group,index]of plan.specs){const a=plan.actors[key],g=base[group][index],b=a.bank.groundBounds,ref=native500DensityReference[a.back?'back':'front'].groundBounds,pixelRatio=plan.slotKind==='548-support'?1:(b[3]-b[1])/(ref[3]-ref[1]);
    if(!g||![g.x,g.y,g.height,g.size,g.w,g.h,pixelRatio].every(Number.isFinite)||g.w!==w||g.h!==h||g.size<=0||pixelRatio<=0||Math.abs(g.height-g.size*80)>Math.max(1,Math.abs(g.height))*1e-12)return invalid(base,'INVALID_SLOT_SUPPORT');
-   density[group][index]={...g,height:g.height*pixelRatio,size:g.size*pixelRatio};slotPolicy[key]={graphic:a.graphic,back:a.back,sourceGroundHeight:b[3]-b[1],reference500GroundHeight:ref[3]-ref[1],nativePixelDensityRatio:pixelRatio};
+   density[group][index]={...g,height:g.height*pixelRatio,size:g.size*pixelRatio};slotPolicy[key]={graphic:a.graphic,back:a.back,sourceGroundHeight:b[3]-b[1],...(plan.slotKind==='548-support'?{}:{reference500GroundHeight:ref[3]-ref[1]}),nativePixelDensityRatio:pixelRatio};
   }
   for(const[key,,,group,index]of plan.specs){const a=plan.actors[key],g=density[group][index],b=a.bank.groundBounds,env=plan.envelopes[key],cx=(b[0]+b[2])/2,pixel=g.height/(b[3]-b[1]);
    for(const c of plan.cameras.states){const origin=[w*.5+c.x*unit+c.zoom*(g.x-w*.5),h*.5+c.y*unit+c.zoom*(g.y-h*.5)];if(origin.some((v,i)=>v<padding||v>[w,h][i]-padding))return invalid(base,'INFEASIBLE_SLOT_ANCHOR');
@@ -127,7 +127,7 @@ function nativeFullSilhouetteFactor064(base,plan,priorFactor){
   }
   if(!(factor>0))return invalid(base,'INFEASIBLE_SLOT_ANCHOR');
   const value=factor===1?density:{p1:density.p1.map(g=>({...g,height:g.height*factor,size:g.size*factor})),p2:density.p2.map(g=>({...g,height:g.height*factor,size:g.size*factor}))};
-  const sizePolicy={name:'PRIVATE_NATIVE_PIXEL_DENSITY_500_REFERENCE_ONLY_602_SLOTS',slots:slotPolicy,commonFramingFactor:factor,scope:'Four actual602 double/multi owners only. Same world/ground/PPU; body, FX and shadow consume one fitted layout. Not custom-action or visual readability approval.'};
+  const sizePolicy={name:plan.slotKind==='548-support'?'NATIVE_548_SUPPORT_FOUR_SLOT_COMMON_FRAMING':'PRIVATE_NATIVE_PIXEL_DENSITY_500_REFERENCE_ONLY_602_SLOTS',slots:slotPolicy,commonFramingFactor:factor,scope:plan.slotKind==='548-support'?'Four actual native548support double/multi owners; same original proportions/world/ground/PPU, one shared K for all bodies/FX/shadows. Native idle and camera envelope only, custom action still requires actual review.':'Four actual602 double/multi owners only. Same world/ground/PPU; body, FX and shadow consume one fitted layout. Not custom-action or visual readability approval.'};
   plan.cache.set(base,{value,factor,limiting,sizePolicy});lastStatus={...lastStatus,factor,limiting,sizePolicy};return value;
  }
 

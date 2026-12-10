@@ -13,15 +13,15 @@
   },
   "newTest": {
     "file": "tests/battle-ui-native-request064.test.cjs",
-    "canonicalLFBytes": 7813,
-    "canonicalLFSHA256": "fd15998eb6fbd399b5ef5dd925796a404673dcb8e4d6d1d0ecbf735725e5a383",
-    "callbacks": 1
+    "canonicalLFBytes": 29133,
+    "canonicalLFSHA256": "6ce7091e28a23977cd3daf9cbd7bed24ee08992752ef892353ab9f3a8a17879a",
+    "callbacks": 3
   },
   "expected": {
     "files": 470,
     "owners": 96,
     "CLIStages": 137,
-    "NodeCallbacks": 2627,
+    "NodeCallbacks": 2629,
     "Python": 96
   },
   "scope": "Single complete lightweight native-request UI regression appended. Previous95 argv intact; no historical source is compiled."

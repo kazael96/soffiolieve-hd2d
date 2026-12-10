@@ -4,7 +4,7 @@
   "metadataPolicy": "UTF8 exact; metadata/program CRLF to LF only; native PNG/JSON/FLAC RAW",
   "sourceContract": {
     "relative": "tests/fixtures/liepard-protocol064/source-contract.json",
-    "canonicalLFSHA256": "fad187eab15782afa9ff955b7b11e61e0c61486c6cc68be1c58c285602e31d85",
+    "canonicalLFSHA256": "609de867852441ad0158f7bd4f2561e5870509d4d721d5a3ce0f853646dfd26f",
     "revision": "coherent-v4-closed541-m3-tail-tynamo33-native-foe-dreamyard-floor-cut-target-under-actors-native572-local-material-defaults-native536-four-scoped-snivy33-native-playback-critical33-22-35-cut15-native-root-cut15-protected-native-clock-owned-startup-factories-cumulative-snivy30-visible-body-after-substitute-tepig52-317-five-program-four-rocktomb317-native-clock-body-eighteen-original-body-native-clock-native-background-pixel-coverage-native-roster-stable-idle-framing-observed-native-rock-particle-scale-starter-middle-native-body-receivers-bide-release-six-original-body-store-clock-source-only-consolidated-original-parts-clock18-hidden-training537-source-only-clock25-source-data-prepared-source9-controlled-native-loop-two-and553-foot-private-v10-exact-source7-proposed-private-core95-comparison-prepared-private-core127-comparison-prepared-private-core129-comparison-prepared-native-contexts130-scoped-ui-selfko-immune-dig-uproar-bide-slam-contact"
   },
   "archiveSHA256": "2451b9f6531a90bcec395037624de300fa16a2e49f88becbe2701969a77176d6",

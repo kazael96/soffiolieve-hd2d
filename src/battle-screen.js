@@ -64,7 +64,7 @@
     if(wasBusy){wasBusy=false;mode=forced?'party':'main';}
     if(finished){renderButtons(storyBattle==='tutorial'?[]:[rect('Continua',0,0,256,192,()=>endBattle())]);return;}
     if(forced&&!['party','partyContext','partyInfo','partyMoves','partyMoveDetail'].includes(mode))mode='party';
-    if(mode==='targets')renderButtons([...targetRequest.items.map((t,i)=>rect(t.label,4+i%2*128,12+Math.floor(i/2)*56,120,48,()=>{const resolve=targetRequest.resolve;targetRequest=null;choose('moves');resolve(t.loc);})),rect('Indietro',176,144,80,48,back)]);
+    if(mode==='targets')renderButtons([...BattleBag.page(targetRequest.items).items.map(t=>rect(t.label,...t.rect,()=>{const resolve=targetRequest.resolve;targetRequest=null;choose('moves');resolve(t.loc);})),rect('Indietro',216,152,40,40,back)]);
     else if(mode==='main')renderButtons([rect('LOTTA',0,0,128,96,()=>choose('moves')),rect('BORSA',128,0,128,96,()=>choose('bag')),rect('POKÉMON',0,96,128,96,()=>choose('party')),rect('FUGA',128,96,128,96,run)]);
     else if(mode==='moves'){
       const list=[...$('moves').querySelectorAll(':scope > button')],nativeMoves=session.request()?.active?.[0]?.moves||[];renderButtons([...list.map((b,i)=>{const move=requestedMoveMetadata(nativeMoves[i]);return{...rect(move?.name||b.textContent,i%2*128,32+Math.floor(i/2)*48,128,48,()=>b.onclick(),b.disabled),move};}),rect('Indietro',176,144,80,48,back)]);
@@ -103,7 +103,7 @@
           draw(move.name,metadata.moves.namesScreen[i],'center');if(move.knownPP){draw('PP',metadata.moves.ppLabelScreen[i]);const left=move.left,max=move.pp,state=NativeBattleRules.ppState(left,max);draw(left+'/'+max,metadata.moves.ppValuesScreen[i],'center',state);}
           const type=resources['type-'+id];if(type)c.drawImage(type,x+16,y+24);c.restore();
         });
-      }else if(mode==='targets'){c.drawImage(resources['bag-list'],0,0);targetRequest.items.forEach((t,i)=>{const x=8+i%2*128,y=16+Math.floor(i/2)*56;const icon=resources.partyIcons[t.id];if(icon)c.drawImage(icon,x,y+7);text(t.name,x+28,y+4,true);text(t.loc>0?'NEMICO':'ALLEATO',x+28,y+22,true);text('L. '+t.level,x+106,y+22,true,'right');});
+      }else if(mode==='targets'){c.drawImage(resources['bag-list'],0,0);BattleBag.page(targetRequest.items).items.forEach(t=>{const [x,y]=t.rect,icon=resources.partyIcons[t.id];if(icon)c.drawImage(icon,x+2,y+8);text(t.name,x+30,y+8,true);text(t.loc>0?'NEMICO':'ALLEATO',x+30,y+24,true);text('L. '+t.level,x+108,y+24,true,'right');});
       }else if(mode==='bag'){
         c.drawImage(resources['bag-categories'],0,0);const names=metadata.battleText.banks['17'];
         metadata.bag.categories.forEach(category=>{const w=metadata.bag.windows[category.window];category.messages.forEach((id,i)=>text(names[id],w.pixelRect[0]+w.pixelRect[2]/2,w.pixelRect[1]+i*16,true,'center'));});
@@ -117,7 +117,7 @@
       }else if(mode==='party'||mode==='itemTarget'){
         drawParty();
       }else buttons.filter(b=>b.label!=='Indietro').forEach(b=>{c.fillStyle='#fafafa';c.fillRect(b.x,b.y,b.w,b.h);text(b.label,b.x+b.w/2,b.y+16,false,'center');});
-      if(buttons.some(b=>b.label==='Indietro')&&!['bag','medicine','balls','statusItems','battleItems','itemDetail','partyContext','partyInfo','partyMoves','partyMoveDetail'].includes(mode))text('Indietro',220,171,false,'center');
+      if(buttons.some(b=>b.label==='Indietro')&&!['targets','bag','medicine','balls','statusItems','battleItems','itemDetail','partyContext','partyInfo','partyMoves','partyMoveDetail'].includes(mode))text('Indietro',220,171,false,'center');
     }
     const b=buttons[selected];if(b&&!b.disabled){
       {

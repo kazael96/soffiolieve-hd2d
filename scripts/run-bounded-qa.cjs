@@ -35,10 +35,19 @@ function acquire(o){
 function release(owner){try{const row=JSON.parse(fs.readFileSync(owner.lease,'utf8'));if(row.token===owner.token)fs.unlinkSync(owner.lease);}catch(error){if(error.code!=='ENOENT')throw error;}}
 function resources(out){let pngBytes=0,pngCount=0;function visit(dir){for(const row of fs.readdirSync(dir,{withFileTypes:true})){if(row.isSymbolicLink())continue;const p=path.join(dir,row.name);if(row.isDirectory())visit(p);else if(row.isFile()&&/\.png$/i.test(row.name)){pngBytes+=fs.statSync(p).size;pngCount++;}}}visit(out);const stat=fs.statfsSync(out),freeBytes=Number(stat.bavail)*Number(stat.bsize);return {pngBytes,pngCount,freeBytes};}
 function resourceFailure(sample){if(sample.pngBytes>LIMITS.pngBytes)return 'PNG evidence exceeds64MiB';if(sample.freeBytes<LIMITS.diskFloorBytes)return 'Free disk below220MiB';return null;}
+// Resolve installed Windows executables without a PATH search or launch probe.
+function ownedPowerShell064({platform=require('node:os').platform(),env=process.env||{},isFile=file=>{try{return fs.statSync(file).isFile();}catch(error){if(['ENOENT','ENOTDIR'].includes(error.code))return false;throw error;}}}={}){
+ if(platform!=='win32')return 'powershell.exe'; // Existing non-Windows UNIT transport only.
+ const win=path.win32,absolute=file=>typeof file==='string'&&win.isAbsolute(file)&&win.parse(file).root.length>1,explicit=env.SOFFIOLIEVE_OWNED_POWERSHELL;
+ if(explicit!==undefined){if(!absolute(explicit)||win.basename(explicit).toLowerCase()!=='pwsh.exe'||!isFile(explicit))throw Error('Explicit owned PowerShell7 must be an existing absolute pwsh.exe file');return win.normalize(explicit);}
+ for(const root of new Set([env.ProgramW6432,env.ProgramFiles])){if(!absolute(root))continue;const candidate=win.join(root,'PowerShell','7','pwsh.exe');if(isFile(candidate))return candidate;}
+ const system=env.SystemRoot||env.windir;if(!absolute(system))throw Error('Absolute Windows SystemRoot required for owned PowerShell5 fallback');
+ const fallback=win.join(system,'System32','WindowsPowerShell','v1.0','powershell.exe');if(!isFile(fallback))throw Error('No installed PowerShell7 or Windows PowerShell5 owned helper executable');return fallback;
+}
 function ownedProcess(mode,pid,startTicks,receipts,onMetrics){
  const started=performance.now();
  return new Promise((resolve,reject)=>{const args=['-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',path.join(__dirname,'limit-owned-qa.ps1'),'-Mode',mode,'-OwnedPid',String(pid),...(startTicks?['-ExpectedStartTicks',String(startTicks)]:[]),...(receipts?['-PinnedProcessesJson',JSON.stringify(receipts)]:[])];
-  cp.execFile('powershell.exe',args,{windowsHide:true,timeout:10000,maxBuffer:1024*1024},(error,stdout,stderr)=>{
+  cp.execFile(ownedPowerShell064(),args,{windowsHide:true,timeout:10000,maxBuffer:1024*1024},(error,stdout,stderr)=>{
    const clipped=(value,limit)=>{const raw=Buffer.from(String(value??''));return{text:raw.subarray(0,limit).toString('utf8'),bytes:raw.length,truncated:raw.length>limit};};
    const failure=message=>{const detail={mode:clipped(mode,16).text,pid:Number.isInteger(pid)?pid:null,code:typeof error?.code==='number'?error.code:typeof error?.code==='string'?clipped(error.code,48).text:null,killed:typeof error?.killed==='boolean'?error.killed:null,signal:typeof error?.signal==='string'?clipped(error.signal,24).text:null,stdout:clipped(stdout,512),stderr:clipped(stderr,512)},e=Error(message);e.message+=' [owned-helper '+JSON.stringify(detail)+']';e.ownedProcessDiagnostics=detail;return e;};
    let result,primary;try{result=JSON.parse(stdout.replace(/^\uFEFF/,''));}catch{primary=failure('Owned PID helper failed: invalid JSON reply');}
@@ -63,7 +72,7 @@ function createOwnedSession({out,onLedger,onMetrics}){
  const ready=new Promise((resolve,reject)=>{readyResolve=resolve;readyReject=reject;}),exited=new Promise(resolve=>{exitResolve=resolve;});
  // A rejection handler is attached before any child event; callers still receive it.
  ready.catch(()=>{});
- const child=cp.spawn('powershell.exe',['-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',path.join(__dirname,'limit-owned-qa.ps1'),'-Mode','Birth','-OwnedPid',String(process.pid),'-Session','-SessionToken',token,'-LedgerPath',ledgerPath],{windowsHide:true,stdio:['pipe','pipe','pipe']});
+ const child=cp.spawn(ownedPowerShell064(),['-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',path.join(__dirname,'limit-owned-qa.ps1'),'-Mode','Birth','-OwnedPid',String(process.pid),'-Session','-SessionToken',token,'-LedgerPath',ledgerPath],{windowsHide:true,stdio:['pipe','pipe','pipe']});
  const {TextDecoder}=require('node:util'),decoder=new TextDecoder('utf-8',{fatal:true});
  const clipped=value=>{const bytes=Buffer.from(String(value??''));return{text:bytes.subarray(0,512).toString('utf8'),bytes:bytes.length,truncated:bytes.length>512};};
  const failure=(message,item)=>{const stdout=clipped(item?.wire||''),stderr=clipped(item?item.stderr:startupStderr);stdout.bytes=item?.bytes??startupBytes;stdout.truncated=stdout.bytes>512;stderr.bytes=item?.stderrBytes??startupStderrBytes;stderr.truncated=stderr.bytes>512;const detail={mode:item?.mode||'Ready',pid:item?.pid??child.pid??null,requestId:item?.id??0,code:'OWNED_SESSION_FAILED',killed:child.killed===true,signal:child.signalCode??null,stdout,stderr,bootstrapPhases:bootstrapPhases.slice()},error=Error(message+' [owned-helper '+JSON.stringify(detail)+']');error.ownedProcessDiagnostics=detail;return error;};
@@ -297,4 +306,4 @@ async function run(o){
  return report;
 }
 if(require.main===module){if(process.argv[2]==='--worker')worker(JSON.parse(process.argv[3])).then(code=>{process.exitCode=code;process.disconnect();}).catch(error=>{console.error(error);process.exitCode=1;process.disconnect();});else Promise.resolve().then(()=>run(parse(process.argv.slice(2)))).then(report=>{console.log(report.result+' bounded isolated QA');process.exitCode=['PASS','REQUESTED_PASS'].includes(report.result)?0:1;}).catch(error=>{console.error(error);process.exitCode=1;});}
-module.exports={LIMITS,parse,acquire,release,resources,resourceFailure,ownedProcess,createOwnedSession,createFacade,requestedCaseIds,toolResult,routeTool,run};
+module.exports={LIMITS,parse,acquire,release,resources,resourceFailure,ownedPowerShell064,ownedProcess,createOwnedSession,createFacade,requestedCaseIds,toolResult,routeTool,run};

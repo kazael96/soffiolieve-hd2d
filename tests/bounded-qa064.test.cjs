@@ -38,7 +38,7 @@ test('actual finite port failure hook retains null bootstrap evidence and origin
 
 
 test('fresh native helper qualifies its first real target before any trusted Limit',{skip:process.platform!=='win32',timeout:30000},async t=>{
- const fixture=await realWindowsFixture(t),owner=fixture.session.owner;
+ const fixture=await realWindowsFixture(t),owner=fixture.session.owner;t.diagnostic('Actual owned helper executable: '+B.ownedPowerShell064());
  assert.match(owner.readyScope,/TRANSPORT_BIRTH_SCHEDULER_ONLY_NATIVE_ANCESTRY_DEFERRED_TO_REQUEST/);
  assert.deepEqual(owner.bootstrapPhases.map(p=>p.phase),['ENTER','SCHEDULER']);assert(owner.readyWallElapsedMs<10000);
  const root=await fixture.spawn();assert.equal(root.birth.pid,root.child.pid);assert.match(root.birth.startTicks,/^[0-9]+$/);
@@ -109,6 +109,13 @@ test('worker bootstrap denial cannot load Playwright, build a fixture or start a
  const child=cp.fork(require.resolve('../scripts/run-bounded-qa.cjs'),['--worker',JSON.stringify({playwright:fake,out})],{windowsHide:true,execArgv:['--max-old-space-size=400'],stdio:['ignore','ignore','ignore','ipc']});t.after(()=>{if(child.exitCode===null)child.kill();});const exited=once(child,'exit'),[message]=await once(child,'message');assert.equal(message.type,'bootstrap');assert.equal(message.pid,child.pid);assert.equal(fs.existsSync(marker),false);assert.equal(fs.existsSync(out),false);child.send({type:'registered',id:message.id,error:'Injected initial owner registration rejection'});const [code]=await exited;assert.equal(code,1);assert.equal(fs.existsSync(marker),false);assert.equal(fs.existsSync(out),false);
 });
 test('owned helper failures retain bounded process diagnostics in the message saved by callers',async()=>{
+ // Pure path selection only: no helper startup, warm-up, retry or budget change.
+ const standard='C:\\Program Files\\PowerShell\\7\\pwsh.exe',fallback='C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe',explicit='D:\\Owned Tools\\pwsh.exe',env={ProgramFiles:'C:\\Program Files',ProgramW6432:'C:\\Program Files',SystemRoot:'C:\\Windows'},select=(available,overrides={})=>B.ownedPowerShell064({platform:'win32',env:{...env,...overrides},isFile:file=>available.includes(file)});
+ assert.equal(select([standard,fallback]),standard);assert.equal(select([fallback]),fallback);assert.equal(select([standard,fallback,explicit],{SOFFIOLIEVE_OWNED_POWERSHELL:explicit}),explicit);
+ assert.throws(()=>select([]),/No installed PowerShell/);assert.throws(()=>select([fallback],{SOFFIOLIEVE_OWNED_POWERSHELL:explicit}),/existing absolute/);assert.throws(()=>select([fallback],{SOFFIOLIEVE_OWNED_POWERSHELL:'pwsh.exe'}),/existing absolute/);assert.throws(()=>select([fallback],{SOFFIOLIEVE_OWNED_POWERSHELL:'D:\\Owned Tools\\other.exe'}),/existing absolute/);
+ assert.equal(select([fallback],{ProgramFiles:'relative',ProgramW6432:undefined}),fallback);assert.throws(()=>select([],{SystemRoot:'relative'}),/Absolute Windows SystemRoot/);assert.throws(()=>select(['\\pwsh.exe',fallback],{SOFFIOLIEVE_OWNED_POWERSHELL:'\\pwsh.exe'}),/existing absolute/);
+ const checked=[];assert.equal(B.ownedPowerShell064({platform:'win32',env,isFile:file=>{checked.push(file);return file===fallback;}}),fallback);assert.deepEqual(checked,[standard,fallback],'Absent/nonfile PowerShell7 goes directly to the single5.1 fallback');
+
  const original=cp.execFile,calls=[];let reply;
  cp.execFile=(exe,args,options,callback)=>{calls.push({exe,args,options});callback(...reply);};
  const savedMessage=e=>{const report=JSON.parse(JSON.stringify({failure:e.message})),at=report.failure.indexOf(' [owned-helper ');assert(at>=0);return JSON.parse(report.failure.slice(at+' [owned-helper '.length,-1));};
@@ -120,7 +127,7 @@ test('owned helper failures retain bounded process diagnostics in the message sa
   const primary='Owned PID start time changed; refusing process operation';await rejectWith(Object.assign(Error('MUST_NOT_COPY_COMMAND'),{code:1,killed:false,signal:null}),JSON.stringify({result:'FAIL',error:primary}),'',(e,d)=>{assert(e.message.startsWith(primary+' [owned-helper '));assert.equal(d.code,1);assert.equal(d.stdout.truncated,false);assert.equal(d.stderr.text,'');});
   await rejectWith(Object.assign(Error('MUST_NOT_COPY_COMMAND'),{code:1,killed:true,signal:'SIGTERM'}),JSON.stringify({result:'PASS'}),'',(e,d)=>{assert.match(e.message,/process rejected after JSON reply/);assert.equal(d.code,1);assert.equal(d.killed,true);});
   const success={result:'PASS',pid:123,startTicks:'456',processes:[]};reply=[null,'\uFEFF'+JSON.stringify(success),''];assert.deepEqual(await B.ownedProcess('Birth',123),success);
-  assert.equal(calls.length,5);for(const c of calls){assert.equal(c.exe,'powershell.exe');assert.deepEqual(c.options,{windowsHide:true,timeout:10000,maxBuffer:1024*1024});assert.equal(c.args[c.args.indexOf('-OwnedPid')+1],'123');assert(c.args.includes('-NoProfile')&&c.args.includes('-NonInteractive'));assert.equal(c.args[c.args.indexOf('-File')+1],path.resolve(__dirname,'../scripts/limit-owned-qa.ps1'));}
+  assert.equal(calls.length,5);for(const c of calls){assert.equal(c.exe,B.ownedPowerShell064());assert.deepEqual(c.options,{windowsHide:true,timeout:10000,maxBuffer:1024*1024});assert.equal(c.args[c.args.indexOf('-OwnedPid')+1],'123');assert(c.args.includes('-NoProfile')&&c.args.includes('-NonInteractive'));assert.equal(c.args[c.args.indexOf('-File')+1],path.resolve(__dirname,'../scripts/limit-owned-qa.ps1'));}
  }finally{cp.execFile=original;}
 });
 
@@ -145,7 +152,7 @@ test('actual owner stops resource-failed work before another Limit and releases 
  const fakeFS={...fs,statfsSync(){return{bavail:++diskReads===1?1024*1024*1024:1,bsize:1};},createWriteStream(...args){const log=fs.createWriteStream(...args);logs.push(log);return log;}};
  const localRequire=name=>{if(name==='node:fs')return fakeFS;if(name==='node:child_process')return fakeCP;return require(name);},moduleCopy={exports:{}};
  const schedule=(callback,ms,interval)=>{const id=++nextTimer;timers.set(id,{callback,ms,interval});return id;};
- vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:moduleCopy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345},Buffer,URL,Date:TestDate,setInterval:(fn,ms)=>schedule(fn,ms,true),setTimeout:(fn,ms)=>schedule(fn,ms,false),clearInterval:id=>timers.delete(id),clearTimeout:id=>timers.delete(id)},{filename:ownerFile});
+ vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:moduleCopy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345,env:process.env},Buffer,URL,Date:TestDate,setInterval:(fn,ms)=>schedule(fn,ms,true),setTimeout:(fn,ms)=>schedule(fn,ms,false),clearInterval:id=>timers.delete(id),clearTimeout:id=>timers.delete(id)},{filename:ownerFile});
  const drain=async()=>{for(let i=0;i<20;i++)await Promise.resolve();},tick=async ms=>{const timer=[...timers.values()].find(row=>row.interval&&row.ms===ms);assert.ok(timer,'expected active '+ms+'ms interval');clock+=ms;timer.callback();await drain();};
  const running=moduleCopy.exports.run({out,leaseRoot:dir,site:dir,cases:['never-run'],viewports:[['portrait',390,844]]});let report,afterResource,afterAbort;
  try{
@@ -163,7 +170,7 @@ test('actual owner stops resource-failed work before another Limit and releases 
 });
 test('optional owned helper metrics preserve results and expose only bounded wall and phase stamps',async()=>{
  const original=cp.execFile,metrics=[],success={result:'PASS',pid:123,startTicks:'456',processes:[]};let reply,calls=0;
- cp.execFile=(exe,args,options,callback)=>{calls++;assert.equal(exe,'powershell.exe');assert.equal(options.timeout,10000);callback(...reply);};
+ cp.execFile=(exe,args,options,callback)=>{calls++;assert.equal(exe,B.ownedPowerShell064());assert.equal(options.timeout,10000);callback(...reply);};
  const phases=[{phase:'ENTER',elapsedMs:0},{phase:'INTEROP',elapsedMs:1.25},{phase:'NATIVE',elapsedMs:2.5},{phase:'DONE',elapsedMs:3.75}],stderr=['DO_NOT_COPY '+('x'.repeat(4096)),'OWNED_QA_PHASE UNKNOWN 1','OWNED_QA_PHASE INTEROP 1,25','OWNED_QA_PHASE NATIVE Infinity',...phases.map(row=>'OWNED_QA_PHASE '+row.phase+' '+row.elapsedMs.toFixed(3)),'OWNED_QA_PHASE ENTER 9.000','OWNED_QA_PHASE DONE NaN','untrusted trailing diagnostic'].join('\n');
  const check=(row,expected)=>{assert.deepEqual(Object.keys(row).sort(),['mode','phases','pid','wallElapsedMs']);assert.equal(row.mode,'Limit');assert.equal(row.pid,123);assert.ok(Number.isFinite(row.wallElapsedMs)&&row.wallElapsedMs>=0);assert.deepEqual(row.phases,expected);assert.ok(Buffer.byteLength(JSON.stringify(row))<1024);assert.equal(JSON.stringify(row).includes('DO_NOT_COPY'),false);};
  try{
@@ -192,14 +199,14 @@ function sessionUnit(t,{deferKill=false}={}){
  const frame=value=>helper.stdout.write(JSON.stringify(value)+'\n');
  const save=rows=>fs.writeFileSync(ledgerPath,JSON.stringify({schema:1,token,helperPid:helper.pid,helperStartTicks:helperTicks,parentPid:12345,parentStartTicks:parentTicks,processes:rows}));
  const fakeCP={...cp,spawn(exe,args,options){
-  assert.equal(exe,'powershell.exe');assert.equal(options.windowsHide,true);assert.deepEqual(Array.from(options.stdio),['pipe','pipe','pipe']);assert(args.includes('-Session'));
+  assert.equal(exe,B.ownedPowerShell064());assert.equal(options.windowsHide,true);assert.deepEqual(Array.from(options.stdio),['pipe','pipe','pipe']);assert(args.includes('-Session'));
   token=args[args.indexOf('-SessionToken')+1];ledgerPath=args[args.indexOf('-LedgerPath')+1];helper=new EventEmitter();
   Object.assign(helper,{pid:90001,exitCode:null,signalCode:null,killed:false,stdin:new PassThrough(),stdout:new PassThrough(),stderr:new PassThrough(),kill(){assert.equal(this,helper);helperKills++;this.killed=true;if(!deferKill){this.exitCode=1;this.signalCode='SIGTERM';this.emit('close',1,'SIGTERM');}}});
   helper.stdin.on('data',chunk=>queries.push(JSON.parse(chunk.toString())));save([]);return helper;
  }};
  const localRequire=name=>name==='node:child_process'?fakeCP:name==='node:perf_hooks'?{performance:{now:()=>clock}}:require(name),copy={exports:{}};
  const schedule=(fn,ms)=>{const id=++nextTimer;timers.set(id,{fn,at:clock+ms,ms});return id;};
- vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:copy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345},Buffer,URL,setTimeout:schedule,clearTimeout:id=>timers.delete(id),setInterval,clearInterval},{filename:ownerFile});
+ vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:copy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345,env:process.env},Buffer,URL,setTimeout:schedule,clearTimeout:id=>timers.delete(id),setInterval,clearInterval},{filename:ownerFile});
  const session=copy.exports.createOwnedSession({out:dir,onLedger:rows=>ledgers.push(JSON.parse(JSON.stringify(rows)))});
  const ready=()=>frame({kind:'ready',token,pid:helper.pid,startTicks:helperTicks,parentPid:12345,parentStartTicks:parentTicks,affinity:Math.min(2,os.availableParallelism())===1?'1':'3',priority:'BelowNormal'});
  const advance=ms=>{clock+=ms;for(const[id,value]of [...timers])if(value.at<=clock){timers.delete(id);value.fn();}};
@@ -311,7 +318,7 @@ test('actual owner retains lease and every durable receipt when the session dies
  const child=new EventEmitter();Object.assign(child,{pid,exitCode:null,stdout:new PassThrough(),stderr:new PassThrough(),send(m,cb){cb?.();if(m.type==='abort')this.kill();},kill(){if(this.exitCode!==null)return;this.exitCode=1;this.stdout.end();this.stderr.end();this.emit('exit',1,'SIGTERM');}});
  // Declared UNIT transport: only the bootstrap precondition is acknowledged;
  // the monitored operation and the ORIGINAL fallback both fail deliberately.
- const fakeCP={fork(){return child;},execFile(exe,args,options,cb){assert.equal(exe,'powershell.exe');assert.equal(options.timeout,10000);assert.equal(args[args.indexOf('-Mode')+1],'Stop');fallback.push(JSON.parse(args[args.indexOf('-PinnedProcessesJson')+1]));cb(Object.assign(Error('injected original fallback timeout'),{killed:true,signal:'SIGTERM'}),'','');},spawn(exe,args){
+ const fakeCP={fork(){return child;},execFile(exe,args,options,cb){assert.equal(exe,B.ownedPowerShell064());assert.equal(options.timeout,10000);assert.equal(args[args.indexOf('-Mode')+1],'Stop');fallback.push(JSON.parse(args[args.indexOf('-PinnedProcessesJson')+1]));cb(Object.assign(Error('injected original fallback timeout'),{killed:true,signal:'SIGTERM'}),'','');},spawn(exe,args){
   const token=args[args.indexOf('-SessionToken')+1],ledger=args[args.indexOf('-LedgerPath')+1],helper=new EventEmitter(),helperTicks='638000000000000000',parentTicks='637000000000000000';
   Object.assign(helper,{pid:90001,exitCode:null,signalCode:null,killed:false,stdin:new PassThrough(),stdout:new PassThrough(),stderr:new PassThrough(),kill(){if(this.exitCode!==null)return;this.killed=true;this.exitCode=1;this.emit('close',1,'SIGTERM');}});
   const save=rows=>fs.writeFileSync(ledger,JSON.stringify({schema:1,token,helperPid:helper.pid,helperStartTicks:helperTicks,parentPid:12345,parentStartTicks:parentTicks,processes:rows})),emit=m=>helper.stdout.write(JSON.stringify(m)+'\n');save([]);
@@ -320,7 +327,7 @@ test('actual owner retains lease and every durable receipt when the session dies
  }};
  const fakeFS={...fs,statfsSync(){return{bavail:1024*1024*1024,bsize:1};},createWriteStream(...args){const log=fs.createWriteStream(...args);logs.push(log);return log;}},copy={exports:{}},localRequire=n=>n==='node:child_process'?fakeCP:n==='node:fs'?fakeFS:require(n);
  const schedule=(fn,ms,interval)=>{const id=++nextTimer;timers.set(id,{fn,ms,interval});return id;};
- vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:copy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345},Buffer,URL,setTimeout:(f,m)=>schedule(f,m,false),clearTimeout:id=>timers.delete(id),setInterval:(f,m)=>schedule(f,m,true),clearInterval:id=>timers.delete(id)},{filename:ownerFile});
+ vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:copy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345,env:process.env},Buffer,URL,setTimeout:(f,m)=>schedule(f,m,false),clearTimeout:id=>timers.delete(id),setInterval:(f,m)=>schedule(f,m,true),clearInterval:id=>timers.delete(id)},{filename:ownerFile});
  const running=copy.exports.run({out,leaseRoot:dir,site:dir,cases:['never-run'],viewports:[['portrait',390,844]]});
  const drain=async()=>{for(let n=0;n<40;n++)await Promise.resolve();};await drain();assert.equal(limits,1);const monitor=[...timers.values()].find(r=>r.interval&&r.ms===2500);assert(monitor);monitor.fn();await drain();
  const report=await running;await Promise.all(logs.map(log=>log.closed?Promise.resolve():once(log,'close')));
@@ -381,7 +388,7 @@ function lifecycleOwnerUnit(t,{idleDeath=false}={}){
   });queueMicrotask(()=>frame({kind:'ready',token,pid:helper.pid,startTicks:helperTicks,parentPid:12345,parentStartTicks:parentTicks,affinity:Math.min(2,os.availableParallelism())===1?'1':'3',priority:'BelowNormal'}));return helper;
  }};
  const fakeFS={...fs,statfsSync(){return{bavail:1024*1024*1024,bsize:1};},createWriteStream(...a){const log=fs.createWriteStream(...a);logs.push(log);return log;}},copy={exports:{}},localRequire=n=>n==='node:child_process'?fakeCP:n==='node:fs'?fakeFS:require(n),schedule=(fn,ms,interval)=>{const id=++timerId;timers.set(id,{fn,ms,interval});return id;};
- vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:copy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345},Buffer,URL,setTimeout:(f,m)=>schedule(f,m,false),clearTimeout:id=>timers.delete(id),setInterval:(f,m)=>schedule(f,m,true),clearInterval:id=>timers.delete(id)},{filename:ownerFile});
+ vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:copy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345,env:process.env},Buffer,URL,setTimeout:(f,m)=>schedule(f,m,false),clearTimeout:id=>timers.delete(id),setInterval:(f,m)=>schedule(f,m,true),clearInterval:id=>timers.delete(id)},{filename:ownerFile});
  const running=copy.exports.run({out,leaseRoot:dir,site:dir,cases:['UNIT-never-Game'],viewports:[['portrait',390,844]]}),drain=async()=>{for(let n=0;n<60;n++)await Promise.resolve();};running.catch(()=>{});
  t.after(async()=>{worker.kill();if(helper)exitHelper();await running;await Promise.all(logs.map(log=>log.closed?Promise.resolve():once(log,'close')));fs.rmSync(dir,{recursive:true,force:true});});
  return{running,drain,root,late,fallback,worker,dir,out,get limits(){return limits;},tick:async ms=>{const timer=[...timers.values()].find(r=>r.interval&&r.ms===ms);assert(timer);timer.fn();await drain();},saveFinalLedger:()=>saveLedger([root,late]),exitHelper,finishPass:()=>{worker.emit('message',{type:'done',result:'PASS',originalResult:'PASS'});worker.exitCode=0;worker.stdout.end();worker.stderr.end();worker.emit('exit',0,null);}};
@@ -467,7 +474,7 @@ function terminalRaceOwnerUnit(t){
   });queueMicrotask(()=>frame({kind:'ready',token,pid:helper.pid,startTicks:helperTicks,parentPid:12345,parentStartTicks:parentTicks,affinity:Math.min(2,os.availableParallelism())===1?'1':'3',priority:'BelowNormal'}));return helper;
  }};
  const fakeFS={...fs,statfsSync(){return{bavail:1024*1024*1024,bsize:1};},createWriteStream(...a){const log=fs.createWriteStream(...a);logs.push(log);return log;}},copy={exports:{}},localRequire=n=>n==='node:child_process'?fakeCP:n==='node:fs'?fakeFS:require(n),schedule=(fn,ms,interval)=>{const id=++nextTimer;timers.set(id,{fn,ms,interval});return id;};
- vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:copy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345},Buffer,URL,setTimeout:(f,m)=>schedule(f,m,false),clearTimeout:id=>timers.delete(id),setInterval:(f,m)=>schedule(f,m,true),clearInterval:id=>timers.delete(id)},{filename:ownerFile});
+ vm.runInNewContext(fs.readFileSync(ownerFile,'utf8'),{require:localRequire,module:copy,__filename:ownerFile,__dirname:path.dirname(ownerFile),process:{platform:'win32',pid:12345,env:process.env},Buffer,URL,setTimeout:(f,m)=>schedule(f,m,false),clearTimeout:id=>timers.delete(id),setInterval:(f,m)=>schedule(f,m,true),clearInterval:id=>timers.delete(id)},{filename:ownerFile});
  const running=copy.exports.run({out,leaseRoot:dir,site:dir,cases:['UNIT-no-Game'],viewports:[['portrait',390,844]]}),drain=async()=>{for(let i=0;i<80;i++)await Promise.resolve();};running.catch(()=>{});
  t.after(async()=>{if(releaseMonitor){releaseMonitor();releaseMonitor=null;}exitWorker(1,'SIGTERM');await running;await Promise.all(logs.map(log=>log.closed?Promise.resolve():once(log,'close')));fs.rmSync(dir,{recursive:true,force:true});});
  return{running,drain,root,worker,calls,sent,out,dir,get workerKills(){return workerKills;},async monitor(){const timer=[...timers.values()].find(r=>r.interval&&r.ms===2500);assert(timer);timer.fn();await drain();},async reply(result='GONE'){assert(releaseMonitor,'actual monitor request must be pending');const reply=releaseMonitor;releaseMonitor=null;reply(result);await drain();},done(result='PASS'){worker.emit('message',{type:'done',result,originalResult:result});},exit:exitWorker,async deadline(){const timer=[...timers.values()].find(r=>!r.interval&&r.ms>200000);assert(timer,'original outer deadline remains active');timer.fn();await drain();}};

@@ -1760,6 +1760,7 @@ function wheelBodySource544064(body){
  }
  function timeline(sequence,p){if(p.species===504&&p.kind==='store'||p.id===117&&p.storing)return{...sequence,frames:p.frames,nativeFrames:sequence.frames,nativeAnchor:0,customImpact:0,audio:[]};const sounds=sequence.audio.filter(e=>e.kind==='sfx'),anchor=p.species===500&&p.id===205?41:(sounds.find(e=>e.target===16)||sounds[0])?.start||0;const map=t=>anchor>0&&t<=anchor?t/anchor*p.impact:p.impact+(t-anchor)/Math.max(1,sequence.frames-anchor)*(p.frames-p.impact);return{...sequence,frames:p.frames,nativeFrames:sequence.frames,nativeAnchor:anchor,customImpact:p.impact,audio:sequence.audio.map(e=>({...e,start:Math.max(0,Math.min(p.frames-1,map(e.start)))}))};}
  function draw(c,W,H,x,f,layer){
+  if(root.MoveFX?.nativePetililCut15Effect064?.(c,W,H,x,f,layer)===true)return;
   if(x.profile?.species===495&&[73,241,164,269].includes(x.profile.id)&&nativeSnivyROMProfile064(x.profile)){if(root.MoveFX?.active!==x)throw Error('Snivy final-four active owner unavailable');return;}
   if(x.profile?.species===495&&x.profile.id===536&&nativeSnivyROMProfile064(x.profile))return root.MoveFX.drawAuthoredLeafVortex064(c,W,H,x,f,layer);
   if(x.profile?.species===495&&[536,332,259].includes(x.profile.id)&&nativeSnivyROMProfile064(x.profile)){if(root.MoveFX?.active!==x)throw Error('Snivy wind/torment active owner unavailable');return;}

@@ -13,8 +13,8 @@
   },
   "newTest": {
     "file": "tests/native165-direct-alpha064.test.cjs",
-    "bytes": 19670,
-    "sha256": "c820c97ddbe25d16f84b8e39d6e4851f82197d01dba73c484116e32a34a52692"
+    "bytes": 19673,
+    "sha256": "90c70db92fc47947cd564fbef5e63b66e39d3edf5f09af6cbfab4668f9ef8e71"
   },
   "oldBP": {
     "file": "tests/battle-presentation064.test.cjs",
