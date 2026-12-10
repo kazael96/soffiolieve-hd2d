@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "status": "PREPARED_UNEXECUTED_CORE127_EXACT4",
+  "cases": [
+    {
+      "key": "545-164-p1-native-body-doll-restore",
+      "caseId": "545-164",
+      "side": "p1",
+      "fault": "native-body-doll-restore",
+      "group": "positive",
+      "driver": "scripts/test-scolipede-substitute064.cjs",
+      "fixture": "tests/fixtures/scolipede-substitute064/corpus.json",
+      "expectedStatus": "PASS_PRIVATE_SCOLIPEDE545164_NATIVE_UI_BODY_DOLL_RESTORE",
+      "wrapper": "tests/scolipede-substitute064-positive-p1.test.cjs",
+      "owner": "unit-scolipede-substitute064-positive-p1"
+    },
+    {
+      "key": "545-164-p2-native-body-doll-restore",
+      "caseId": "545-164",
+      "side": "p2",
+      "fault": "native-body-doll-restore",
+      "group": "positive",
+      "driver": "scripts/test-scolipede-substitute064.cjs",
+      "fixture": "tests/fixtures/scolipede-substitute064/corpus.json",
+      "expectedStatus": "PASS_PRIVATE_SCOLIPEDE545164_NATIVE_UI_BODY_DOLL_RESTORE",
+      "wrapper": "tests/scolipede-substitute064-positive-p2.test.cjs",
+      "owner": "unit-scolipede-substitute064-positive-p2"
+    },
+    {
+      "key": "545-164-p1-native-target-frame-fault-retry",
+      "caseId": "545-164",
+      "side": "p1",
+      "fault": "native-target-frame-fault-retry",
+      "group": "fatal",
+      "driver": "scripts/test-scolipede-substitute-fatal064.cjs",
+      "fixture": "tests/fixtures/scolipede-substitute-fatal064/corpus.json",
+      "expectedStatus": "PASS_PRIVATE_SCOLIPEDE545_FAULT_REACQUIRE_UNPRESENTABLE_CANCEL",
+      "wrapper": "tests/scolipede-substitute064-fatal-p1.test.cjs",
+      "owner": "unit-scolipede-substitute064-fatal-p1"
+    },
+    {
+      "key": "545-164-p2-native-target-frame-fault-retry",
+      "caseId": "545-164",
+      "side": "p2",
+      "fault": "native-target-frame-fault-retry",
+      "group": "fatal",
+      "driver": "scripts/test-scolipede-substitute-fatal064.cjs",
+      "fixture": "tests/fixtures/scolipede-substitute-fatal064/corpus.json",
+      "expectedStatus": "PASS_PRIVATE_SCOLIPEDE545_FAULT_REACQUIRE_UNPRESENTABLE_CANCEL",
+      "wrapper": "tests/scolipede-substitute064-fatal-p2.test.cjs",
+      "owner": "unit-scolipede-substitute064-fatal-p2"
+    }
+  ],
+  "budgets": {
+    "seconds": 180,
+    "RSSMiB": 400,
+    "CPU": 2,
+    "logMiB": 8,
+    "retry": 0
+  }
+}

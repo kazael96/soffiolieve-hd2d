@@ -1,0 +1,1122 @@
+{
+  "schema": 1,
+  "scope": "Original native bank raw hashes and three genuine original completed-arena camera/passive-draw records. No expected outcomes or replacement runtime.",
+  "nativeAssets": [
+    {
+      "path": "assets/animated/495-back.json",
+      "bytes": 11465,
+      "sha256": "6a3a011f12f4ed0bc80b1e15a3c721c88f0c322e0d39a066fe62c615c5f09e01",
+      "source": "C27",
+      "fileID": "10414574138913317",
+      "mtimeNS": "1796257669025340200",
+      "attributes": 33,
+      "links": 2
+    },
+    {
+      "path": "assets/animated/495-back.png",
+      "bytes": 1489,
+      "sha256": "26f05bafce961011b3b9350c5146d9f1042e1c78e24b841df2e02cc3742d8fd3",
+      "source": "C27",
+      "fileID": "4503599628044773",
+      "mtimeNS": "1796317947879896500",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/495-front.json",
+      "bytes": 12943,
+      "sha256": "713cb97bc2d7fe8671a17c668fa7dcb53fe09611afaaf14f7d563c756222b749",
+      "source": "C27",
+      "fileID": "8725724278649383",
+      "mtimeNS": "1796257669026337200",
+      "attributes": 33,
+      "links": 2
+    },
+    {
+      "path": "assets/animated/495-front.png",
+      "bytes": 1474,
+      "sha256": "5cb55d05c96786116afd455fa9f1120d466382d0fc935c2504dd54c58af1e890",
+      "source": "C27",
+      "fileID": "4222124651334119",
+      "mtimeNS": "1796317947879896500",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/498-back.json",
+      "bytes": 7870,
+      "sha256": "a77889ba6d4873a09de3f73587c814a3a748359af2b2d89e21adb4b34d2c0b82",
+      "source": "C27",
+      "fileID": "8725724278649399",
+      "mtimeNS": "1796257669043292000",
+      "attributes": 33,
+      "links": 2
+    },
+    {
+      "path": "assets/animated/498-back.png",
+      "bytes": 1252,
+      "sha256": "8cd4bbfdd5c5be1c2341c004a0fa8494a4a9c036e5f4e5668d9f58c9699a2243",
+      "source": "C27",
+      "fileID": "4222124651334129",
+      "mtimeNS": "1796317947879896500",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/498-front.json",
+      "bytes": 6987,
+      "sha256": "8a67119f9603c4b15f4b3888aa84daec0ae12da2e9011f3878881fa1dddbd0a6",
+      "source": "C27",
+      "fileID": "8444249301938745",
+      "mtimeNS": "1796257669044289200",
+      "attributes": 33,
+      "links": 2
+    },
+    {
+      "path": "assets/animated/498-front.png",
+      "bytes": 1278,
+      "sha256": "b3a363684c049209e84ebf3106e1144843226b8b8b389c2e8a8d42e760347dcd",
+      "source": "C27",
+      "fileID": "4503599628044787",
+      "mtimeNS": "1796317947879896500",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/531-back.json",
+      "bytes": 7946,
+      "sha256": "6b1bdad0b1bb80a35ac5798fea8eebfe8e7b78ef5ffa18c4587fb364ad200815",
+      "source": "C27",
+      "fileID": "4222124651334280",
+      "mtimeNS": "1796317947995753700",
+      "attributes": 33,
+      "links": 3
+    },
+    {
+      "path": "assets/animated/531-back.png",
+      "bytes": 2575,
+      "sha256": "cb55dba9440eb678ee94ea57e0f05ee599e60640927830a25f4ceb33cc40a2ca",
+      "source": "C27",
+      "fileID": "4222124651334281",
+      "mtimeNS": "1796317948011375500",
+      "attributes": 33,
+      "links": 3
+    },
+    {
+      "path": "assets/animated/531-front.json",
+      "bytes": 9552,
+      "sha256": "ffed990c9f4160376d9e418c4aed8e901ea4d8a737f514cd09435ea4aaccc39b",
+      "source": "C27",
+      "fileID": "4222124651334282",
+      "mtimeNS": "1796317948011375500",
+      "attributes": 33,
+      "links": 3
+    },
+    {
+      "path": "assets/animated/531-front.png",
+      "bytes": 3985,
+      "sha256": "59185ff2e03b39486ca1d0ee9852af8c4726d42c1e08fbb6bb8518adf45205e1",
+      "source": "C27",
+      "fileID": "4222124651334283",
+      "mtimeNS": "1796317948011375500",
+      "attributes": 33,
+      "links": 3
+    },
+    {
+      "path": "assets/animated/548-back.json",
+      "bytes": 6023,
+      "sha256": "3d0a0b0ea4c93d624e224f68492fd747ce0eb5c98e367488c4ef65fb3610374e",
+      "source": "C27",
+      "fileID": "7599824371807102",
+      "mtimeNS": "1796257669169953200",
+      "attributes": 33,
+      "links": 2
+    },
+    {
+      "path": "assets/animated/548-back.png",
+      "bytes": 1103,
+      "sha256": "7c8048675f06fc463c13d6698b7ac660c82c44c7a9ffbcbd84bbdc3b6a4a1398",
+      "source": "C27",
+      "fileID": "4222124651334353",
+      "mtimeNS": "1796317948080383600",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/548-front.json",
+      "bytes": 6083,
+      "sha256": "5d93dc2ad74c0a3052d48fc9f18b61bc133991931af36cbbd54270997dad6ff2",
+      "source": "C27",
+      "fileID": "7881299348517760",
+      "mtimeNS": "1796257669171948600",
+      "attributes": 33,
+      "links": 2
+    },
+    {
+      "path": "assets/animated/548-front.png",
+      "bytes": 1268,
+      "sha256": "3be729469de1c02d16bf5f3cb5d7ee91b1df5a433a7be850feb41956bb2b3433",
+      "source": "C27",
+      "fileID": "4222124651334355",
+      "mtimeNS": "1796317948080383600",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/800-back.json",
+      "bytes": 363,
+      "sha256": "e3b5dada40a95a1f6972136c5b731617485916a587542e0ee161b15ea5e628cb",
+      "source": "C27",
+      "fileID": "4222124651335128",
+      "mtimeNS": "1796317948657951600",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/800-back.png",
+      "bytes": 608,
+      "sha256": "fd311a949cd6d15bff17b97768191169b32e48e9242a41570905167916da2049",
+      "source": "C27",
+      "fileID": "4503599628045785",
+      "mtimeNS": "1796317948659971600",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/800-front.json",
+      "bytes": 363,
+      "sha256": "6e681c9c4c7908186d407b2fb369b29fca3cc7ddd50b1461bfb39c93263f5356",
+      "source": "C27",
+      "fileID": "4503599628045786",
+      "mtimeNS": "1796317948659971600",
+      "attributes": 33,
+      "links": 1
+    },
+    {
+      "path": "assets/animated/800-front.png",
+      "bytes": 703,
+      "sha256": "449e79dccf490594227650abffbeda5bb2398905c89db1ca6fab9ac95f160b69",
+      "source": "C27",
+      "fileID": "4222124651335131",
+      "mtimeNS": "1796317948659971600",
+      "attributes": 33,
+      "links": 1
+    }
+  ],
+  "capturedFrames": [
+    {
+      "label": "Petilil548-support-double-270-p2-success-start",
+      "frame": 0,
+      "originalArenaReturned": true,
+      "successfulOriginalDrawCount": 6,
+      "state": {
+        "visual": {
+          "move": 270,
+          "attacker": "p2",
+          "species": 548,
+          "profile": "training-548-270",
+          "camera": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "eye": [
+              27443,
+              27443,
+              70861
+            ],
+            "target": [
+              0,
+              10650,
+              0
+            ]
+          },
+          "background": {
+            "id": null,
+            "visible": false,
+            "x": 0,
+            "y": 0,
+            "tint": 0,
+            "color": 0,
+            "worldTint": 0,
+            "worldColor": 0,
+            "hideSky": false,
+            "hideGround": false
+          }
+        },
+        "ground": {
+          "p1": {
+            "x": 308.1,
+            "y": 279.29999999999995,
+            "height": 75.4378567629652,
+            "world": [
+              6.188581724584222,
+              0.020000000000000018,
+              -3.699536104962635
+            ]
+          },
+          "p2": {
+            "x": 218.40000000000003,
+            "y": 298.9,
+            "height": 75.4378567629652,
+            "world": [
+              4.809080334162469,
+              0.020000000000000018,
+              -2.865079067502724
+            ]
+          }
+        },
+        "slots": {
+          "p1": [
+            {
+              "x": 74.1,
+              "y": 377.3,
+              "depth": 4.0166610098872715,
+              "world": [
+                3.4071207653821762,
+                0.020000000000000018,
+                -0.8441532754201995
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 112.63199999999999,
+              "size": 1.4079,
+              "pixelsPerUnit": 110.6252147267474,
+              "w": 390,
+              "h": 490
+            },
+            {
+              "x": 167.7,
+              "y": 411.59999999999997,
+              "depth": 4.0166610098872715,
+              "world": [
+                4.283163459838821,
+                0.020000000000000018,
+                -0.3124825717521249
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 112.63199999999999,
+              "size": 1.4079,
+              "pixelsPerUnit": 125.90128942154978,
+              "w": 390,
+              "h": 490
+            }
+          ],
+          "p2": [
+            {
+              "x": 218.40000000000003,
+              "y": 298.9,
+              "depth": 6.400994115911862,
+              "world": [
+                4.809080334162469,
+                0.020000000000000018,
+                -2.865079067502724
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 75.4378567629652,
+              "size": 0.942973209537065,
+              "pixelsPerUnit": 75.70847256719904,
+              "w": 390,
+              "h": 490
+            },
+            {
+              "x": 308.1,
+              "y": 279.29999999999995,
+              "depth": 6.400994115911862,
+              "world": [
+                6.188581724584222,
+                0.020000000000000018,
+                -3.699536104962635
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 75.4378567629652,
+              "size": 0.942973209537065,
+              "pixelsPerUnit": 66.97928702731195,
+              "w": 390,
+              "h": 490
+            }
+          ]
+        },
+        "context": {
+          "id": "route1",
+          "label": "Percorso 1",
+          "terrain": "grass",
+          "variant": "grass"
+        },
+        "canvas": {
+          "width": 390,
+          "height": 490
+        },
+        "imageSmoothingEnabled": false,
+        "imageSmoothingQuality": "low",
+        "filter": "none",
+        "contextAttributes": {
+          "alpha": true,
+          "colorSpace": "srgb",
+          "colorType": "unorm8",
+          "desynchronized": false,
+          "toneMapping": {
+            "mode": "standard"
+          },
+          "willReadFrequently": false
+        }
+      },
+      "passiveDraws": [
+        {
+          "serial": 1,
+          "frame": 0,
+          "id": 531,
+          "back": true,
+          "x": 0,
+          "y": 0,
+          "size": 1.4079,
+          "tick": 1118.9100000000005,
+          "grounded": true,
+          "poseIsNull": true,
+          "poseFields": null,
+          "poseKeys": [],
+          "outerCTM": [
+            1,
+            0,
+            0,
+            1,
+            74.0999984741211,
+            377.29998779296875
+          ],
+          "actualRDrawReturnedTrue": true
+        },
+        {
+          "serial": 2,
+          "frame": 0,
+          "id": 531,
+          "back": true,
+          "x": 0,
+          "y": 0,
+          "size": 1.4079,
+          "tick": 1205.3820000001792,
+          "grounded": true,
+          "poseIsNull": true,
+          "poseFields": null,
+          "poseKeys": [],
+          "outerCTM": [
+            1,
+            0,
+            0,
+            1,
+            167.6999969482422,
+            411.6000061035156
+          ],
+          "actualRDrawReturnedTrue": true
+        }
+      ]
+    },
+    {
+      "label": "Petilil548-support-double-270-p2-success-impact",
+      "frame": 60,
+      "originalArenaReturned": true,
+      "successfulOriginalDrawCount": 6,
+      "state": {
+        "visual": {
+          "move": 270,
+          "attacker": "p2",
+          "species": 548,
+          "profile": "training-548-270",
+          "camera": {
+            "x": 1.519775390625,
+            "y": -48.4775390625,
+            "zoom": 1.187119140625,
+            "eye": [
+              27028,
+              28467,
+              28281
+            ],
+            "target": [
+              -415,
+              11674,
+              -42580
+            ]
+          },
+          "background": {
+            "id": null,
+            "visible": false,
+            "x": 0,
+            "y": 0,
+            "tint": 0,
+            "color": 0,
+            "worldTint": 0,
+            "worldColor": 0,
+            "hideSky": false,
+            "hideGround": false
+          }
+        },
+        "ground": {
+          "p1": {
+            "x": 308.1,
+            "y": 279.29999999999995,
+            "height": 75.4378567629652,
+            "world": [
+              6.188581724584222,
+              0.020000000000000018,
+              -3.699536104962635
+            ]
+          },
+          "p2": {
+            "x": 218.40000000000003,
+            "y": 298.9,
+            "height": 75.4378567629652,
+            "world": [
+              4.809080334162469,
+              0.020000000000000018,
+              -2.865079067502724
+            ]
+          }
+        },
+        "slots": {
+          "p1": [
+            {
+              "x": 74.1,
+              "y": 377.3,
+              "depth": 4.0166610098872715,
+              "world": [
+                3.4071207653821762,
+                0.020000000000000018,
+                -0.8441532754201995
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 112.63199999999999,
+              "size": 1.4079,
+              "pixelsPerUnit": 110.6252147267474,
+              "w": 390,
+              "h": 490
+            },
+            {
+              "x": 167.7,
+              "y": 411.59999999999997,
+              "depth": 4.0166610098872715,
+              "world": [
+                4.283163459838821,
+                0.020000000000000018,
+                -0.3124825717521249
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 112.63199999999999,
+              "size": 1.4079,
+              "pixelsPerUnit": 125.90128942154978,
+              "w": 390,
+              "h": 490
+            }
+          ],
+          "p2": [
+            {
+              "x": 218.40000000000003,
+              "y": 298.9,
+              "depth": 6.400994115911862,
+              "world": [
+                4.809080334162469,
+                0.020000000000000018,
+                -2.865079067502724
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 75.4378567629652,
+              "size": 0.942973209537065,
+              "pixelsPerUnit": 75.70847256719904,
+              "w": 390,
+              "h": 490
+            },
+            {
+              "x": 308.1,
+              "y": 279.29999999999995,
+              "depth": 6.400994115911862,
+              "world": [
+                6.188581724584222,
+                0.020000000000000018,
+                -3.699536104962635
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 75.4378567629652,
+              "size": 0.942973209537065,
+              "pixelsPerUnit": 66.97928702731195,
+              "w": 390,
+              "h": 490
+            }
+          ]
+        },
+        "context": {
+          "id": "route1",
+          "label": "Percorso 1",
+          "terrain": "grass",
+          "variant": "grass"
+        },
+        "canvas": {
+          "width": 390,
+          "height": 490
+        },
+        "imageSmoothingEnabled": false,
+        "imageSmoothingQuality": "low",
+        "filter": "none",
+        "contextAttributes": {
+          "alpha": true,
+          "colorSpace": "srgb",
+          "colorType": "unorm8",
+          "desynchronized": false,
+          "toneMapping": {
+            "mode": "standard"
+          },
+          "willReadFrequently": false
+        }
+      },
+      "passiveDraws": [
+        {
+          "serial": 3,
+          "frame": 60,
+          "id": 531,
+          "back": true,
+          "x": 0,
+          "y": 0,
+          "size": 1.4079,
+          "tick": 1329.3539999994637,
+          "grounded": true,
+          "poseIsNull": true,
+          "poseFields": null,
+          "poseKeys": [],
+          "outerCTM": [
+            1.1871191263198853,
+            0,
+            0,
+            1.1871191263198853,
+            52.07000821886959,
+            383.1496111797096
+          ],
+          "actualRDrawReturnedTrue": true
+        },
+        {
+          "serial": 4,
+          "frame": 60,
+          "id": 531,
+          "back": true,
+          "x": 0,
+          "y": 0,
+          "size": 1.4079,
+          "tick": 1415.79,
+          "grounded": true,
+          "poseIsNull": true,
+          "poseFields": null,
+          "poseKeys": [],
+          "outerCTM": [
+            1.1871191263198853,
+            0,
+            0,
+            1.1871191263198853,
+            163.18435663101081,
+            423.8678189492821
+          ],
+          "actualRDrawReturnedTrue": true
+        }
+      ]
+    },
+    {
+      "label": "Petilil548-support-double-270-p2-success-final",
+      "frame": 126,
+      "originalArenaReturned": true,
+      "successfulOriginalDrawCount": 6,
+      "state": {
+        "visual": {
+          "move": 270,
+          "attacker": "p2",
+          "species": 548,
+          "profile": "training-548-270",
+          "camera": {
+            "x": 0,
+            "y": 0,
+            "zoom": 1,
+            "eye": [
+              27443,
+              27443,
+              70861
+            ],
+            "target": [
+              0,
+              10650,
+              0
+            ]
+          },
+          "background": {
+            "id": null,
+            "visible": false,
+            "x": 0,
+            "y": 0,
+            "tint": 0,
+            "color": 0,
+            "worldTint": 0,
+            "worldColor": 0,
+            "hideSky": false,
+            "hideGround": false
+          }
+        },
+        "ground": {
+          "p1": {
+            "x": 308.1,
+            "y": 279.29999999999995,
+            "height": 75.4378567629652,
+            "world": [
+              6.188581724584222,
+              0.020000000000000018,
+              -3.699536104962635
+            ]
+          },
+          "p2": {
+            "x": 218.40000000000003,
+            "y": 298.9,
+            "height": 75.4378567629652,
+            "world": [
+              4.809080334162469,
+              0.020000000000000018,
+              -2.865079067502724
+            ]
+          }
+        },
+        "slots": {
+          "p1": [
+            {
+              "x": 74.1,
+              "y": 377.3,
+              "depth": 4.0166610098872715,
+              "world": [
+                3.4071207653821762,
+                0.020000000000000018,
+                -0.8441532754201995
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 112.63199999999999,
+              "size": 1.4079,
+              "pixelsPerUnit": 110.6252147267474,
+              "w": 390,
+              "h": 490
+            },
+            {
+              "x": 167.7,
+              "y": 411.59999999999997,
+              "depth": 4.0166610098872715,
+              "world": [
+                4.283163459838821,
+                0.020000000000000018,
+                -0.3124825717521249
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 112.63199999999999,
+              "size": 1.4079,
+              "pixelsPerUnit": 125.90128942154978,
+              "w": 390,
+              "h": 490
+            }
+          ],
+          "p2": [
+            {
+              "x": 218.40000000000003,
+              "y": 298.9,
+              "depth": 6.400994115911862,
+              "world": [
+                4.809080334162469,
+                0.020000000000000018,
+                -2.865079067502724
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 75.4378567629652,
+              "size": 0.942973209537065,
+              "pixelsPerUnit": 75.70847256719904,
+              "w": 390,
+              "h": 490
+            },
+            {
+              "x": 308.1,
+              "y": 279.29999999999995,
+              "depth": 6.400994115911862,
+              "world": [
+                6.188581724584222,
+                0.020000000000000018,
+                -3.699536104962635
+              ],
+              "view": {
+                "eye": [
+                  4.5,
+                  2.2,
+                  3
+                ],
+                "forward": [
+                  0,
+                  -0.23948847130860274,
+                  -0.9708992080078489
+                ],
+                "right": [
+                  1,
+                  0,
+                  0
+                ],
+                "up": [
+                  0,
+                  0.9708992080078489,
+                  -0.23948847130860274
+                ],
+                "lens": [
+                  0.41432887696975723,
+                  0.5205670505517462
+                ]
+              },
+              "height": 75.4378567629652,
+              "size": 0.942973209537065,
+              "pixelsPerUnit": 66.97928702731195,
+              "w": 390,
+              "h": 490
+            }
+          ]
+        },
+        "context": {
+          "id": "route1",
+          "label": "Percorso 1",
+          "terrain": "grass",
+          "variant": "grass"
+        },
+        "canvas": {
+          "width": 390,
+          "height": 490
+        },
+        "imageSmoothingEnabled": false,
+        "imageSmoothingQuality": "low",
+        "filter": "none",
+        "contextAttributes": {
+          "alpha": true,
+          "colorSpace": "srgb",
+          "colorType": "unorm8",
+          "desynchronized": false,
+          "toneMapping": {
+            "mode": "standard"
+          },
+          "willReadFrequently": false
+        }
+      },
+      "passiveDraws": [
+        {
+          "serial": 5,
+          "frame": 126,
+          "id": 531,
+          "back": true,
+          "x": 0,
+          "y": 0,
+          "size": 1.4079,
+          "tick": 1549.9559999996422,
+          "grounded": true,
+          "poseIsNull": true,
+          "poseFields": null,
+          "poseKeys": [],
+          "outerCTM": [
+            1,
+            0,
+            0,
+            1,
+            74.0999984741211,
+            377.29998779296875
+          ],
+          "actualRDrawReturnedTrue": true
+        },
+        {
+          "serial": 6,
+          "frame": 126,
+          "id": 531,
+          "back": true,
+          "x": 0,
+          "y": 0,
+          "size": 1.4079,
+          "tick": 1636.3979999998207,
+          "grounded": true,
+          "poseIsNull": true,
+          "poseFields": null,
+          "poseKeys": [],
+          "outerCTM": [
+            1,
+            0,
+            0,
+            1,
+            167.6999969482422,
+            411.6000061035156
+          ],
+          "actualRDrawReturnedTrue": true
+        }
+      ]
+    }
+  ],
+  "captureReportSHA256": "f2688745a789ff02b2ae71b58f228de50f968473ffb78bea8554173dde1c203e",
+  "originalAssetInventorySHA256": "0352ba055d60269e1877c164b019ceb8e85af1ea971014e0158338f10a355f14"
+}

@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "scope": "QA_ADMISSION_ONLY_CURRENT_PROGRAMS_EXECUTE_HISTORICAL_PROJECTIONS_NEVER_COMPILE",
+  "history": {
+    "contract": {
+      "file": "tepig-five-lineage064/before-contract.json",
+      "canonicalLFSHA256": "e9e7af24870f81052febd7182a6fa53fc36ebb71de84f8fb3d9b5d1cd3e54a65"
+    },
+    "actual": {
+      "file": "tepig-five-lineage064/before-actual.json",
+      "canonicalLFSHA256": "3be9d272124fbafc61d2b507e611f3093d796c005b0c1a1046e17795ab1fe57c"
+    },
+    "ambient": {
+      "file": "tepig-five-lineage064/before-ambient.json",
+      "canonicalLFSHA256": "4f116f94231f29e89e051829a88a07bc450c886c29c40f27ffdf624d76c09a19"
+    }
+  },
+  "programs": {
+    "audio-engine.js": {
+      "parentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\faithful-repo\\src\\audio-engine.js",
+        "bytes": 58021,
+        "sha256": "b22ca8c27fc75835d1a1db183020950744d92d7c4c39f274182e4dbf9def34aa"
+      },
+      "currentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\tepig-composed-pilot-root-v2\\src\\audio-engine.js",
+        "bytes": 58864,
+        "sha256": "e337fc4c81edb8259072493fb90caf98cdaf3dd0f43e79ef9b56ab34585044b3"
+      },
+      "beforeLF": {
+        "bytes": 58021,
+        "sha256": "b22ca8c27fc75835d1a1db183020950744d92d7c4c39f274182e4dbf9def34aa"
+      },
+      "currentLF": {
+        "bytes": 58864,
+        "sha256": "e337fc4c81edb8259072493fb90caf98cdaf3dd0f43e79ef9b56ab34585044b3"
+      },
+      "inverseLF": [
+        {
+          "before": "",
+          "after": "   52:{\"frames\":104,\"anchor\":24,\"events\":[{\"kind\":\"sfx\",\"id\":1426,\"channel\":1,\"target\":16,\"start\":24,\"raw\":[1426,1,16,0,0,127,0,0,0]},{\"kind\":\"sfx\",\"id\":1426,\"channel\":2,\"target\":16,\"start\":44,\"raw\":[1426,2,16,20,0,60,0,0,0]}],\"voices\":[[0,1426,1,16,24,104,true,\"528b76f813ffb3940b44\",\"528b76f813ffb3940b44\",\"528b76f813ffb3940b44\",\"528b76f813ffb3940b44\"],[1,1426,2,16,44,104,true,\"072286aaa421788d30a2\",\"072286aaa421788d30a2\",\"072286aaa421788d30a2\",\"072286aaa421788d30a2\"]]},\n"
+        },
+        {
+          "before": "   const openingStatus=(species===495&&options.moveId===43&&options.profileSpecies===495&&options.profileKey==='snivy-43')||(species===498&&options.moveId===39&&options.profileSpecies===498&&options.profileKey==='tepig-39'),botta1=species===572&&options.moveId===1&&options.profileSpecies===572&&options.profileKey==='minccino-1'&&options.profileKind==='tailPound'&&options.profileMarker==='native572-1-local-column/v1',duration=botta1?108:openingStatus?(species===495?100:108):126,impact=botta1?53:openingStatus?(species===495?46:51):60;\n",
+          "after": "   const ember52=species===498&&options.moveId===52&&options.profileSpecies===498&&options.profileKey==='tepig-52';\n   if(ember52&&((options.variant??0)!==0||options.nativeWaitGroups!==false||window.NATIVE_AUDIO_BANK?.moves[52]?.length!==1||!window.NATIVE_AUDIO_BANK.moves[52][0].p2))throw Error('Invalid Tepig52 audio variant/bank');\n   const openingStatus=(species===495&&options.moveId===43&&options.profileSpecies===495&&options.profileKey==='snivy-43')||(species===498&&options.moveId===39&&options.profileSpecies===498&&options.profileKey==='tepig-39'),botta1=species===572&&options.moveId===1&&options.profileSpecies===572&&options.profileKey==='minccino-1'&&options.profileKind==='tailPound'&&options.profileMarker==='native572-1-local-column/v1',duration=ember52?120:botta1?108:openingStatus?(species===495?100:108):126,impact=ember52?65:botta1?53:openingStatus?(species===495?46:51):60;\n"
+        },
+        {
+          "before": "   if(!definition||!([205,360].includes(options.moveId)&&species===500||options.moveId===16&&species===521||tail||tynamo||openingStatus||claw||slap||native541||botta1)||options.frames!==duration)throw Error('Unsupported native battle presentation audio');\n",
+          "after": "   if(!definition||!([205,360].includes(options.moveId)&&species===500||options.moveId===16&&species===521||tail||tynamo||openingStatus||ember52||claw||slap||native541||botta1)||options.frames!==duration)throw Error('Unsupported native battle presentation audio');\n"
+        }
+      ]
+    },
+    "battle-presentation.js": {
+      "parentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\faithful-repo\\src\\battle-presentation.js",
+        "bytes": 44966,
+        "sha256": "3c56afddc8b6a57752483e16cee5e9db1118fadcb8ef97b0aad2132bad09e537"
+      },
+      "currentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\tepig-composed-pilot-root-v2\\src\\battle-presentation.js",
+        "bytes": 47286,
+        "sha256": "b7ab9f9709d80459f4ac4f4d139f61f9e23c9bfddf7ab81706ef6b0fc33603d6"
+      },
+      "beforeLF": {
+        "bytes": 44966,
+        "sha256": "3c56afddc8b6a57752483e16cee5e9db1118fadcb8ef97b0aad2132bad09e537"
+      },
+      "currentLF": {
+        "bytes": 47286,
+        "sha256": "b7ab9f9709d80459f4ac4f4d139f61f9e23c9bfddf7ab81706ef6b0fc33603d6"
+      },
+      "inverseLF": [
+        {
+          "before": "",
+          "after": "  // Original Tepig52 anatomy/ember launches: inhale, three pulses, impact,\n  // scatter and recovery. No particle, audio or battle-simulator retiming.\n  '498:52':Object.freeze({tepigEmber52:true,duration:120,impact:65,nativeFrames:104,nativeAnchor:24,cues:[],keys:[0,14.4,28.8,34.8,38,39,43,45,47,51,52,55,59,61,65,72,74.4,78.75,79,86,92.4,95,97.2,110,120]}),\n"
+        },
+        {
+          "before": "",
+          "after": " const tepigRockTombCritical064=Object.freeze({\"name\":\"Rocciotomba\",\"frames\":126,\"impact\":60,\"nativeFrames\":125,\"nativeAnchor\":20,\"cues\":[[1416,1,14,0],[1376,1,14,100],[1418,3,14,0],[1376,3,14,100],[1699,2,16,20],[1699,2,16,30]],\"fractions\":[0,0.05,0.18,0.23,0.3,0.36,0.47619047619047616,0.62,0.82,1],\"drawFrames\":[23,38,45,60,104],\"nativeProfileFields\":[[\"species\",498],[\"id\",317],[\"name\",\"Rocciotomba\"],[\"kind\",\"rockVolley\"],[\"chapter\",true],[\"training\",true],[\"nativeEffects\",true],[\"key\",\"training-498-317\"],[\"frames\",126],[\"impact\",60],[\"attachment\",\"mouth\"],[\"target\",\"foe\"],[\"damage\",true],[\"color\",\"#c5b48f\"]]});\n"
+        },
+        {
+          "before": "  const d=p?.species===495?snivyCritical064[p.id]:null;if(!d)return null;\n",
+          "after": "  const d=p?.species===495?snivyCritical064[p.id]:p?.species===498&&p.id===317?tepigRockTombCritical064:null;if(!d)return null;\n"
+        },
+        {
+          "before": "  return [['SpeciesMoves',['select'],String(p.id)],['ChapterMoves',['select','sample','draw'],p.species+'-'+p.id],['DemoMoves',['select','sample','draw','attachment'],p.species+'-'+p.id]].map(([key,methods,entryKey])=>{\n",
+          "after": "  const graph=[['SpeciesMoves',['select'],String(p.id)],['ChapterMoves',['select','sample','draw'],p.species+'-'+p.id],['DemoMoves',['select','sample','draw','attachment'],p.species+'-'+p.id]];if(p.species===498)graph.push(['TepigMoves',['sample','part','draw'],String(p.id)]);return graph.map(([key,methods,entryKey])=>{\n"
+        },
+        {
+          "before": "",
+          "after": "  if(profile?.species===498&&profile.id===317&&root.ROM_MOVE_FX?.moves?.[317]?.sha256!=='bef5919e14ba3012f8e1954af122b289022c542914c6e030db083dcf5807f40e')return null;\n"
+        },
+        {
+          "before": "  const openingStatus=!!definition.profileKey,duration=definition.duration??126,impact=definition.impact??60;\n  if(profile.frames!==duration||profile.impact!==impact||(!openingStatus&&profile.nativeEffects!==true)||sequence?.frames!==duration||sequence.nativeFrames!==definition.nativeFrames||sequence.nativeAnchor!==definition.nativeAnchor||!Array.isArray(sequence.audio))throw Error('Supported battle presentation timing changed');\n",
+          "after": "  const openingStatus=!!definition.profileKey,ember52=definition.tepigEmber52===true,duration=definition.duration??126,impact=definition.impact??60;\n  if(profile.frames!==duration||profile.impact!==impact||(!openingStatus&&!ember52&&profile.nativeEffects!==true)||sequence?.frames!==duration||sequence.nativeFrames!==definition.nativeFrames||sequence.nativeAnchor!==definition.nativeAnchor||!Array.isArray(sequence.audio))throw Error('Supported battle presentation timing changed');\n  if(ember52){\n   if(profile!==root.TepigMoves?.profiles?.[52]||Object.keys(profile).sort().join(',')!=='frames,id,impact,key,name,species'||profile.species!==498||profile.id!==52||profile.key!=='tepig-52'||profile.name!=='Braciere'||sequence.customImpact!==65)throw Error('Tepig52 presentation requires its original authored profile');\n   if(root.ROM_MOVE_FX?.moves?.[52]?.sha256!=='7086ea96bf30c423bd7e9ad86ea86b888e473b89ee4b402694776513373188ec'||root.ROM_MOVE_FX.moves[52].variants?.length!==1||root.NATIVE_AUDIO_BANK?.moves?.[52]?.length!==1)throw Error('Tepig52 original native program changed');\n   const expected=[[1426,1,16,65],[1426,2,16,78.75]],raw=[[1426,1,16,0,0,127,0,0,0],[1426,2,16,20,0,60,0,0,0]];\n   if(sequence.audio.length!==2||sequence.audio.some((e,i)=>e.kind!=='sfx'||[e.id,e.channel,e.target,e.start].some((v,j)=>v!==expected[i][j])||JSON.stringify(e.raw)!==JSON.stringify(raw[i])))throw Error('Tepig52 original native audio changed');\n  }\n"
+        }
+      ]
+    },
+    "move-fx.js": {
+      "parentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\faithful-repo\\src\\move-fx.js",
+        "bytes": 95637,
+        "sha256": "99faa2059c65e2edb469889f3118003abe1d0979a34e0e438f7ed81b81b4a0e5"
+      },
+      "currentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\tepig-composed-pilot-root-v2\\src\\move-fx.js",
+        "bytes": 97535,
+        "sha256": "8aea473c5ca0fe9a2b5a8e0427ad602372ce646afbd03f3ef2ca54a779a8db64"
+      },
+      "beforeLF": {
+        "bytes": 95637,
+        "sha256": "99faa2059c65e2edb469889f3118003abe1d0979a34e0e438f7ed81b81b4a0e5"
+      },
+      "currentLF": {
+        "bytes": 97535,
+        "sha256": "8aea473c5ca0fe9a2b5a8e0427ad602372ce646afbd03f3ef2ca54a779a8db64"
+      },
+      "inverseLF": [
+        {
+          "before": "  const authoredPlan=(profile?.species===536&&[145,56].includes(profile.id)||profile?.species===495&&[33,22,35,15,348,216,263,21,165,218,74,489,72,202,113,219,115,380,148,378,437,447,536,332,259,73,241,164,269].includes(profile.id))?window.BattlePresentation?.authored?.(profile,sequence,{compiler:timeline,side,context:{...options.context,phase:choice?.phase??options.context?.phase??0},cryIds:options.cryIds,audioCryIds:audioCryIds(options.cryIds),variant:options.variant||0,effect:options.effect,hiddenSides:options.hiddenSides}):null,authoredAcquisition=authoredPlan?authoredOwner064(profile,authoredPlan,side,options.cryIds):null,authoredRequired=!!authoredAcquisition;\n",
+          "after": "  const authoredPlan=(profile?.species===498&&profile.id===317||profile?.species===536&&[145,56].includes(profile.id)||profile?.species===495&&[33,22,35,15,348,216,263,21,165,218,74,489,72,202,113,219,115,380,148,378,437,447,536,332,259,73,241,164,269].includes(profile.id))?window.BattlePresentation?.authored?.(profile,sequence,{compiler:timeline,side,context:{...options.context,phase:choice?.phase??options.context?.phase??0},cryIds:options.cryIds,audioCryIds:audioCryIds(options.cryIds),variant:options.variant||0,effect:options.effect,hiddenSides:options.hiddenSides}):null,authoredAcquisition=authoredPlan?authoredOwner064(profile,authoredPlan,side,options.cryIds):null,authoredRequired=!!authoredAcquisition;\n"
+        },
+        {
+          "before": "    try{presentationAudio=await waitOwned(window.AudioEngine.preparePresentation(sequence.audio,{moveId,frames:sequence.frames,variant:options.variant||0,side,targetSide:profile.target==='self'?side:options.targetSide||(side==='p1'?'p2':'p1'),speed:speed*preparedRate,playbackSpeed:speed,cryIds:audioCryIds(options.cryIds),miss:options.miss,requiredKeys:presentationPlan.keys,...(authoredRequired?{onAuthoredSourceFailure:value=>{const x=active;if(preparedAuthoredAudio&&generation===token&&x?.authoredOwner064===authoredAcquisition&&x.presentationAudio===preparedAuthoredAudio)failPresentation(x,value);},authoredPresentation:authoredPlan,profileSpecies:profile.species,profileKey:profile.key,profileKind:profile.kind,nativeWaitGroups:options.context?.nativeWaitGroups===true}: {}),...(profile.minccinoNativeSlap064!==undefined?{profileSpecies:572,profileKey:profile.key,profileKind:profile.kind,profileMarker:profile.minccinoNativeSlap064,nativeSlapContext064:{...profile.nativeSlapContext064},nativeWaitGroups:options.context?.nativeWaitGroups===true}:bottaProfile1064(profile)?{profileSpecies:572,profileKey:profile.key,profileKind:profile.kind,profileMarker:profile.nativeBotta1064,nativeWaitGroups:options.context?.nativeWaitGroups===true}:tailProfile541(profile)?{profileSpecies:572,profileKey:profile.key,profileKind:profile.kind,profileMarker:profile.nativeTail541064,nativeTailContext541:{...profile.nativeTailContext541},nativeWaitGroups:options.context?.nativeWaitGroups===true}:([495,498].includes(profile.species)&&profile.key===({495:'snivy-43',498:'tepig-39'}[profile.species])||profile.species===510&&profile.id===10&&profile.key==='training-510-10')?{profileSpecies:profile.species,profileKey:profile.key}:moveId===39?{profileKind:profile.kind,profileMarker:profile.tailWhip064}:profile.species===602?{profileKind:profile.kind,profileSpecies:602}:{})}));}catch(error){if(ownedTailProfile064(profile))throw error;if(token!==generation)return;throw error;}\n",
+          "after": "    try{presentationAudio=await waitOwned(window.AudioEngine.preparePresentation(sequence.audio,{moveId,frames:sequence.frames,variant:options.variant||0,side,targetSide:profile.target==='self'?side:options.targetSide||(side==='p1'?'p2':'p1'),speed:speed*preparedRate,playbackSpeed:speed,cryIds:audioCryIds(options.cryIds),miss:options.miss,requiredKeys:presentationPlan.keys,...(authoredRequired?{onAuthoredSourceFailure:value=>{const x=active;if(preparedAuthoredAudio&&generation===token&&x?.authoredOwner064===authoredAcquisition&&x.presentationAudio===preparedAuthoredAudio)failPresentation(x,value);},authoredPresentation:authoredPlan,profileSpecies:profile.species,profileKey:profile.key,profileKind:profile.kind,nativeWaitGroups:options.context?.nativeWaitGroups===true}: {}),...(profile.minccinoNativeSlap064!==undefined?{profileSpecies:572,profileKey:profile.key,profileKind:profile.kind,profileMarker:profile.minccinoNativeSlap064,nativeSlapContext064:{...profile.nativeSlapContext064},nativeWaitGroups:options.context?.nativeWaitGroups===true}:bottaProfile1064(profile)?{profileSpecies:572,profileKey:profile.key,profileKind:profile.kind,profileMarker:profile.nativeBotta1064,nativeWaitGroups:options.context?.nativeWaitGroups===true}:tailProfile541(profile)?{profileSpecies:572,profileKey:profile.key,profileKind:profile.kind,profileMarker:profile.nativeTail541064,nativeTailContext541:{...profile.nativeTailContext541},nativeWaitGroups:options.context?.nativeWaitGroups===true}:profile?.species===498&&profile.id===52&&profile.key==='tepig-52'?{profileSpecies:498,profileKey:profile.key,nativeWaitGroups:options.context?.nativeWaitGroups===true}:([495,498].includes(profile.species)&&profile.key===({495:'snivy-43',498:'tepig-39'}[profile.species])||profile.species===510&&profile.id===10&&profile.key==='training-510-10')?{profileSpecies:profile.species,profileKey:profile.key}:moveId===39?{profileKind:profile.kind,profileMarker:profile.tailWhip064}:profile.species===602?{profileKind:profile.kind,profileSpecies:602}:{})}));}catch(error){if(ownedTailProfile064(profile))throw error;if(token!==generation)return;throw error;}\n"
+        },
+        {
+          "before": "",
+          "after": "  // Original SPL coordinates/sizes are expressed in native presentation units.\n  // Match their pixel density to the same fixed native opaque body extent used\n  // by Game.monster/R6. Never fit a live alpha box or alter SPL birth/motion.\n  if(x.moveId===317&&x.profile?.species===498&&x.profile.id===317&&x.profile.key==='training-498-317'&&x.authoredOwner064?.banks&&ev.spa===data.spas[487]&&ev.op===9&&!ev.travel&&[0,11].includes(ev.target)){\n   const side=x.targetSide,bank=x.authoredOwner064.banks[side]?.bank,b=bank?.groundBounds,target=BattleGround.layout(W,H)[side];\n   if(!bank?.ready||!Array.isArray(b)||b.length!==4||!b.every(Number.isFinite)||b[3]<=b[1]||!Number.isFinite(target?.height)||target.height<=0){failPresentation(x,Error('Prepared Rock Tomb target native pixel extent unavailable'));return null;}\n   return target.height/(b[3]-b[1]);\n  }\n\n"
+        },
+        {
+          "before": "",
+          "after": "  const ember52=profile?.species===498&&profile.id===52&&profile.key==='tepig-52';\n"
+        },
+        {
+          "before": "  if(!profile||!([500,503,521,602].includes(profile.species)||openingStatus||claw||slap||native541||botta1||authored))return 'UNSUPPORTED_PROFILE';\n",
+          "after": "  if(!profile||!([500,503,521,602].includes(profile.species)||openingStatus||ember52||claw||slap||native541||botta1||authored))return 'UNSUPPORTED_PROFILE';\n"
+        },
+        {
+          "before": "",
+          "after": "  if(ember52&&(profile!==window.TepigMoves?.profiles?.[52]||Object.keys(profile).sort().join(',')!=='frames,id,impact,key,name,species'||profile.name!=='Braciere'||profile.frames!==120||profile.impact!==65))return 'UNVERIFIED_TEPIG52_PROFILE';\n  if(ember52&&(options.effect||(options.variant??0)!==0||options.context?.nativeWaitGroups===true))return 'UNVERIFIED_TEPIG52_CONTEXT';\n  if(ember52&&(data?.moves?.[52]?.sha256!=='7086ea96bf30c423bd7e9ad86ea86b888e473b89ee4b402694776513373188ec'||data.moves[52].variants?.length!==1||window.NATIVE_AUDIO_BANK?.moves?.[52]?.length!==1))return 'UNVERIFIED_TEPIG52_PROGRAM';\n\n"
+        },
+        {
+          "before": "",
+          "after": "   if(ember52&&anatomicalId(record.graphic)!==owners.nativeSpecies[role])return 'UNVERIFIED_TEPIG52_NATIVE_GRAPHIC';\n"
+        }
+      ]
+    },
+    "species-moves.js": {
+      "parentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\faithful-repo\\src\\species-moves.js",
+        "bytes": 79236,
+        "sha256": "b51c4a020b9ff9fc6b11fa59d1df603259bec1ec5c9604049f4b3c824ddae090"
+      },
+      "currentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\tepig-composed-pilot-root-v2\\src\\species-moves.js",
+        "bytes": 79883,
+        "sha256": "415dca95c8cb7ee883a209dc1207576dd727dba84d24a5f17f147b293e420db6"
+      },
+      "beforeLF": {
+        "bytes": 79236,
+        "sha256": "b51c4a020b9ff9fc6b11fa59d1df603259bec1ec5c9604049f4b3c824ddae090"
+      },
+      "currentLF": {
+        "bytes": 79883,
+        "sha256": "415dca95c8cb7ee883a209dc1207576dd727dba84d24a5f17f147b293e420db6"
+      },
+      "inverseLF": [
+        {
+          "before": "",
+          "after": "  // Tepig calls Rock Tomb by looking down, raising its nearest visible hoof,\n  // stamping once at the original impact, and settling. Original FX own rocks.\n  if(p?.species===498&&p.id===317&&p.key==='training-498-317'&&p.kind==='rockVolley'&&p.chapter===true&&p.training===true){\n   const a=root.ChapterMoves.sample(p,f,side,miss),t=a.t,impact=p.impact/p.frames;\n   const look=ease((t-.05)/.18)*(1-ease((t-.62)/.2));\n   const lift=2.5*ease((t-.18)/.12)*(1-ease((t-.36)/(impact-.36)));\n   a.head=.22*look;a.ears=-.14*look;a.tail=-.12*look;a.breath=.015*look;\n   a.tepigRockTomb064={forehoofLift:lift,forehoofRotation:-.1*lift/2.5};return a;\n  }\n\n"
+        }
+      ]
+    },
+    "tepig-moves.js": {
+      "parentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\faithful-repo\\src\\tepig-moves.js",
+        "bytes": 8311,
+        "sha256": "d300a263fe8ac77896dc0c69be840344354990ac24ab3e0d21dcd54a8a49fb68"
+      },
+      "currentRAW": {
+        "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\tepig-composed-pilot-root-v2\\src\\tepig-moves.js",
+        "bytes": 8430,
+        "sha256": "c4256268124e8a5287e30b624a37217eae0161eef518bba05003bcc1e00edbc4"
+      },
+      "beforeLF": {
+        "bytes": 8311,
+        "sha256": "d300a263fe8ac77896dc0c69be840344354990ac24ab3e0d21dcd54a8a49fb68"
+      },
+      "currentLF": {
+        "bytes": 8430,
+        "sha256": "c4256268124e8a5287e30b624a37217eae0161eef518bba05003bcc1e00edbc4"
+      },
+      "inverseLF": [
+        {
+          "before": "  if(role==='feet'){const pivot=(back?{4:[1,-4],5:[-2,-11],6:[-12,-12]}:{4:[0,-4],5:[-1,-3],6:[0,-11]})[track];return{rotation:a.feet*sign,pivotX:pivot[0],pivotY:pivot[1]};}\n",
+          "after": "  if(role==='feet'){const pivot=(back?{4:[1,-4],5:[-2,-11],6:[-12,-12]}:{4:[0,-4],5:[-1,-3],6:[0,-11]})[track];const hoof=track===4?a.tepigRockTomb064:null;return{rotation:a.feet*sign+(hoof?hoof.forehoofRotation*a.dir:0),pivotX:pivot[0],pivotY:pivot[1],...(hoof?{y:-hoof.forehoofLift}: {})};}\n"
+        }
+      ]
+    }
+  },
+  "contractFields": {
+    "status": "SOURCE_TEPIG52_CLOCK_AUDIO_AND317_BODY_NATIVE_CLOCK_PIXEL_PROJECTION_PENDING_STANDARD_BUILD_FULL_SUITE",
+    "revision": "coherent-v4-closed541-m3-tail-tynamo33-native-foe-dreamyard-floor-cut-target-under-actors-native572-local-material-defaults-native536-four-scoped-snivy33-native-playback-critical33-22-35-cut15-native-root-cut15-protected-native-clock-owned-startup-factories-cumulative-snivy30-visible-body-after-substitute-tepig52-317-five-program",
+    "tepigFiveLineage": {
+      "schema": 1,
+      "parentContractCanonicalLFSHA256": "e9e7af24870f81052febd7182a6fa53fc36ebb71de84f8fb3d9b5d1cd3e54a65",
+      "sourceLFHashes": {
+        "audio-engine.js": "e337fc4c81edb8259072493fb90caf98cdaf3dd0f43e79ef9b56ab34585044b3",
+        "battle-presentation.js": "b7ab9f9709d80459f4ac4f4d139f61f9e23c9bfddf7ab81706ef6b0fc33603d6",
+        "move-fx.js": "8aea473c5ca0fe9a2b5a8e0427ad602372ce646afbd03f3ef2ca54a779a8db64",
+        "species-moves.js": "415dca95c8cb7ee883a209dc1207576dd727dba84d24a5f17f147b293e420db6",
+        "tepig-moves.js": "c4256268124e8a5287e30b624a37217eae0161eef518bba05003bcc1e00edbc4"
+      },
+      "scope": "Only original Tepig52 and317 clean presentation admission/anatomy/projection; no GEN5, ROM audio, native particles or R6 change; private18turn180PNG evidence is not complete species/release"
+    }
+  },
+  "actualSourceContract": {
+    "relative": "tests/fixtures/liepard-protocol064/source-contract.json",
+    "canonicalLFSHA256": "f4e3fbd89dbede23874c7040ecacad0eda1c293c1fb9416ad71e3d4d6088f92e",
+    "revision": "coherent-v4-closed541-m3-tail-tynamo33-native-foe-dreamyard-floor-cut-target-under-actors-native572-local-material-defaults-native536-four-scoped-snivy33-native-playback-critical33-22-35-cut15-native-root-cut15-protected-native-clock-owned-startup-factories-cumulative-snivy30-visible-body-after-substitute"
+  },
+  "ambientMigration": {
+    "parentCanonicalLFSHA256": "4f116f94231f29e89e051829a88a07bc450c886c29c40f27ffdf624d76c09a19",
+    "currentSpeciesLFSHA256": "415dca95c8cb7ee883a209dc1207576dd727dba84d24a5f17f147b293e420db6",
+    "scope": "Only Tepig317 gaze/forehoof source admission; native renderer and FULL ambient path unchanged"
+  }
+}

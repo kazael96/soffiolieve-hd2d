@@ -1,0 +1,285 @@
+{
+  "status": "FINITE_CURRENT_SOURCE9_PROGRAM_ENDPOINT_TRANSPORT_ONLY",
+  "originalPacket": {
+    "bytes": 229500,
+    "sha256": "45959707699b8cad530642f6e1eb39c75f16fadc108ffc6b9cfcc1cc8012fd3d"
+  },
+  "lineageCanonicalLFSHA256": "e1ccbb45f32d309ed912d11d6d2c1cca7a8757f019735987f587aa2b70c687fb",
+  "programs": [
+    {
+      "before": {
+        "root": "source",
+        "path": "species-moves.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:species-moves.js",
+        "canonicalLF": {
+          "bytes": 656707,
+          "sha256": "2e411d32fc885699392caf937952bc2d06e45d02c76545dfbc025b887b3691ca"
+        },
+        "rawProvenance": {
+          "bytes": 658306,
+          "sha256": "41fbef36600b947fdf0bd4b8cc78fbbbeade10751cddee2e8416a54f960328c2"
+        }
+      },
+      "after": {
+        "root": "source",
+        "path": "species-moves.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:species-moves.js",
+        "canonicalLF": {
+          "bytes": 694987,
+          "sha256": "bfafc582969f67b94e1e7e12bf6916a41ece4fdc95b7fc983f2ab4e314a22173"
+        },
+        "rawProvenance": {
+          "bytes": 694987,
+          "sha256": "bfafc582969f67b94e1e7e12bf6916a41ece4fdc95b7fc983f2ab4e314a22173"
+        }
+      },
+      "occurrences": 4
+    },
+    {
+      "before": {
+        "root": "source",
+        "path": "battle-presentation.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:battle-presentation.js",
+        "canonicalLF": {
+          "bytes": 770002,
+          "sha256": "9909d7debcebba2f4b0c016f8815785eed6d25e26be40773915ff59a39e12dd3"
+        },
+        "rawProvenance": {
+          "bytes": 770002,
+          "sha256": "9909d7debcebba2f4b0c016f8815785eed6d25e26be40773915ff59a39e12dd3"
+        }
+      },
+      "after": {
+        "root": "source",
+        "path": "battle-presentation.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:battle-presentation.js",
+        "canonicalLF": {
+          "bytes": 837763,
+          "sha256": "c45efb87c980abc3d0884ff490bcbfda7fff5218f48e3ace63985898a7a98ae5"
+        },
+        "rawProvenance": {
+          "bytes": 837766,
+          "sha256": "8e78b7db89466375e1c0be38b4ca6ec7d8e6282ccc44bb8d539abec3509b86d1"
+        }
+      },
+      "occurrences": 4
+    },
+    {
+      "before": {
+        "root": "source",
+        "path": "move-fx.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:move-fx.js",
+        "canonicalLF": {
+          "bytes": 150762,
+          "sha256": "6b915a0402313abd675d237e0cf46fd4024ddb4d6db4e39d6ce0e9cee1bc4d9e"
+        },
+        "rawProvenance": {
+          "bytes": 150858,
+          "sha256": "d18c78a8e0cae91b1ef45e59b307b13ecc09c9a420f38b1f7fd63d87487f061e"
+        }
+      },
+      "after": {
+        "root": "source",
+        "path": "move-fx.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:move-fx.js",
+        "canonicalLF": {
+          "bytes": 233913,
+          "sha256": "7d0e29f426df012ab1a16ccae6cb60ec2d415e85759ac3aee696e12543340a59"
+        },
+        "rawProvenance": {
+          "bytes": 233913,
+          "sha256": "7d0e29f426df012ab1a16ccae6cb60ec2d415e85759ac3aee696e12543340a59"
+        }
+      },
+      "occurrences": 4
+    },
+    {
+      "before": {
+        "root": "source",
+        "path": "pokemon-anim.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:pokemon-anim.js",
+        "canonicalLF": {
+          "bytes": 1103652,
+          "sha256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca"
+        },
+        "rawProvenance": {
+          "bytes": 1103819,
+          "sha256": "168964ffed62573f19d33cd9fd39a09a890e8b61560b3b6dc4711202707d1c46"
+        }
+      },
+      "after": {
+        "root": "source",
+        "path": "pokemon-anim.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:pokemon-anim.js",
+        "canonicalLF": {
+          "bytes": 1146196,
+          "sha256": "2d903a38ca3164049e3ad1b3a7f90cff269a0cc819bb9e1bba242b74c1b6dc9c"
+        },
+        "rawProvenance": {
+          "bytes": 1146196,
+          "sha256": "2d903a38ca3164049e3ad1b3a7f90cff269a0cc819bb9e1bba242b74c1b6dc9c"
+        }
+      },
+      "occurrences": 4
+    },
+    {
+      "before": {
+        "root": "source",
+        "path": "game.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:game.js",
+        "canonicalLF": {
+          "bytes": 27177,
+          "sha256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+        },
+        "rawProvenance": {
+          "bytes": 27177,
+          "sha256": "87f6baf7be188a93f3e9f65b1a7eb901b5572bfd0f0c741069350e2165e8fd9d"
+        }
+      },
+      "after": {
+        "root": "source",
+        "path": "game.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "source:game.js",
+        "canonicalLF": {
+          "bytes": 27835,
+          "sha256": "4ff4dc16542ec651504b409ed9cc07ad45d7fe824b5982b1194a88fbe86bdf95"
+        },
+        "rawProvenance": {
+          "bytes": 27835,
+          "sha256": "4ff4dc16542ec651504b409ed9cc07ad45d7fe824b5982b1194a88fbe86bdf95"
+        }
+      },
+      "occurrences": 3
+    },
+    {
+      "before": {
+        "root": "site",
+        "path": "battle-ground.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "site:battle-ground.js",
+        "canonicalLF": {
+          "bytes": 146749,
+          "sha256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+        },
+        "rawProvenance": {
+          "bytes": 146749,
+          "sha256": "414bdd22c140ae963fcfbe70fdd39c298b17e7ddc8c63b4b7f2008c31c7df080"
+        }
+      },
+      "after": {
+        "root": "site",
+        "path": "battle-ground.js",
+        "kind": "PROGRAM_CANONICAL_LF",
+        "programKey": "site:battle-ground.js",
+        "canonicalLF": {
+          "bytes": 147924,
+          "sha256": "7532c9e1c039d72170ffc9494006dd9d425e351a2b15001747caf66dbd148bd9"
+        },
+        "rawProvenance": {
+          "bytes": 147924,
+          "sha256": "7532c9e1c039d72170ffc9494006dd9d425e351a2b15001747caf66dbd148bd9"
+        }
+      }
+    }
+  ],
+  "unchangedOriginalPacket": true,
+  "unchangedAllNativeAssetsGoldenFramesLifecycleAndBudgets": true,
+  "packets": {
+    "loop": {
+      "file": "native-loop.json",
+      "bytes": 229500,
+      "sha256": "45959707699b8cad530642f6e1eb39c75f16fadc108ffc6b9cfcc1cc8012fd3d",
+      "occurrences": {
+        "source:species-moves.js": 4,
+        "source:battle-presentation.js": 4,
+        "source:move-fx.js": 4,
+        "source:pokemon-anim.js": 4,
+        "source:game.js": 3,
+        "site:battle-ground.js": 3
+      }
+    },
+    "geometryPacket": {
+      "file": "geometry553-packet.json",
+      "bytes": 13127,
+      "sha256": "c4f9b08fe717d49c9d2a3697ca148a6f41a13f2d1efc4ed3f32933ba11e280a2",
+      "occurrences": {
+        "source:species-moves.js": 1,
+        "source:battle-presentation.js": 0,
+        "source:move-fx.js": 0,
+        "source:pokemon-anim.js": 2,
+        "source:game.js": 2,
+        "site:battle-ground.js": 0
+      }
+    },
+    "geometryReadMap": {
+      "file": "geometry553-read-map.json",
+      "bytes": 13002,
+      "sha256": "f3480686cf4ff42a33697025404dfbeb94f7e51243886e7282b505b3cfa5e156",
+      "occurrences": {
+        "source:species-moves.js": 1,
+        "source:battle-presentation.js": 0,
+        "source:move-fx.js": 0,
+        "source:pokemon-anim.js": 0,
+        "source:game.js": 0,
+        "site:battle-ground.js": 0
+      }
+    }
+  },
+  "allThreeOriginalPacketsUnchanged": true,
+  "hostHelperAdmission": {
+    "before": {
+      "root": "repo",
+      "path": "tests/helpers/finale-moves-host.cjs",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "repo:tests/helpers/finale-moves-host.cjs",
+      "canonicalLF": {
+        "bytes": 2409,
+        "sha256": "3554f50a460dcd93113b827b41459f70107987b1b2d3b647b5f9d2c336774377"
+      },
+      "rawProvenance": {
+        "bytes": 2409,
+        "sha256": "3554f50a460dcd93113b827b41459f70107987b1b2d3b647b5f9d2c336774377"
+      }
+    },
+    "after": {
+      "root": "repo",
+      "path": "tests/helpers/finale-moves-host.cjs",
+      "kind": "PROGRAM_CANONICAL_LF",
+      "programKey": "repo:tests/helpers/finale-moves-host.cjs",
+      "canonicalLF": {
+        "bytes": 2644,
+        "sha256": "459d03a7fbc406a2a4f61ee2dc96ae8ff1160635295b96511f86fddb5d394dea"
+      },
+      "rawProvenance": {
+        "bytes": 2644,
+        "sha256": "459d03a7fbc406a2a4f61ee2dc96ae8ff1160635295b96511f86fddb5d394dea"
+      }
+    },
+    "operations": [
+      {
+        "before": "withoutMinccino=false,withoutEmboar=false,sourceRoot=",
+        "after": "withoutMinccino=false,withoutEmboar=false,withBattleGround=false,sourceRoot="
+      },
+      {
+        "before": " for(const name of ['purrloin-moves'",
+        "after": " // Only explicit geometry callers install the actual renderer host before Species. Library callers stay host-free.\n if(withBattleGround)vm.runInContext(read('battle-ground.js'),c,{filename:'battle-ground.js'});\n for(const name of ['purrloin-moves'"
+      }
+    ],
+    "occurrences": {
+      "loop": 3,
+      "geometryPacket": 2,
+      "geometryReadMap": 0
+    },
+    "scope": "Only real opt-in BattleGround before Species for geometry callers. SOURCE9 keeps default withoutBattleGround behavior. Historical text is comparison-only, never compiled."
+  }
+}

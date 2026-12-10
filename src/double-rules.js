@@ -6,7 +6,9 @@
    {...format,id:'soffiolievemulti',name:'Soffiolieve Multi',gameType:'multi',playerCount:4}]);
   class Session extends Single{
    constructor(p1,p2,options={}){
-    super(p1,p2,options);this.focus={p1:0,p2:0};this.selectionSlot=0;this.queued=[];
+    super(p1,p2,options);
+    for(const mon of this.battle.getAllPokemon())if(!mon.transformed&&!mon.moveSlots.some(slot=>slot.virtual))mon.baseMoveSlots=mon.moveSlots.slice();
+    this.focus={p1:0,p2:0};this.selectionSlot=0;this.queued=[];
     if(!options.doubles&&!options.ally)return;
     this.double=true;this.multi=!!options.ally;
     const previous=this.battle,Battle=previous.constructor;
@@ -24,8 +26,9 @@
      if(data.hp!==undefined)mon.sethp(Math.max(1,Math.min(mon.maxhp,data.hp)));
      if(data.status)mon.setStatus(data.status,mon,null,true);
      for(const slot of mon.moveSlots){const move=G.byMoveKey[slot.id];slot.maxpp=Math.floor(move.pp*(5+(data.ppUps||0))/5);slot.pp=Math.min(slot.maxpp,data.pp?.find(m=>m.key===slot.id)?.left??slot.maxpp);}
-     mon.baseMoveSlots=mon.moveSlots.map(m=>({...m}));
+     if(!mon.transformed&&!mon.moveSlots.some(slot=>slot.virtual))mon.baseMoveSlots=mon.moveSlots.slice();
     }
+    this.battle.makeRequest();
     this.cursor=0;
    }
    actualSide(side,slot=this.focus?.[side]||0){return this.multi&&slot===1?(side==='p1'?'p3':side==='p2'?'p4':side):side;}
@@ -37,11 +40,15 @@
     if(['adjacentAlly','adjacentAllyOrSelf'].includes(move.target))return actor.alliesAndSelf().filter(p=>p.hp>0&&this.battle.validTargetLoc(actor.getLocOf(p),actor,move.target)).map(p=>({loc:actor.getLocOf(p),mon:p}));
     return [];
    }
+   missingAllyTarget548(actor,move,choices){
+    const b=this.battle;if(!(this instanceof Session)||!this.double||!b||b.gameType!==(this.multi?'multi':'doubles')||b.activePerHalf!==2||actor?.battle!==b||actor.species?.num!==548||actor.hp<=0||actor.fainted||!actor.side?.active.includes(actor)||move!==G.dex.moves.get('helpinghand')||move.num!==270||move.target!=='adjacentAlly'||!Array.isArray(choices)||choices.length||actor.allies().some(p=>p.hp>0&&!p.fainted))return 0;
+    const self=actor.getLocOf(actor),locs=Array.from({length:b.activePerHalf},(_,i)=>-(i+1)).filter(loc=>loc!==self&&b.validTargetLoc(loc,actor,move.target));return locs.length===1?locs[0]:0;
+   }
    aiChoice(side,slot=0){
     const s=this.battle[side],r=s.activeRequest,p=s.active[slot];if(!p||p.fainted)return 'pass';
     const moves=(r?.active?.[slot]?.moves||[]).map((m,i)=>({m,i})).filter(x=>!x.m.disabled&&x.m.pp>0);
     const choice=moves[this.battle.random(Math.max(1,moves.length))],index=choice?choice.i+1:1;
-    const move=this.battle.dex.moves.get(choice?.m.id||'struggle'),targets=this.targetChoices(side,slot,move).filter(t=>!['normal','adjacentFoe','any'].includes(move.target)||t.loc>0),target=targets.length?targets[this.battle.random(targets.length)].loc:0;
+    const move=this.battle.dex.moves.get(choice?.m.id||'struggle'),targets=this.targetChoices(side,slot,move).filter(t=>!['normal','adjacentFoe','any'].includes(move.target)||t.loc>0),target=targets.length?targets[this.battle.random(targets.length)].loc:this.missingAllyTarget548(p,move,targets);
     return 'move '+index+(target?' '+target:'');
    }
    ai(side='p2'){

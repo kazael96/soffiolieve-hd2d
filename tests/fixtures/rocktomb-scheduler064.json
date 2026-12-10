@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "currentLFBytes": 9004,
+  "currentLFSHA256": "daa4eb15be1ef8829bab53645a92621fc0b1774dd9a97f538645e1cc356f6fe0",
+  "currentSuffix": "\n// Remove only these three new files before the historical57-owner scheduler.\n// Every previous stage/argv remains exact; each new owner releases its VM data.\nfunction rockTombFourUnitStages(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const names=['native-rocktomb-four064.test.cjs','native-rocktomb-four-projection064.test.cjs','native-rocktomb-four-lineage064.test.cjs'],name=f=>f.split(/[\\\\/]/).at(-1),selected=new Map();\n for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous four Rock Tomb regression basename');selected.set(name(f),f);}\n if(!selected.size)return tepigUnitStages(files,options);\n if(selected.size!==3)throw Error('Incomplete four Rock Tomb regression catalog');\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?tepigUnitStages(rest,options):[],labels=['native','projection','lineage'];\n return [...previous,...names.map((n,i)=>['unit-rocktomb-four-'+labels[i]+'064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected.get(n)]])];\n}\nmodule.exports=rockTombFourUnitStages;\n",
+  "previousExport": "module.exports=tepigUnitStages;\n",
+  "previousLFBytes": 7581,
+  "previousLFSHA256": "8cc47eafcd45d3aa42a065a1a85835253e2b5b4172c270020ae69ba783d1b2ac",
+  "names": [
+    "native-rocktomb-four064.test.cjs",
+    "native-rocktomb-four-projection064.test.cjs",
+    "native-rocktomb-four-lineage064.test.cjs"
+  ]
+}

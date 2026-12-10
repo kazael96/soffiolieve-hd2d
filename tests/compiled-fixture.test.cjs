@@ -29,3 +29,19 @@ test('the actual finale host retains its complete compilation working set while 
  assert.ok(before.entries<=256);assert.ok(after.entries<=256);assert.ok(before.sourceBytes<=96*1024*1024);assert.ok(after.sourceBytes<=96*1024*1024);
  assert.equal(after.compilations,before.compilations,'A second complete finale fixture must not recompile evicted scripts');assert.ok(after.hits-before.hits>192,'Exercise the finale working set beyond the former entry limit');
 });
+
+test('bounded raster checkpoints reject observed RSS violations before collection and after yielding',async()=>{
+ const make=require('./helpers/bounded-raster-checkpoint064.cjs');let current=419430401,collected=0;
+ const checkpoint=make({rss:()=>current,collect(){collected++;current=200000000;},yieldTick:async()=>{}});
+ await assert.rejects(checkpoint(),/Original RSS400MiB/);assert.equal(collected,0,'GC must not hide an observed violation');
+ current=NaN;await assert.rejects(checkpoint(),/Valid raster RSS/);current=200000000;await checkpoint();
+ const postYield=make({rss:()=>current,collect(){throw Error('Not under pressure');},yieldTick:async()=>{current=419430401;}});
+ await assert.rejects(postYield(),/Original RSS400MiB/);
+});
+test('bounded raster checkpoints still yield and sample every profile while collecting periodically or under pressure',async()=>{
+ const make=require('./helpers/bounded-raster-checkpoint064.cjs');let current=200000000,collected=0,yielded=0,sampled=0;
+ const checkpoint=make({rss:()=>{sampled++;return current;},collect(){collected++;},yieldTick:async()=>{yielded++;}});
+ for(let i=0;i<17;i++)await checkpoint();assert.equal(yielded,17);assert.equal(collected,2);assert.ok(sampled>=34);
+ current=370000000;await checkpoint();assert.equal(collected,3);assert.equal(yielded,18);
+ assert.deepEqual(checkpoint.stats(),{checkpoints:18,collections:3,maxObservedRSS:370000000,ceiling:419430400,pressure:369098752,period:8});
+});

@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "currentLF": {
+    "bytes": 12504,
+    "sha256": "2f65d48a202ec51489f3737d615b47ee0ecc6397eb9b4cba735f2755a55b68e5"
+  },
+  "originalActualBeforeRAW": {
+    "bytes": 11402,
+    "sha256": "5e87f4e0541a4b905ade52fa2bd2337eb7ef71e84f5d09223686a0df49b47781"
+  },
+  "originalActualBeforeLF": {
+    "bytes": 11402,
+    "sha256": "5e87f4e0541a4b905ade52fa2bd2337eb7ef71e84f5d09223686a0df49b47781"
+  },
+  "beforeArchive": "pp-slot-scheduler064/actual-before.cjs",
+  "operation": {
+    "before": "module.exports=source9NativeLoopUnitStages;",
+    "after": "// The existing65 owners receive identical inventories/argv. PP persistence has\n// one additional bounded native-mechanics owner; no animation/native raster.\nfunction ppSlotPersistenceUnitStages(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const name='pp-slot-persistence064.test.cjs',selected=files.filter(f=>f.split(/[\\\\/]/).at(-1)===name);\n if(!selected.length)return source9NativeLoopUnitStages(files,options);if(selected.length!==1)throw Error('Ambiguous PP persistence test basename');\n const rest=files.filter(f=>f!==selected[0]),previous=rest.length?source9NativeLoopUnitStages(rest,options):[],{exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;\n if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n return [...previous,['unit-pp-slot-persistence064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected[0]]]];\n}\nmodule.exports=ppSlotPersistenceUnitStages;"
+  },
+  "newFile": "pp-slot-persistence064.test.cjs",
+  "oldFiles": 440,
+  "newFiles": 441,
+  "oldUnitOwners": 65,
+  "newUnitOwners": 66,
+  "CLI": 107,
+  "Node": 2576,
+  "Python": 96,
+  "scope": "One PP20 mechanics owner and two Game callbacks appended within existing owner; all65 previous complete argv unchanged. Actual archived scheduler comparison only, never compiled."
+}

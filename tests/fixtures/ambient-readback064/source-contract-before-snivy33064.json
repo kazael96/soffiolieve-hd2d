@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "hashPolicy": "Program/metadata: ONLY CRLF toLF beforeSHA; rawUTF8 returned forVM. NativeJSON/PNG: rawSHA, no normalization.",
+  "canvasVersion": "0.1.100",
+  "programs": {
+    "renderer": {
+      "file": "pokemon-anim.js",
+      "canonicalLFSHA256": "21659b383ccb922ce2ac87022a121788d09ce4a33551bd520763089b6709792f"
+    },
+    "species": {
+      "file": "species-moves.js",
+      "canonicalLFSHA256": "149445824000e0bbd6f4dc17fe9207a10474c4cc2d00c5568c6c517b6ad6fc37"
+    },
+    "diorama": {
+      "file": "battle-diorama.js",
+      "canonicalLFSHA256": "e36f3903827cedcb0ebced1d747d3ea1c21f79fa6c982a341e4ed77de57ead9f"
+    },
+    "unfezant": {
+      "file": "unfezant-moves.js",
+      "canonicalLFSHA256": "b9f7b4ce7505a08aa077c681a57de4d4772702be62c0def8409926ca5c8aed45"
+    },
+    "index": {
+      "file": "index.html",
+      "canonicalLFSHA256": "581eda8db8420492ae5395b556d92cc93be25a2590a7c140877f8f8ca982d4ff"
+    }
+  },
+  "fragments": {
+    "ambientPose": {
+      "program": "diorama",
+      "start": " function ambientPose(",
+      "end": " function auditAmbient(",
+      "includeEnd": false,
+      "canonicalLFSHA256": "45f10a5517c0c20798b66b776669756df4bc8c6aac41cce1a3c8eaefd71adc5c",
+      "canonicalLFBytes": 867
+    },
+    "ambientCanvas": {
+      "program": "diorama",
+      "start": "const ambientCanvas=",
+      "end": ";",
+      "includeEnd": true,
+      "canonicalLFSHA256": "db9c04527cd3eaa95fa5a41a251c24898e438e1f24d96103a5ab20cdfbebd62d",
+      "canonicalLFBytes": 63
+    },
+    "wingWrapper": {
+      "program": "unfezant",
+      "start": "R.draw=function(",
+      "lineFunction": true,
+      "removePrefix": "R.draw=",
+      "canonicalLFSHA256": "cb277736e79d9beae2794ca04f965202ac2dd7844ab93496cee190d5562c1031",
+      "canonicalLFBytes": 1390
+    }
+  },
+  "baseline": {
+    "file": "ambientPose-before064.js",
+    "canonicalLFSHA256": "45f10a5517c0c20798b66b776669756df4bc8c6aac41cce1a3c8eaefd71adc5c",
+    "canonicalLFBytes": 867,
+    "originFullProgramRawSHA256": "e36f3903827cedcb0ebced1d747d3ea1c21f79fa6c982a341e4ed77de57ead9f"
+  },
+  "nativeAssets": [
+    {
+      "relative": "assets/animated/504-front.json",
+      "sha256": "60ff547d29ca6b4ca2b0a53339fbb974a543802e79cff90bd4fdb6906a25ed31",
+      "bytes": 10423
+    },
+    {
+      "relative": "assets/animated/504-front.png",
+      "sha256": "45609c2e2d38a2fe1fc060492cbee0b89ac5f2930c997affbfca9f349bd463dc",
+      "bytes": 1988
+    },
+    {
+      "relative": "assets/animated/506-front.json",
+      "sha256": "3a03ce918a3bb5c484151f8471ca3014e71b6c1599995c3978fa52b30bd296be",
+      "bytes": 9377
+    },
+    {
+      "relative": "assets/animated/506-front.png",
+      "sha256": "2cd1f8ff5eba126c2a641a203cfc8a8833c27a2af1d04419e0f520bbf17d0b7f",
+      "bytes": 1576
+    },
+    {
+      "relative": "assets/pokemon/504-front.png",
+      "sha256": "8e2c60d9497ad8cab9448e21d94f6ec0a636c5211c94d79aac9e98b8f52c4c86",
+      "bytes": 712
+    },
+    {
+      "relative": "assets/pokemon/506-front.png",
+      "sha256": "fdf8d62c34f60a1a9330866f49b7809c110c9d40106e34971b188dc9397b97b7",
+      "bytes": 685
+    }
+  ],
+  "scope": "Native504/506front only; same current original R6c renderer A/B. A frozen historical ROI56 canvas/pose/formula with derived exact-current-R6 draw recognition; B current FULL runtime e36 canvas/pose extracted at execution.32 CPU steps/2340 paired full RGBA+metrics/cold+warm/fallback/ownership; no performance, art, app or browser approval.",
+  "limits": {
+    "stageMs": 180000,
+    "heapMiB": 400,
+    "RSSMiB": 400,
+    "PNG": 0,
+    "reportBytes": 1048576
+  },
+  "historicalROI": {
+    "contract": {
+      "file": "source-contract-roi-before-full064.json",
+      "canonicalLFSHA256": "3d5569d077f5ae816beccfb5fdf74a82a115e55c30f5ab2caed4bce48ca42d3b"
+    },
+    "fragments": {
+      "ambientCanvas": {
+        "file": "ambientCanvas-roi064.js",
+        "canonicalLFSHA256": "db9c04527cd3eaa95fa5a41a251c24898e438e1f24d96103a5ab20cdfbebd62d",
+        "canonicalLFBytes": 63,
+        "originProgramCanonicalLFSHA256": "56bccd637d8e48cbe409c832ac48ae5de379e58b178701261c8ea2c5efdbf0d7",
+        "originFragment": "ambientCanvas"
+      },
+      "ambientHelper": {
+        "file": "ambientHelper-roi064.js",
+        "canonicalLFSHA256": "fb9d8e842a5f391ded6d80cdb6b03a6739ec35883b9430dc06f14a0a862849b4",
+        "canonicalLFBytes": 4804,
+        "originProgramCanonicalLFSHA256": "56bccd637d8e48cbe409c832ac48ae5de379e58b178701261c8ea2c5efdbf0d7",
+        "originFragment": "ambientHelper"
+      },
+      "ambientPose": {
+        "file": "ambientPose-roi064.js",
+        "canonicalLFSHA256": "13956225f975c0929e5f283855c2006d8da224ca0647fc4e709702e5e40caba5",
+        "canonicalLFBytes": 859,
+        "originProgramCanonicalLFSHA256": "56bccd637d8e48cbe409c832ac48ae5de379e58b178701261c8ea2c5efdbf0d7",
+        "originFragment": "ambientPose"
+      }
+    },
+    "role": "A immutable historical ROI oracle, not current runtime or approved performance optimization"
+  },
+  "status": "FULL_RUNTIME_WITH_IMMUTABLE_HISTORICAL_ROI_ORACLE",
+  "speciesHostMigration": {
+    "historicalContract": {
+      "file": "source-contract-full-before-native-foe064.json",
+      "canonicalLFSHA256": "4397a241a0c3586128e21de65623a14cd4930b7ccfed60b7bd6750295d2b2706"
+    },
+    "changedPrograms": [
+      "species"
+    ],
+    "scope": "Pure library host without BattleGround retains the base Species API. FULL/ROI fragments, native inputs and32case budgets unchanged; no historical raster PASS transfer."
+  },
+  "localMaterialRendererMigration": {
+    "historicalContract": {
+      "file": "source-contract-full-before-local-material064.json",
+      "canonicalLFSHA256": "ce263b6e7cac2d0d7a132af12fda8b0d8e345c3d243dc466b45c06da01edcde3"
+    },
+    "changedPrograms": [
+      "renderer"
+    ],
+    "rendererBeforeCanonicalLFSHA256": "bde5a3f22260afc2002de9cdd4c82f32f4246dc80b3b3a528f1b062ed88df395",
+    "rendererAfterCanonicalLFSHA256": "f8cb57c1a8d8eab2bb8fc7511270751772a7f6e39004dbae4a3d333540852f1b",
+    "reviewedProductionPatch": {
+      "sealSHA256": "756bbc8e48fec99f59954f49154f100fa603526012e5d0e92ca24e91bc2263f7",
+      "rendererDiffCanonicalLFSHA256": "282ffe0c6ae4b9f1e77c3663f543ebd898bf16b75692ba5652ee5de67f3791c8"
+    },
+    "scope": "Current reviewed R6 executes in BOTH hosts. Only local-material dispatch and draw restore ownership changed; FULL/ROI fragments, native RAW inputs, namespace and32step budgets unchanged. No historical raster PASS transfer."
+  },
+  "referenceRecognizerMigration": {
+    "historicalContract": {
+      "file": "source-contract-full-before-derived-recognizer064.json",
+      "canonicalLFSHA256": "395410e413c92b96937cd7e5e5e9deb2048819b44706ae4dd241558e018be69a"
+    },
+    "historicalFormula": {
+      "file": "ambientHelper-roi064.js",
+      "canonicalLFSHA256": "fb9d8e842a5f391ded6d80cdb6b03a6739ec35883b9430dc06f14a0a862849b4",
+      "canonicalLFBytes": 4804,
+      "originProgramCanonicalLFSHA256": "56bccd637d8e48cbe409c832ac48ae5de379e58b178701261c8ea2c5efdbf0d7",
+      "originFragment": "ambientHelper"
+    },
+    "derivedHelper": {
+      "file": "ambientHelper-roi-current-r6-064.js",
+      "canonicalLFSHA256": "95788dedaa0829ae841d8c1f8dad2ed7d5dec2e63464b67470ae273054c3661a",
+      "canonicalLFBytes": 5751
+    },
+    "currentDraw": {
+      "rendererCanonicalLFSHA256": "f8cb57c1a8d8eab2bb8fc7511270751772a7f6e39004dbae4a3d333540852f1b",
+      "rendererRawSHA256": "90a46066f3b5beb5d67fcb9c219e1589287f28df0a2c4174bff3f3ad0c0018af",
+      "text": "function draw(c,id,back,x,y,size,tick,grounded=false,speciesPose){const key=id+'-'+(back?'back':'front');drawing.add(key);try{const s=load(key);if(!s.ready)return false;let b=grounded?s.groundBounds:s.bounds,scale=80*size/Math.max(1,b[3]-b[1]);c.save();try{c.imageSmoothingEnabled=false;c.translate(x,y);c.scale(scale,scale);c.translate(-(b[0]+b[2])/2,-b[3]);if(speciesPose?.nativeLocal541064!==undefined||speciesPose?.nativeLocalBotta1064!==undefined){const material=root.MinccinoMoves?.nativeTail541?.local;if(typeof material?.draw!=='function'||material.draw(c,id,back,speciesPose)!==true)throw Error('Acquired Local541 renderer unavailable');}else renderParts(c,s.data,s.image,speciesPose?(Number.isFinite(speciesPose.nativeTick)?speciesPose.nativeTick:0):tick,speciesPose,back);}finally{c.restore();}pruneLayers();return true;}finally{drawing.delete(key);}}",
+      "UTF8Bytes": 862,
+      "SHA256": "98600b5a3fe11391b0d279d0b9cd5c91517680241284978c8dbdb7a4e7020349"
+    },
+    "changes": [
+      "Add exact reviewed current R6 draw text literal",
+      "Admit only that additional exact text in the existing birth recognizer"
+    ],
+    "scope": "QA-only A reference adapter: historical ROI formula/guards/pointer ownership/clip poisoning exact; genuine current R6 remains unmodified in both hosts. Unknown draw source falls back FULL. B is current FULL runtime. Not production ROI optimization or Game/Chrome/performance approval."
+  },
+  "native536FourRendererMigration": {
+    "historicalContract": {
+      "file": "source-contract-full-before-native536-four064.json",
+      "canonicalLFSHA256": "d735ecc8766ec5785b4638cca031fbf279e74379eaa3f8da5a55d515b6c80168"
+    },
+    "changedPrograms": [
+      "renderer"
+    ],
+    "rendererBeforeCanonicalLFSHA256": "f8cb57c1a8d8eab2bb8fc7511270751772a7f6e39004dbae4a3d333540852f1b",
+    "rendererAfterCanonicalLFSHA256": "21659b383ccb922ce2ac87022a121788d09ce4a33551bd520763089b6709792f",
+    "rendererAfterRawSHA256": "a9c8341aa76453e353522c22afd666a7d32b3ecc3c2e7f440029f4c149291b99",
+    "currentDraw": {
+      "text": "function draw(c,id,back,x,y,size,tick,grounded=false,speciesPose){const key=id+'-'+(back?'back':'front');nativeCycleDraws536.delete(c);drawing.add(key);try{const s=load(key);if(!s.ready)return false;const policy=nativeTickPolicy536(id,back,tick,speciesPose);let receipt=null,b=grounded?s.groundBounds:s.bounds,scale=80*size/Math.max(1,b[3]-b[1]);c.save();try{c.imageSmoothingEnabled=false;c.translate(x,y);c.scale(scale,scale);c.translate(-(b[0]+b[2])/2,-b[3]);if(speciesPose?.nativeLocal541064!==undefined||speciesPose?.nativeLocalBotta1064!==undefined){const material=root.MinccinoMoves?.nativeTail541?.local;if(typeof material?.draw!=='function'||material.draw(c,id,back,speciesPose)!==true)throw Error('Acquired Local541 renderer unavailable');}else{const trace=renderParts(c,s.data,s.image,policy.tick,policy.pure?null:speciesPose,back,policy.pure);if(policy.pure)receipt=Object.freeze({policy:'owned536-original-combatant-idle-NANR',incomingTick:tick,resolvedTick:policy.tick,id,back,side:policy.side,sourcePoseKind:policy.sourcePoseKind,generation:policy.q.generation,authoredFrame:policy.q.clock.value,profileSpecies:policy.q.profile.species,moveId:policy.q.profile.id,parts:trace});}}finally{c.restore();}pruneLayers();if(receipt)nativeCycleDraws536.set(c,receipt);return true;}finally{drawing.delete(key);}}",
+      "UTF8Bytes": 1317,
+      "SHA256": "54447abd26abd88ded0b50e11ac732b31e87685debd140fcced8425ca689ae9e"
+    },
+    "derivedHelper": {
+      "file": "ambientHelper-roi-native536-four-r6-064.js",
+      "canonicalLFBytes": 7147,
+      "canonicalLFSHA256": "b9fd3c77a02fc13c9e5633ee25d1183300fab7684ee6d2611cea913f236da7c8"
+    },
+    "scope": "QA-only exact newR6 recognizer; BOTH hosts compile actual newR6 RAW, oldROI formula/32steps/native/source bindings unchanged; unknown draw FULL fallback; no production ROI optimization or motion/art/performance approval"
+  }
+}

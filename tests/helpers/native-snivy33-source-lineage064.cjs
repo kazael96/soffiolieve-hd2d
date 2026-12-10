@@ -1,0 +1,19 @@
+'use strict';
+// QA admission ONLY: current text -> exact C24 parent, before the existing Four
+// projection. Historical strings are read-only guard inputs, NEVER VM programs.
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const fixtures=path.resolve(__dirname,'../fixtures'),LF=s=>s.replace(/\r\n/g,'\n'),sha=s=>crypto.createHash('sha256').update(s).digest('hex');
+const raw=fs.readFileSync(path.join(fixtures,'native-snivy33-source-lineage064.json'));
+assert.equal(sha(LF(raw.toString('utf8'))),'22f2d346cac9a0a2a812aa2dffd21179805d0723a51098c6ef46b8305b0c0651','NATIVE536_FOUR_SNIVY33_LINEAGE_CHANGED');
+const Q=JSON.parse(raw),has=name=>Object.hasOwn(Q.programs,name);
+function historical(role){const q=Q.history[role],text=LF(fs.readFileSync(path.join(fixtures,q.file),'utf8').replace(/^\uFEFF/,''));assert.equal(sha(text),q.canonicalLFSHA256,'NATIVE536_FOUR_SNIVY33_HISTORY_CHANGED');return JSON.parse(text);}
+function projectContract(value){const before=historical('contract'),expected={...before,...Q.contractFields,sourceLFHashes:{...before.sourceLFHashes,...Q.contractFields.nativeSnivy33Lineage.sourceLFHashes}};assert.deepEqual(value,expected,'NATIVE536_FOUR_CONTRACT_SNIVY33_MIGRATION_ONLY');return before;}
+function projectActualFixture(value){const before=historical('actual');assert.deepEqual(value,{...before,sourceContract:Q.actualSourceContract},'NATIVE536_FOUR_SNIVY33_ACTUAL_FIXTURE_MIGRATION_ONLY');return before;}
+function projectAmbient(value){const before=historical('ambient'),expected=JSON.parse(JSON.stringify(before));expected.programs.species.canonicalLFSHA256=Q.programs['species-moves.js'].currentLF.sha256;expected.snivy33SpeciesSourceMigration=Q.ambientMigration;assert.deepEqual(value,expected,'NATIVE536_FOUR_SNIVY33_AMBIENT_MIGRATION_ONLY');return before;}
+function sizeHash(text,rule,label){assert.equal(Buffer.byteLength(text),rule.bytes,'NATIVE536_FOUR_SNIVY33_'+label+'_BYTES');assert.equal(sha(text),rule.sha256,'NATIVE536_FOUR_SNIVY33_'+label+'_SHA');}
+function invert(name,text,checkPosition=false){const q=Q.programs[name];assert(q,'NATIVE536_FOUR_SNIVY33_UNLISTED_SOURCE');let s=LF(text);for(const op of q.inverseLF.slice().reverse()){const i=s.indexOf(op.after);assert(i>=0&&s.indexOf(op.after,i+1)<0,'NATIVE536_FOUR_SNIVY33_CURRENT_HUNK_CHANGED');if(checkPosition){const {a,b}=bounds(s,q);assert(i+op.after.length<=a||i>=b,'NATIVE536_FOUR_SNIVY33_HUNK_RELOCATED');}s=s.replace(op.after,op.before);}return s;}
+function whole(name,text){const q=Q.programs[name];assert(q,'NATIVE536_FOUR_SNIVY33_UNLISTED_SOURCE');sizeHash(LF(text),q.currentLF,'CURRENT');const s=invert(name,text);sizeHash(s,q.C24LF,'C24_PARENT');return s;}
+function bounds(s,q){const begin=q.markers.beginMarker,end=q.markers.endMarker,a=s.indexOf(begin),b=s.indexOf(end,a);assert(a>=0&&b>a&&s.indexOf(begin,a+1)<0&&s.indexOf(end,b+1)<0,'NATIVE536_FOUR_SNIVY33_NATIVEFRAME_BOUNDARY');return{a,b};}
+function outside(s,q,rule){const {a,b}=bounds(s,q);assert.equal(Buffer.byteLength(s.slice(0,a)),rule.prefixBytes,'NATIVE536_FOUR_SNIVY33_OUTSIDE_PREFIX_BYTES');assert.equal(sha(s.slice(0,a)),rule.prefixSHA256,'NATIVE536_FOUR_SNIVY33_OUTSIDE_PREFIX_SHA');assert.equal(Buffer.byteLength(s.slice(b)),rule.suffixBytes,'NATIVE536_FOUR_SNIVY33_OUTSIDE_SUFFIX_BYTES');assert.equal(sha(s.slice(b)),rule.suffixSHA256,'NATIVE536_FOUR_SNIVY33_OUTSIDE_SUFFIX_SHA');}
+function outsideMoveFX(text){const q=Q.programs['move-fx.js'],s=LF(text);outside(s,q,q.currentOutsideLF);const parent=invert('move-fx.js',s,true);outside(parent,q,q.C24OutsideLF);return parent;}
+module.exports=Object.freeze({has,whole,outsideMoveFX,projectContract,projectActualFixture,projectAmbient,currentLFHashes:Object.freeze(Object.fromEntries(Object.entries(Q.programs).map(([name,q])=>[name,q.currentLF.sha256]))),moveFXReviewedChunks:Object.freeze(Q.programs['move-fx.js'].reviewedCurrentChunks.slice())});

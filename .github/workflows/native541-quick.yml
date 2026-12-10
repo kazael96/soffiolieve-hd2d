@@ -1,0 +1,33 @@
+name: Native animation memory check
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native541:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - name: Download verified base assets
+        run: curl --fail --location --retry 3 https://github.com/kazael96/soffiolieve-hd2d/releases/download/v0.8/soffiolieve-demo-v08.zip -o site.zip
+      - name: Build exact sources
+        run: python3 scripts/build-site.py site.zip _site --native572-tail-partition064
+      - name: Install pinned native Canvas
+        run: npm install --no-save --ignore-scripts --package-lock=false @napi-rs/canvas@0.1.100
+      - name: Run the original 34 callbacks in one process on two CPUs
+        shell: bash
+        run: |
+          QA_CPU_SET="$(python3 -c 'import os; allowed=sorted(os.sched_getaffinity(0)); assert len(allowed)>=2; print(",".join(map(str,allowed[:2])))')"
+          taskset --cpu-list "$QA_CPU_SET" node --max-old-space-size=400 scripts/test-native-tail541-unit064.cjs _site test-results/native541-quick
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native541-quick-report
+          path: test-results/native541-quick
+          if-no-files-found: warn
+          retention-days: 7

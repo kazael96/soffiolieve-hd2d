@@ -1,0 +1,36 @@
+{
+  "beforeLF": {
+    "bytes": 19286,
+    "sha256": "1168ee3500eb07bda57c44d99cc8586bece35a999c24146879646807d74f3e7e"
+  },
+  "currentLF": {
+    "bytes": 20745,
+    "sha256": "7fd38286ecc9492b02163a7e696d3267b459c903ab36454c272c465e4180c961"
+  },
+  "operation": {
+    "before": "module.exports=ordinaryClockSevenUnitStages064;\n",
+    "after": "module.exports=ordinaryClockSevenUnitStages064;\n\n// Test levels stay independent: geometry/resources owner94, actual Game fault owner95.\nfunction native165DirectAlphaUnitStages064(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const names=['native165-direct-alpha064.test.cjs','native165-owned-fault064.test.cjs'],selected=names.map(name=>files.filter(f=>f.split(/[\\\\/]/).at(-1)===name));\n if(selected.some(rows=>rows.length>1))throw Error('Ambiguous native165 direct-alpha/owned-fault basename');\n if(!selected.some(rows=>rows.length))return ordinaryClockSevenUnitStages064(files,options);\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const chosen=selected.flat(),rest=files.filter(f=>!chosen.includes(f)),prior=rest.length?ordinaryClockSevenUnitStages064(rest,options):[];\n const rows=selected.flatMap((files,i)=>files.map(file=>[i?'unit-native165-owned-fault064':'unit-native165-direct-alpha064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',file]]));\n return [...prior,...rows];\n}\nObject.defineProperty(native165DirectAlphaUnitStages064,'beforeNative165DirectAlpha064',{value:ordinaryClockSevenUnitStages064});\nmodule.exports=native165DirectAlphaUnitStages064;\n"
+  },
+  "newTest": {
+    "file": "tests/native165-direct-alpha064.test.cjs",
+    "bytes": 19673,
+    "sha256": "90c70db92fc47947cd564fbef5e63b66e39d3edf5f09af6cbfab4668f9ef8e71"
+  },
+  "oldBP": {
+    "file": "tests/battle-presentation064.test.cjs",
+    "bytes": 153766,
+    "sha256": "bb28cfdc8e42a903ec13fce9823c0958de304ce5160c9284281cdd516afc67a1"
+  },
+  "expected": {
+    "files": 469,
+    "owners": 95,
+    "CLIStages": 136,
+    "NodeCallbacks": 2626,
+    "Python": 96
+  },
+  "ownedFaultTest": {
+    "file": "tests/native165-owned-fault064.test.cjs",
+    "bytes": 12822,
+    "sha256": "0407fb05f7276cd226553a610cc21e11279b3a1ee5b9a47f7fa7ce1a9eb299f4"
+  }
+}

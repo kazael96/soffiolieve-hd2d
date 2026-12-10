@@ -1,0 +1,103 @@
+/* Sequential independent Node processes keep the full suite within bounded
+ * per-process budgets and release VM/asset memory between groups. */
+const {isolationFlag}=require('./node-test-options.cjs');
+function baseUnitStages(files,{exe=process.execPath,windows=process.platform==='win32',groups=8,nodeVersion=process.versions.node}={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const noIsolation=isolationFlag(nodeVersion);
+ // These fixtures measure their entire owned process against400MiB. Sharing
+ // it with unrelated VM inventories invalidates that resource measurement.
+ const boundedNames=new Set(['battle-actor-framing064.test.cjs','emboar-contact064.test.cjs','ambient-readback064.test.cjs']),name=file=>file.split(/[\\/]/).at(-1);
+ // Physical Route10 reunions replay whole native journeys in every season.
+ // Isolate their CPU cost after the combined group exceeded180s; this is not
+ // an assertion that this fixture measures the entire process RSS.
+ const dedicatedNames=new Set([...boundedNames,'league-journeys.test.cjs','native602-density064.test.cjs']);
+ const ordered=[...files].sort(),bounded=ordered.filter(file=>dedicatedNames.has(name(file))&&name(file)!=='ambient-readback064.test.cjs').concat(ordered.filter(file=>name(file)==='ambient-readback064.test.cjs')),ordinary=ordered.filter(file=>!dedicatedNames.has(name(file)));
+ const buckets=Array.from({length:Math.min(groups,ordinary.length)},()=>[]);
+ ordinary.forEach((file,index)=>buckets[index%buckets.length].push(file));
+ const args=bucket=>bucket.length===1&&name(bucket[0])==='ambient-readback064.test.cjs'?['--expose-gc','--max-old-space-size=400','--test',noIsolation,...bucket]:['--test',...(windows?[noIsolation]:['--test-concurrency=2']),...bucket];
+ return [...buckets.map((bucket,index)=>['unit-'+(index+1)+'-of-'+buckets.length,exe,args(bucket)]),...bounded.map((file,index)=>['unit-isolated-'+(index+1)+'-'+name(file).replace('.test.cjs',''),exe,args([file])])];
+}
+// Physical return journeys have measured CPU cost, not a whole-process RSS claim.
+// Extract only AFTER the historical round-robin/dedicated assignments exist.
+function isolatePhysicalReturns(stages,files){
+ const name=file=>file.split(/[\\/]/).at(-1),selected=files.filter(file=>name(file)==='opelucid-returns.test.cjs');
+ if(!selected.length)return stages;
+ if(selected.length!==1)throw Error('Ambiguous physical-return test basename');
+ const file=selected[0],owners=stages.filter(stage=>stage[2].includes(file));
+ if(owners.length!==1||!/^unit-\d+-of-\d+$/.test(owners[0][0]))throw Error('Physical return file must have exactly one ordinary owner');
+ const owner=owners[0],flags=owner[2].filter(arg=>!arg.endsWith('.test.cjs'));
+ const previous=stages.flatMap(stage=>{
+  if(stage!==owner)return[stage];
+  const args=stage[2].filter(arg=>arg!==file);
+  return args.some(arg=>arg.endsWith('.test.cjs'))?[[stage[0],stage[1],args]]:[];
+ });
+ return [...previous,['unit-isolated-opelucid-returns',owner[1],[...flags,file]]];
+}
+function unitStages(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ // Keep the two native541 files in ONE directly owned, sequential GC host.
+ // Remove them before the previous scheduler so all previous52 argv stay exact.
+ const tail541Names=['native-tail541-protocol064.test.cjs','native-tail541-audio064.test.cjs'],basename=file=>file.split(/[\\/]/).at(-1),selected=new Map();
+ for(const file of files)if(tail541Names.includes(basename(file))){if(selected.has(basename(file)))throw Error('Ambiguous native-tail541 paired basename');selected.set(basename(file),file);}
+ if(selected.size){
+  if(selected.size!==tail541Names.length)throw Error('Incomplete native-tail541 paired catalog');
+  const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+  const previousFiles=files.filter(file=>!tail541Names.includes(basename(file))),previous=previousFiles.length?unitStages(previousFiles,options):[];
+  return [...previous,['unit-native-tail541',exe,['--expose-gc','--max-old-space-size=400','--require',require('node:path').resolve(__dirname,'../tests/helpers/native-tail541-metrics064.cjs'),'--test',isolationFlag(nodeVersion),'--test-concurrency=1',...tail541Names.map(name=>selected.get(name))]]];
+ }
+ const lifecycle=require('./liepard-lifecycle-stages064.cjs');
+ const previous=lifecycle.applies(files)?lifecycle.augment(baseUnitStages,files,{...options,dedicatedFromOtherWork:['native602-density064.test.cjs']}):baseUnitStages(files,options);
+ return isolatePhysicalReturns(previous,files);
+}
+// The two new native roster/visible-body files share ONE separate process.
+// Removing them BEFORE the existing scheduler retains every previous argv.
+function nativeRosterUnitStages(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ const names=['native-roster-assets064.test.cjs','battle-visible-body064.test.cjs'],name=f=>f.split(/[\\/]/).at(-1),selected=new Map();
+ for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous native roster test basename');selected.set(name(f),f);}
+ if(!selected.size)return unitStages(files,options);
+ if(selected.size!==2)throw Error('Incomplete native roster regression pair');
+ const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?unitStages(rest,options):[];
+ return [...previous,['unit-native-roster064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',...names.map(n=>selected.get(n))]]];
+}
+// Tepig native clock/audio and whole-source raster have distinct owners.
+// Remove only their two new files before the complete historical55-owner map.
+function tepigUnitStages(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ const names=['tepig-native064.test.cjs','tepig-body064.test.cjs'],name=f=>f.split(/[\\/]/).at(-1),selected=new Map();
+ for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous Tepig regression basename');selected.set(name(f),f);}
+ if(!selected.size)return nativeRosterUnitStages(files,options);
+ if(selected.size!==2)throw Error('Incomplete Tepig regression pair');
+ const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?nativeRosterUnitStages(rest,options):[];
+ return [...previous,...names.map((n,i)=>[i?'unit-tepig-body064':'unit-tepig-native064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected.get(n)]])];
+}
+
+// Remove only these three new files before the historical57-owner scheduler.
+// Every previous stage/argv remains exact; each new owner releases its VM data.
+function rockTombFourUnitStages(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ const names=['native-rocktomb-four064.test.cjs','native-rocktomb-four-projection064.test.cjs','native-rocktomb-four-lineage064.test.cjs'],name=f=>f.split(/[\\/]/).at(-1),selected=new Map();
+ for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous four Rock Tomb regression basename');selected.set(name(f),f);}
+ if(!selected.size)return tepigUnitStages(files,options);
+ if(selected.size!==3)throw Error('Incomplete four Rock Tomb regression catalog');
+ const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?tepigUnitStages(rest,options):[],labels=['native','projection','lineage'];
+ return [...previous,...names.map((n,i)=>['unit-rocktomb-four-'+labels[i]+'064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected.get(n)]])];
+}
+
+// Original60 owners retain their complete argv; new body regressions are
+// separate bounded processes with the same original180s/log8MiB limits.
+function eighteenBodyUnitStages(files,options={}){
+ if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');
+ const names=['native-eighteen-clock064.test.cjs','native-eighteen-projection064.test.cjs','native-eighteen-body-1064.test.cjs','native-eighteen-body-2064.test.cjs'],name=f=>f.split(/[\\/]/).at(-1),selected=new Map();
+ for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous eighteen body regression basename');selected.set(name(f),f);}
+ if(!selected.size)return rockTombFourUnitStages(files,options);
+ if(selected.size!==4)throw Error('Incomplete eighteen body regression catalog');
+ const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');
+ const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?rockTombFourUnitStages(rest,options):[],labels=['clock','projection','body-first','body-second'];
+ return [...previous,...names.map((n,i)=>['unit-eighteen-'+labels[i]+'064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected.get(n)]])];
+}
+module.exports=eighteenBodyUnitStages;

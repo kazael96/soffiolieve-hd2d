@@ -58,6 +58,9 @@
    return a;
   };
   SpeciesMoves.part=(track,back,a)=>{
+   // These two authored rock gestures belong to the source species rig.
+   // Delegate before Finale's generic anatomy table, preserving every other move.
+   if(a?.species===644&&a.nativeTick===0&&a.nativeParentMap===0&&a.zekromRock064&&[246,317].includes(a.zekromRock064.move))return part(track,back,a);
    const map=a&&parts[a.graphic||a.species]?.[back?'back':'front'];if(!map)return part(track,back,a);
    const role=Object.keys(map).find(k=>map[k].includes(track));if(!role)return null;
    const data=window.ROM_SPRITE_ANIM?.cache[(a.graphic||a.species)+'-'+(back?'back':'front')]?.data,pf=data?.parent?.[0]?.frames?.[0],rows=data?.maps?.[pf?.[0]||0],row=rows?.find(r=>r[0]===track),joint=rows?.find(r=>r[0]===map[role][0]);

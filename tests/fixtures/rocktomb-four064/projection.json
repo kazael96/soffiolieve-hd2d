@@ -1,0 +1,154 @@
+{
+  "scope": "SOURCE_FIXED_ACTUAL_R6_511_BOUNDS_AND_PREVIOUS_REAL_LAYOUTS_NOT_ACTUAL_PANSAGE_ARENA",
+  "layouts": [
+    {
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      }
+    },
+    {
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 148.2,
+          "size": 1.8524999999999998,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 99.26033784600683,
+          "size": 1.2407542230750854,
+          "w": 390,
+          "h": 490
+        }
+      }
+    },
+    {
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      }
+    }
+  ],
+  "provenance": [
+    {
+      "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\work\\faithful-repo\\tests\\fixtures\\tepig-native064\\projection.json",
+      "bytes": 1959,
+      "sha256": "129b601a11f82a84ec94015981a288b3289c66dfb88bf8bf4dfb4f22a27fd87f"
+    },
+    {
+      "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\roster-learning-scope-root-v1\\completion-neutral300-root.json",
+      "bytes": 278716,
+      "sha256": "1415026c2588fd4c720dadb75f1ddf9775ace8f956bc5ad9fd0fe2fd3d8ebe57"
+    },
+    {
+      "path": "C:\\Users\\AlessandroCapoccetti\\Documents\\Codex\\2026-10-23\\se\\outputs\\ci064green\\lillipup317-body-pilot-root-v1\\candidate-reference-r1\\report.json",
+      "bytes": 1756957,
+      "sha256": "7a7a9f40025997be62cee4265f8893fdd94726c44cd272dc1c65d66a24901ea6"
+    }
+  ],
+  "profiles": {
+    "506": {
+      "species": 506,
+      "id": 317,
+      "name": "Rocciotomba",
+      "kind": "rockVolley",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-506-317",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#c5b48f"
+    },
+    "511": {
+      "species": 511,
+      "id": 317,
+      "name": "Rocciotomba",
+      "kind": "rockVolley",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-511-317",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#c5b48f"
+    },
+    "513": {
+      "species": 513,
+      "id": 317,
+      "name": "Rocciotomba",
+      "kind": "rockVolley",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-513-317",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#c5b48f"
+    },
+    "515": {
+      "species": 515,
+      "id": 317,
+      "name": "Rocciotomba",
+      "kind": "rockVolley",
+      "chapter": true,
+      "training": true,
+      "nativeEffects": true,
+      "key": "training-515-317",
+      "frames": 126,
+      "impact": 60,
+      "attachment": "mouth",
+      "target": "foe",
+      "damage": true,
+      "color": "#c5b48f"
+    }
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "scope": "Actual opaque native idle witnesses from C30 before shared framing admission; source geometry/texture unchanged. Witnesses are comparison controls, not invented battle outcomes or new art.",
+  "sourceBuild": "8173b091b1b48735",
+  "assets": {
+    "assets/animated/532-front.json": "889812264797243fee27a8969f4408a3b77292c08657909af5f31f58b7e4b81b",
+    "assets/animated/532-front.png": "fa7e13e984d08a1b55356d73c0dc3a0764406b9fdfacdaa1ed35435c599ae05f",
+    "assets/animated/532-back.json": "cd1070016c177062105619ea345554093b215ee548d42626855e58286138b38b",
+    "assets/animated/532-back.png": "0e4a2f216e80cae3d2bf535bc1267720f97740df3cb5b4b28180d0f494c8e127",
+    "assets/animated/551-front.json": "f900e8ef50a2f79a010628d21e2b851a28c097b722b4980362fe466e01be8ba2",
+    "assets/animated/551-front.png": "9a9cbafb2bb075671f8a02a984503a4db486c5a768f979856ac64eb2a8332ea2",
+    "assets/animated/551-back.json": "37bda6e9a9be765140746eff38224a97494d0fe8ae5f26f1bf20da52e2b9e26a",
+    "assets/animated/551-back.png": "44ccf1c5988642defbe7250bbd07dda1c8488f04e6bb8fb34bbe0d3f95cb99d1"
+  },
+  "rows": [
+    {
+      "species": 532,
+      "move": 88,
+      "side": "p1",
+      "nativeTick": 308.1659999999775,
+      "poseIsNull": true,
+      "size": 1.8524999999999998,
+      "matrix": [
+        0.9564487934112549,
+        0,
+        0,
+        0.9564487934112549,
+        129.2810154965573,
+        386.3489797115326
+      ],
+      "viewport": [
+        390,
+        490
+      ],
+      "originalPNG_SHA256": "1e355715aff69e652da2b2f6da72be0282878de983a65e9e4066e706b6cb3215"
+    },
+    {
+      "species": 532,
+      "move": 88,
+      "side": "p1",
+      "nativeTick": 306.1439999999106,
+      "poseIsNull": true,
+      "size": 1.8524999999999998,
+      "matrix": [
+        0.9676878452301025,
+        0,
+        0,
+        0.9676878452301025,
+        127.11816942529731,
+        387.8073184490204
+      ],
+      "viewport": [
+        390,
+        490
+      ],
+      "originalPNG_SHA256": "85c998a401aeced0c569b43c88800faa9bc70fa832fa2ce3adcf027a5e67f073"
+    },
+    {
+      "species": 532,
+      "move": 157,
+      "side": "p1",
+      "nativeTick": 239.7540000000224,
+      "poseIsNull": true,
+      "size": 1.8524999999999998,
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        120.9000015258789,
+        392
+      ],
+      "viewport": [
+        390,
+        490
+      ],
+      "originalPNG_SHA256": "6c053f40eaee644671dd3183d3ba75635ec60831844188d1f008d38c8f0d18ba"
+    },
+    {
+      "species": 532,
+      "move": 317,
+      "side": "p1",
+      "nativeTick": 306.1619999999551,
+      "poseIsNull": true,
+      "size": 1.8524999999999998,
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        120.9000015258789,
+        392
+      ],
+      "viewport": [
+        390,
+        490
+      ],
+      "originalPNG_SHA256": "bb39b34f81570cd7138248ac2345aa0faf495ae08fba7a7337f68bbc55f7bc80"
+    },
+    {
+      "species": 532,
+      "move": 317,
+      "side": "p1",
+      "nativeTick": 307.0080000000447,
+      "poseIsNull": true,
+      "size": 1.8524999999999998,
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        120.9000015258789,
+        392
+      ],
+      "viewport": [
+        390,
+        490
+      ],
+      "originalPNG_SHA256": "f697dccd43dc1e28079207917a96c243f07a02982a8e3fbd3710527b3b3660ab"
+    },
+    {
+      "species": 532,
+      "move": 444,
+      "side": "p1",
+      "nativeTick": 257.4840000000223,
+      "poseIsNull": true,
+      "size": 1.8524999999999998,
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        120.9000015258789,
+        392
+      ],
+      "viewport": [
+        390,
+        490
+      ],
+      "originalPNG_SHA256": "ccc3159531a530ce128b75fb35470990a63c4ad1fc7e3f899be2ba8eb7c81ed2"
+    },
+    {
+      "species": 532,
+      "move": 444,
+      "side": "p1",
+      "nativeTick": 308.1419999999553,
+      "poseIsNull": true,
+      "size": 1.8524999999999998,
+      "matrix": [
+        0.9690927267074585,
+        0,
+        0,
+        0.9690927267074585,
+        126.84782320313298,
+        387.98960506916046
+      ],
+      "viewport": [
+        390,
+        490
+      ],
+      "originalPNG_SHA256": "45191547c693dff60993a6b86104b1a468881a04872898c75f2fa05eecbd9892"
+    },
+    {
+      "species": 551,
+      "move": 317,
+      "side": "p1",
+      "nativeTick": 172.52400000002228,
+      "poseIsNull": true,
+      "size": 1.8524999999999998,
+      "matrix": [
+        1,
+        0,
+        0,
+        1,
+        120.9000015258789,
+        392
+      ],
+      "viewport": [
+        390,
+        490
+      ],
+      "originalPNG_SHA256": "2acf7e3595bb8d1bde15ae44db402f077afdce92a0945eec236585c4bb3fa267"
+    }
+  ],
+  "species": [
+    {
+      "id": 532,
+      "name": "Timburr",
+      "moves": [
+        88,
+        157,
+        317,
+        444
+      ]
+    },
+    {
+      "id": 551,
+      "name": "Sandile",
+      "moves": [
+        317
+      ]
+    }
+  ]
+}

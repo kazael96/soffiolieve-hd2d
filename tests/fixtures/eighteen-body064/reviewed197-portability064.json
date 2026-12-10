@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "type": "REVIEWED197_PORTABLE_PROVENANCE_WRAPPER_ONLY",
+  "originalQualifiedFixture": {
+    "bytes": 1684367,
+    "canonicalLFSHA256": "134ef594780b14ef6e490d21dbc3cd118235918cd4bb4f81663d6ce9e79a4670"
+  },
+  "portableFixture": {
+    "bytes": 1680427,
+    "canonicalLFSHA256": "10c45f1084a5e4a2e7cb7fad8904b5363aebad77c267d86798f69cbad9d5ca05"
+  },
+  "payload": {
+    "key": "rows",
+    "rows": 394,
+    "samples": 6304,
+    "rawUTF8Bytes": 1671366,
+    "rawUTF8SHA256": "94352e62a55cabca384c8267c1c87b81255d0dad2c80486bdfea746e05ab0037"
+  },
+  "metadataPathEdits": 30,
+  "noRasterOrFrameExpectedValueChange": true,
+  "unchanged232SourceFixtures": [
+    {
+      "file": "rgba-1.json",
+      "bytes": 1933729,
+      "sha256": "6a6cda88a886a1883a15fa8b32193e34049bc52bc06b2ed23351de3ef853a0ea"
+    },
+    {
+      "file": "rgba-2.json",
+      "bytes": 1699007,
+      "sha256": "226dd30679d8e24bfd8a13bf4ffb3f557a0dc4be6896315a745bb7d3c5db600b"
+    },
+    {
+      "file": "reviewed-throh-sawk59.json",
+      "bytes": 1009150,
+      "sha256": "62dcc9698205ba4c71a4d9e02fce590c68c6ae9b1e33972038da42c6ad561bc6"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "scope": "FIXED_OPAQUE_NATIVE_BOUNDS_AND_THREE_ACTUAL_ARENA_LAYOUTS_NOT_FRAME_ALPHA_FITTING",
+  "nativeBounds": {
+    "front": [
+      -20,
+      -39,
+      13,
+      0
+    ],
+    "back": [
+      -18,
+      -41,
+      14,
+      0
+    ]
+  },
+  "layouts": [
+    {
+      "width": 1280,
+      "height": 475,
+      "layout": {
+        "p1": {
+          "x": 396.8,
+          "y": 380,
+          "height": 152.5724108477633,
+          "size": 1.9071551355970413,
+          "w": 1280,
+          "h": 475
+        },
+        "p2": {
+          "x": 819.2,
+          "y": 285,
+          "height": 94.2839665782477,
+          "size": 1.1785495822280962,
+          "w": 1280,
+          "h": 475
+        }
+      }
+    },
+    {
+      "width": 390,
+      "height": 490,
+      "layout": {
+        "p1": {
+          "x": 120.9,
+          "y": 392,
+          "height": 148.2,
+          "size": 1.8524999999999998,
+          "w": 390,
+          "h": 490
+        },
+        "p2": {
+          "x": 249.6,
+          "y": 294,
+          "height": 99.26033784600683,
+          "size": 1.2407542230750854,
+          "w": 390,
+          "h": 490
+        }
+      }
+    },
+    {
+      "width": 844,
+      "height": 234,
+      "layout": {
+        "p1": {
+          "x": 261.64,
+          "y": 187.20000000000002,
+          "height": 75.16198765974023,
+          "size": 0.9395248457467529,
+          "w": 844,
+          "h": 234
+        },
+        "p2": {
+          "x": 540.16,
+          "y": 140.4,
+          "height": 46.447259324863076,
+          "size": 0.5805907415607885,
+          "w": 844,
+          "h": 234
+        }
+      }
+    }
+  ],
+  "profile": {
+    "species": 498,
+    "id": 317,
+    "name": "Rocciotomba",
+    "kind": "rockVolley",
+    "chapter": true,
+    "training": true,
+    "nativeEffects": true,
+    "key": "training-498-317",
+    "frames": 126,
+    "impact": 60,
+    "attachment": "mouth",
+    "target": "foe",
+    "damage": true,
+    "color": "#c5b48f"
+  }
+}

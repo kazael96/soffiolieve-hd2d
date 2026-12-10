@@ -1,0 +1,28 @@
+{
+  "beforeLF": {
+    "bytes": 20745,
+    "sha256": "7fd38286ecc9492b02163a7e696d3267b459c903ab36454c272c465e4180c961"
+  },
+  "currentLF": {
+    "bytes": 22101,
+    "sha256": "a196fb98e48eefcc9ec1977e158a8a1212e3060be6b3ced86d878cff6f75044a"
+  },
+  "operation": {
+    "before": "module.exports=native165DirectAlphaUnitStages064;\n",
+    "after": "module.exports=native165DirectAlphaUnitStages064;\n\n// Only the new native-request UI regression is appended after the complete95-owner map.\n// Remove it before historical assignment; no previous name/executable/argv/order changes.\nfunction battleUINativeRequestUnitStages064(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const name='battle-ui-native-request064.test.cjs',selected=files.filter(f=>f.split(/[\\\\/]/).at(-1)===name);\n if(!selected.length)return native165DirectAlphaUnitStages064(files,options);\n if(selected.length!==1)throw Error('Ambiguous native-request UI regression basename');\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const rest=files.filter(f=>f!==selected[0]),previous=rest.length?native165DirectAlphaUnitStages064(rest,options):[];\n return [...previous,['unit-battle-ui-native-request064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected[0]]]];\n}\nObject.defineProperty(battleUINativeRequestUnitStages064,'beforeBattleUINativeRequest064',{value:native165DirectAlphaUnitStages064});\nmodule.exports=battleUINativeRequestUnitStages064;\n"
+  },
+  "newTest": {
+    "file": "tests/battle-ui-native-request064.test.cjs",
+    "canonicalLFBytes": 29133,
+    "canonicalLFSHA256": "6ce7091e28a23977cd3daf9cbd7bed24ee08992752ef892353ab9f3a8a17879a",
+    "callbacks": 3
+  },
+  "expected": {
+    "files": 470,
+    "owners": 96,
+    "CLIStages": 137,
+    "NodeCallbacks": 2629,
+    "Python": 96
+  },
+  "scope": "Single complete lightweight native-request UI regression appended. Previous95 argv intact; no historical source is compiled."
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "scope": "Comparison digests only; never execute historical projected source",
+  "programs": {
+    "species-moves.js": {
+      "sha256": "149445824000e0bbd6f4dc17fe9207a10474c4cc2d00c5568c6c517b6ad6fc37"
+    },
+    "battle-presentation.js": {
+      "sha256": "96827980a8197a1532d4c22f32841c58623671532e4ccb9631d906dfd4b94161"
+    },
+    "move-fx.js": {
+      "sha256": "af6fe28bc962efd936a5b0f29b777336cd7689dc5a4c2159c0d2903259362bf2"
+    }
+  }
+}

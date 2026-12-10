@@ -2,13 +2,13 @@ const {test}=require('node:test'),assert=require('node:assert/strict'),fs=requir
 const source=fs.readFileSync(require.resolve('../src/battle-ui.js'),'utf8');
 function environment(escape=true){
  const logs=[],music=[],battle={log:[],ended:false,win(){this.ended=true;this.winner='Alcide';this.log.push('|win|Alcide');}};
- const c={console,busy:false,finished:false,storyBattle:'wild',escapedBattle:false,labBattle:false,trainer:false,partner:{},enemy:{},
+ const c={console,busy:false,finished:false,storyBattle:'wild',escapedBattle:false,labBattle:false,trainer:false,partner:{},enemy:{},visualBattleContext:{},visualState:{p1:{},p2:{}},
   session:{battle,flee:()=>escape,act:()=>battle.win()},Journey:{recordParticipant(){}},
   AudioEngine:{setScene:name=>music.push(name)},MoveFX:{cancel(){}},
   updateBattle(){},captureVisualContext(){},snapshotPartner(){c.finished=battle.ended;},syncVisualVolatiles(){},showOpeningTrainerHint:async()=>{},
   log:text=>logs.push(text),GEN5:{translate:line=>line.startsWith('|win|')?'Alcide vince la lotta!':null},
   BATTLE_EVENTS:require('../src/battle-events.js'),$:()=>({hidden:false}),setTimeout:f=>f()};
- c.window=c;vm.createContext(c);
+ c.window=c;vm.createContext(c);require('./helpers/current-substitute-ui-dependencies064.cjs')(c,source);
  vm.runInContext(source.slice(source.indexOf('function nativeBattleMessage('),source.indexOf('const STATUS_NAMES=')),c);
  vm.runInContext(source.slice(source.indexOf('async function turn('),source.indexOf('function renderParty(')),c);
  vm.runInContext(source.slice(source.indexOf('async function playBattleEvents('),source.indexOf("$('animationSpeed').onclick")),c);

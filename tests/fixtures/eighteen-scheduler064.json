@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "currentLFBytes": 10458,
+  "currentLFSHA256": "8a6f08ae6aaf607576a51da5990f21c2519dd937711ecee21960dde666ed8adf",
+  "currentSuffix": "\n// Original60 owners retain their complete argv; new body regressions are\n// separate bounded processes with the same original180s/log8MiB limits.\nfunction eighteenBodyUnitStages(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const names=['native-eighteen-clock064.test.cjs','native-eighteen-projection064.test.cjs','native-eighteen-body-1064.test.cjs','native-eighteen-body-2064.test.cjs'],name=f=>f.split(/[\\\\/]/).at(-1),selected=new Map();\n for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous eighteen body regression basename');selected.set(name(f),f);}\n if(!selected.size)return rockTombFourUnitStages(files,options);\n if(selected.size!==4)throw Error('Incomplete eighteen body regression catalog');\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?rockTombFourUnitStages(rest,options):[],labels=['clock','projection','body-first','body-second'];\n return [...previous,...names.map((n,i)=>['unit-eighteen-'+labels[i]+'064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected.get(n)]])];\n}\nmodule.exports=eighteenBodyUnitStages;\n",
+  "previousExport": "module.exports=rockTombFourUnitStages;\n",
+  "previousLFBytes": 9004,
+  "previousLFSHA256": "daa4eb15be1ef8829bab53645a92621fc0b1774dd9a97f538645e1cc356f6fe0",
+  "names": [
+    "native-eighteen-clock064.test.cjs",
+    "native-eighteen-projection064.test.cjs",
+    "native-eighteen-body-1064.test.cjs",
+    "native-eighteen-body-2064.test.cjs"
+  ]
+}

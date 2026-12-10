@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "scope": "QA-only Core127 exact-current draw recognition. All historical literals/ROI formula/32steps2340RGBA remain exact; actual Core127 R6 executes both A/B. Unqualified proposal.",
+  "source9ParentMetadata": {
+    "file": "source9-current-draw-reference064.json",
+    "canonicalLFSHA256": "1c5ed845d60cdea50b53dcc109d28d2237d611606a02cf3cbbba2a1e042f98de"
+  },
+  "historicalDerivedHelper": {
+    "file": "ambientHelper-roi-source9-current-r6-064.js",
+    "canonicalLFSHA256": "b7a117d149dc021c754594537ccd35f0886483f00b8ed68b96461ae871225ba6",
+    "canonicalLFBytes": 9067
+  },
+  "currentRenderer": {
+    "file": "pokemon-anim.js",
+    "canonicalLFSHA256": "2091d5763875fc1ad21b32c9af1ec1f0551a3485e64059723959e4c009cf53ca",
+    "canonicalLFBytes": 1103652,
+    "rawProvenance": {
+      "bytes": 1103819,
+      "sha256": "168964ffed62573f19d33cd9fd39a09a890e8b61560b3b6dc4711202707d1c46",
+      "file": "pokemon-anim.js"
+    }
+  },
+  "currentDraw": {
+    "text": "function draw(c,id,back,x,y,size,tick,grounded=false,speciesPose){let nativePartDraw=null,substituteDrawFailure064=null;const key=id+'-'+(back?'back':'front');nativeCycleDraws536.delete(c);nativeCycleDraws544546.delete(c);drawing.add(key);try{const s=load(key);if(!s.ready)return false;const policy=zebstrika523TickPolicy064(id,back,tick,speciesPose)||nativeMaterialAliasTick543568(id,back,tick,speciesPose)||nativeVariantSixTickPolicy064(id,back,tick,speciesPose)||nativeTickPolicy544546(id,back,tick,speciesPose)||nativeTickPolicy536(id,back,tick,speciesPose);nativePartDraw=batPairJBegin064(c,id,back,tick,speciesPose,policy,s)||native527JBegin064(c,id,back,tick,speciesPose,policy,s)||nativePartBegin546(c,id,back,tick,speciesPose,policy,s)||petilil548Begin064(c,id,back,tick,speciesPose,policy,s)||nativeVariantSixBegin064(c,id,back,tick,speciesPose,policy,s)||materialAlias543568Begin064(c,id,back,tick,speciesPose,policy,s)||zebstrika523Begin064(c,id,back,tick,speciesPose,policy,s)||pond536Begin064(c,id,back,tick,speciesPose,policy,s);if(nativePartDraw?.materialAlias543568&&nativePartDraw.profile.id===164&&[545,550,561,573].includes(nativePartDraw.profile.species))substituteDrawFailure064=nativePartDraw.q.onFailure;let receipt=null,pilotReceipt=null,b=grounded?s.groundBounds:s.bounds,scale=80*size/Math.max(1,b[3]-b[1]);c.save();try{c.imageSmoothingEnabled=false;c.translate(x,y);c.scale(scale,scale);c.translate(-(b[0]+b[2])/2,-b[3]);if(speciesPose?.nativeLocal541064!==undefined||speciesPose?.nativeLocalBotta1064!==undefined){const material=root.MinccinoMoves?.nativeTail541?.local;if(typeof material?.draw!=='function'||material.draw(c,id,back,speciesPose)!==true)throw Error('Acquired Local541 renderer unavailable');}else{const trace=renderParts(c,s.data,s.image,policy.tick,policy.pure?null:speciesPose,back,policy.pure,nativePartDraw);if(policy.pilot)pilotReceipt=Object.freeze({policy:'owned544546-original-combatant-idle-NANR-STAGEA',incomingTick:tick,resolvedTick:policy.tick,id,back,side:policy.side,sourcePoseKind:policy.sourcePoseKind,generation:policy.q.generation,authoredFrame:policy.q.clock.value,profileSpecies:policy.q.profile.species,moveId:policy.q.profile.id,parts:trace,...(nativePartDraw?{partContext:(nativePartDraw.batPairJ?batPairJReceipt064(nativePartDraw):nativePartDraw.native527J?native527JReceipt064(nativePartDraw):nativePartDraw.zebstrika523?zebstrika523Receipt064(nativePartDraw):nativePartDraw.nativeVariantSix?nativeVariantSixReceipt064(nativePartDraw):nativePartDraw.materialAlias543568?materialAlias543568Receipt064(nativePartDraw):nativePartDraw.id===548?petilil548Receipt064(nativePartDraw):nativePartReceipt546(nativePartDraw))}:{})});else if(policy.pure)receipt=Object.freeze({policy:'owned536-original-combatant-idle-NANR',incomingTick:tick,resolvedTick:policy.tick,id,back,side:policy.side,sourcePoseKind:policy.sourcePoseKind,generation:policy.q.generation,authoredFrame:policy.q.clock.value,profileSpecies:policy.q.profile.species,moveId:policy.q.profile.id,parts:trace,...(nativePartDraw?.pondFur536?{policy:'owned536-original-combatant-idle-NANR-WITH-LOCAL-J',partContext:pond536Receipt064(nativePartDraw)}:{})});}}finally{c.restore();}pruneLayers();if(receipt){if(nativePartDraw?.pondFur536)pond536Commit064(nativePartDraw);nativeCycleDraws536.set(c,receipt);}if(pilotReceipt){if(nativePartDraw){if(nativePartDraw.batPairJ)batPairJCommit064(nativePartDraw);else if(nativePartDraw.native527J)native527JCommit064(nativePartDraw);else if(nativePartDraw.zebstrika523)zebstrika523Commit064(nativePartDraw);else if(nativePartDraw.materialAlias543568)materialAlias543568Commit064(nativePartDraw);else if(nativePartDraw.nativeVariantSix)nativeVariantSixCommit064(nativePartDraw);else if(nativePartDraw.id===548)petilil548Commit064(nativePartDraw);else nativePartCurrent546(nativePartDraw);}nativeCycleDraws544546.set(c,pilotReceipt);}return true;}catch(error){if(substituteDrawFailure064)try{substituteDrawFailure064(error);}catch{}throw error;}finally{if(nativePartDraw?.batPairJ)batPairJEnd064(nativePartDraw);else if(nativePartDraw?.native527J)native527JEnd064(nativePartDraw);else if(nativePartDraw?.pondFur536)pond536End064(nativePartDraw);else if(nativePartDraw?.zebstrika523)zebstrika523End064(nativePartDraw);else if(nativePartDraw?.materialAlias543568)materialAlias543568End064(nativePartDraw);else if(nativePartDraw?.nativeVariantSix)nativeVariantSixEnd064(nativePartDraw);else if(nativePartDraw?.id===548)petilil548End064(nativePartDraw);else nativePartEnd546(nativePartDraw);drawing.delete(key);}}",
+    "UTF8Bytes": 4566,
+    "SHA256": "7421fa48007a0e19f6320d2de9ef4efb035d17ad96100c7f9042b882c3cbb47e"
+  },
+  "derivedHelper": {
+    "file": "ambientHelper-roi-core127-current-r6-064.js",
+    "canonicalLFSHA256": "1eb977d4f5fb89e34453bd9221d9940e3564fec74cdb1453f2f1ea3cbd1f553c",
+    "canonicalLFBytes": 22190
+  },
+  "historicalFormula": {
+    "file": "ambientHelper-roi064.js",
+    "canonicalLFSHA256": "fb9d8e842a5f391ded6d80cdb6b03a6739ec35883b9430dc06f14a0a862849b4",
+    "boundsFunctionRawSHA256": "abd587dd8ef732572a676187204f394a83f6d471fd1eb66ef821bb29d2cbb103"
+  },
+  "changes": [
+    "Preserve all original source9/V10/Core95 recognizers verbatim",
+    "Add only exact Core127 draw equality; no ROI math or actual renderer source edits"
+  ],
+  "noRuntimeOrFormulaChange": true,
+  "priorV10Reference": {
+    "bytes": 5582,
+    "sha256": "fb668643ee6561bd58a2032d65310924c3c88265d0190993db4761cf99563977",
+    "file": "v10-current-draw-reference064.json"
+  },
+  "priorV10DerivedHelper": {
+    "bytes": 12896,
+    "sha256": "166f826d7619913b6f9011bcd551e1911deb4b1352b4756c87c53210d81cf488",
+    "file": "ambientHelper-roi-v10-current-r6-064.js"
+  },
+  "priorCore95Reference": {
+    "file": "core95-current-draw-reference064.json",
+    "bytes": 6750,
+    "sha256": "065e3c95b511f4c5e2028fbb8aaabc0cfc62eec83508cc0ae12e0e05f1df0266"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "scope": "SCHEDULER_ONLY_NOT_RUNTIME_OR_COMPLETE_SUITE",
+  "previousLFBytes": 6298,
+  "previousLFSHA256": "899d134ad9e31ad0c7c74a32b22c67db6197ec455d96c87e0b597548562f20f9",
+  "previousExport": "module.exports=nativeRosterUnitStages;\n",
+  "currentSuffix": "// Tepig native clock/audio and whole-source raster have distinct owners.\n// Remove only their two new files before the complete historical55-owner map.\nfunction tepigUnitStages(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const names=['tepig-native064.test.cjs','tepig-body064.test.cjs'],name=f=>f.split(/[\\\\/]/).at(-1),selected=new Map();\n for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous Tepig regression basename');selected.set(name(f),f);}\n if(!selected.size)return nativeRosterUnitStages(files,options);\n if(selected.size!==2)throw Error('Incomplete Tepig regression pair');\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?nativeRosterUnitStages(rest,options):[];\n return [...previous,...names.map((n,i)=>[i?'unit-tepig-body064':'unit-tepig-native064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',selected.get(n)]])];\n}\nmodule.exports=tepigUnitStages;\n",
+  "currentLFBytes": 7581,
+  "currentLFSHA256": "8cc47eafcd45d3aa42a065a1a85835253e2b5b4172c270020ae69ba783d1b2ac",
+  "pair": [
+    "tepig-native064.test.cjs",
+    "tepig-body064.test.cjs"
+  ],
+  "previousFiles": 430,
+  "newFiles": 432,
+  "previousUnitStages": 55,
+  "newUnitStages": 57,
+  "newCLIStages": 98
+}

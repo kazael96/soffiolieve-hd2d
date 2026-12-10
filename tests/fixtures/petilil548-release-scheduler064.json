@@ -1,0 +1,35 @@
+{
+  "beforeLF": {
+    "bytes": 22101,
+    "sha256": "a196fb98e48eefcc9ec1977e158a8a1212e3060be6b3ced86d878cff6f75044a"
+  },
+  "currentLF": {
+    "bytes": 23506,
+    "sha256": "f406630168f4716f809a944ca2b1a214d4ccc627e8f847ce6cc19b39c2e4c1b8"
+  },
+  "operation": {
+    "before": "module.exports=battleUINativeRequestUnitStages064;\n",
+    "after": "module.exports=battleUINativeRequestUnitStages064;\n\n// Two measured Petilil files remain independent after every original96 owner.\nfunction petilil548UnitStages064(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const names=['petilil548-support-owner064.test.cjs','petilil548-adaptive-contact064.test.cjs'],selected=names.map(name=>files.filter(f=>f.split(/[\\\\/]/).at(-1)===name));\n if(selected.some(rows=>rows.length>1))throw Error('Ambiguous Petilil regression basename');\n if(!selected.some(rows=>rows.length))return battleUINativeRequestUnitStages064(files,options);\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const chosen=selected.flat(),rest=files.filter(f=>!chosen.includes(f)),previous=rest.length?battleUINativeRequestUnitStages064(rest,options):[];\n return [...previous,...selected.flatMap((rows,i)=>rows.map(file=>[i?'unit-petilil548-adaptive-contact064':'unit-petilil548-support-owner064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',file]]))];\n}\nObject.defineProperty(petilil548UnitStages064,'beforePetilil548064',{value:battleUINativeRequestUnitStages064});\nmodule.exports=petilil548UnitStages064;\n"
+  },
+  "tests": [
+    {
+      "file": "tests/petilil548-support-owner064.test.cjs",
+      "canonicalLFBytes": 20348,
+      "canonicalLFSHA256": "0c5fc682e1b4a404b02d133c8f771925ca2d1d65524d9fa1f7537091954a5e53",
+      "callbacks": 1
+    },
+    {
+      "file": "tests/petilil548-adaptive-contact064.test.cjs",
+      "canonicalLFBytes": 17555,
+      "canonicalLFSHA256": "2c54c4bab7423dcabe59565ad34675a5a30c4859b9e88e2f60010712e1d4406f",
+      "callbacks": 1
+    }
+  ],
+  "expected": {
+    "files": 472,
+    "owners": 98,
+    "CLIStages": 139,
+    "NodeCallbacks": 2631,
+    "Python": 96
+  }
+}

@@ -3,6 +3,7 @@
 import argparse
 import errno
 import hashlib
+import importlib.util
 import json
 from pathlib import Path
 import re
@@ -15,6 +16,47 @@ from contextlib import contextmanager
 
 ARCHIVE_SHA256 = "2451b9f6531a90bcec395037624de300fa16a2e49f88becbe2701969a77176d6"
 ROOT = Path(__file__).resolve().parents[1]
+
+NATIVE572_LOCAL_MATERIAL = {"assets/native541-local-p1/manifest.json":{"sha256":"31079da632076090bc2461c8e2126eaba0c61979be7e82eebf901d061ec06bf4","bytes":55310},"assets/native541-local-p1/front-atlas.png":{"sha256":"1411c147bac8c804f3b54075e5274f3f64abe83b89a1cc6ee118cfb6d2b2911d","bytes":50142},"assets/native541-local-p1/back-atlas.png":{"sha256":"96bb6f8d9efb0f83f6aee549320274a67e281bd6d8cd9d5dd17518451e9fec71","bytes":43585},"assets/native572-botta1-local/manifest.json":{"sha256":"de1cbeb2168e390e231575450426b1029e0ef735066244f1a84c3ba263774834","bytes":47940},"assets/native572-botta1-local/front-atlas.png":{"sha256":"bb1e3fd6a924205e95c1b60c23b4cacea68b018d7432bc0645960a159e6628f3","bytes":45155},"assets/native572-botta1-local/back-atlas.png":{"sha256":"489112cd8c9143f70217550184c93322901ad80c90717e2568f2ef5af989be31","bytes":37631}}
+
+def validate_native572_local_material(source):
+    """Exact existing authored packages; no render, new material or base fallback."""
+    source = Path(source)
+    for relative, expected in NATIVE572_LOCAL_MATERIAL.items():
+        file = source / relative
+        if not file.is_file():
+            raise ValueError('Native572 local material missing: ' + relative)
+        raw = file.read_bytes()
+        if len(raw) != expected['bytes'] or hashlib.sha256(raw).hexdigest() != expected['sha256']:
+            raise ValueError('Native572 local material RAW differs: ' + relative)
+    for folder, count, rows in [('native541-local-p1', 127, 16), ('native572-botta1-local', 109, 14)]:
+        prefix = 'assets/' + folder + '/'
+        manifest = json.loads((source / (prefix + 'manifest.json')).read_text(encoding='utf-8'))
+        if manifest.get('schema') != 1 or manifest.get('sourceFrameCountPerView') != count:
+            raise ValueError('Native572 local material manifest shape')
+        views = manifest.get('views', [])
+        if len(views) != 2 or sorted(v.get('view', '') for v in views) != ['back', 'front']:
+            raise ValueError('Native572 local material views')
+        for view in views:
+            file = view['view'] + '-atlas.png'
+            raw = (source / (prefix + file)).read_bytes()
+            png = view.get('PNG', {})
+            if (raw[:8] != b'\x89PNG\r\n\x1a\n' or struct.unpack('>II', raw[16:24]) != (1024, rows * 128)
+                    or view.get('file') != file or view.get('width') != 1024 or view.get('height') != rows * 128
+                    or view.get('tileSize') != 128 or view.get('columns') != 8 or view.get('rows') != rows
+                    or view.get('frameCount') != count or view.get('anchor') != {'x': 64, 'y': 100}
+                    or png.get('file') != file or png.get('bytes') != len(raw)
+                    or png.get('sha256') != hashlib.sha256(raw).hexdigest()):
+                raise ValueError('Native572 local material PNG/view tuple')
+            frames = view.get('frames', [])
+            if len(frames) != count:
+                raise ValueError('Native572 local material frame count')
+            for i, frame in enumerate(frames):
+                if (frame.get('id') != str(i) or frame.get('rect') != {'x': i % 8 * 128, 'y': i // 8 * 128, 'w': 128, 'h': 128}
+                        or not re.fullmatch(r'[0-9a-f]{64}', frame.get('RGBA_SHA256', ''))):
+                    raise ValueError('Native572 local material source-frame binding')
+    return tuple(NATIVE572_LOCAL_MATERIAL)
+
 
 
 @contextmanager
@@ -162,7 +204,21 @@ def publish_staging(site, target):
     return 'copy'
 
 
-def build(archive, target):
+def derive_native572_tail(site):
+    source = Path(__file__).with_name('native572_tail064.py')
+    spec = importlib.util.spec_from_file_location('native572_tail064', source)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module.derive_site(site)
+
+
+def build(archive, target, *, native572_tail_partition=False):
+    minccino = ROOT / 'src/minccino-moves.js'
+    if (not native572_tail_partition and minccino.is_file()
+            and 'private-native-tail-SPA163/v1' in minccino.read_text(encoding='utf-8')):
+        raise ValueError('Native M3 tail requires --native572-tail-partition064 before build output')
+    if minccino.is_file() and 'SHARED_TWO_ATLAS_DEFAULT_BODY0_LOCAL_ACCENTS_NOT_PHYSICAL_CONTACT' in minccino.read_text(encoding='utf-8'):
+        validate_native572_local_material(ROOT / 'src')
     with archive.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     if digest != ARCHIVE_SHA256:
@@ -185,6 +241,7 @@ def build(archive, target):
                 destination = site / source.relative_to(ROOT / 'src')
                 destination.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(source, destination)
+        derived_native572 = derive_native572_tail(site) if native572_tail_partition else None
         packed = startup_pack(site)
         battle_pack = battle_ui_pack(site)
         chapter_pack = startup_pack(site,['castelia-assets.js'],'assets/castelia-pack.bin')
@@ -206,6 +263,8 @@ def build(archive, target):
                   for p in sorted(site.glob('*')) if p.suffix in ('.js', '.css', '.html')}
         asset_hashes = {p.relative_to(ROOT / 'src').as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                         for p in sorted((ROOT / 'src/assets').rglob('*')) if p.is_file()}
+        if derived_native572:
+            asset_hashes.update(derived_native572['assets'])
         for season in range(4):
             for prefix in ['field','opelucid']:
                 pack = site / f'assets/{prefix}-season-{season}-pack.bin'
@@ -230,19 +289,21 @@ def build(archive, target):
         index.write_text(html, encoding='utf-8', newline='\n')
         hashes['index.html'] = hashlib.sha256(index.read_bytes()).hexdigest()
         (site / 'build.json').write_text(json.dumps({
-            'version': '0.63', 'revision': revision, 'battleUI': {'pack':'assets/battle-ui-pack.bin', **battle_pack}, 'capture': {'pack':'assets/capture-pack.bin', **capture_pack},
+            'version': '0.64', 'revision': revision, 'battleUI': {'pack':'assets/battle-ui-pack.bin', **battle_pack}, 'capture': {'pack':'assets/capture-pack.bin', **capture_pack},
+            **({'native572TailPartition': derived_native572} if derived_native572 else {}),
             'archive_sha256': digest, 'files': hashes, 'assets': asset_hashes, 'startup': {'pack': packed, **entrypoints}, 'chapters': {'castelia': chapter_pack, 'nimbasa': nimbasa_pack, 'driftveil': driftveil_pack, 'mistralton': mistralton_pack, 'icirrus': icirrus_pack, 'opelucid': opelucid_packs, 'league': league_packs, 'finale': finale_packs},
         }, indent=2) + '\n', encoding='utf-8', newline='\n')
         publish_staging(site, target)
-    print(f"Built Soffiolieve 0.63 ({revision}) in {target}")
+    print(f"Built Soffiolieve 0.64 ({revision}) in {target}")
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('archive', type=Path)
     parser.add_argument('target', type=Path, nargs='?', default=Path('_site'))
+    parser.add_argument('--native572-tail-partition064', action='store_true', help='Derive the two pinned native572 OAM JSON partitions in fresh build staging')
     arguments = parser.parse_args()
     try:
-        build(arguments.archive, arguments.target)
+        build(arguments.archive, arguments.target, native572_tail_partition=arguments.native572_tail_partition064)
     except (ValueError, OSError, zipfile.BadZipFile) as error:
         parser.exit(1, f"Build failed: {error}\n")

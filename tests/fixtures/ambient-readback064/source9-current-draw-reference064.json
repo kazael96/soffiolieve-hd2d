@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "scope": "QA-only exact Source9 draw recognition for historical ROI A. Current Source9 R6 executes unmodified in both A/B. Original ROI formula/guards/native504506/32steps/2340RGBA/budgets remain unchanged; unknown or wrapped draw remains FULL fallback.",
+  "historicalContract": {
+    "file": "source-contract.json",
+    "canonicalLFSHA256": "32bf2d046a04c6be3c61fab8595a0578474e0dd7f9ff7763c9e5feb515f2d189"
+  },
+  "historicalDerivedHelper": {
+    "file": "ambientHelper-roi-native536-four-r6-064.js",
+    "canonicalLFSHA256": "b9fd3c77a02fc13c9e5633ee25d1183300fab7684ee6d2611cea913f236da7c8",
+    "canonicalLFBytes": 7147
+  },
+  "currentRenderer": {
+    "file": "pokemon-anim.js",
+    "canonicalLFSHA256": "bf2f27e1fce25289b76aa2f6c313f99d53e9384fe8fd1bccf8576aceff1d6f52",
+    "canonicalLFBytes": 77613
+  },
+  "currentDraw": {
+    "text": "function draw(c,id,back,x,y,size,tick,grounded=false,speciesPose){const key=id+'-'+(back?'back':'front');nativeCycleDraws536.delete(c);nativeCycleDraws544546.delete(c);drawing.add(key);try{const s=load(key);if(!s.ready)return false;const policy=nativeTickPolicy544546(id,back,tick,speciesPose)||nativeTickPolicy536(id,back,tick,speciesPose);let receipt=null,pilotReceipt=null,b=grounded?s.groundBounds:s.bounds,scale=80*size/Math.max(1,b[3]-b[1]);c.save();try{c.imageSmoothingEnabled=false;c.translate(x,y);c.scale(scale,scale);c.translate(-(b[0]+b[2])/2,-b[3]);if(speciesPose?.nativeLocal541064!==undefined||speciesPose?.nativeLocalBotta1064!==undefined){const material=root.MinccinoMoves?.nativeTail541?.local;if(typeof material?.draw!=='function'||material.draw(c,id,back,speciesPose)!==true)throw Error('Acquired Local541 renderer unavailable');}else{const trace=renderParts(c,s.data,s.image,policy.tick,policy.pure?null:speciesPose,back,policy.pure);if(policy.pilot)pilotReceipt=Object.freeze({policy:'owned544546-original-combatant-idle-NANR-STAGEA',incomingTick:tick,resolvedTick:policy.tick,id,back,side:policy.side,sourcePoseKind:policy.sourcePoseKind,generation:policy.q.generation,authoredFrame:policy.q.clock.value,profileSpecies:policy.q.profile.species,moveId:policy.q.profile.id,parts:trace});else if(policy.pure)receipt=Object.freeze({policy:'owned536-original-combatant-idle-NANR',incomingTick:tick,resolvedTick:policy.tick,id,back,side:policy.side,sourcePoseKind:policy.sourcePoseKind,generation:policy.q.generation,authoredFrame:policy.q.clock.value,profileSpecies:policy.q.profile.species,moveId:policy.q.profile.id,parts:trace});}}finally{c.restore();}pruneLayers();if(receipt)nativeCycleDraws536.set(c,receipt);if(pilotReceipt)nativeCycleDraws544546.set(c,pilotReceipt);return true;}finally{drawing.delete(key);}}",
+    "UTF8Bytes": 1835,
+    "SHA256": "d683ef9d71d203bb66026e484095c16ab381cac37a8a8be97aada2de9cd60dc1"
+  },
+  "derivedHelper": {
+    "file": "ambientHelper-roi-source9-current-r6-064.js",
+    "canonicalLFSHA256": "b7a117d149dc021c754594537ccd35f0886483f00b8ed68b96461ae871225ba6",
+    "canonicalLFBytes": 9067
+  },
+  "historicalFormula": {
+    "file": "ambientHelper-roi064.js",
+    "canonicalLFSHA256": "fb9d8e842a5f391ded6d80cdb6b03a6739ec35883b9430dc06f14a0a862849b4",
+    "boundsFunctionRawSHA256": "abd587dd8ef732572a676187204f394a83f6d471fd1eb66ef821bb29d2cbb103"
+  },
+  "changes": [
+    "Add one exact original current Source9 draw text literal",
+    "Add only its strict equality alternative to original actor-birth recognizer"
+  ],
+  "noRuntimeOrFormulaChange": true
+}

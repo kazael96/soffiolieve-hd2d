@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "scope": "Two additional complete native regressions, one separate owner; retain all428 historical files/54 owner argv and original95 CLI evidence.",
+  "previousLFBytes": 5013,
+  "previousLFSHA256": "1209d685c8a0fe4d56ddd92d5db00d9446f5ce05b178ba14bb2e7b89280ca722",
+  "previousExport": "module.exports=unitStages;\n",
+  "currentSuffix": "// The two new native roster/visible-body files share ONE separate process.\n// Removing them BEFORE the existing scheduler retains every previous argv.\nfunction nativeRosterUnitStages(files,options={}){\n if(!Array.isArray(files)||!files.length||files.some(f=>typeof f!=='string'||!f.endsWith('.test.cjs'))||new Set(files).size!==files.length)throw Error('Invalid unit test inventory');\n const names=['native-roster-assets064.test.cjs','battle-visible-body064.test.cjs'],name=f=>f.split(/[\\\\/]/).at(-1),selected=new Map();\n for(const f of files)if(names.includes(name(f))){if(selected.has(name(f)))throw Error('Ambiguous native roster test basename');selected.set(name(f),f);}\n if(!selected.size)return unitStages(files,options);\n if(selected.size!==2)throw Error('Incomplete native roster regression pair');\n const {exe=process.execPath,nodeVersion=process.versions.node,groups=8}=options;if(!Number.isInteger(groups)||groups<1||groups>8)throw Error('Invalid unit group count');\n const rest=files.filter(f=>!names.includes(name(f))),previous=rest.length?unitStages(rest,options):[];\n return [...previous,['unit-native-roster064',exe,['--expose-gc','--max-old-space-size=400','--test',isolationFlag(nodeVersion),'--test-concurrency=1',...names.map(n=>selected.get(n))]]];\n}\nmodule.exports=nativeRosterUnitStages;\n",
+  "currentLFBytes": 6298,
+  "currentLFSHA256": "899d134ad9e31ad0c7c74a32b22c67db6197ec455d96c87e0b597548562f20f9",
+  "pair": [
+    "native-roster-assets064.test.cjs",
+    "battle-visible-body064.test.cjs"
+  ],
+  "newFiles": 430,
+  "previousFiles": 428,
+  "previousUnitStages": 54,
+  "newUnitStages": 55,
+  "newCLIStages": 96
+}

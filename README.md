@@ -1,13 +1,17 @@
-# Soffiolieve HD-2D — 0.59
+# Soffiolieve HD-2D — 0.64
 
 Un progetto amatoriale di **Pokémon Nero** per browser, con ambienti HD-2D e
 risorse originali convertite dalla ROM fornita per lo sviluppo.
 
-I sorgenti **0.59** collegano il percorso fino alla Lega e al primo finale della storia, comprese la
+I sorgenti collegano il percorso fino alla Lega e al primo finale della storia, comprese la
 cattura di Reshiram e le lotte con N e Ghecis. Non comprende il postgame.
 I [criteri della revisione](docs/START-MENU-058.md) distinguono i controlli richiesti dalla
 distribuzione. Il [manifest pubblico](https://kazael96.github.io/soffiolieve-hd2d/build.json)
 indica la versione effettivamente servita da Pages.
+
+La0.64 consolida le correzioni delle animazioni e dei menu di battaglia.
+Il [repertorio di Petilil e i criteri di consegna](docs/PETILIL-064.md)
+distinguono le prove della specie dalla revisione ancora aperta degli altri Pokémon.
 
 Il percorso comprende Soffiolieve, Quattroventi, Levantopoli, Zefiropoli,
 Austropoli, Sciroccopoli, Libecciopoli, Ponentopoli, Mistralopoli e Boreduopoli,
@@ -183,11 +187,15 @@ I vecchi `site-part-*.zip` non sono usati. La ROM non è inclusa né richiesta p
 curl -L --fail https://github.com/kazael96/soffiolieve-hd2d/releases/download/v0.8/soffiolieve-demo-v08.zip -o site.zip
 node --test tests/*.test.cjs
 python -m unittest discover -s tests -p 'test_*.py'
-python scripts/build-site.py site.zip _site
+python scripts/build-site.py site.zip _site --native572-tail-partition064
 node tests/check-built-site.cjs _site
 node tests/check-story-runtime.cjs _site
 python -m http.server 4174 --bind 127.0.0.1 --directory _site
 ```
+
+Il flag `--native572-tail-partition064` è richiesto dal controller corrente di
+Minccino: prepara le mappe delle parti native della coda, conservando i PNG
+originali. Senza il flag la build si interrompe prima di creare il sito.
 
 La destinazione della build deve essere nuova. Il workflow esegue i test,
 controlla gli asset e il percorso e pubblica su GitHub Pages da `main`.

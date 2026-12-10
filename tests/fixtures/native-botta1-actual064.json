@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "scope": "Original native Botta1 source inputs; normal Game default admission is separately validated",
+  "species": 572,
+  "move": 1,
+  "frames": 108,
+  "impact": 53,
+  "nativeFrames": 72,
+  "nativeAnchor": 24,
+  "marker": "native572-1-local-column/v1",
+  "SPA": 161,
+  "travel": false,
+  "nativeSourceProgramSHA256": "cd5c0ef5842ac58f017a23e538ab485705729466ec62b9933e00b1b174bc4af2",
+  "baseArchiveSHA256": "2451b9f6531a90bcec395037624de300fa16a2e49f88becbe2701969a77176d6",
+  "originalAssetRecords": [
+    {
+      "bytes": 24826,
+      "path": "assets/animated/510-front.json",
+      "sha256": "e48bdc0b385e10ed41880ed0221e2cdebfee3b613df4b40c06d4f2abed551ef5",
+      "source": "base"
+    },
+    {
+      "bytes": 5234,
+      "path": "assets/animated/510-front.png",
+      "sha256": "e1575ee02d29d4257dd19953115d2d09d2539ba73ea71c94ff415072b85fe946",
+      "source": "base"
+    },
+    {
+      "bytes": 23227,
+      "path": "assets/animated/510-back.json",
+      "sha256": "7abcecc0188a6f88064835b5d1177d3524c5c690d155c2b4c1d2630e0f3e6ee1",
+      "source": "base"
+    },
+    {
+      "bytes": 4724,
+      "path": "assets/animated/510-back.png",
+      "sha256": "c355796c3e6a6ea6994eb0a506e8814359ce273dbab2f2be72236ec1092205bf",
+      "source": "base"
+    },
+    {
+      "bytes": 260,
+      "path": "assets/move-fx/161-0.png",
+      "sha256": "a9b13c92da3a5c8bc5b499f6ec66262bc9c1801cc61459bea739dfe7eb6abb25",
+      "source": "base"
+    },
+    {
+      "bytes": 342,
+      "path": "assets/move-fx/161-1.png",
+      "sha256": "db49dc2d723ea7843e71e6790d6fc1c654f88a51581a18e12877f850e5e86d57",
+      "source": "base"
+    },
+    {
+      "bytes": 416,
+      "path": "assets/move-fx/161-2.png",
+      "sha256": "94b1d078911b958fb9f4abdb33863a96e056069fe5ae3c3abf60a74723fbf7f6",
+      "source": "base"
+    },
+    {
+      "bytes": 19073,
+      "path": "assets/audio/native/084781c021645683e712.flac",
+      "sha256": "3e51a24de5e713ad86def222dea61661e9e60a212e63cf136be857ae634f3d42",
+      "source": "base"
+    },
+    {
+      "bytes": 19192,
+      "path": "assets/audio/native/fea616c3af77df5bf84a.flac",
+      "sha256": "4a87bcde25ae7a5133e30464573224110a51291471823377addd1cf40f6e619e",
+      "source": "base"
+    }
+  ],
+  "nativeVoiceSources": [
+    "assets/audio/native/084781c021645683e712.flac",
+    "assets/audio/native/fea616c3af77df5bf84a.flac"
+  ],
+  "selectedPNG": [
+    0,
+    32,
+    53,
+    61,
+    78,
+    108
+  ],
+  "boundaries": [
+    0,
+    108
+  ],
+  "legacyRolesUnchanged": true,
+  "physicalContactApproval": false,
+  "motionApproval": false,
+  "scoreKeys": [
+    0,
+    12,
+    32,
+    53,
+    61,
+    78,
+    96,
+    108
+  ],
+  "requiredPresentationKeys": [
+    0,
+    12,
+    32,
+    53,
+    61,
+    62.166666666666664,
+    78,
+    96,
+    108
+  ]
+}

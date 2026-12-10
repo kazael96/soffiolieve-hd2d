@@ -1,4 +1,4 @@
-const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),path=require('node:path');
 const T=require('../src/tepig-moves.js'),S=require('../src/species-moves.js');
 const layout={p1:{x:300,y:380,height:150,w:1000,h:475},p2:{x:640,y:285,height:110,w:1000,h:475}};
 test('Ember bursts start at the emission-time muzzle and arrive with the sound impact',()=>{
@@ -44,9 +44,11 @@ test('muzzle landmark follows the head joint on front and back original composit
  }global.ROM_SPRITE_ANIM=prior;
 });
 test('actual MoveFX resolves Tepig profiles for attacker only and preserves Snivy selection',async()=>{
- const window={},context={window,Image:class{},setTimeout,clearTimeout,performance};vm.createContext(context);
+ const window={},context={window,Image:class{constructor(){this.complete=true;this.naturalWidth=1;}},setTimeout,clearTimeout,performance};vm.createContext(context);
  for(const file of ['species-moves','tepig-moves'])vm.runInContext(fs.readFileSync(require.resolve('../src/'+file+'.js'),'utf8'),context);context.SpeciesMoves=window.SpeciesMoves;
- window.ROM_MOVE_FX={moves:Object.fromEntries([33,39,52,316].map(id=>[id,{id,variants:[{commands:[]}]}])),spas:{}};
+ const sourceRoot=path.resolve(__dirname,'../src'),site=process.env.SOFFIOLIEVE_TEST_SITE||path.resolve(__dirname,'../_site');
+ for(const name of ['assets/move-fx-data.js','assets/visual-camera.js','native-visual.js']){const source=path.join(sourceRoot,name),file=fs.existsSync(source)?source:path.join(site,name);vm.runInContext(fs.readFileSync(file,'utf8'),context,{filename:file});}
+ require('./helpers/bounded-effect-png-protocol064.cjs')(context);
  vm.runInContext(fs.readFileSync(require.resolve('../src/move-fx.js'),'utf8'),context);
  for(const id of [33,39,52,316])for(const side of ['p1','p2']){await window.MoveFX.preview(id,side,0,{cryIds:{p1:498,p2:498}});assert.equal(window.MoveFX.active.profile.key,'tepig-'+id);assert.equal(window.MoveFX.speciesPose(side,498).species,498);assert.equal(window.MoveFX.speciesPose(side,495),null);}
  await window.MoveFX.preview(33,'p1',0,{cryIds:{p1:495,p2:498}});assert.equal(window.MoveFX.active.profile.key,'snivy-33');window.MoveFX.cancel();
